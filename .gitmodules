@@ -1,0 +1,12 @@
+[submodule "external/rzk-synthetic-category-theory"]
+	path = external/rzk-synthetic-category-theory
+	url = https://github.com/Yonoha/rzk-synthetic-category-theory.git
+[submodule "external/rzk-shott"]
+	path = external/rzk-shott
+	url = https://github.com/higher-category-formalization/rzk-shott.git
+[submodule "external/lean-formalizations"]
+	path = external/lean-formalizations
+	url = https://github.com/higher-category-formalization/lean-formalizations.git
+[submodule "external/rzk-lean-core"]
+	path = external/rzk-lean-core
+	url = https://github.com/higher-category-formalization/rzk-lean-core.git

@@ -1,0 +1,40 @@
+---
+type: open-problem
+title: Universe Hierarchy, MPL Separation & Strict Stability of Restrictions
+description: Open problems in extending Weinberger's (2026) strict stability of extension types to stratified universe hierarchies, multi-layer contexts, free-standing restrictions, and Lean concrete models.
+status: open
+priority: critical
+tags:
+  - open-problem
+  - universe-hierarchy
+  - strict-stability
+  - bisimplicial-sets
+updated: "2026-12-10"
+rzk_refs:
+  - external/rzk-synthetic-category-theory/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Universe.lean::Level
+  - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
+  - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet
+target_repo: rzk-lean-core
+---
+
+# Universe Hierarchy, MPL Separation & Strict Stability of Restrictions
+
+## Context
+
+Upstream Rzk still accepts `U : U` (and includes Hurkens's paradox). To obtain a sound, model-interpretable foundation in Lean, `RzkCore` stratifies object-level universes $\mathcal{U}_0 : \mathcal{U}_1 : \mathcal{U}_2 : \cdots$.
+
+Meanwhile, Weinberger (*Strict stability of extension types*, TAC 2026) proved strict stability of extension types under substitution—resolving a gap left open in RS17 Appendix A.2—but under explicit scope restrictions: a **single fixed universe** and **fibrant shapes**.
+
+## Open Subproblems
+
+1. **Multi-universe strict stability**: Extending Weinberger (2026) and Lumsdaine–Warren local-universes strictification from a single universe to a cumulative (or explicit-lifting) hierarchy $p_i : \widetilde{\mathcal{U}}_i \to \mathcal{U}_i$ closed under $\Pi, \Sigma, \mathrm{Id}$, `shapePi`, and free-standing restrictions `Restrict`, strictly commuting with reindexing across the full 3-layer tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$.
+2. **Non-fibrant shapes & faithful multi-layer contexts**: Reconciling Weinberger's fibrant-shape assumption with RSTT/Rzk's split cube/tope context $\Xi \mid \Phi \mid \Gamma$ where shapes arise as subobjects $\Phi \hookrightarrow I$.
+3. **MPL vs internal object universes**: Kudasov–Sim–Ahrens (2026) introduce the Meta-theoretic Parameter Layer (MPL) for theorem schemas over arbitrary shapes/types. Clarifying how MPL interacts with object-level universe polymorphism—especially for definitions like `is-weakly-contractible` (`05-quillen-theorem-a.rzk.md`) that quantify over `(S : U)`—is needed to avoid accidentally collapsing universe levels when importing Yonoha's library.
+4. **Lean host-universe encoding ($\omega$-tower vs finite stack)**: Lean's universe levels are not first-class `Nat` values and are non-cumulative. `Semantics.UniverseStack` uses finite stacks of height $N$ (following SynthLean/HoTTLean) so individual proofs can be interpreted concretely; constructing a single proof-relevant concrete bisimplicial model in Lean carrying a full $\omega$-hierarchy (e.g. via inaccessible cardinals / Grothendieck universes in Mathlib) remains a separate meta-theoretic target.
+
+## Architectural Impact in This Repo
+
+- Keep `RzkCore.Universe` fully polymorphic over `Level` in `rzk-lean-core`, while interpreting concrete proofs into `UniverseStack M N` for sufficient finite $N$.
+- **Blueprint links**: [05. Stratified Rzk Core & CCTT Semantics](../blueprint/05-rzk-core-and-cctt-semantics.md), [01. Basic $(\infty,1)$-Categories](../blueprint/01-infty-categories-basics.md), [03. Presentability & HTT](../blueprint/03-presentability-and-htt.md).

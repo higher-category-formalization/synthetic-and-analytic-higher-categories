@@ -1,0 +1,57 @@
+---
+type: blueprint-topic
+title: 02. Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence
+description: Covariant, contravariant, cartesian, and cocartesian fibrations; (∞,1)-Yoneda lemma; Straightening/Unstraightening (HTT Ch. 2–3); and synthetic Directed Univalence via amazing covariance and modalities.
+track: fibrations
+status: rzk-seeded
+tags:
+  - fibrations
+  - yoneda
+  - straightening-unstraightening
+  - directed-univalence
+  - amazing-covariance
+updated: "2026-12-10"
+rzk_refs:
+  - external/rzk-shott/src/simplicial-hott/08-covariant.rzk.md::is-covariant
+  - external/rzk-shott/src/simplicial-hott/09-yoneda.rzk.md::yoneda-lemma
+  - external/rzk-shott/src/simplicial-hott/12-inner.rzk.md::is-inner-family
+  - external/rzk-shott/src/simplicial-hott/13-cocartesian.rzk.md::is-cocartesian-family
+  - external/rzk-shott/src/triangulated/01-tiny.rzk.md::rar
+  - external/rzk-shott/src/triangulated/02-internal-universe.rzk.md::amazing-predicate
+  - external/rzk-shott/src/triangulated/03-cub-covariant.rzk.md::is-covariant-ext
+  - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov
+  - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov-shape-ext
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dirglue
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S-is-rezk-II
+lean_refs:
+  - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
+---
+
+# 02. Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence
+
+## Mathematical Scope
+
+This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and synthetic $(\infty,1)$-category theory (RS17, GWB):
+1. **Left/Right (Covariant/Contravariant) Fibrations** and closure properties (pullback, $\Sigma$, $\Pi$, shape extensions).
+2. **Inner, Cartesian, and Cocartesian Fibrations** (Grothendieck fibrations of $\infty$-categories, base change, fiberwise equivalence criteria).
+3. **$(\infty,1)$-Yoneda Lemma** and representable presheaves.
+4. **Straightening / Unstraightening**:
+   - Analytic (HTT Ch. 2–3): $\mathrm{LFib}(B) \simeq \mathrm{Fun}(B, \mathcal{S})$ and $\mathrm{CoCart}(B) \simeq \mathrm{Fun}(B, \mathrm{Cat}_\infty)$.
+   - Synthetic (GWB): **Directed Univalence** (`S-is-rezk-II` for the internal universe of spaces `S`, via tiny interval `𝕀`, `♭`/`ᵒᵖ` modalities, `rar`, and amazing covariance `is-a-cov`).
+
+## Bilingual Correspondence
+
+| Concept | Synthetic (Rzk Seed in `rzk-shott`) | Analytic (Lean 4 Target) | Model | Hypotheses / Notes |
+|---|---|---|---|---|
+| Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | Planned (`lean-formalizations`) | Quasicategory / CSS | `fix/covariant-closures` proves orthogonality & closure fixes |
+| Inner / cocartesian fibrations | `is-inner-family`, `is-cocartesian-family` (`12-inner`, `13-cocartesian`) | Planned (HTT §2.4) | Quasicategory / CSS | Foundation for fiberwise Kan extensions & HA |
+| $(\infty,1)$-Yoneda Lemma | `yoneda-lemma` (`09-yoneda.rzk.md`) | Planned (HTT §5.1.3) | Quasicategory / CSS | Core lemma for representability & presheaves |
+| Straightening / Unstraightening for Spaces & Directed Univalence | `rar`, `amazing-predicate`, `is-a-cov`, `is-a-cov-shape-ext`, `S`, `dirglue`, `S-is-rezk-II` (`triangulated/01–05`) | Planned (HTT §2.2 / §3.2) | Quasicategory / Triangulated | Synthetic uses `♭`/`ᵒᵖ` modalities + tiny `𝕀`; see Open Problem 3 |
+| Straightening / Unstraightening for $\mathrm{Cat}_\infty$ | Planned (synthetic universe of Segal/Rezk types) | Planned (HTT §3.2) | Quasicategory / CSS | Gateway to HTT Ch. 5–6 and HA Ch. 2 |
+
+## Dependencies & Related
+
+- **Depends on**: [00. Foundations & Models](00-foundations-and-models.md), [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md)
+- **Unlocks**: [03. Presentability & HTT](03-presentability-and-htt.md), [04. Higher Algebra](04-higher-algebra.md)
+- **Open problems**: [Triangulated Modalities & Directed Univalence](../open-problems/triangulated-modalities-and-directed-univalence.md)

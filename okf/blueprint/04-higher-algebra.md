@@ -1,0 +1,53 @@
+---
+type: blueprint-topic
+title: 04. Stable ∞-Categories, ∞-Operads & Higher Algebra (HA)
+description: Roadmap for Lurie's Higher Algebra (Ch. 1–7): stable ∞-categories, t-structures, spectra, ∞-operads, symmetric monoidal ∞-categories, algebras, modules, Barr–Beck–Lurie monadicity, and Day convolution.
+track: ha
+status: planned
+tags:
+  - higher-algebra
+  - stable-infty-categories
+  - infty-operads
+  - symmetric-monoidal
+  - monadicity
+updated: "2026-12-10"
+rzk_refs: []
+lean_refs: []
+---
+
+# 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
+
+## Mathematical Scope (Lurie HA Ch. 1–7)
+
+Target large-scale formalization track for Analytic Lean (`lean-formalizations` / future `lean-ha`) and Synthetic Rzk (`rzk-formalizations`):
+
+1. **Stable $\infty$-Categories (HA Ch. 1)**:
+   - Pointed $\infty$-categories, fiber/cofiber sequences, $\Sigma \dashv \Omega$
+   - Stability (pullback = pushout / $\Sigma$ is an equivalence)
+   - Triangulated structure on the homotopy category $\mathrm{h}\mathcal{C}$
+   - $t$-structures and hearts $\mathcal{C}^\heartsuit$, stabilization $\mathrm{Sp}(\mathcal{C})$ and the $\infty$-category of Spectra $\mathrm{Sp}$
+2. **$\infty$-Operads & Symmetric Monoidal $\infty$-Categories (HA Ch. 2)**:
+   - $\mathrm{Fin}_*$-fibrations, inert/active factorization system, Segal condition over $\mathrm{Fin}_*$
+   - Symmetric monoidal $\infty$-categories as cocartesian fibrations over $N(\mathrm{Fin}_*)$
+   - Cartesian & cocartesian symmetric monoidal structures, Day convolution
+   - Tensor product on $\mathrm{Pr}^L$ (HA §4.8)
+3. **Algebras, Modules & Operadic Kan Extensions (HA Ch. 3–4)**:
+   - $\mathrm{Alg}_{\mathcal{O}}(\mathcal{C})$, free algebras, limits/colimits of algebras
+   - $\mathrm{LMod}_A(\mathcal{M})$, $\mathrm{BMod}_{A,B}(\mathcal{M})$, relative tensor product $M \otimes_A N$
+   - **Barr–Beck–Lurie Monadicity Theorem** (HA §4.7)
+4. **$\mathbb{E}_k$-Algebras & Higher Commutative Algebra (HA Ch. 5–7)**:
+   - Little cubes operads $\mathbb{E}_k$, Dunn additivity ($\mathbb{E}_m \otimes \mathbb{E}_n \simeq \mathbb{E}_{m+n}$)
+   - Cotangent complex, Goodwillie calculus (HA Ch. 6)
+
+## Milestone Staging
+
+| Stage | Target Theorems | Key Prerequisites |
+|---|---|---|
+| **HA-1** | Pointed & stable $\infty$-categories, fiber/cofiber, $\mathrm{h}\mathcal{C}$ triangulated, $t$-structures | Track 01 (finite limits/colimits, adjunctions) — **can start early in parallel with HTT!** |
+| **HA-2** | $\infty$-Operads & symmetric monoidal $\infty$-categories over $\mathrm{Fin}_*$ | Track 02 (cocartesian fibrations, Straightening/Unstraightening) |
+| **HA-3** | Barr–Beck–Lurie monadicity, $\mathrm{Alg}_{\mathcal{O}}$, $\mathrm{LMod}_A$, relative tensor products | Track 01 (sifted colimits / geometric realizations) + HA-2 |
+| **HA-4** | $\mathrm{Pr}^L$ tensor product, $\mathrm{Sp}$ as universal presentable stable $\infty$-category, $\mathbb{E}_k$-algebras | Track 03 (Presentability) + HA-1 + HA-3 |
+
+## Dependencies
+
+- **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md), [03. Presentability & HTT](03-presentability-and-htt.md)

@@ -1,0 +1,46 @@
+---
+type: architecture
+title: Multi-Repository Organization Topology & Palomar Units
+description: Blueprint for creating fresh code repositories under a shared GitHub Organization while keeping synthetic-and-analytic-higher-categories as a pure OKF + integration hub.
+status: active-design
+tags:
+  - org
+  - submodules
+  - palomar
+  - lake
+  - rzk
+updated: "2026-12-10"
+---
+
+# Multi-Repository Organization Topology (Option A)
+
+To scale toward **Higher Topos Theory (HTT)** and **Higher Algebra (HA)** with multiple human contributors and autonomous LLM agents, each major layer lives in its own fresh repository under the shared GitHub Organization, and `synthetic-and-analytic-higher-categories` mounts them under `external/`.
+
+## Planned Organization Repositories (`higher-category-formalization`)
+
+GitHub Organization: `https://github.com/higher-category-formalization`
+
+| Repository (Org) | Mount Path in Hub | Role & Mathematical Scope | Toolchain / Dependencies | Palomar Unit |
+|---|---|---|---|---|
+| `synthetic-and-analytic-higher-categories` *(this repo)* | *(root)* | Pure OKF Bilingual Blueprint (HTT/HA/Bridge), Open Problems, drift checker, LLM workspace | Python 3 (stdlib only) | N/A (meta-repo) |
+| `rzk-shott` | `external/rzk-shott` *(live)* | Consolidated sHoTT foundation: HoTT, Segal/Rezk, covariant closures, `triangulated/` (`♭`/`ᵒᵖ`, tiny interval, directed univalence `S-is-rezk-II`) | `rzk` | N/A (Rzk) |
+| `rzk-formalizations` *(awaiting Yonoha transfer)* | `external/rzk-formalizations` *(currently seed `external/rzk-synthetic-category-theory`)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, fibrations, synthetic HTT & HA | `rzk` + `rzk-shott` | N/A (Rzk) |
+| `lean-formalizations` *(later splittable into `lean-htt`, `lean-ha`)* | `external/lean-formalizations` *(live)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories (`Mathlib.AlgebraicTopology.Quasicategory`), Complete Segal Spaces, HTT, HA | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
+| `rzk-lean-core` | `external/rzk-lean-core` *(live)* | Universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** (e.g., tope cert soundness, core soundness, CCTT model) |
+
+## Why Fresh Independent Org Repositories Beat a Monorepo at HTT/HA Scale
+
+1. **Build & CI isolation**: `rzk-lean-core`'s `RzkCore` compiles in seconds with zero Mathlib; `lean-formalizations` uses Mathlib caches independently; Rzk repos run `rzk typecheck` without touching Lean.
+2. **Clean Palomar submissions**: Palomar snapshots a single public GitHub repo + commit SHA with `Challenge`/`Solution`, `comparator.json`, `formalization.yaml`, and zero custom axioms. Keeping Analytic theorems (`lean-formalizations` / future `lean-htt`, `lean-ha`) separate from Metatheory (`rzk-lean-core`) allows each proved milestone to be registered independently.
+3. **Scalable chapter-level splitting**: When Analytic HTT or HA grows large, splitting out `lean-htt` or `lean-ha` as new Org repos only adds a Lake dependency and one submodule entry in `external/`—the OKF Blueprint structure in `okf/blueprint/` never changes.
+4. **Contributor permissions**: Collaborators receive `Write` access to the exact repositories they work on (e.g., Rzk only, Analytic Lean only, Metatheory only, or all) with PR-gated `main` branches.
+
+## Mounted Submodules Status
+
+Live Organization submodules under `external/`:
+- `external/rzk-shott` (`https://github.com/higher-category-formalization/rzk-shott`)
+- `external/lean-formalizations` (`https://github.com/higher-category-formalization/lean-formalizations`)
+- `external/rzk-lean-core` (`https://github.com/higher-category-formalization/rzk-lean-core`)
+
+Temporary pre-Org seed awaiting Yonoha's transfer to `higher-category-formalization/rzk-formalizations`:
+- `external/rzk-synthetic-category-theory` (`https://github.com/Yonoha/rzk-synthetic-category-theory`)

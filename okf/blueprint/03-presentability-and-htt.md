@@ -1,0 +1,49 @@
+---
+type: blueprint-topic
+title: 03. Presentability & Higher Topos Theory (HTT)
+description: Roadmap for Lurie's Higher Topos Theory (Ch. 5–7): presheaves, Ind-completion, accessible and presentable ∞-categories, Adjoint Functor Theorem, localizations, Giraud axioms, ∞-topoi, descent, and object classifiers.
+track: htt
+status: planned
+tags:
+  - higher-topos-theory
+  - presentable-categories
+  - infty-topoi
+  - giraud-axioms
+  - localization
+updated: "2026-12-10"
+rzk_refs: []
+lean_refs: []
+---
+
+# 03. Presentability & Higher Topos Theory (HTT)
+
+## Mathematical Scope (Lurie HTT Ch. 5–7)
+
+Target large-scale formalization track for both Analytic Lean (`lean-formalizations` / future `lean-htt`) and Synthetic Rzk (`rzk-formalizations`):
+
+1. **Presheaves & Free Cocompletion (HTT §5.1)**: Universal property of $\mathcal{P}(\mathcal{C}) = \mathrm{Fun}(\mathcal{C}^{\mathrm{op}}, \mathcal{S})$, left Kan extensions along Yoneda.
+2. **Filtered Colimits & $\mathrm{Ind}_\kappa$-Completion (HTT §5.3)**: Compact objects, $\kappa$-filtered diagrams, $\mathrm{Ind}_\kappa(\mathcal{C})$ universal property.
+3. **Accessible & Presentable $\infty$-Categories (HTT §§5.4–5.5)**:
+   - Characterization of presentable $\infty$-categories (Simpson / Lurie)
+   - **Adjoint Functor Theorem** (HTT Cor. 5.5.2.9)
+   - Accessible localizations and reflective subcategories
+   - Presentable $\infty$-categories as $\mathrm{Pr}^L$ / $\mathrm{Pr}^R$
+4. **$\infty$-Topoi & Giraud's Axioms (HTT §§6.1–6.2)**:
+   - Left-exact accessible localizations of $\mathcal{P}(\mathcal{C})$
+   - Descent / universality of colimits / effectiveness of groupoid objects
+   - **Object classifiers** (univalent universes inside $\infty$-topoi, directly echoing synthetic univalence)
+   - Čech nerves, effective epimorphisms, $n$-truncated objects, Postnikov towers, hypercompleteness (HTT §6.5)
+5. **Geometric Morphisms & Shape Theory (HTT §§6.3, 7)**: Etale morphisms, proper/smooth base change, shape of an $\infty$-topos.
+
+## Milestone Staging
+
+| Stage | Target Theorems | Synthetic (Rzk) Path | Analytic (Lean 4) Path |
+|---|---|---|---|
+| **HTT-1** | Universal property of $\mathcal{P}(\mathcal{C})$ | Built on `yoneda-lemma` + `pointwise-left-kan` + `S-is-rezk-II` | Built on Track 01 Kan extensions + Track 02 Straightening |
+| **HTT-2** | $\mathrm{Ind}_\kappa$, accessible & presentable $\infty$-categories, AFT | Requires stratified universes (`okf/open-problems/universe-hierarchy-and-strict-stability.md`) | Size/cardinal management via Mathlib `Cardinal` & universes |
+| **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, object classifiers | Synthetic internal language of $\infty$-topoi | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
+
+## Dependencies
+
+- **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md)
+- **Feeds into**: [04. Higher Algebra](04-higher-algebra.md) ($\mathrm{Pr}^L$ tensor product, presentable stable $\infty$-categories)

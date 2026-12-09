@@ -1,0 +1,32 @@
+---
+type: index
+title: Synthetic and Analytic (∞,1)-Category Theory — OKF Hub
+description: Root Open Knowledge Format (OKF) entry point for a multi-repository GitHub Organization formalizing Higher Topos Theory (HTT), Higher Algebra (HA), and the synthetic (Rzk) ↔ analytic (Lean 4) bridge.
+tags:
+  - okf
+  - higher-topos-theory
+  - higher-algebra
+  - rzk
+  - lean4
+  - bilingual-blueprint
+updated: "2026-12-10"
+---
+
+# `synthetic-and-analytic-higher-categories` — OKF Knowledge Hub
+
+This repository is a **pure OKF + integration hub (Option A)** for a multi-repository GitHub Organization aiming to formalize large-scale higher mathematics—**Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and their foundations—across both **synthetic** (Rzk / sHoTT) and **analytic** (Lean 4 / Mathlib) formalizations, connected by a **stratified Rzk Core verifier and Path 2 (CCTT) direct semantics**.
+
+## Core Architectural Principle
+
+**Separate the mathematical map (`okf/`) from code ownership and build units (`external/*` submodules).**
+
+- `okf/` is organized by **mathematical structure** (Foundations & Models → Basic $(\infty,1)$-Categories → Fibrations & Straightening → Presentability & HTT → Higher Algebra → Rzk Core & CCTT Semantics), NOT by the directory layout of any individual seed repo.
+- Every code repository (Synthetic Rzk, Analytic Lean, Rzk Core / CCTT Semantics) lives as an **independent Org repository** with its own CI, permissions, build graph, and Palomar submission unit, mounted here under `external/` as a Git submodule.
+- `.rzk.md` proof files and `.lean` source files stay strictly outside `okf/`.
+
+## Entry Points
+
+- [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
+- [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking Rzk declarations, Lean declarations, models, and hypotheses.
+- [Open Mathematical & Metatheoretic Problems](open-problems/index.md) — Tracked research problems around Path 2 (CCTT direct restriction semantics), universe hierarchies, strict stability, directed univalence, and normalization.
+- [Change Log](log.md) — Chronological record of architectural decisions and milestones.

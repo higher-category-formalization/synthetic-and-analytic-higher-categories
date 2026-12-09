@@ -1,0 +1,50 @@
+---
+type: blueprint-topic
+title: 00. Foundations & Models of (∞,1)-Categories
+description: Core models of (∞,1)-categories (Quasicategories, Complete Segal Spaces, ∞-cosmoi, Synthetic sHoTT/RSTT) and comparison equivalences between them.
+track: foundations
+status: in-progress
+tags:
+  - foundations
+  - quasicategories
+  - complete-segal-spaces
+  - infinity-cosmos
+  - shott
+updated: "2026-12-10"
+rzk_refs:
+  - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
+  - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
+  - external/rzk-shott/src/simplicial-hott/10-rezk-types.rzk.md::is-iso-arrow
+  - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::is-simplicial
+  - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::simp-monad
+lean_refs:
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::BisimplicialSet
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsSegalSpaceSpec
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsCompleteSegalSpaceSpec
+---
+
+# 00. Foundations & Models of $(\infty,1)$-Categories
+
+## Mathematical Scope
+
+Establishes the model-theoretic and synthetic foundations shared across HTT and HA:
+1. **Quasicategories (Joyal / Lurie HTT Ch. 1–2)**: Simplicial sets with inner horn filling, homotopy categories, mapping spaces, functor quasicategories $B^A$ (already bootstrapped in Mathlib `Mathlib.AlgebraicTopology.Quasicategory.Basic`).
+2. **Complete Segal Spaces / Bisimplicial Sets (Rezk 2001, RS17 Appendix A)**: $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$ with Reedy fibrations, Segal condition, and completeness (Rezk condition). This is the direct semantic target of Rzk/RSTT.
+3. **Model Comparison (Joyal–Tierney)**: Quillen equivalences / categorical equivalences between Quasicategories and Complete Segal Spaces, allowing theorems proved synthetically (and transported to CSS via Track 05) to apply to Mathlib Quasicategories.
+4. **$\infty$-Cosmoi (Riehl–Verity, *Elements of $\infty$-Category Theory*)**: Model-independent 2-categorical interface usable inside Lean to share proofs across Quasicategories and CSS.
+5. **Synthetic Foundations (sHoTT / RSTT / Triangulated)**: Segal types, Rezk types, discrete types, and simpliciality localization (`simp-monad`).
+
+## Bilingual Correspondence
+
+| Concept | Synthetic (Rzk) | Analytic (Lean 4) | Model | Hypotheses / Notes |
+|---|---|---|---|---|
+| $(\infty,1)$-category (Segal / Rezk type) | `hom`, `is-iso-arrow` (`05-segal-types`, `10-rezk-types`) | Mathlib `Quasicategory`; planned `CompleteSegalSpace` in `lean-formalizations` | Quasicategory & CSS | Synthetic uses Segal + Rezk completeness; CSS uses Reedy fibrancy |
+| $\infty$-groupoid / discrete type | `is-discrete` (`07-discrete.rzk.md`) | Mathlib `KanComplex`; discrete CSS | Kan / CSS | Local w.r.t. $\Delta^1 \to 1$ |
+| Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
+| Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |
+
+## Downstream
+
+- [01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md)
+- [02. Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md)
+- [05. Stratified Rzk Core & CCTT Semantics](05-rzk-core-and-cctt-semantics.md)
