@@ -38,6 +38,21 @@ python scripts/check_okf.py
 
 Start navigating at [`okf/index.md`](okf/index.md).
 
+## LLM Orchestration
+
+This Organization is designed for parallel multi-agent formalization across 4 independent production lanes (`lane:rzk`, `lane:lean`, `lane:core`, `lane:blueprint`) plus a serial hub Integrator (`lane:integrator`), coordinated via GitHub Issues and gated by an independent **Adversarial Statement-Fidelity Reviewer**.
+
+To launch an Orchestrator session (Codex, Antigravity, Claude Code, etc.), paste:
+
+```text
+Read AGENTS.md and okf/automation/prompts.md, then act as the Orchestrator for higher-category-formalization.
+```
+
+- Canonical prompts (Orchestrator, Workers, Adversarial Reviewer, Integrator): [`okf/automation/prompts.md`](okf/automation/prompts.md)
+- Parallel workflow & GitHub Issues claim protocol: [`okf/automation/parallel-workflow.md`](okf/automation/parallel-workflow.md)
+- Adversarial statement review & human escalation policy: [`okf/automation/adversarial-review.md`](okf/automation/adversarial-review.md)
+- Hard invariants & agent entry point: [`AGENTS.md`](AGENTS.md)
+
 ## Project Founders
 
 - **Keima Akasaka** ([keima-akasaka.pages.dev/en](https://keima-akasaka.pages.dev/en) · [GitHub `@Yonoha`](https://github.com/Yonoha) · [ORCID `0009-0004-0810-1209`](https://orcid.org/0009-0004-0810-1209)) — Chiba University

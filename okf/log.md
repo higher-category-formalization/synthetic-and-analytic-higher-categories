@@ -26,4 +26,5 @@ updated: "2026-12-10"
 - Added optional external Lean 4 $(\infty,1)$-category / HTT prior-art catalog under `okf/references/lean-infty-prior-art.md` and cleaned up `README.md`.
 - Added parallel LLM automation playbook under `okf/automation/` (5-lane workflow, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, mechanical verification gates) and `.github/PULL_REQUEST_TEMPLATE.md`.
 - Synced `external/rzk-formalizations` from `e096f5e8` to `80addafa` (+32 files, `39`–`70`: full Quillen B suite, Grothendieck & exponentiable descent, dependent products along exponentiable families, flattening homotopy pushouts, and endpoint evaluation adjunction for fiberwise functors) and updated OKF Blueprint Tracks 02–03.
+- Added English prompt catalog (`okf/automation/prompts.md`) and 1-line LLM Orchestration launcher section to `README.md`.
 - Retained the Path 2 (CCTT) open mathematical & metatheoretic problem catalog under `okf/open-problems/`.
