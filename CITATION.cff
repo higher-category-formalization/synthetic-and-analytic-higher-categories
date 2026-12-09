@@ -1,0 +1,135 @@
+cff-version: 1.2.0
+message: >-
+  If you use this knowledge hub, bilingual blueprint, or any coordinated
+  formalization in the higher-category-formalization organization, please cite
+  this metadata together with the exact commit SHA (and the specific submodule
+  repository and underlying mathematical sources for individual theorems).
+title: "Synthetic and Analytic Higher Categories: OKF Knowledge Hub & Bilingual Blueprint"
+type: software
+abstract: >-
+  Open Knowledge Format (OKF) hub and bilingual blueprint coordinating
+  large-scale formalizations of Higher Topos Theory (HTT), Higher Algebra (HA),
+  synthetic (∞,1)-category theory in Rzk, analytic (∞,1)-category theory in
+  Lean 4 / Mathlib, and a universe-stratified Rzk Core verifier with Path 2
+  CCTT direct semantics.
+authors:
+  - family-names: "Akasaka"
+    given-names: "Keima"
+    affiliation: "Chiba University"
+    orcid: "https://orcid.org/0009-0004-0810-1209"
+    email: "quasi.cosmoi@gmail.com"
+    website: "https://keima-akasaka.pages.dev/en"
+  - family-names: "Hirayama"
+    given-names: "Ryoji"
+    affiliation: "Graduate School of Mathematics, Nagoya University"
+    orcid: "https://orcid.org/0009-0000-0567-5793"
+    website: "https://hirym.com"
+repository-code: "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories"
+url: "https://github.com/higher-category-formalization"
+license: MIT
+keywords:
+  - higher-category-theory
+  - higher-topos-theory
+  - higher-algebra
+  - homotopy-type-theory
+  - simplicial-type-theory
+  - rzk
+  - lean4
+  - open-knowledge-format
+references:
+  - type: book
+    title: "Higher Topos Theory"
+    authors:
+      - family-names: "Lurie"
+        given-names: "Jacob"
+    year: 2009
+    publisher:
+      name: "Princeton University Press"
+  - type: book
+    title: "Higher Algebra"
+    authors:
+      - family-names: "Lurie"
+        given-names: "Jacob"
+    year: 2017
+    url: "https://www.math.ias.edu/~lurie/papers/HA.pdf"
+  - type: article
+    title: "A type theory for synthetic ∞-categories"
+    authors:
+      - family-names: "Riehl"
+        given-names: "Emily"
+      - family-names: "Shulman"
+        given-names: "Michael"
+    journal: "Higher Structures"
+    volume: 1
+    issue: 1
+    start: 147
+    end: 224
+    year: 2017
+    identifiers:
+      - type: other
+        value: "arXiv:1705.07442"
+  - type: book
+    title: "Elements of ∞-Category Theory"
+    authors:
+      - family-names: "Riehl"
+        given-names: "Emily"
+      - family-names: "Verity"
+        given-names: "Dominic"
+    year: 2022
+    publisher:
+      name: "Cambridge University Press"
+  - type: article
+    title: "Directed univalence in simplicial homotopy type theory"
+    authors:
+      - family-names: "Gratzer"
+        given-names: "Daniel"
+      - family-names: "Weinberger"
+        given-names: "Jonathan"
+      - family-names: "Buchholtz"
+        given-names: "Ulrik"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2501.13229"
+  - type: article
+    title: "From Semantics to Syntax: A Type Theory for Comprehension Categories"
+    authors:
+      - family-names: "Najmaei"
+        given-names: "Ali"
+      - family-names: "van der Weide"
+        given-names: "Niels"
+      - family-names: "Ahrens"
+        given-names: "Benedikt"
+      - family-names: "North"
+        given-names: "Paige Randall"
+    journal: "Proceedings of the ACM on Programming Languages (POPL)"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2503.10868"
+  - type: article
+    title: "Strict stability of extension types"
+    authors:
+      - family-names: "Weinberger"
+        given-names: "Jonathan"
+    journal: "Theory and Applications of Categories"
+    volume: 45
+    issue: 38
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2203.07194"
+  - type: software
+    title: "Rzk: An experimental proof assistant for synthetic ∞-categories"
+    authors:
+      - family-names: "Kudasov"
+        given-names: "Nikolai"
+    repository-code: "https://github.com/rzk-lang/rzk"
+    license: BSD-3-Clause
+  - type: software
+    title: "sHoTT: Formalisations for simplicial HoTT and synthetic ∞-categories"
+    repository-code: "https://github.com/rzk-lang/sHoTT"
+  - type: software
+    title: "Mathlib4"
+    repository-code: "https://github.com/leanprover-community/mathlib4"
+    license: Apache-2.0

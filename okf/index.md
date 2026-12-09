@@ -27,6 +27,7 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 ## Entry Points
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
+- [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.
 - [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking Rzk declarations, Lean declarations, models, and hypotheses.
 - [Open Mathematical & Metatheoretic Problems](open-problems/index.md) — Tracked research problems around Path 2 (CCTT direct restriction semantics), universe hierarchies, strict stability, directed univalence, and normalization.
 - [Change Log](log.md) — Chronological record of architectural decisions and milestones.

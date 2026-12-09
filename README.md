@@ -35,3 +35,13 @@ python scripts/check_okf.py
 ```
 
 Start navigating at [`okf/index.md`](okf/index.md).
+
+## Project Founders
+
+- **Keima Akasaka** ([keima-akasaka.pages.dev/en](https://keima-akasaka.pages.dev/en) · [GitHub `@Yonoha`](https://github.com/Yonoha) · [ORCID `0009-0004-0810-1209`](https://orcid.org/0009-0004-0810-1209)) — Chiba University
+- **Ryoji Hirayama** ([hirym.com](https://hirym.com) · [GitHub `@kotonagusi`](https://github.com/kotonagusi) · [ORCID `0009-0000-0567-5793`](https://orcid.org/0009-0000-0567-5793)) — Graduate School of Mathematics, Nagoya University
+
+## Citation & Licensing
+
+- **Citation**: Use [`CITATION.cff`](CITATION.cff) (or [`REFERENCES.bib`](REFERENCES.bib)) and include the exact commit SHA together with the relevant submodule and underlying mathematical sources.
+- **License**: This OKF Knowledge Hub repository is licensed under the [MIT License](LICENSE). Each mounted repository under `external/` retains its own license (Lean 4 Org repositories recommend **Apache-2.0** for Mathlib4/Palomar compatibility; see [`okf/org/licensing-and-citation.md`](okf/org/licensing-and-citation.md) for the full per-repository license matrix and upstream `rzk-lang/sHoTT` attribution notice).

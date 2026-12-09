@@ -21,4 +21,5 @@ updated: "2026-12-10"
   - `rzk-lean-core` (Mathlib-free `RzkCore` with verified `verifyTopeCert_sound` + Path 2 `Semantics` skeleton)
   - `synthetic-and-analytic-higher-categories` (this pure OKF Hub)
 - Kept `external/rzk-synthetic-category-theory` mounted as temporary seed awaiting Yonoha's transfer to `higher-category-formalization/rzk-formalizations`.
+- Added founder credits (Keima Akasaka, Ryoji Hirayama), `LICENSE` (MIT), `CITATION.cff`, `REFERENCES.bib`, and `okf/org/licensing-and-citation.md` (documenting per-repository licensing and upstream `rzk-lang/sHoTT` license status).
 - Retained the Path 2 (CCTT) open mathematical & metatheoretic problem catalog under `okf/open-problems/`.
