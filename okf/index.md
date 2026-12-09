@@ -28,6 +28,7 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.
+- [Parallel LLM Automation Playbook](automation/index.md) — 5-lane parallel workflow, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, and mechanical verification gates.
 - [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking Rzk declarations, Lean declarations, models, and hypotheses.
 - [Open Mathematical & Metatheoretic Problems](open-problems/index.md) — Tracked research problems around Path 2 (CCTT direct restriction semantics), universe hierarchies, strict stability, directed univalence, and normalization.
 - [External References & Prior Art](references/index.md) — Optional external Lean 4 $(\infty,1)$-category / HTT formalizations (`SerrePositivity`, `lean4-simplicial`, `TauCeti`, `atoms-formal`, `infinity-cosmos`, Mathlib4) for comparison or audited reuse.

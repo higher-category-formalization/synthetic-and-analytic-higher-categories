@@ -1,0 +1,28 @@
+---
+type: index
+title: Parallel LLM Automation Playbook
+description: Operational instructions for multi-agent parallel formalization across the higher-category-formalization Organization using GitHub Issues, isolated worktrees, adversarial statement review, and serial hub integration.
+tags:
+  - automation
+  - llm
+  - parallel-workflow
+  - adversarial-review
+  - index
+updated: "2026-12-10"
+---
+
+# Parallel LLM Automation Playbook
+
+This directory defines how multiple autonomous LLM agents (Codex, Antigravity, Claude, etc.) and human maintainers collaborate in parallel across all repositories in `higher-category-formalization` without merge contention, statement drift, or axiom leakage.
+
+## Core Design
+
+1. **GitHub Issues as the shared task queue** on `higher-category-formalization/synthetic-and-analytic-higher-categories` (no Git-file contention for claiming tasks).
+2. **4 parallel production lanes + 1 serial Integrator lane** so parallel workers never collide on hub submodule pointers or `okf/log.md`.
+3. **Adversarial Statement-Fidelity Reviewer Agent** so theorem statements, hypotheses, and definitions are rigorously attacked automatically—limiting human review to foundational API decisions, unresolved disputes, and Palomar sign-off.
+
+## Documents
+
+- [Parallel Multi-Lane Workflow & GitHub Issues Protocol](parallel-workflow.md) — Lanes A–E, issue labels, claim/lease rules, worktree isolation, and the 6-step Work Unit lifecycle.
+- [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) — Independent reviewer persona, 5 adversarial attack vectors, non-trivial witness checks, verdicts, and human escalation criteria.
+- [Mechanical Verification Gates & Prior-Art Audit](verification-gates.md) — Per-lane automated checks (`rzk typecheck`, `lake build`, `#print axioms`, `check_okf.py`) and external reuse audit rules.

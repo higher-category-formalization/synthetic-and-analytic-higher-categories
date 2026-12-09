@@ -27,6 +27,14 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cartesian-composite
   - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cocartesian-composite
   - external/rzk-formalizations/src/categories/35-quillen-b-base-change.rzk.md::dual-quillen-B-base-change-left-fibration
+  - external/rzk-formalizations/src/categories/43-canonicity-of-quillen-b.rzk.md::quillen-B-comparison-agrees-with-arrow-based-comparison
+  - external/rzk-formalizations/src/categories/47-converse-of-quillen-b-fiber-criterion.rzk.md::equiv-on-reflected-slice-from-fiber-comparisons
+  - external/rzk-formalizations/src/categories/49-quillen-b-with-small-classifier.rzk.md::quillen-B-with-small-classifier
+  - external/rzk-formalizations/src/categories/50-rezk-dependent-sums.rzk.md::is-rezk-total-type-from-segal
+  - external/rzk-formalizations/src/categories/55-dependent-products-along-exponentiable-families.rzk.md::is-segal-exponentiable-family-composition
+  - external/rzk-formalizations/src/categories/61-exponentiability-from-covariant-representables.rzk.md::iff-segal-exponentiable-cocartesian-families-and-covariant-representables
+  - external/rzk-formalizations/src/categories/70-right-adjoint-to-endpoint-evaluation.rzk.md::last-fiber-evaluation-adjunction
+  - external/rzk-formalizations/src/categories/70-right-adjoint-to-endpoint-evaluation.rzk.md::is-fully-faithful-extension-from-last-fiber
 lean_refs:
   - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
 ---
@@ -49,7 +57,8 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 |---|---|---|---|---|
 | Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | Planned (`lean-formalizations`) | Quasicategory / CSS | `fix/covariant-closures` proves orthogonality & closure fixes |
 | Inner / cartesian / cocartesian fibrations & composition | `is-inner-family`, `is-cocartesian-family` (`rzk-shott`), `is-cartesian-composite`, `is-cocartesian-composite` (`rzk-formalizations` `20`, `23`–`25`) | Planned (HTT §2.4) | Quasicategory / CSS | Closure under composition via relative inner tetrahedral horn fillers |
-| Discrete reflections & Quillen's Theorem B | `dual-quillen-B-base-change-left-fibration` (`rzk-formalizations` `31`–`33`, `35`) | Planned | Quasicategory / CSS | Homotopy cartesian squares of discrete reflections under fibration base change |
+| Discrete reflections & Quillen's Theorem B (canonicity, converse & small classifier) | `dual-quillen-B-base-change-left-fibration` (`35`), `quillen-B-comparison-agrees-with-arrow-based-comparison` (`43`), `equiv-on-reflected-slice-from-fiber-comparisons` (`47`), `quillen-B-with-small-classifier` (`49`) | Planned | Quasicategory / CSS | Complete synthetic Quillen B suite (`31`–`49`) under fibration base change |
+| Exponentiable families, Rezk $\Sigma$ & fiberwise functor evaluation adjunction | `is-rezk-total-type-from-segal` (`50`), `is-segal-exponentiable-family-composition` (`55`), `iff-segal-exponentiable-cocartesian-families-and-covariant-representables` (`61`), `last-fiber-evaluation-adjunction`, `is-fully-faithful-extension-from-last-fiber` (`70`) | Planned (Conduché / Ayala–Francis / HTT) | Quasicategory / CSS | Dependent products along exponentiable families & reduction of cocartesian exponentiability to representables (`50`–`70`) |
 | $(\infty,1)$-Yoneda Lemma | `yoneda-lemma` (`09-yoneda.rzk.md`) | Planned (HTT §5.1.3) | Quasicategory / CSS | Core lemma for representability & presheaves |
 | Straightening / Unstraightening for Spaces & Directed Univalence | `rar`, `amazing-predicate`, `is-a-cov`, `is-a-cov-shape-ext`, `S`, `dirglue`, `S-is-rezk-II` (`triangulated/01–05`) | Planned (HTT §2.2 / §3.2) | Quasicategory / Triangulated | Synthetic uses `♭`/`ᵒᵖ` modalities + tiny `𝕀`; see Open Problem 3 |
 | Straightening / Unstraightening for $\mathrm{Cat}_\infty$ | Planned (synthetic universe of Segal/Rezk types) | Planned (HTT §3.2) | Quasicategory / CSS | Gateway to HTT Ch. 5–6 and HA Ch. 2 |

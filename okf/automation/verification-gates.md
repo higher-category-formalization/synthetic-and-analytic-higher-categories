@@ -1,0 +1,72 @@
+---
+type: reference
+title: Mechanical Verification Gates & Prior-Art Audit
+description: Exact CLI commands and pass criteria for every automation lane across Rzk, Lean 4, RzkCore, and the OKF Knowledge Hub.
+status: active
+tags:
+  - automation
+  - verification
+  - ci
+  - palomar
+updated: "2026-12-10"
+---
+
+# Mechanical Verification Gates
+
+No PR may receive `PASS` from an adversarial reviewer or be merged to `main` unless every applicable mechanical gate below succeeds cleanly.
+
+## Lane A — Synthetic Rzk (`rzk-formalizations`, `rzk-shott`)
+
+```sh
+rzk typecheck
+```
+
+- Exit code `0` with no typechecking errors.
+- No unintended `#postulate` additions.
+- Formatting matches repository conventions (`.editorconfig` / `.prettierrc.json` if present).
+- Never inject OKF YAML frontmatter into `.rzk.md` files.
+
+## Lane B — Analytic Lean (`lean-formalizations`)
+
+```sh
+lake build
+```
+
+- Exit code `0` with **zero errors and zero warnings** on modified modules.
+- **Zero `sorry`**, **zero `admit`**, **zero custom `axiom`**.
+- For every new main theorem `T`, verify via a scratch check or review check that `#print axioms T` outputs only a subset of `{propext, Classical.choice, Quot.sound}`.
+- Commit `lake-manifest.json` whenever dependencies change.
+
+## Lane C — Metatheory / Bridge (`rzk-lean-core`)
+
+```sh
+lake build
+```
+
+- Exit code `0` with **zero errors and zero warnings**.
+- **Strict `RzkCore` purity**: zero `import Mathlib` anywhere under `RzkCore/` (enforces fast iteration and minimal TCB).
+- **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../open-problems/normalization-and-tope-conversion.md)).
+- Verify `#print axioms` on soundness theorems (`verifyTopeCert_sound`, future `verify_sound`, `IsSoundModel` instances).
+
+## Lanes D & E — OKF Hub (`synthetic-and-analytic-higher-categories`)
+
+```sh
+python scripts/check_okf.py
+```
+
+- Exit code `0`.
+- Verifies:
+  1. Strict OKF separation (no `.rzk.md` or `.lean` files inside `okf/`).
+  2. Required YAML frontmatter (`type`, `title`, `description`) on all OKF documents.
+  3. All relative Markdown links inside `okf/` resolve.
+  4. All `rzk_refs` and `lean_refs` exist in the mounted `external/` submodules.
+  5. Zero `sorry` and zero custom `axiom` across all mounted `external/lean-*` and `external/rzk-lean-*` files.
+
+## External Prior-Art Reuse Checklist
+
+Before porting or adapting code from any external repository listed in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
+
+1. **License check**: Compatible with destination repo (`Apache-2.0` for Lean Org repos, `MIT` for `rzk-formalizations`).
+2. **Toolchain & dependency compatibility**: Builds cleanly on our pinned `lean-toolchain` without pulling conflicting forks.
+3. **Clean-room soundness check**: Zero `sorry`, zero custom `axiom`, and verified `#print axioms` on every ported theorem.
+4. **Attribution**: Cite the upstream repository URL, commit SHA, and author in the module docstring and PR body.

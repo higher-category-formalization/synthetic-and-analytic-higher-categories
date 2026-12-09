@@ -1,0 +1,95 @@
+---
+type: workflow
+title: Adversarial Statement-Fidelity Reviewer Protocol
+description: Independent adversarial LLM review protocol that actively attempts to falsify formal theorem statements, catch hidden hypothesis inflation or vacuity, and eliminate human review bottlenecks except for foundational APIs and disputes.
+status: active
+tags:
+  - automation
+  - adversarial-review
+  - statement-fidelity
+  - palomar
+updated: "2026-12-10"
+---
+
+# Adversarial Statement-Fidelity Reviewer Protocol
+
+Human maintainers cannot manually audit every theorem statement across Higher Topos Theory and Higher Algebra. Instead, every PR in Lanes A, B, and C must pass an **independent Adversarial Reviewer Agent** whose explicit job is to **try to reject the PR** by finding mathematical, logical, or specification flaws in the formalized statements and definitions.
+
+## 1. Independence Requirements
+
+To prevent confirmation bias:
+1. **Fresh context**: The reviewer MUST run in a brand-new conversation/subagent session that did **not** write the proof.
+2. **Read the code, not just the PR summary**: The reviewer must inspect the actual `.lean` or `.rzk.md` diff AND trace every custom definition transitively used in the theorem statement (never trust prose claims alone).
+3. **Cross-model diversity (recommended)**: When available, run the adversarial reviewer on a different model family or higher reasoning effort than the worker that authored the PR.
+
+---
+
+## 2. Five Mandatory Adversarial Attack Vectors
+
+The reviewer must systematically attempt all five attacks on every exported theorem and definition in the PR:
+
+### Attack 1 — Vacuity & Degeneracy Check
+- Try to prove that the theorem's hypotheses are **unsatisfiable** or satisfied **only by trivial objects** (e.g., empty types, discrete groupoids, terminal categories, `Empty` diagrams).
+- **Mandatory witness test**: Verify (either from an existing test/example in the PR or by checking mentally/mechanically) that a **non-trivial mathematical instance** (e.g., a non-discrete $(\infty,1)$-category, a non-trivial functor/fibration) actually satisfies the stated hypotheses.
+
+### Attack 2 — Silent Hypothesis Inflation (Source Fidelity)
+- Compare every argument, universe parameter, typeclass, smallness condition, fibrancy assumption, and `#assume` axiom against the cited source (Lurie HTT/HA/Kerodon, GWB, CCW, or the synthetic Rzk counterpart).
+- Flag any **undisclosed extra hypothesis** (e.g., assuming `IsDiscrete`, strict equality instead of equivalence/homotopy, `Fintype`, extra `Rezk` completeness where only `Segal` is needed, or unstratified `U : U` in `RzkCore`).
+- Extra hypotheses are acceptable **only** if explicitly disclosed in both the PR handoff block and the OKF Blueprint's `Hypotheses` column, with a follow-up issue opened for the full-generality version.
+
+### Attack 3 — Weakened, Tautological, or Stubbed Conclusion
+- Inspect every predicate and structure appearing in the conclusion—**unfolding definitions transitively**:
+  - Catch placeholder predicates (`:= True`, trivial `Prop` wrappers, dummy fields).
+  - Catch weakened statements (e.g., constructing a mere map instead of an equivalence `Equiv` / `IsIso`, forgetting naturality/coherence, proving a statement only on objects instead of full functoriality).
+  - Verify the theorem actually connects to the shared definitions of the repository rather than defining a parallel private copy of `Quasicategory`, `IsFinal`, `KanExtension`, etc.
+
+### Attack 4 — Axiom, `sorry`, and Proof-Relevance Hygiene
+- **Lean (`lean-formalizations`, `rzk-lean-core`)**:
+  - Confirm `0 sorry`, `0 admit`, `0 custom axiom` (including no hidden `axiom` for type-constructor injectivity, no `unsafe`, no `implemented_by` cheating).
+  - Confirm `#print axioms <decl>` for every main theorem uses **only** Lean's standard Palomar-permitted axioms (`propext`, `Classical.choice`, `Quot.sound`).
+  - Confirm `RzkCore` has **zero `Mathlib` imports**.
+- **Rzk (`rzk-formalizations`, `rzk-shott`)**:
+  - Confirm no `#postulate` was smuggled in outside explicitly tracked foundational postulates.
+  - Check whether `#assume` axioms (`FunExt`, `WeakFunExt`, `ExtExt`, univalence) are minimal and match the file header / Blueprint notes.
+
+### Attack 5 — External Prior-Art & License Audit
+- If the PR adapts ideas or code from any external repository in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
+  - Confirm license compatibility (Apache-2.0 for Lean repos, MIT for `rzk-formalizations`, upstream attribution intact for `rzk-shott`).
+  - Confirm attribution/citation is recorded in file docstrings and PR description.
+  - Confirm no unverified axioms or `sorry` were inherited from the external source.
+
+---
+
+## 3. Structured Reviewer Output & Verdicts
+
+The adversarial reviewer posts a structured comment on the PR/Issue containing:
+
+```markdown
+## Adversarial Statement-Fidelity Review
+
+- **Reviewed PR / Commit**: `<repo>#<pr>` (`<sha>`)
+- **Mechanical Gates**: PASS / FAIL (`rzk typecheck` / `lake build` / `#print axioms`)
+- **Attack 1 (Vacuity & non-trivial witness)**: PASS / FAIL — <brief evidence>
+- **Attack 2 (Source fidelity & hypotheses)**: PASS / FAIL — <exact diff vs source>
+- **Attack 3 (Conclusion & transitive defs)**: PASS / FAIL — <unfolded defs checked>
+- **Attack 4 (Axioms / sorry / RzkCore purity)**: PASS / FAIL — <`#print axioms` output>
+- **Attack 5 (Prior-art & license)**: PASS / N/A / FAIL
+- **Verdict**: `PASS` | `CHANGES_REQUESTED` | `ESCALATE_TO_HUMAN`
+- **Blocking Findings**: <numbered list or "None">
+```
+
+---
+
+## 4. Verdict Action Matrix & Human Escalation Boundary
+
+| Verdict | Labels Applied | Next Action | Human Needed? |
+|---|---|---|---|
+| **`PASS`** | `review:adversarial-passed` | Ready to merge into child `main` and queue **Lane E (Integrator)** | **No** (for routine theorem PRs within established APIs) |
+| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds) | **No** |
+| **`ESCALATE_TO_HUMAN`** | `review:needs-human` | Pause merge and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief | **Yes** |
+
+### When `ESCALATE_TO_HUMAN` Is Mandatory
+1. **New foundational public APIs or core definitions** that future chapters will depend on (e.g., defining `CompleteSegalSpace`, `Straightening`, `InftyOperad`, or modifying `RzkCore.Derivable` / `CCTTWithShapes`).
+2. **Worker ↔ Reviewer deadlock** (unresolved after 3 review rounds).
+3. **Genuine mathematical / metatheoretic ambiguity** touching `okf/open-problems/` (e.g., Path 2 restriction rules, universe stratification tradeoffs, directed univalence resizing).
+4. **Palomar registry submission sign-off** (`Challenge.lean` / `formalization.yaml` publication).

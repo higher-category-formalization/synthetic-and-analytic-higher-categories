@@ -11,7 +11,8 @@ synthetic-and-analytic-higher-categories/
 ├── okf/                                 # Open Knowledge Format bundle (strictly separate from source code)
 │   ├── index.md                         # Root agent/human entry point
 │   ├── log.md                           # Chronological change log
-│   ├── org/                             # Multi-repo GitHub Organization topology & Palomar units
+│   ├── org/                             # Multi-repo GitHub Organization topology, licensing & citation
+│   ├── automation/                      # Parallel LLM workflow, GitHub Issues queue & adversarial review protocol
 │   ├── blueprint/                       # Mathematical-first Bilingual Blueprint (00 Foundations → 04 HA → 05 Bridge)
 │   ├── open-problems/                   # Tracked Path 2 (CCTT) mathematical & metatheoretic open problems
 │   └── references/                      # Optional external Lean 4 / HTT prior-art catalog
