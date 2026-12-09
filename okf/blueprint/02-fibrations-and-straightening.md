@@ -59,3 +59,4 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md), [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md)
 - **Unlocks**: [03. Presentability & HTT](03-presentability-and-htt.md), [04. Higher Algebra](04-higher-algebra.md)
 - **Open problems**: [Triangulated Modalities & Directed Univalence](../open-problems/triangulated-modalities-and-directed-univalence.md)
+- **Optional external Lean prior art**: [External Lean 4 $(\infty,1)$-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (`unaoya/SerrePositivity` Yoneda & Left Straightening, `yun2liu3/lean4-simplicial` left/right fibrations, `TauCeti` $\mathrm{Cat}_\infty$).

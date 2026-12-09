@@ -67,3 +67,4 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md)
 - **Used by**: [02. Fibrations & Straightening](02-fibrations-and-straightening.md), [03. Presentability & HTT](03-presentability-and-htt.md), [04. Higher Algebra](04-higher-algebra.md)
 - **Open-problem intersection**: Universe polymorphism in `is-weakly-contractible` → [Universe Hierarchy & Strict Stability](../open-problems/universe-hierarchy-and-strict-stability.md).
+- **Optional external Lean prior art**: [External Lean 4 $(\infty,1)$-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (`yun2liu3/lean4-simplicial` Quillen Theorem A, `unaoya/SerrePositivity` limits, Mathlib4 internal hom $X^K$).

@@ -43,8 +43,9 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
 | Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |
 
-## Downstream
+## Downstream & External Prior Art
 
 - [01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md)
 - [02. Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md)
 - [05. Stratified Rzk Core & CCTT Semantics](05-rzk-core-and-cctt-semantics.md)
+- **Optional external Lean prior art**: [External Lean 4 $(\infty,1)$-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (Mathlib4 $X^K$, `TauCeti` coherent nerve, `atoms-formal` Joyal model structure, `infinity-cosmos`).

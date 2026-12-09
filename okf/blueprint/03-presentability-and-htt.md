@@ -50,3 +50,4 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 
 - **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md)
 - **Feeds into**: [04. Higher Algebra](04-higher-algebra.md) ($\mathrm{Pr}^L$ tensor product, presentable stable $\infty$-categories)
+- **Optional external Lean prior art**: [External Lean 4 $(\infty,1)$-Category & HTT Prior Art](../references/lean-infty-prior-art.md) (`unaoya/SerrePositivity` HTT coverage summary & Adjoint Functor Theorem HTT Cor. 5.5.2.9).

@@ -2,7 +2,7 @@
 
 **OKF Knowledge Hub & Bilingual Blueprint** for a multi-repository GitHub Organization formalizing **Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and the **synthetic (Rzk / sHoTT) ↔ analytic (Lean 4 / Mathlib)** bridge.
 
-This repository intentionally holds **no Lean or Rzk proof code directly** (Option A: pure OKF + integration hub). All code lives in dedicated Organization repositories mounted as submodules under `external/` so each layer has independent CI, permissions, build times, and Palomar submission units.
+This repository intentionally holds **no Lean or Rzk proof code directly**. All code lives in dedicated Organization repositories mounted as submodules under `external/` so each layer has independent CI, permissions, build times, and Palomar submission units.
 
 ## Repository Layout
 
@@ -13,7 +13,8 @@ synthetic-and-analytic-higher-categories/
 │   ├── log.md                           # Chronological change log
 │   ├── org/                             # Multi-repo GitHub Organization topology & Palomar units
 │   ├── blueprint/                       # Mathematical-first Bilingual Blueprint (00 Foundations → 04 HA → 05 Bridge)
-│   └── open-problems/                   # Tracked Path 2 (CCTT) mathematical & metatheoretic open problems
+│   ├── open-problems/                   # Tracked Path 2 (CCTT) mathematical & metatheoretic open problems
+│   └── references/                      # Optional external Lean 4 / HTT prior-art catalog
 ├── external/                            # Mounted GitHub Organization submodules
 │   ├── rzk-shott/                       # Org: consolidated sHoTT + triangulated/diruniv
 │   ├── rzk-formalizations/              # Org: synthetic (∞,1)-categories, fibrations, Quillen A/B, descent & localization
