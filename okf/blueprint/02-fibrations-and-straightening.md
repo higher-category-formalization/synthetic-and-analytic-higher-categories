@@ -24,6 +24,9 @@ rzk_refs:
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dirglue
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S-is-rezk-II
+  - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cartesian-composite
+  - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cocartesian-composite
+  - external/rzk-formalizations/src/categories/35-quillen-b-base-change.rzk.md::dual-quillen-B-base-change-left-fibration
 lean_refs:
   - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
 ---
@@ -45,7 +48,8 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 | Concept | Synthetic (Rzk Seed in `rzk-shott`) | Analytic (Lean 4 Target) | Model | Hypotheses / Notes |
 |---|---|---|---|---|
 | Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | Planned (`lean-formalizations`) | Quasicategory / CSS | `fix/covariant-closures` proves orthogonality & closure fixes |
-| Inner / cocartesian fibrations | `is-inner-family`, `is-cocartesian-family` (`12-inner`, `13-cocartesian`) | Planned (HTT §2.4) | Quasicategory / CSS | Foundation for fiberwise Kan extensions & HA |
+| Inner / cartesian / cocartesian fibrations & composition | `is-inner-family`, `is-cocartesian-family` (`rzk-shott`), `is-cartesian-composite`, `is-cocartesian-composite` (`rzk-formalizations` `20`, `23`–`25`) | Planned (HTT §2.4) | Quasicategory / CSS | Closure under composition via relative inner tetrahedral horn fillers |
+| Discrete reflections & Quillen's Theorem B | `dual-quillen-B-base-change-left-fibration` (`rzk-formalizations` `31`–`33`, `35`) | Planned | Quasicategory / CSS | Homotopy cartesian squares of discrete reflections under fibration base change |
 | $(\infty,1)$-Yoneda Lemma | `yoneda-lemma` (`09-yoneda.rzk.md`) | Planned (HTT §5.1.3) | Quasicategory / CSS | Core lemma for representability & presheaves |
 | Straightening / Unstraightening for Spaces & Directed Univalence | `rar`, `amazing-predicate`, `is-a-cov`, `is-a-cov-shape-ext`, `S`, `dirglue`, `S-is-rezk-II` (`triangulated/01–05`) | Planned (HTT §2.2 / §3.2) | Quasicategory / Triangulated | Synthetic uses `♭`/`ᵒᵖ` modalities + tiny `𝕀`; see Open Problem 3 |
 | Straightening / Unstraightening for $\mathrm{Cat}_\infty$ | Planned (synthetic universe of Segal/Rezk types) | Planned (HTT §3.2) | Quasicategory / CSS | Gateway to HTT Ch. 5–6 and HA Ch. 2 |

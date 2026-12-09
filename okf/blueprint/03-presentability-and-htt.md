@@ -3,7 +3,7 @@ type: blueprint-topic
 title: 03. Presentability & Higher Topos Theory (HTT)
 description: Roadmap for Lurie's Higher Topos Theory (Ch. 5–7): presheaves, Ind-completion, accessible and presentable ∞-categories, Adjoint Functor Theorem, localizations, Giraud axioms, ∞-topoi, descent, and object classifiers.
 track: htt
-status: planned
+status: rzk-seeded
 tags:
   - higher-topos-theory
   - presentable-categories
@@ -11,7 +11,10 @@ tags:
   - giraud-axioms
   - localization
 updated: "2026-12-10"
-rzk_refs: []
+rzk_refs:
+  - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::is-homotopy-cartesian-classified-family-comparison
+  - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::descend-classified-cocartesian-family
+  - external/rzk-formalizations/src/categories/38-localization-of-total-spaces.rzk.md::localization-total-type-at-lifted-marks
 lean_refs: []
 ---
 
@@ -41,7 +44,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 |---|---|---|---|
 | **HTT-1** | Universal property of $\mathcal{P}(\mathcal{C})$ | Built on `yoneda-lemma` + `pointwise-left-kan` + `S-is-rezk-II` | Built on Track 01 Kan extensions + Track 02 Straightening |
 | **HTT-2** | $\mathrm{Ind}_\kappa$, accessible & presentable $\infty$-categories, AFT | Requires stratified universes (`okf/open-problems/universe-hierarchy-and-strict-stability.md`) | Size/cardinal management via Mathlib `Cardinal` & universes |
-| **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, object classifiers | Synthetic internal language of $\infty$-topoi | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
+| **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, marked localization, object classifiers | Seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`36`–`38`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
 

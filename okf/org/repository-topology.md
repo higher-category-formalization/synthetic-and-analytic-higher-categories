@@ -24,7 +24,7 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 |---|---|---|---|---|
 | `synthetic-and-analytic-higher-categories` *(this repo)* | *(root)* | Pure OKF Bilingual Blueprint (HTT/HA/Bridge), Open Problems, drift checker, LLM workspace | Python 3 (stdlib only) | N/A (meta-repo) |
 | `rzk-shott` | `external/rzk-shott` *(live)* | Consolidated sHoTT foundation: HoTT, Segal/Rezk, covariant closures, `triangulated/` (`♭`/`ᵒᵖ`, tiny interval, directed univalence `S-is-rezk-II`) | `rzk` | N/A (Rzk) |
-| `rzk-formalizations` *(awaiting Yonoha transfer)* | `external/rzk-formalizations` *(currently seed `external/rzk-synthetic-category-theory`)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, fibrations, synthetic HTT & HA | `rzk` + `rzk-shott` | N/A (Rzk) |
+| `rzk-formalizations` | `external/rzk-formalizations` *(live, Public)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, Fubini, fibrations, Quillen A/B, descent & marked localization (synthetic HTT & HA) | `rzk` + `sHoTT` | N/A (Rzk) |
 | `lean-formalizations` *(later splittable into `lean-htt`, `lean-ha`)* | `external/lean-formalizations` *(live)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories (`Mathlib.AlgebraicTopology.Quasicategory`), Complete Segal Spaces, HTT, HA | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
 | `rzk-lean-core` | `external/rzk-lean-core` *(live)* | Universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** (e.g., tope cert soundness, core soundness, CCTT model) |
 
@@ -37,10 +37,8 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 
 ## Mounted Submodules Status
 
-Live Organization submodules under `external/`:
+All four Organization repositories are live and mounted under `external/`:
 - `external/rzk-shott` (`https://github.com/higher-category-formalization/rzk-shott`)
+- `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`, Public, transferred from `Yonoha/rzk-synthetic-category-theory`)
 - `external/lean-formalizations` (`https://github.com/higher-category-formalization/lean-formalizations`)
 - `external/rzk-lean-core` (`https://github.com/higher-category-formalization/rzk-lean-core`)
-
-Temporary pre-Org seed awaiting Yonoha's transfer to `higher-category-formalization/rzk-formalizations`:
-- `external/rzk-synthetic-category-theory` (`https://github.com/Yonoha/rzk-synthetic-category-theory`)

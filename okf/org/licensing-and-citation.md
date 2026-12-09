@@ -35,7 +35,7 @@ Because this Organization spans OKF documentation, Rzk libraries, and Lean 4 / M
 | Repository (`higher-category-formalization`) | License | Rationale & Notes |
 |---|---|---|
 | `synthetic-and-analytic-higher-categories` *(this OKF hub)* | **MIT** (`LICENSE`) | Permissive license for OKF blueprints, policies, and Python tooling; matches `rzk-formalizations`. |
-| `rzk-formalizations` | **MIT** | Preserves existing MIT license from `Yonoha/rzk-synthetic-category-theory`. |
+| `rzk-formalizations` | **MIT** | Preserves existing MIT license from transferred `Yonoha/rzk-synthetic-category-theory` (Public). |
 | `lean-formalizations` *(and future `lean-htt`, `lean-ha`)* | **Apache-2.0** *(recommended)* | Matches **Mathlib4** (`Apache-2.0`) so proved theorems can be upstreamed to Mathlib4 without relicensing, and is directly compatible with **Palomar**. |
 | `rzk-lean-core` | **Apache-2.0** *(recommended)* | Matches Lean 4 / Mathlib4 ecosystem and Palomar verification conventions. |
 | `rzk-shott` | **Upstream notice required** | Derived from [`rzk-lang/sHoTT`](https://github.com/rzk-lang/sHoTT) (originating from [`emilyriehl/yoneda`](https://github.com/emilyriehl/yoneda); contributors listed in `src/CONTRIBUTORS.md`). As of 2026-12-10, upstream `rzk-lang/sHoTT` has **no `LICENSE` file** (`license: null`). Do **not** retroactively relicense upstream files; keep upstream contributor attribution intact and clarify licensing with upstream before redistributing publicly under a new license. |

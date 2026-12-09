@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
 updated: "2026-12-10"
 rzk_refs:
-  - external/rzk-synthetic-category-theory/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
+  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
 lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack

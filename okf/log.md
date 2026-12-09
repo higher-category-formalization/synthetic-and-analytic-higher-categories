@@ -22,4 +22,5 @@ updated: "2026-12-10"
   - `synthetic-and-analytic-higher-categories` (this pure OKF Hub)
 - Kept `external/rzk-synthetic-category-theory` mounted as temporary seed awaiting Yonoha's transfer to `higher-category-formalization/rzk-formalizations`.
 - Added founder credits (Keima Akasaka, Ryoji Hirayama), `LICENSE` (MIT), `CITATION.cff`, `REFERENCES.bib`, and `okf/org/licensing-and-citation.md` (documenting per-repository licensing and upstream `rzk-lang/sHoTT` license status).
+- Replaced temporary seed submodule `external/rzk-synthetic-category-theory` with the transferred Organization repository `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`, pinned at `e096f5e8`), updating OKF Blueprint Tracks 01–03 with newly proved Fubini, cartesian/cocartesian composition, Quillen B, descent, and marked localization declarations.
 - Retained the Path 2 (CCTT) open mathematical & metatheoretic problem catalog under `okf/open-problems/`.

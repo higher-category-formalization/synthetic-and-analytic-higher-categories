@@ -22,9 +22,9 @@ Organized by **mathematical architecture** rather than individual repository lay
 | Track | Topic Node | Synthetic (Rzk) | Analytic (Lean 4) |
 |---|---|---|---|
 | **00** | [Foundations & Models of $(\infty,1)$-Categories](00-foundations-and-models.md) | `sHoTT` / RSTT / `simpliciality` (seeded) | Mathlib `Quasicategory` + CSS (planned) |
-| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Core results proved (Yonoha seed) | First target: `is-final-constant-is-final` in Quasicategories |
-| **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Yoneda, covariant closures, `S-is-rezk-II` (kotonagusi seed) | Planned (HTT Ch. 2–3) |
-| **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Planned | Planned (HTT Ch. 5–7) |
+| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Proved in `rzk-formalizations` (adjunctions, limits, Quillen A, Kan, Beck–Chevalley, Fubini) | First target: `is-final-constant-is-final` in Quasicategories |
+| **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Yoneda, covariant closures, `S-is-rezk-II` (`rzk-shott`); cartesian/cocartesian composition & Quillen B (`rzk-formalizations`) | Planned (HTT Ch. 2–3) |
+| **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Seeded in `rzk-formalizations` (descent of classifying maps, marked localization of total spaces) | Planned (HTT Ch. 5–7) |
 | **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Planned | Planned (HA Ch. 1–7) |
 | **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) | Target: `rzk-lean-core` (Path 2) | Soundness into CSS & comparison to Quasicategories |
 

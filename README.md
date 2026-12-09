@@ -16,9 +16,9 @@ synthetic-and-analytic-higher-categories/
 │   └── open-problems/                   # Tracked Path 2 (CCTT) mathematical & metatheoretic open problems
 ├── external/                            # Mounted GitHub Organization submodules
 │   ├── rzk-shott/                       # Org: consolidated sHoTT + triangulated/diruniv
+│   ├── rzk-formalizations/              # Org: synthetic (∞,1)-categories, fibrations, Quillen A/B, descent & localization
 │   ├── lean-formalizations/             # Org: Analytic Lean 4 (Quasicategories, CSS, HTT, HA)
-│   ├── rzk-lean-core/                   # Org: Mathlib-free RzkCore + Path 2 CCTT Semantics
-│   └── rzk-synthetic-category-theory/   # Temporary seed awaiting transfer to Org rzk-formalizations
+│   └── rzk-lean-core/                   # Org: Mathlib-free RzkCore + Path 2 CCTT Semantics
 ├── scripts/
 │   └── check_okf.py                     # Mechanical OKF + Rzk/Lean declaration drift & Palomar hygiene checker
 └── AGENTS.md                            # Instructions for LLM agents navigating this hub

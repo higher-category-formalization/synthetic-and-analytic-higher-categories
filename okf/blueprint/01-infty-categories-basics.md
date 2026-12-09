@@ -13,24 +13,28 @@ tags:
   - beck-chevalley
 updated: "2026-12-10"
 rzk_refs:
-  - external/rzk-synthetic-category-theory/src/categories/01-final-objects.rzk.md::is-final-constant-is-final
-  - external/rzk-synthetic-category-theory/src/categories/02-adjunctions.rzk.md::is-transposing-adj-postcomp
-  - external/rzk-synthetic-category-theory/src/categories/03-pointwise-limits.rzk.md::pointwise-limit
-  - external/rzk-synthetic-category-theory/src/categories/03-pointwise-limits.rzk.md::is-final-evaluate-pointwise-limit-cone
-  - external/rzk-synthetic-category-theory/src/categories/04-pointwise-right-kan-extensions.rzk.md::pointwise-right-kan
-  - external/rzk-synthetic-category-theory/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
-  - external/rzk-synthetic-category-theory/src/categories/05-quillen-theorem-a.rzk.md::is-initial-functor-point-is-initial
-  - external/rzk-synthetic-category-theory/src/categories/05-quillen-theorem-a.rzk.md::is-final-functor-point-is-final
-  - external/rzk-synthetic-category-theory/src/categories/06-pointwise-left-kan-extensions.rzk.md::pointwise-left-kan
-  - external/rzk-synthetic-category-theory/src/categories/07-transposing-adjunction-comparisons.rzk.md::right-adjoint-comparison-preserves-counit
-  - external/rzk-synthetic-category-theory/src/categories/08-kan-extension-composition.rzk.md::is-iso-right-kan-composite-comparison
-  - external/rzk-synthetic-category-theory/src/categories/09-beck-chevalley.rzk.md::is-iso-right-beck-chevalley
-  - external/rzk-synthetic-category-theory/src/categories/09-beck-chevalley.rzk.md::is-iso-left-beck-chevalley
-  - external/rzk-synthetic-category-theory/src/categories/10-fiberwise-kan-extensions.rzk.md::right-kan-base-change-cartesian-family
-  - external/rzk-synthetic-category-theory/src/categories/11-beck-chevalley-coherence.rzk.md::left-beck-chevalley-horizontal
-  - external/rzk-synthetic-category-theory/src/categories/12-kan-extensions-to-unit.rzk.md::limit-from-right-kan-to-unit
-  - external/rzk-synthetic-category-theory/src/categories/13-composite-adjunctions.rzk.md::transposing-counit-of-composite
-  - external/rzk-synthetic-category-theory/src/categories/14-triple-kan-composition.rzk.md::right-kan-triple-comparison-coherence
+  - external/rzk-formalizations/src/categories/01-final-objects.rzk.md::is-final-constant-is-final
+  - external/rzk-formalizations/src/categories/02-adjunctions.rzk.md::is-transposing-adj-postcomp
+  - external/rzk-formalizations/src/categories/03-pointwise-limits.rzk.md::pointwise-limit
+  - external/rzk-formalizations/src/categories/03-pointwise-limits.rzk.md::is-final-evaluate-pointwise-limit-cone
+  - external/rzk-formalizations/src/categories/04-pointwise-right-kan-extensions.rzk.md::pointwise-right-kan
+  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
+  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-initial-functor-point-is-initial
+  - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-final-functor-point-is-final
+  - external/rzk-formalizations/src/categories/06-pointwise-left-kan-extensions.rzk.md::pointwise-left-kan
+  - external/rzk-formalizations/src/categories/07-transposing-adjunction-comparisons.rzk.md::right-adjoint-comparison-preserves-counit
+  - external/rzk-formalizations/src/categories/08-kan-extension-composition.rzk.md::is-iso-right-kan-composite-comparison
+  - external/rzk-formalizations/src/categories/09-beck-chevalley.rzk.md::is-iso-right-beck-chevalley
+  - external/rzk-formalizations/src/categories/09-beck-chevalley.rzk.md::is-iso-left-beck-chevalley
+  - external/rzk-formalizations/src/categories/10-fiberwise-kan-extensions.rzk.md::right-kan-base-change-cartesian-family
+  - external/rzk-formalizations/src/categories/11-beck-chevalley-coherence.rzk.md::left-beck-chevalley-horizontal
+  - external/rzk-formalizations/src/categories/12-kan-extensions-to-unit.rzk.md::limit-from-right-kan-to-unit
+  - external/rzk-formalizations/src/categories/13-composite-adjunctions.rzk.md::transposing-counit-of-composite
+  - external/rzk-formalizations/src/categories/14-triple-kan-composition.rzk.md::right-kan-triple-comparison-coherence
+  - external/rzk-formalizations/src/categories/16-beck-chevalley-vertical.rzk.md::left-beck-chevalley-vertical
+  - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-limit-comparison
+  - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-colimit-comparison
+  - external/rzk-formalizations/src/categories/29-limits-and-colimits-in-total-types.rzk.md::cocartesian-total-colimit
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::milestoneFinalConstantFunctor
 ---
@@ -55,7 +59,8 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | Assumes right adjoint to diagonal functor; evaluation yields counit cone |
 | Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05-quillen-theorem-a.rzk.md`) | Planned (HTT §4.1.3) | Quasicategory / CSS | Rzk: `FunExt`, `ExtExt`, Segalness, quantification over discrete `(S : U)` |
 | Pointwise Kan extensions & composition coherence | `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence` (`04`, `06`, `08`, `12`, `14`) | Planned (HTT §4.3) | Quasicategory / CSS | Comma limits/colimits; binary & triple comparison natural isomorphisms |
-| Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal` (`09`, `10`, `11`) | Planned | Quasicategory / CSS | Cartesian/cocartesian families; horizontal pasting coherence |
+| Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`) | Planned | Quasicategory / CSS | Cartesian/cocartesian families; horizontal & vertical pasting coherence |
+| Fubini for Grothendieck constructions & total-type (co)limits | `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`) | Planned | Quasicategory / CSS | Iterated (co)limits over cartesian/cocartesian families & base change |
 
 ## Dependencies & Downstream
 
