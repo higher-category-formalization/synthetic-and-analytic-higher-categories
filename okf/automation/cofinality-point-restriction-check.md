@@ -123,7 +123,7 @@ The [Lean test](https://github.com/higher-category-formalization/lean-formalizat
 
 For the left case, the previous two inverse triangles give a Mathlib `Edge.InvStruct` with a common inverse edge. The composition-triangle lemma turns its faces into the two inverse equations for `HomotopyCategory.homMk`. For the right case, the previous first 2-horn filler supplies a retraction for each edge. Applying that result to the retracting edge gives a second retraction, which yields both inverse equations in the homotopy category. Mathlib's `HomotopyCategory.hom_rec` extends the result from edges to all morphisms by closure under composition. [Fixed inverse-triangle API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean) · [Fixed homotopy-category API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean)
 
-The remaining filler takes a map $\alpha:\Lambda^d_d\to X$ into a quasicategory, with $d\geq 3$ and the edge $(d-1,d)$ sent to an isomorphism in its homotopy category. It must produce $\beta:\Delta^d\to X$ with $\iota\mathbin{\gg}\beta=\alpha$. The dual first horn uses the edge $(0,1)$. Mathlib's `SSet.horn.edge₃` provides the underlying horn edge in these dimensions. The pinned source contains the walking isomorphism `SSet.coherentIso` and a map **from** a coherent isomorphism to inverse-triangle data for its image edge. The search found no marked-anodyne theory or existing lemma that turns the invertibility checked here into the stated outer-horn extension. The Kan conclusion for one-sided fibrations and Quillen A remain open in this Lean lane. [Fixed horn API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean) · [Fixed walking-isomorphism API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0)
+The remaining filler takes a map $\alpha:\Lambda^d_d\to X$ into a quasicategory, with $d\geq 3$ and the edge $(d-1,d)$ sent to an isomorphism in its homotopy category. It must produce $\beta:\Delta^d\to X$ with $\iota\mathbin{\gg}\beta=\alpha$. The dual first horn uses the edge $(0,1)$. Mathlib's `SSet.horn.edge₃` provides the underlying horn edge in these dimensions. The pinned source contains the walking isomorphism `SSet.coherentIso` and a map **from** a coherent isomorphism to inverse-triangle data for its image edge. The search found no marked-anodyne theory or existing lemma that turns the invertibility checked here into the stated outer-horn extension. The next section verifies the degree-three extension with explicit coherence data. The Kan conclusion for one-sided fibrations and Quillen A remain open in this Lean lane. [Fixed horn API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean) · [Fixed walking-isomorphism API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0)
 
 ### Reproduction
 
@@ -138,3 +138,25 @@ lake env lean --root=. test/TerminalEdgeEquivalences.lean
 ```
 
 All six Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## The last 3-horn with a coherent final edge
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/51718b91ad3a52d46349270ddf6c5583732c24c6/test/CoherentFinalEdgeThreeHorn.lean) extends $f:\Lambda^3_3\to X$ in any quasicategory $X$ if the edge $(2,3)$ of $f$ is the image of the forward edge under a specified map from `SSet.coherentIso` to $X$. The edge is taken through face $(0,2,3)$. The same theorem applies to the relative section spaces already shown to be quasicategories. This verifies a degree-three case of the final-edge extension in Joyal's theorem, with a specified coherent extension of the edge. [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0)
+
+The test also isolates the sufficient finite input for an edge $u:b\to c$. An inverse triangle $L=(b,c,b)$ must have $d_2L=u$ and $d_1L=s_0d_1u$. An alternating tetrahedron $A=(b,c,b,c)$ must have $d_1A=s_0u$, $d_2A=s_1u$, and $d_3A=L$. No separate condition on $d_0A$ is needed. Lean checks this data for the walking isomorphism using the codiscrete nerve's vertex description, then maps it into $X$. [Fixed coherent isomorphism](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Fixed codiscrete nerve](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean)
+
+The filler uses $\Lambda^3_1$ and $\Lambda^4_1$ on each of the faces $(0,2,3)$ and $(1,2,3)$ to adjoin the inverse and forward edges. It combines those extensions with face $(0,1,3)$ through $\Lambda^3_2$ and $\Lambda^4_2$. Face $d_2$ of the resulting 4-simplex is the desired filler. To use the finite theorem from homotopy-category invertibility alone, the remaining input for degree three is existence of $L,A$ with the listed faces. The tests do not derive such data from an arbitrary invertible edge, or cover the first 3-horn or higher-dimensional outer horns. [Fixed Mathlib horn gluing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean)
+
+### Reproduction
+
+At the linked revision, with `HomotopyCat`, `CoherentIso`, and `NerveCodiscrete` available from the pinned Mathlib v4.35.0 build, run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+for name in CofinalityRestriction RelativeSectionRestriction RelativeSectionKan RelativeSectionOneSided TerminalOuterTwoHorns TerminalEdgeEquivalences; do
+  lake env lean --root=. -o ".lake/build/lib/lean/test/$name.olean" "test/$name.lean"
+done
+lake env lean --root=. test/CoherentFinalEdgeThreeHorn.lean
+```
+
+All seven Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
