@@ -1345,7 +1345,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 143,
-      "rzk_decl_count": 1612,
+      "rzk_decl_count": 1615,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3742,8 +3742,11 @@
         },
         {
           "path": "external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md",
-          "title": "Suspension and loop choices from stability",
+          "title": "Chosen suspension and loop squares",
           "decls": [
+            "chosen-suspension-square-from-cofibers",
+            "chosen-loop-square-from-fibers",
+            "is-transposing-adj-chosen-suspension-loop",
             "chosen-suspension-square-from-stability",
             "chosen-loop-square-from-stability",
             "chosen-suspension-equivalence-from-stability"
