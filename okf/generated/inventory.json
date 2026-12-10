@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 71,
-      "lean_decl_count": 413,
+      "lean_file_count": 72,
+      "lean_decl_count": 414,
       "rzk_files": [],
       "lean_files": [
         {
@@ -587,8 +587,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean",
           "decls": [
-            "joinPoint_left",
-            "joinPoint_right",
             "exists_upperBound_of_isKappaFiltered_nerve",
             "isKappaFiltered_nerve_of_upperBounds",
             "isKappaFiltered_nerve_iff"
@@ -599,6 +597,14 @@
           "decls": [
             "nonempty_joinExtensions_vertices_iff",
             "isKappaFiltered_iff_nonempty_joinExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredVertexCones.lean",
+          "decls": [
+            "joinPoint_left",
+            "joinPoint_right",
+            "IsKappaFiltered.exists_commonTarget"
           ]
         },
         {
