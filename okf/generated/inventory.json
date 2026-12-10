@@ -770,8 +770,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 131,
-      "rzk_decl_count": 1568,
+      "rzk_file_count": 132,
+      "rzk_decl_count": 1569,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3127,6 +3127,13 @@
           "title": "Preservation of zero morphisms",
           "decls": [
             "ap-hom-zero-morphism"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zd-pointed-nullhomotopies.rzk.md",
+          "title": "Transport of nullhomotopies by pointed functors",
+          "decls": [
+            "ap-hom-nullhomotopy"
           ]
         }
       ],
