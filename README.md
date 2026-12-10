@@ -20,7 +20,8 @@ synthetic-and-analytic-higher-categories/
 │   ├── rzk-shott/                       # Org: consolidated sHoTT + triangulated/diruniv
 │   ├── rzk-formalizations/              # Org: synthetic (∞,1)-categories, fibrations, Quillen A/B, descent & localization
 │   ├── lean-formalizations/             # Org: Analytic Lean 4 (Quasicategories, CSS, HTT, HA)
-│   └── rzk-lean-core/                   # Org: Mathlib-free RzkCore + Path 2 CCTT Semantics
+│   ├── rzk-lean-core/                   # Org: Mathlib-free RzkCore + Path 2 CCTT Semantics
+│   └── higher-topos-theory/             # Org: Full-book formalization of Lurie's HTT (Lean 4 v4.36.0 + Mathlib)
 ├── scripts/
 │   └── check_okf.py                     # Mechanical OKF + Rzk/Lean declaration drift & Palomar hygiene checker
 └── AGENTS.md                            # Instructions for LLM agents navigating this hub

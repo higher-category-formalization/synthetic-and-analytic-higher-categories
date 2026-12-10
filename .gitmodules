@@ -10,3 +10,6 @@
 [submodule "external/rzk-formalizations"]
 	path = external/rzk-formalizations
 	url = https://github.com/higher-category-formalization/rzk-formalizations.git
+[submodule "external/higher-topos-theory"]
+	path = external/higher-topos-theory
+	url = https://github.com/higher-category-formalization/higher-topos-theory.git

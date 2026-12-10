@@ -187,7 +187,11 @@ def main() -> int:
         for sub in sorted(EXTERNAL_ROOT.iterdir()):
             if not sub.is_dir():
                 continue
-            if not (sub.name.startswith("lean-") or sub.name.startswith("rzk-lean-")):
+            if not (
+                sub.name.startswith("lean-")
+                or sub.name.startswith("rzk-lean-")
+                or (sub / "lean-toolchain").is_file()
+            ):
                 continue
             for lean_path in sorted(sub.rglob("*.lean")):
                 if ".lake" in lean_path.parts:

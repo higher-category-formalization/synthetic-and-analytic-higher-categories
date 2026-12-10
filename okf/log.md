@@ -36,3 +36,4 @@ updated: "2026-12-11"
 ## 2026-12-11 — Lane E Sync (`rzk-formalizations#1`)
 
 - Lane E integration (`higher-category-formalization/rzk-formalizations#1`, independent Adversarial Review via Codex `gpt-6.2-astra`: `PASS`, CI `Typecheck` green on 147 modules / Rzk `0.11.4`): synced `external/rzk-formalizations` from `d3d0618` to `d821993` (`81a-inner-horn-to-unit-cofinality.rzk.md` and `81b-interval-endpoint-cofinality.rzk.md`), updated Track 01 Blueprint capstones, and refreshed `okf/generated/inventory.json`.
+- Mounted `external/higher-topos-theory` (`07a02cd`, Lean 4 `v4.36.0` + Mathlib + 1,730-item IAS HTT ledger), extended `scripts/check_okf.py` Palomar hygiene scanning to all submodules with `lean-toolchain`, updated `okf/org/repository-topology.md` and `README.md`, and refreshed `okf/generated/inventory.json`.

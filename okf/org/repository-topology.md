@@ -9,7 +9,7 @@ tags:
   - palomar
   - lake
   - rzk
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Multi-Repository Organization Topology (Option A)
@@ -27,7 +27,7 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 | `rzk-formalizations` | `external/rzk-formalizations` *(live, Public)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, Fubini, fibrations, Quillen A/B, descent & marked localization | `rzk` + `sHoTT` | N/A (Rzk) |
 | `lean-formalizations` | `external/lean-formalizations` *(live, Public)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories, Complete Segal Spaces, model comparisons | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
 | `rzk-lean-core` | `external/rzk-lean-core` *(live, Public)* | Universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** |
-| `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(Public; empty, awaiting initial push)* | Full-book formalization of Lurie's *Higher Topos Theory* (Rzk + extensions), referencing core Org libraries | Rzk (+ extensions) | Book-level formalization repo |
+| `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(live, Public)* | Full-book formalization of Lurie's *Higher Topos Theory* (IAS April 9, 2017 edition, Ch. 1–7 & App. A, 1,730-item ledger) | Lean 4 (`v4.36.0`) + Mathlib | Book-level formalization repo |
 | `hcf-status-service` *(infra)* | *(standalone service; not a proof submodule)* | Live Cloudflare Workers + Durable Object status & atomic lease service (`https://hcf-status-service.evenstar.workers.dev`) | TypeScript / Wrangler | N/A (Infra) |
 
 ### Dependency Direction (`Foundational Formalizations → Book Repos`)
@@ -48,6 +48,4 @@ All Organization repositories are **Public**. Currently mounted under `external/
 - `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`)
 - `external/lean-formalizations` (`https://github.com/higher-category-formalization/lean-formalizations`)
 - `external/rzk-lean-core` (`https://github.com/higher-category-formalization/rzk-lean-core`)
-
-Awaiting initial commit before submodule mount:
-- `higher-topos-theory` (`https://github.com/higher-category-formalization/higher-topos-theory`, empty)
+- `external/higher-topos-theory` (`https://github.com/higher-category-formalization/higher-topos-theory`)
