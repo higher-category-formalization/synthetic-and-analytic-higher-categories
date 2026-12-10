@@ -69,6 +69,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::is-equiv-change-right-pasting-homotopy-pullback
   - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::iff-is-equiv-left-outer-pasting-homotopy-pullback-comparison
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinStdIso_base
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinStdIso_map_delta
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinHorn_image
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHorn.lean::suffixPointJoinHorn_sup_base
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::ZeroEdgeFactorization
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::zeroEdgeFactorization
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::rightMappingSpaceZeroVertex
@@ -226,6 +230,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `rightMappingSpaceProductIso` identifies the right mapping simplicial set between paired vertices in a Cartesian product with the product of the two right mapping simplicial sets. Its two components are the actual maps induced by the ambient projections. The inverse pairs the two join maps for every test simplicial set. All simplicial sets share a universe. This is the product comparison used in the representable arguments of Cnossen, Definition 1.7.1 and §4.1. [lean-formalizations#107](https://github.com/higher-category-formalization/lean-formalizations/pull/107)
 
 `zeroEdgeFactorization` chooses an actual edge through a specified zero vertex of a quasicategory, with both factor edges and the composition triangle. `rightMappingSpaceZeroVertex` is the vertex corresponding to this edge under `rightMappingSpaceVertexEquiv`. The result uses the inner 2-horn filler in the ambient quasicategory and provides the base vertex for the pointed comparison. Lurie HA Remark 1.1.1.3 and Definition 1.1.1.6. Cnossen, Definitions 4.1.1 and 4.1.5 and Lemma 4.1.7. [lean-formalizations#112](https://github.com/higher-category-formalization/lean-formalizations/pull/112)
+
+`suffixPointJoinHorn_sup_base` identifies the union of the image of the appended point join on $\Lambda[n+1,i]$ with the last base face as the actual subcomplex $\Lambda[n+2,i.\mathrm{castSucc}]$. The two comparison maps are the standard join followed by the coface of the original index in the first block and the last coface for the base. The result covers all indices, including the endpoints. Lurie HTT §1.2.2 and Definition 1.2.8.1. This supplies the horn union for the right mapping-space model in Cnossen, Lemma 4.1.7. [lean-formalizations#116](https://github.com/higher-category-formalization/lean-formalizations/pull/116)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
