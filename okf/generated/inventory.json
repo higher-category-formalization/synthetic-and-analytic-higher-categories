@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 50,
-      "lean_decl_count": 287,
+      "lean_file_count": 52,
+      "lean_decl_count": 294,
       "rzk_files": [],
       "lean_files": [
         {
@@ -536,6 +536,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanAndOneSidedFibrations.lean",
+          "decls": [
+            "kanFibrations_eq_left_inf_right",
+            "leftAnodyneExtensions_le_anodyneExtensions",
+            "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean",
           "decls": [
             "leftHornInclusions",
@@ -633,6 +641,15 @@
             "simplicialJoinStdIso",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean",
+          "decls": [
+            "stdSimplexOne_hom_ext",
+            "joinPoints_hom_ext",
+            "simplicialJoinPoint_target_diagonal",
+            "simplicialJoinSource_point_diagonal"
           ]
         },
         {
