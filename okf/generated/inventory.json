@@ -251,7 +251,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 84,
-      "lean_decl_count": 515,
+      "lean_decl_count": 520,
       "rzk_files": [],
       "lean_files": [
         {
@@ -832,6 +832,9 @@
             "tensorCoords_inr_val",
             "tensorVertexCases",
             "tensorCoords_lt_iff",
+            "tensor_mem_range_inl",
+            "tensor_mem_range_inr",
+            "joinCutObject_range_comp",
             "joinCutObject_cut",
             "joinIndexCut_eq_of_hom",
             "cutLeft_val",
@@ -844,7 +847,9 @@
             "joinIndexToCut_index",
             "joinIndexToCut_eq",
             "joinCutFunctor_final",
-            "exampleIndex"
+            "exampleIndex",
+            "imageExampleLeft",
+            "imageExampleRight"
           ]
         },
         {
