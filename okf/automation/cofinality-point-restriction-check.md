@@ -80,7 +80,7 @@ Taking $i$ to be the initial inclusion gives the same one-sided condition for po
 
 For a parameter horn $j=\Lambda^d_k\hookrightarrow\Delta^d$, the exact input to the parametrized adjunction is lifting of $i\square j$ against $p$. By braiding and Mathlib's boundary test for lifting against monomorphisms, the proof reduces this to lifting $(\Lambda^d_k\times\Delta^n)\cup(\Delta^d\times\partial\Delta^n)\hookrightarrow\Delta^d\times\Delta^n$ against $p$ for every $n\geq 0$. The existing regular pairing for the left horn uses indices strictly below the last index. For the right case, the proof uses the existing inner-anodyne result for the inner horns and reverses the zeroth-horn pairing for the last horn. This verifies the two sides with their original horn hypotheses. [Fixed Mathlib pairing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/UnionProd.lean) · [Inner pushout-product API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean)
 
-The separate terminal-base check fills either $1$-horn by a constant edge. Over a terminal object, a left fibration therefore acquires the right horn condition once it fills $\Lambda^d_d$ for $d\geq 2$, and a right fibration acquires the left condition once it fills $\Lambda^d_0$ for $d\geq 2$. The missing higher-dimensional fillers are the remaining input to obtain the full Kan conclusion of [Kerodon Corollary 4.4.2.5](https://kerodon.net/tag/01GZ) via [Proposition 4.4.2.1](https://kerodon.net/tag/019D). General Quillen A remains open in this Lean lane.
+The separate terminal-base check fills either $1$-horn by a constant edge. Over a terminal object, a left fibration therefore acquires the right horn condition once it fills $\Lambda^d_d$ for $d\geq 2$, and a right fibration acquires the left condition once it fills $\Lambda^d_0$ for $d\geq 2$. The next section verifies the degree-two cases.
 
 ### Reproduction
 
@@ -95,3 +95,24 @@ lake env lean --root=. test/RelativeSectionOneSided.lean
 ```
 
 All four Lean commands passed without warnings. Axiom checks for the new theorems reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## Two-dimensional outer horns over a terminal base
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/283e73eea4db5c112d604369bd6c243e96ec2bf1/test/TerminalOuterTwoHorns.lean) proves that a left fibration over a terminal object lifts against $\Lambda^2_2\hookrightarrow\Delta^2$ and that a right fibration lifts against $\Lambda^2_0\hookrightarrow\Delta^2$. On the left, the zeroth 2-horn produces an inverse edge with one inverse triangle. A zeroth 3-horn with two degenerate faces produces the second triangle for that same edge. An inner 3-horn then gives the missing 2-simplex. For the right case the proof transports the lifting problem across Mathlib's simplicial opposite and the isomorphism between the reversed standard horns. The tests apply both results to relative section spaces using the previous one-sided lifting theorems. [Fixed Mathlib horn gluing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean) · [Kerodon Proposition 4.4.2.1](https://kerodon.net/tag/019D)
+
+The Lean reductions leave only $\Lambda^d_d$ for left fibrations and $\Lambda^d_0$ for right fibrations over a terminal object, with $d\geq 3$. The corresponding input in Joyal's outer-horn theorem is that the final edge of a last horn, or the initial edge of a first horn, represents an isomorphism in the homotopy category. The checked inverse triangles supply witnesses for both inverse identities on the left, with the dual on the right. Mathlib's `HomotopyCategory.homMk_comp_homMk` is the bridge from a composition triangle to an equality in the homotopy category. The arbitrary-dimensional filler for a horn with the specified invertible edge remains open in Lean here. This is the next step toward the one-sided Kan conclusion for relative section spaces. [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0) · [Corollary 4.4.2.5](https://kerodon.net/tag/01GZ) · [Fixed Mathlib homotopy-category API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean)
+
+### Reproduction
+
+At the linked test revision run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+lake env lean --root=. -o .lake/build/lib/lean/test/CofinalityRestriction.olean test/CofinalityRestriction.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionRestriction.olean test/RelativeSectionRestriction.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionKan.olean test/RelativeSectionKan.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionOneSided.olean test/RelativeSectionOneSided.lean
+lake env lean --root=. test/TerminalOuterTwoHorns.lean
+```
+
+All five Lean commands passed without warnings. Axiom checks for the new theorems reported only `propext`, `Classical.choice`, and `Quot.sound`.
