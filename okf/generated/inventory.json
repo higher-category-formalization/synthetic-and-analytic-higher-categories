@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 48,
-      "lean_decl_count": 278,
+      "lean_file_count": 49,
+      "lean_decl_count": 285,
       "rzk_files": [],
       "lean_files": [
         {
@@ -252,6 +252,18 @@
           "decls": [
             "quasicategory_and_isofibration_of_isPullback",
             "QCat.createsPullbackOfIsofibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryTowers.lean",
+          "decls": [
+            "towerProjection_lifting",
+            "quasicategoryIsofibrations_towerProjection",
+            "quasicategory_of_isoFibrationTower",
+            "QCat.createsLimitIsofibrationTower",
+            "exampleStage",
+            "exampleTransition",
+            "exampleTower"
           ]
         },
         {
