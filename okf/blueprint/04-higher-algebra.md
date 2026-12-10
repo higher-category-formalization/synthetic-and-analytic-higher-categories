@@ -51,6 +51,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::coproduct-to-product-comparison
   - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-of-coordinate-inclusions
   - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-from-coordinate-inclusions
+  - external/rzk-formalizations/src/categories/99zl-product-coordinate-squares.rzk.md::product-coordinate-square-is-pullback-and-stable-pushout
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_homEquiv
@@ -170,6 +171,8 @@ For the HA-W2 semiadditivity prerequisites, `has-binary-product-from-pullback-ov
 `coproduct-to-product-comparison` constructs the comparison in a Segal type with a chosen zero and supplied binary product and coproduct hom comparisons. The section homotopies identify the diagonal components with identity morphisms and the off-diagonal components with the canonical zero morphisms. Cnossen, Definition 4.2.15 and Lemma 4.2.17. [rzk-formalizations#19](https://github.com/higher-category-formalization/rzk-formalizations/pull/19)
 
 The homotopy pullback of the two coordinate inclusions into a product of pointed types is contractible, and remains contractible when a target equivalence identifies two maps with these inclusions by specified paths. The Rzk proof retains the original path fiber and reduces it to the two oriented based path spaces. This gives the representable type calculation for Cnossen, Lemma 4.2.17. [rzk-formalizations#21](https://github.com/higher-category-formalization/rzk-formalizations/pull/21)
+
+`product-coordinate-square-is-pullback-and-stable-pushout` shows that the square formed by the two coordinate inclusions of a binary product, with zero at the common source, is a pullback in a Segal type with `ExtExt`. It uses the actual representable product comparisons and the four identity and zero component paths. A chosen bicartesian square structure gives the pushout property for the same supplied coherence. Cnossen, Lemma 4.2.17. [rzk-formalizations#22](https://github.com/higher-category-formalization/rzk-formalizations/pull/22)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
