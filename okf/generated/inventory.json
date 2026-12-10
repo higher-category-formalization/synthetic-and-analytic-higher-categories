@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 52,
-      "lean_decl_count": 294,
+      "lean_file_count": 53,
+      "lean_decl_count": 296,
       "rzk_files": [],
       "lean_files": [
         {
@@ -241,6 +241,13 @@
             "transpose_comp",
             "isIso_exponentialCotensorComparison",
             "SimplicialCotensor.quasicategory"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryEnrichedLimits.lean",
+          "decls": [
+            "sHomFunctorIso",
+            "preservesLimit_sHomFunctor"
           ]
         },
         {
