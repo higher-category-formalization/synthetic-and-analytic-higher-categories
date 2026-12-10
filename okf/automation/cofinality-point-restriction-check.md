@@ -39,7 +39,7 @@ Run `lake env lean test/CofinalityRestriction.lean` at the [verified test revisi
 
 The [relative-section test](https://github.com/higher-category-formalization/lean-formalizations/blob/9849b705ca32064c7abf19829d5bd7777fa1704d/test/RelativeSectionRestriction.lean) uses the Mathlib v4.35.0 pullback of $(\operatorname{ihom} A)(E)\to(\operatorname{ihom} A)(D)$ along the vertex represented by $f\colon A\to D$. For a map $i\colon A'\to A$ over $D$, precomposition on the two internal homs induces the restriction on those pullbacks. The Lean test checks the forgetful square and the identity and composition laws. Taking the base map to be $\operatorname{id}_D$ gives the space of sections of $p\colon E\to D$ and its restriction along $f$.
 
-The left and right tests quantify over their independently specified horn-lifting conditions. Their conclusion asks whether the restriction has a simplicial homotopy inverse. They use no comma categories or weak-contractibility criterion in the definitions. For a terminal base and a Kan total space, the test checks both horn-lifting conditions, identifies the relative restriction with ordinary precomposition, and transports the previous horn-collapse homotopy inverse. General Kan properties of relative section spaces and the equivalence with Quillen A remain to be proved.
+The left and right tests quantify over their independently specified horn-lifting conditions. Their conclusion asks whether the restriction has a simplicial homotopy inverse. They use no comma categories or weak-contractibility criterion in the definitions. For a terminal base and a Kan total space, the test checks both horn-lifting conditions, identifies the relative restriction with ordinary precomposition, and transports the previous horn-collapse homotopy inverse. The next section records the Kan case for arbitrary bases.
 
 Build the prerequisite test module and then typecheck the new test at the linked revision:
 
@@ -50,3 +50,24 @@ lake env lean --root=. test/RelativeSectionRestriction.lean
 ```
 
 Both commands passed without warnings. The new axiom checks list only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## Kan relative sections and a negative point test
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/7675942688ced8b34006c10cdb657f08fe16a419/test/RelativeSectionKan.lean) proves that if $p\colon E\to D$ is a Kan fibration, then the relative section space is Kan for every $f\colon A\to D$. It also proves this when $p$ satisfies both horn-lifting conditions, since together they cover every positive-dimensional horn. Taking $f=\mathrm{id}_D$ gives the Kan property for the usual section space. There is no quasicategory assumption on $D$ in this result.
+
+The test uses the Mathlib internal-hom fibration instance from [AnodyneExtensions/PushoutProduct](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean), pullback stability of the right lifting property, and fibrancy of the terminal tensor unit. The pinned pushout-product and internal-hom API there treats ordinary anodyne maps and Kan fibrations. For the single-sided statement over an arbitrary base, the next steps are to obtain same-sided horn lifting for internal-hom postcomposition and to complete the missing outer horns over a point. These are the exponentiation and terminal-base steps in [Kerodon Proposition 4.2.5.1](https://kerodon.net/tag/00TP) and [Proposition 4.4.2.1](https://kerodon.net/tag/019D). Together they give [Corollary 4.4.2.5](https://kerodon.net/tag/01GZ). That single-sided result, the general comma criterion, and the comparison of limits and colimits are still open in this Lean lane.
+
+For the negative point test, let both $f$ and the test projection $p$ be $\emptyset\to\Delta^0$. The projection satisfies both horn-lifting conditions, since any positive-dimensional horn has a vertex. The relative space has the identity of $\emptyset$ as a vertex, whereas a vertex in the section space would give a map $\Delta^0\to\emptyset$. Lean proves that there is no simplicial map in the reverse direction of restriction. Hence $f$ fails both section-based cofinality predicates. This checks the empty-domain obstruction. The connected $BC_2\to\Delta^0$ case from the test design still requires a separate verification.
+
+### Reproduction
+
+From the linked test revision, with its pinned Lean 4.35.0 and Mathlib v4.35.0 dependencies available, run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+lake env lean --root=. -o .lake/build/lib/lean/test/CofinalityRestriction.olean test/CofinalityRestriction.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionRestriction.olean test/RelativeSectionRestriction.lean
+lake env lean --root=. test/RelativeSectionKan.lean
+```
+
+All three Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
