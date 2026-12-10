@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 86,
-      "lean_decl_count": 526,
+      "lean_file_count": 87,
+      "lean_decl_count": 534,
       "rzk_files": [],
       "lean_files": [
         {
@@ -986,6 +986,19 @@
             "appendUpperBound",
             "nerve_map_inl'_appendUpperBound",
             "nerve_map_inr'_appendUpperBound"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean",
+          "decls": [
+            "horn_augmentation_range",
+            "prefixPointJoinHorn_range",
+            "prefixPointJoinStdIso",
+            "prefixPointJoinStdIso_base",
+            "prefixPointJoinStdIso_map_delta",
+            "shiftedFaces_sup_base",
+            "prefixPointJoinHorn_image",
+            "prefixPointJoinHorn_sup_base"
           ]
         },
         {
