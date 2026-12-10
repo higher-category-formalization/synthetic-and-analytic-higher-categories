@@ -85,6 +85,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md::iff-is-final-image-is-equiv
   - external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md::iff-is-zero-object-image-is-equiv
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceHorns.lean::rightMappingSpace_rightHornFilling
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinHornToHorn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinBaseToHorn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinHorn_isPushout
@@ -261,6 +262,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `suffixPointJoinHorn_sup_base` identifies the union of the image of the appended point join on $\Lambda[n+1,i]$ with the last base face as the actual subcomplex $\Lambda[n+2,i.\mathrm{castSucc}]$. The two comparison maps are the standard join followed by the coface of the original index in the first block and the last coface for the base. The result covers all indices, including the endpoints. Lurie HTT §1.2.2 and Definition 1.2.8.1. This supplies the horn union for the right mapping-space model in Cnossen, Lemma 4.1.7. [lean-formalizations#116](https://github.com/higher-category-formalization/lean-formalizations/pull/116)
 
 `suffixPointJoinHorn_isPushout` presents the actual enlarged horn as the pushout of the appended-point join and the full base, glued along the original horn. The equations `suffixPointJoinHornToHorn_ι` and `suffixPointJoinBaseToHorn_ι` identify both induced maps after composition with the ambient inclusion. This gives the gluing map for the right mapping-space horns. Lurie HTT §1.2.2. [lean-formalizations#122](https://github.com/higher-category-formalization/lean-formalizations/pull/122)
+
+`rightMappingSpace_rightHornFilling` fills every positive-index horn in the actual right mapping simplicial set of a quasicategory, including the last index. The appended-point pushout turns the given lifting problem into an inner horn in the ambient quasicategory. The recovered map preserves both endpoint restrictions and restricts to the given horn. The induced `rightMappingSpaceQuasicategory` instance uses the inner horns. Lurie HTT §1.2.2. Cnossen, Definition 1.7.1 and Lemma 4.1.7. [lean-formalizations#126](https://github.com/higher-category-formalization/lean-formalizations/pull/126)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
