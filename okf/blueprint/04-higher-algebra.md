@@ -35,6 +35,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-fiber-squares-exact-triangles
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-cofiber-squares-exact-triangles
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareConeEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareCoconeEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::IsPullbackSquare
@@ -127,6 +130,8 @@ For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJo
 `isPushout_cospanCone` and `isPushout_spanCocone` express the left cone on the cospan and the right cone on the span as pushouts of the same diagonal. The resulting `fiberCofiberSquareShapeIso` identifies the two shapes in same-universe simplicial sets. Its two triangle equations preserve the paths through the upper-right and lower-left corners, so both universal properties can use the same coherent square. Cnossen, Lemma 1.7.13, Exercise 1.7.14, Convention 1.7.15 and Definition 1.7.16. Barwick (2016), Definition 2.5. [lean-formalizations#73](https://github.com/higher-category-formalization/lean-formalizations/pull/73)
 
 Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal properties on the same coherent square. The cone equivalence restricts to the cospan. The cocone equivalence restricts to the span after precomposing with the inverse shape map. Both characterizations recover an arbitrary supplied cone or cocone. The shape and ambient simplicial set share a universe and the predicates have their categorical interpretation on quasicategories. Cnossen, Convention 1.7.15, Definition 1.7.16 and Theorem 4.2.2. [lean-formalizations#76](https://github.com/higher-category-formalization/lean-formalizations/pull/76)
+
+`IsStableQuasicategory` requires a pointed quasicategory, a limit cone on every cospan, a colimit cocone under every span, and agreement of the two universal properties on every coherent square. Both completion theorems extend the given diagram to a square satisfying both conditions. The ambient quasicategory and the shapes are in the same universe. This is Cnossen, Theorem 4.2.2(1), related to the zero-corner formulation of Definition 4.2.1 and Lurie HA, Definition 1.1.1.9. [lean-formalizations#79](https://github.com/higher-category-formalization/lean-formalizations/pull/79)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

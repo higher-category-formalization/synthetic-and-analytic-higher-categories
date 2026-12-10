@@ -173,8 +173,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 60,
-      "lean_decl_count": 341,
+      "lean_file_count": 61,
+      "lean_decl_count": 344,
       "rzk_files": [],
       "lean_files": [
         {
@@ -785,6 +785,14 @@
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean",
+          "decls": [
+            "IsStableQuasicategory",
+            "IsStableQuasicategory.exists_bicartesianCone",
+            "IsStableQuasicategory.exists_bicartesianCocone"
           ]
         },
         {
