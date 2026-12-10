@@ -82,7 +82,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 14,
-      "lean_decl_count": 88,
+      "lean_decl_count": 90,
       "rzk_files": [],
       "lean_files": [
         {
@@ -108,6 +108,8 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean",
           "decls": [
             "categoricalEquivalences",
+            "categoricalEquivalenceTest",
+            "categoricalEquivalenceTest_iff",
             "innerAnodyneExtensions.categoricalEquivalence"
           ]
         },
