@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
   - tope-certificates
   - transport-bridge
-updated: "2026-12-10"
+updated: "2026-12-11"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
@@ -58,6 +58,29 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 
 3. **Transport Bridge (`rzk-lean-core` → `lean-formalizations`)**:
    - Prove definition correspondences (`is-segal` ↔ Segal space, `is-rezk` ↔ Complete Segal space, `is-final`, `is-covariant`, pointwise Kan extensions) so synthetic proofs verified by `RzkCore` yield analytic theorems in CSS and (via Track 00 Joyal–Tierney comparison) in Mathlib Quasicategories.
+
+### Covariant Yoneda evaluation in complete Segal spaces
+
+| Synthetic declaration | Analytic target | Model and hypotheses |
+|---|---|---|
+| `yoneda-lemma` proves `is-equiv ((z : A) → hom A a z → C z) (C a) (evid A a C)`, where `evid(φ) = φ a (id-hom A a)`. [RS17, Theorem 9.1 and the checked Rzk declaration](https://github.com/higher-category-formalization/rzk-shott/blob/8c509958c68246af44bc82c2a6d132c4612bc57a/src/simplicial-hott/09-yoneda.rzk.md#L198-L209) | Evaluation at the identity point of the representable gives a weak equivalence of Kan complexes $\operatorname{Map}^{h}_{/X}(X_{a/},E)\to E_a$. [Rasekh, *Yoneda Lemma for Simplicial Spaces*](https://arxiv.org/abs/1711.03160) | The source assumes a Segal type $A$, a point $a$, a covariant family $C$ and function extensionality. The chosen target has a Reedy-fibrant complete Segal space $X$, a vertex $a\in (X_0)_0$, and a Reedy left fibration $E\to X$. Completeness comes from the choice of [Track 00 CSS](00-foundations-and-models.md) as the target model. |
+
+Use a fixed universe of small simplicial sets for the horizontal levels of $X$ and $E$, and take the Rzk universe interpreting $A$ and the fibers of $C$ at a level that classifies those types and supports the dependent products in the statement. A Reedy left fibration is a Reedy fibration whose initial-vertex comparison $E_n\to X_n\times_{X_0}E_0$ is a weak equivalence for each $n$. Define $(X_{a/})_n=\{a\}\times_{X_0}X_{n+1}$ using the first vertex, with simplicial operators on the remaining vertices and projection to $X_n$ along the last $n+1$ vertices. Reedy fibrancy gives the relative matching fibrations by restriction along the horizontal boundaries. The Segal maps give the left-fibration comparisons by restricting to the first edge and the remaining $n$-simplex. The point $F[0]\to X_{a/}$ over $a$ is induced by the degeneracy $s_0(a)$, where $F[0]$ is the horizontal representable at $[0]$ with discrete vertical levels.
+
+Compute the derived mapping space by the vertical simplicial enrichment of the Reedy slice. Its $k$-simplices are maps $X_{a/}\times\Delta[k]\to E$ over $X$, using the vertical simplex $\Delta[k]$. The source is Reedy cofibrant since Reedy cofibrations of simplicial spaces are monomorphisms, and the target is Reedy fibrant in the slice by the left-fibration hypothesis. Restrict along $F[0]\times\Delta[k]\to X_{a/}\times\Delta[k]$ to evaluate. The result is $\operatorname{Map}_{/X}(F[0],E)\cong \{a\}\times_{X_0}E_0=E_a$, the strict Kan fiber computing the homotopy fiber of $E_0\to X_0$.
+
+The comparison must identify the interpreted context extension for $C$ with $E\to X$ and the interpreted total family $\sum_z\operatorname{hom}(a,z)$ with $X_{a/}\to X$. The latter identification must carry $(a,\operatorname{id}_a)$ to the degeneracy point. The comparison of the interpreted dependent function type with the slice mapping space must be compatible with simplicial parameters and application, so the square formed by the interpreted `evid` and the displayed restriction map commutes. This is the map-level obligation for transporting the equivalence.
+
+| Direct unresolved dependency | Owner and evidence |
+|---|---|
+| Reedy fibrant bisimplicial sets, Segal maps and completeness | Lane B, [#3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3). The pinned `IsSegalSpaceSpec` reduces to `True`. The first subsequent analytic API is the Reedy left-fibration predicate with initial-vertex comparisons, followed by the representable and evaluation map. |
+| Derivation and sound interpretation of the evaluation term | Lane C, [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) then the checker and model work in [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). The first typing target is application in the dependent function type of `evid`, with `id-hom` inhabiting the endpoint-restricted shape function. The pinned `Derivable` has no term typing rules, `CertifyingChecker` is a contract, and `soundJudgment` is a placeholder. |
+| Interpretation of the inverse and its homotopies | Lane C must cover `yon` (covariant transport), `evid-yon` (identity transport), and `yon-evid` (automatic covariant naturality and the Segal left-unit law, followed by two applications of function extensionality). This uses identity types and the Segal and covariant extension-type data. Lane A supplies the checked source and its proof dependencies. [Rzk proof](https://github.com/higher-category-formalization/rzk-shott/blob/8c509958c68246af44bc82c2a6d132c4612bc57a/src/simplicial-hott/09-yoneda.rzk.md) |
+| Identification of evaluation in the concrete model | Lanes B and C must establish the comparison square for the same interpreted judgment, after the definitions and interpreted terms above are available. |
+
+For the walking arrow $0\to1$, regarded as a horizontally simplicial nerve with discrete vertical levels, take the left fibration specified by $\varnothing\to *$. The undercategory of $0$ is the whole arrow category over the base, so it has no map over the base to this left fibration. The undercategory of $1$ is the point over $1$, and the unique map evaluates at its identity to the point in the fiber over vertex $1$. For the terminal base, take a Kan complex $K$ of type $B\mathbb Z$ and the left fibration with levels $K^{\Delta[n]}$. Then $X_{a/}=F[0]$ and evaluation identifies the mapping space with $K$, retaining $\pi_1\cong\mathbb Z$.
+
+The shared [Track 02 Yoneda milestone](02-fibrations-and-straightening.md) uses this covariant form. Contravariant presheaves in Track 03 require the opposite-category construction that converts the representable left fibration to a representable right fibration. Riehl–Verity’s Theorem 5.7.1, in its dual form, provides a comparison in an ∞-cosmos. Martini–Wolf internal Yoneda also requires an ambient ∞-topos and change of base. [Riehl–Verity #8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) · [Martini–Wolf #10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10)
 
 ## Tracked Open Problems on the Critical Path
 
