@@ -182,8 +182,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 64,
-      "lean_decl_count": 366,
+      "lean_file_count": 65,
+      "lean_decl_count": 374,
       "rzk_files": [],
       "lean_files": [
         {
@@ -205,6 +205,19 @@
             "coherentNerveSimplexEquiv_horizontal",
             "coherentNerveSimplexEquiv_vertical",
             "coherentNerveSimplexEquiv_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveRowZero.lean",
+          "decls": [
+            "ordinalGroupoidNerveZeroIsTerminal",
+            "zeroWeightIso",
+            "zeroWeightIso_naturality",
+            "nerveRowSimplexEquiv",
+            "nerveRowSimplexEquiv_apply",
+            "nerveRowObjIso",
+            "coherentNerveCompRowZeroIso",
+            "coherentNerveCompRowZeroIso_hom_app_apply"
           ]
         },
         {
