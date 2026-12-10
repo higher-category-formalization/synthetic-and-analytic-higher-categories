@@ -1286,8 +1286,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 142,
-      "rzk_decl_count": 1604,
+      "rzk_file_count": 143,
+      "rzk_decl_count": 1612,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3745,6 +3745,20 @@
             "iff-preserves-pullback-pushout-squares-segal-map",
             "iff-square-exact-preserves-pullbacks-segal-map",
             "iff-square-exact-preserves-pushouts-segal-map"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md",
+          "title": "Horizontal pasting for homotopy pullbacks",
+          "decls": [
+            "left-pasting-homotopy-pullback",
+            "outer-pasting-homotopy-pullback",
+            "left-pasting-homotopy-pullback-comparison",
+            "outer-pasting-homotopy-pullback-comparison",
+            "change-right-pasting-homotopy-pullback",
+            "factor-outer-pasting-homotopy-pullback-comparison",
+            "is-equiv-change-right-pasting-homotopy-pullback",
+            "iff-is-equiv-left-outer-pasting-homotopy-pullback-comparison"
           ]
         }
       ],

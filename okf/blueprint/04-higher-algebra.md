@@ -62,6 +62,12 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-preserves-pullback-pushout-squares-segal-map
   - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-square-exact-preserves-pullbacks-segal-map
   - external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md::iff-square-exact-preserves-pushouts-segal-map
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::left-pasting-homotopy-pullback-comparison
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::outer-pasting-homotopy-pullback-comparison
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::change-right-pasting-homotopy-pullback
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::factor-outer-pasting-homotopy-pullback-comparison
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::is-equiv-change-right-pasting-homotopy-pullback
+  - external/rzk-formalizations/src/categories/99zo-homotopy-pullback-pasting.rzk.md::iff-is-equiv-left-outer-pasting-homotopy-pullback-comparison
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::ZeroEdgeFactorization
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::zeroEdgeFactorization
@@ -194,6 +200,8 @@ The homotopy pullback of the two coordinate inclusions into a product of pointed
 `is-iso-coproduct-to-product-comparison` proves that the canonical map from an arbitrary supplied binary coproduct to an arbitrary supplied binary product is an isomorphism in a Segal type with `ExtExt`, a chosen zero and a chosen bicartesian square structure. The matrix paths give the two coordinate legs, and the pushout at zero supplies a coproduct universal property on the product. The two coproduct comparisons then show that precomposition by the original map is an equivalence. Cnossen, Definition 4.2.15 and Lemma 4.2.17. [rzk-formalizations#23](https://github.com/higher-category-formalization/rzk-formalizations/pull/23)
 
 `ap-hom-square-path` maps the supplied commutativity path of any four-leg Segal square by the action on hom types and the two Segal composition comparisons. With `ExtExt` and a chosen bicartesian square structure on both sides, preservation of either kind of universal square implies preservation of the other using the same actual image path. The square exactness criteria add preservation of all zero objects explicitly. Lean's `IsExactFunctor` uses the corresponding predicates on images of coherent simplicial squares under the stable quasicategory hypothesis. Cnossen, Proposition 4.2.5. Lurie HA, Proposition 1.1.4.1. [rzk-formalizations#24](https://github.com/higher-category-formalization/rzk-formalizations/pull/24) · [lean-formalizations#82](https://github.com/higher-category-formalization/lean-formalizations/pull/82)
+
+The Rzk homotopy pullback pasting comparison factors the outer rectangle through the actual comparison for the left square and base change of the right square. The pasted path is the supplied right path followed by the image of the supplied left path. When the right gap map is an equivalence, the left and outer maps are equivalences together. The proof is at the level of types and functions using sHoTT total fibers. The application to representable squares is the next step in Cnossen Exercise 1.7.17 and Theorem 4.2.2(3). [rzk-formalizations#25](https://github.com/higher-category-formalization/rzk-formalizations/pull/25)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
