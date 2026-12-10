@@ -89,7 +89,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 15,
-      "lean_decl_count": 94,
+      "lean_decl_count": 95,
       "rzk_files": [],
       "lean_files": [
         {
@@ -199,6 +199,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean",
           "decls": [
             "coherentIso.sourceInclusion",
+            "coherentIso.rlp_terminal_from",
             "quasicategoryIsofibrations",
             "quasicategoryIsofibrations_iff",
             "quasicategoryIsofibrations_terminal_from"
