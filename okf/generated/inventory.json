@@ -349,8 +349,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 118,
-      "lean_decl_count": 763,
+      "lean_file_count": 119,
+      "lean_decl_count": 766,
       "rzk_files": [],
       "lean_files": [
         {
@@ -399,6 +399,14 @@
             "coherentNerveHorizontalColumnIso_hom_app_apply",
             "coherentNerveRealizationExternalStandardSimplexIso",
             "coherentNerveRealizationExternalStandardSimplexIso_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveFibrant.lean",
+          "decls": [
+            "coherentNerve_isReedyFibrant_of_categoricalFibrant",
+            "coherentNerve_isSegalSpace_of_categoricalFibrant",
+            "coherentNerve_coherentSourceRestriction_rlp_monomorphisms"
           ]
         },
         {
