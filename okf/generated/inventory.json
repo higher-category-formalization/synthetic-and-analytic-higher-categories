@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 46,
-      "lean_decl_count": 258,
+      "lean_file_count": 47,
+      "lean_decl_count": 276,
       "rzk_files": [],
       "lean_files": [
         {
@@ -413,6 +413,29 @@
             "functionSpaceVertexEquiv",
             "functionSpaceVertexEquiv_pre",
             "functionSpaceVertexEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IdempotentNerveCone.lean",
+          "decls": [
+            "idemAugmentation",
+            "constantIdemSimplex",
+            "appendIdem",
+            "appendIdem_left",
+            "appendIdem_right",
+            "tensorBlockCases",
+            "idemCrossAgreement",
+            "idemExtOfBlocks",
+            "augmentedIdemExt",
+            "map_constantIdemSimplex",
+            "appendIdem_map_cross_of_vertices",
+            "map_appendIdem",
+            "idemConeUnit",
+            "idemConeDesc",
+            "idemConeRetraction",
+            "simplicialJoinInl_idemConeRetraction",
+            "isKappaFiltered_idem",
+            "coneEdge"
           ]
         },
         {
