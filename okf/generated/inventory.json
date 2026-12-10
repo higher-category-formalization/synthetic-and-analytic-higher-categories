@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 23,
-      "lean_decl_count": 154,
+      "lean_file_count": 24,
+      "lean_decl_count": 155,
       "rzk_files": [],
       "lean_files": [
         {
@@ -149,6 +149,12 @@
             "of",
             "twoCellEquiv",
             "exists_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean",
+          "decls": [
+            "boundary_rlp_llp_eq_monomorphisms"
           ]
         },
         {
