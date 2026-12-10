@@ -40,6 +40,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-bicartesian-square-structure
   - external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md::has-chosen-stable-structure-from-bicartesian-squares
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::loopCospan_legs
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::suspensionSpan_legs
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::IsStableQuasicategory.exists_loopSquare
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::IsStableQuasicategory.exists_suspensionSquare
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesZeroVertices
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPullbackSquares
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPushoutSquares
@@ -149,6 +153,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `IsStableQuasicategory` requires a pointed quasicategory, a limit cone on every cospan, a colimit cocone under every span, and agreement of the two universal properties on every coherent square. Both completion theorems extend the given diagram to a square satisfying both conditions. The ambient quasicategory and the shapes are in the same universe. This is Cnossen, Theorem 4.2.2(1), related to the zero-corner formulation of Definition 4.2.1 and Lurie HA, Definition 1.1.1.9. [lean-formalizations#79](https://github.com/higher-category-formalization/lean-formalizations/pull/79)
 
 `isExactFunctor_iff_preservesPullbacks` and `isExactFunctor_iff_preservesPushouts` show that, for a map between same-universe stable quasicategories, preserving zero vertices and either kind of square gives square exactness. Each property uses the actual image of every coherent square. This is the square-based criterion from Cnossen, Proposition 4.2.5, and Lurie HA, Proposition 1.1.4.1, with explicit zero preservation. [lean-formalizations#82](https://github.com/higher-category-formalization/lean-formalizations/pull/82)
+
+`IsStableQuasicategory.exists_loopSquare` and `IsStableQuasicategory.exists_suspensionSquare` construct bicartesian squares for every vertex and a specified zero vertex in a same-universe stable quasicategory. Both legs of the loop cospan are the chosen edge out of zero. Both legs of the suspension span are the chosen edge into zero. The two completions have the required fiber and cofiber properties and the opposite universal properties on the same squares. Cnossen, Definition 4.1.6 and Lemma 4.1.7. Lurie HA §1.1.2. [lean-formalizations#86](https://github.com/higher-category-formalization/lean-formalizations/pull/86)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

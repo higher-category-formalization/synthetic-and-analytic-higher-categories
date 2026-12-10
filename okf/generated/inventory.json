@@ -209,8 +209,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 68,
-      "lean_decl_count": 394,
+      "lean_file_count": 69,
+      "lean_decl_count": 402,
       "rzk_files": [],
       "lean_files": [
         {
@@ -914,6 +914,19 @@
             "IsStableQuasicategory",
             "IsStableQuasicategory.exists_bicartesianCone",
             "IsStableQuasicategory.exists_bicartesianCocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean",
+          "decls": [
+            "loopCospan",
+            "loopCospan_legs",
+            "suspensionSpan",
+            "suspensionSpan_legs",
+            "loopCospan_zero_corner",
+            "suspensionSpan_zero_corner",
+            "IsStableQuasicategory.exists_loopSquare",
+            "IsStableQuasicategory.exists_suspensionSquare"
           ]
         },
         {
