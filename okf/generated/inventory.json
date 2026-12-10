@@ -267,8 +267,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 106,
-      "lean_decl_count": 676,
+      "lean_file_count": 107,
+      "lean_decl_count": 687,
       "rzk_files": [],
       "lean_files": [
         {
@@ -428,6 +428,22 @@
             "ordinalGroupoidRealizationFaceIso_hom_",
             "ordinalGroupoidFace_mono",
             "ordinalGroupoidRealizationFaceIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidHornRealization.lean",
+          "decls": [
+            "HornIndex",
+            "faceVertices",
+            "standardHornCover",
+            "groupoidHornCover",
+            "realizeHornHom",
+            "faceIso_inv_naturality",
+            "realizeHornInv",
+            "ordinalGroupoidRealizationHornIso",
+            "ordinalGroupoidRealizationHornIso_hom_",
+            "ordinalGroupoidRealization_horn_categoricalAnodyne",
+            "ordinalGroupoidSingular_fibration"
           ]
         },
         {
