@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 20,
-      "lean_decl_count": 102,
+      "lean_file_count": 21,
+      "lean_decl_count": 131,
       "rzk_files": [],
       "lean_files": [
         {
@@ -154,6 +154,40 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularKanComplex.lean",
+          "decls": [
+            "Barycentric",
+            "barycentricPoint",
+            "barycentricPoint_weight",
+            "continuous_barycentric",
+            "retained",
+            "retained_nonempty",
+            "leastWeight",
+            "leastWeight_le",
+            "leastWeight_nonneg",
+            "continuous_leastWeight",
+            "hornWeight",
+            "retractToHorn",
+            "continuous_retractToHorn",
+            "retractToHorn_zero",
+            "retractToHorn_fixed",
+            "insertFace",
+            "insertFace_weight",
+            "insertFace_zero",
+            "deleteFace",
+            "deleteFace_weight",
+            "insertFace_deleteFace",
+            "continuous_deleteFace",
+            "singularFaceEquiv",
+            "singularFaceEquiv_comp",
+            "insertFace_insertFace",
+            "singularFaceEquiv_agrees_of_lt",
+            "singularFaceEquiv_agrees",
+            "singularSet_kanComplex",
+            "singularSet_quasicategory"
           ]
         },
         {
