@@ -19,8 +19,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 6,
-      "lean_decl_count": 40,
+      "lean_file_count": 7,
+      "lean_decl_count": 41,
       "rzk_files": [],
       "lean_files": [
         {
@@ -72,6 +72,12 @@
             "finalVertices_trivialFibration",
             "finalVertices_kanComplex",
             "finalVertices_eq_bot_or_contractibleKan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneVertices.lean",
+          "decls": [
+            "innerAnodyneExtensions.bijective_app_zero"
           ]
         },
         {
