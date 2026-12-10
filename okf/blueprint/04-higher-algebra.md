@@ -34,6 +34,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-exact-triangles
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-fiber-squares-exact-triangles
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-cofiber-squares-exact-triangles
+  - external/rzk-formalizations/src/categories/99zf-stability-of-zero-corner-squares.rzk.md::iff-pullback-pushout-at-zero-corner
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCone
@@ -122,6 +123,8 @@ For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Sega
 `ap-hom-nullhomotopy` takes the specified path from a composite to zero to a path between the target composite and the zero through the image zero object. It applies the induced map on homs to the supplied path and uses the composite and zero comparisons at its endpoints. It needs Segal structures and the zero-object witnesses in the source and target. Cnossen, Definition 4.1.5 and Proposition 4.2.5. Lurie HA, Definitions 1.1.1.6 and 1.1.1.9 and Proposition 1.1.4.1. [rzk-formalizations#13](https://github.com/higher-category-formalization/rzk-formalizations/pull/13)
 
 `iff-preserves-fiber-squares-exact-triangles` and `iff-preserves-cofiber-squares-exact-triangles` relate the zero-corner preservation conditions. The map carries the chosen source zero to the image zero. Both types are Segal with `ExtExt` and chosen stable structures. Each comparison uses the actual source path and its image from `ap-hom-nullhomotopy`. This gives the zero-corner part of Cnossen, Proposition 4.2.5 and Lurie HA, Proposition 1.1.4.1. [rzk-formalizations#14](https://github.com/higher-category-formalization/rzk-formalizations/pull/14)
+
+`iff-pullback-pushout-at-zero-corner` extends the chosen stability comparison to arbitrary incident legs at the chosen lower-left zero object in a Segal type with `ExtExt`. It transports the family of comparisons along the path of leg pairs, using contractibility of the two hom types, and evaluates at the supplied commutativity path. Both properties concern that square. Lurie HA, Definition 1.1.1.9. Cnossen, Definition 4.2.1. [rzk-formalizations#15](https://github.com/higher-category-formalization/rzk-formalizations/pull/15)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
