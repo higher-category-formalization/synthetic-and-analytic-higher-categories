@@ -47,8 +47,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 118,
-      "rzk_decl_count": 1533,
+      "rzk_file_count": 120,
+      "rzk_decl_count": 1538,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -1539,6 +1539,23 @@
             "equiv-realised-edge-pushout-cocones-and-composable-edge-data",
             "is-equiv-restrict-along-realised-edge-pushout-comparison",
             "equiv-realised-edge-pushout-and-inner-horn"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/81a-inner-horn-to-unit-cofinality.rzk.md",
+          "title": "Cofinality of the realised inner horn over a point",
+          "decls": [
+            "is-weakly-contractible-realised-inner-horn",
+            "cofinality-of-realised-inner-horn-to-unit"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/81b-interval-endpoint-cofinality.rzk.md",
+          "title": "Cofinality of the realised interval endpoints",
+          "decls": [
+            "is-equiv-restrict-realised-interval-sections-at-endpoint",
+            "is-initial-functor-realised-interval-start",
+            "is-final-functor-realised-interval-end"
           ]
         },
         {

@@ -11,7 +11,7 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-10"
+updated: "2026-12-11"
 rzk_refs:
   - external/rzk-formalizations/src/categories/01-final-objects.rzk.md::is-final-constant-is-final
   - external/rzk-formalizations/src/categories/02-adjunctions.rzk.md::is-transposing-adj-postcomp
@@ -35,6 +35,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-limit-comparison
   - external/rzk-formalizations/src/categories/17-fubini-for-grothendieck-constructions.rzk.md::grothendieck-fubini-colimit-comparison
   - external/rzk-formalizations/src/categories/29-limits-and-colimits-in-total-types.rzk.md::cocartesian-total-colimit
+  - external/rzk-formalizations/src/categories/81a-inner-horn-to-unit-cofinality.rzk.md::cofinality-of-realised-inner-horn-to-unit
+  - external/rzk-formalizations/src/categories/81b-interval-endpoint-cofinality.rzk.md::is-initial-functor-realised-interval-start
+  - external/rzk-formalizations/src/categories/81b-interval-endpoint-cofinality.rzk.md::is-final-functor-realised-interval-end
   - external/rzk-formalizations/src/categories/99r-left-kan-cartesian-comma-squares.rzk.md::equiv-pointwise-left-kan-reflected-comma-pullback
   - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
 lean_refs:
@@ -66,7 +69,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
 | Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |
 | Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | Assumes right adjoint to diagonal functor; evaluation yields counit cone |
-| Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05-quillen-theorem-a.rzk.md`) | Planned (HTT §4.1.3) | Quasicategory / CSS | Rzk: `FunExt`, `ExtExt`, Segalness, quantification over discrete `(S : U)` |
+| Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`) | Planned (HTT §4.1.3 / Kerodon §§7.2.1–7.2.3; Issue #2) | Quasicategory / CSS | Rzk: `FunExt` (and `ExtExt`/Segalness for `05`; `81a`/`81b` need only `FunExt` for realised inner horn & interval endpoint cofinality); quantification over discrete `(S : U)` |
 | Pointwise Kan extensions, weighted counit & composition coherence | `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence`, `equiv-pointwise-left-kan-reflected-comma-pullback`, `equiv-weighted-restriction-counit-of-reflected-values` (`04`, `06`, `08`, `12`, `14`, `99q`–`99s`) | Planned (HTT §4.3) | Quasicategory / CSS | Comma limits/colimits; binary & triple comparison natural isomorphisms; pullback/weighted counit comparisons |
 | Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`) | Planned | Quasicategory / CSS | Cartesian/cocartesian families; horizontal & vertical pasting coherence |
 | Fubini for Grothendieck constructions & total-type (co)limits | `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`) | Planned | Quasicategory / CSS | Iterated (co)limits over cartesian/cocartesian families & base change |
