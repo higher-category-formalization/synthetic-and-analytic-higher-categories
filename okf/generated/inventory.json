@@ -322,8 +322,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 112,
-      "lean_decl_count": 740,
+      "lean_file_count": 113,
+      "lean_decl_count": 745,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1274,6 +1274,16 @@
             "exists_leftInverse_of_rightHorn",
             "rightMappingSpace_edgeHasInverse",
             "rightMappingSpaceEdgeInvStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean",
+          "decls": [
+            "suffixPointJoin_lastVertex",
+            "suffixPointJoinBoundary_lastVertex",
+            "rightMappingSpace_positiveBoundaryFilling_of_isFinal",
+            "rightMappingSpace_boundaryFilling_of_isFinal",
+            "rightMappingSpace_terminal_rlp_of_isFinal"
           ]
         },
         {
