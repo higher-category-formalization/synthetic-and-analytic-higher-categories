@@ -100,7 +100,7 @@ All four Lean commands passed without warnings. Axiom checks for the new theorem
 
 The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/283e73eea4db5c112d604369bd6c243e96ec2bf1/test/TerminalOuterTwoHorns.lean) proves that a left fibration over a terminal object lifts against $\Lambda^2_2\hookrightarrow\Delta^2$ and that a right fibration lifts against $\Lambda^2_0\hookrightarrow\Delta^2$. On the left, the zeroth 2-horn produces an inverse edge with one inverse triangle. A zeroth 3-horn with two degenerate faces produces the second triangle for that same edge. An inner 3-horn then gives the missing 2-simplex. For the right case the proof transports the lifting problem across Mathlib's simplicial opposite and the isomorphism between the reversed standard horns. The tests apply both results to relative section spaces using the previous one-sided lifting theorems. [Fixed Mathlib horn gluing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean) · [Kerodon Proposition 4.4.2.1](https://kerodon.net/tag/019D)
 
-The Lean reductions leave only $\Lambda^d_d$ for left fibrations and $\Lambda^d_0$ for right fibrations over a terminal object, with $d\geq 3$. The corresponding input in Joyal's outer-horn theorem is that the final edge of a last horn, or the initial edge of a first horn, represents an isomorphism in the homotopy category. The checked inverse triangles supply witnesses for both inverse identities on the left, with the dual on the right. Mathlib's `HomotopyCategory.homMk_comp_homMk` is the bridge from a composition triangle to an equality in the homotopy category. The arbitrary-dimensional filler for a horn with the specified invertible edge remains open in Lean here. This is the next step toward the one-sided Kan conclusion for relative section spaces. [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0) · [Corollary 4.4.2.5](https://kerodon.net/tag/01GZ) · [Fixed Mathlib homotopy-category API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean)
+The Lean reductions leave only $\Lambda^d_d$ for left fibrations and $\Lambda^d_0$ for right fibrations over a terminal object, with $d\geq 3$. The corresponding input in Joyal's outer-horn theorem is that the final edge of a last horn, or the initial edge of a first horn, represents an isomorphism in the homotopy category. The checked inverse triangles supply witnesses for both inverse identities on the left, with the dual on the right. Mathlib's `HomotopyCategory.homMk_comp_homMk` is the bridge from a composition triangle to an equality in the homotopy category. The arbitrary-dimensional filler for a horn with the specified invertible edge remains open in Lean here. The next section verifies the invertibility hypothesis in the homotopy category. [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0) · [Corollary 4.4.2.5](https://kerodon.net/tag/01GZ) · [Fixed Mathlib homotopy-category API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean)
 
 ### Reproduction
 
@@ -116,3 +116,25 @@ lake env lean --root=. test/TerminalOuterTwoHorns.lean
 ```
 
 All five Lean commands passed without warnings. Axiom checks for the new theorems reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## Edge equivalences over a terminal base
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/220b8b3bdaf52affbae21b4624b9ac13b51f1c33/test/TerminalEdgeEquivalences.lean) proves that the total simplicial set of either a left or a right fibration over a terminal object is a quasicategory, and every morphism in its homotopy category is an isomorphism. Applying the one-sided relative-section results gives both conclusions for the relative section space of either fibration over an arbitrary base.
+
+For the left case, the previous two inverse triangles give a Mathlib `Edge.InvStruct` with a common inverse edge. The composition-triangle lemma turns its faces into the two inverse equations for `HomotopyCategory.homMk`. For the right case, the previous first 2-horn filler supplies a retraction for each edge. Applying that result to the retracting edge gives a second retraction, which yields both inverse equations in the homotopy category. Mathlib's `HomotopyCategory.hom_rec` extends the result from edges to all morphisms by closure under composition. [Fixed inverse-triangle API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CompStruct.lean) · [Fixed homotopy-category API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HomotopyCat.lean)
+
+The remaining filler takes a map $\alpha:\Lambda^d_d\to X$ into a quasicategory, with $d\geq 3$ and the edge $(d-1,d)$ sent to an isomorphism in its homotopy category. It must produce $\beta:\Delta^d\to X$ with $\iota\mathbin{\gg}\beta=\alpha$. The dual first horn uses the edge $(0,1)$. Mathlib's `SSet.horn.edge₃` provides the underlying horn edge in these dimensions. The pinned source contains the walking isomorphism `SSet.coherentIso` and a map **from** a coherent isomorphism to inverse-triangle data for its image edge. The search found no marked-anodyne theory or existing lemma that turns the invertibility checked here into the stated outer-horn extension. The Kan conclusion for one-sided fibrations and Quillen A remain open in this Lean lane. [Fixed horn API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Horn.lean) · [Fixed walking-isomorphism API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F) · [Proposition 4.4.2.13](https://kerodon.net/tag/01H0)
+
+### Reproduction
+
+At the linked revision, with `Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat` available from the pinned Mathlib v4.35.0 build, run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+for name in CofinalityRestriction RelativeSectionRestriction RelativeSectionKan RelativeSectionOneSided TerminalOuterTwoHorns; do
+  lake env lean --root=. -o ".lake/build/lib/lean/test/$name.olean" "test/$name.lean"
+done
+lake env lean --root=. test/TerminalEdgeEquivalences.lean
+```
+
+All six Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
