@@ -43,6 +43,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-loop-square-from-stability
   - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-equivalence-from-stability
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::homFiberAtVertexEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::loopCospan_legs
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::suspensionSpan_legs
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean::IsStableQuasicategory.exists_loopSquare
@@ -160,6 +163,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `isExactFunctor_iff_preservesPullbacks` and `isExactFunctor_iff_preservesPushouts` show that, for a map between same-universe stable quasicategories, preserving zero vertices and either kind of square gives square exactness. Each property uses the actual image of every coherent square. This is the square-based criterion from Cnossen, Proposition 4.2.5, and Lurie HA, Proposition 1.1.4.1, with explicit zero preservation. [lean-formalizations#82](https://github.com/higher-category-formalization/lean-formalizations/pull/82)
 
 `IsStableQuasicategory.exists_loopSquare` and `IsStableQuasicategory.exists_suspensionSquare` construct bicartesian squares for every vertex and a specified zero vertex in a same-universe stable quasicategory. Both legs of the loop cospan are the chosen edge out of zero. Both legs of the suspension span are the chosen edge into zero. The two completions have the required fiber and cofiber properties and the opposite universal properties on the same squares. Cnossen, Definition 4.1.6 and Lemma 4.1.7. Lurie HA §1.1.2. [lean-formalizations#86](https://github.com/higher-category-formalization/lean-formalizations/pull/86)
+
+`rightMappingSpace` defines the right mapping simplicial set as the fiber of the overcategory projection at its source vertex. `rightMappingSpaceHomEquiv` gives the join interpretation for maps from any test simplicial set, with constant restrictions at the source on the first factor and the target on the second factor. These constructions use same-universe simplicial sets. Lurie HTT §1.2.2 and Proposition 1.2.9.2. The stable application is Cnossen, Lemma 4.1.7. [lean-formalizations#91](https://github.com/higher-category-formalization/lean-formalizations/pull/91)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
