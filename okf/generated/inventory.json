@@ -19,8 +19,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 4,
-      "lean_decl_count": 24,
+      "lean_file_count": 5,
+      "lean_decl_count": 33,
       "rzk_files": [],
       "lean_files": [
         {
@@ -60,6 +60,20 @@
             "isFinal_stdSimplexOne_one",
             "not_isFinal_stdSimplexOne_zero",
             "isFinal_constFunctor_stdSimplexOne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean",
+          "decls": [
+            "leftHornInclusions",
+            "rightHornInclusions",
+            "leftFibrations",
+            "rightFibrations",
+            "leftAnodyneExtensions",
+            "rightAnodyneExtensions",
+            "leftFibrations_le_innerFibrations",
+            "rightFibrations_le_innerFibrations",
+            "terminalVertexInclusion"
           ]
         },
         {

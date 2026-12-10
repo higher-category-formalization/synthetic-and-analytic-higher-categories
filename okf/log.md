@@ -41,3 +41,4 @@ updated: "2026-12-11"
 ## 2026-12-11 — Lane E Sync (HTT Lean)
 
 - Integrated the Track 03 cardinal bounds on simplicial diagrams, with the finite case at $\aleph_0$ and descent along monomorphisms. Lean 4.35.0 build, axiom audit, and independent review all passed. [lean-formalizations#4](https://github.com/higher-category-formalization/lean-formalizations/pull/4)
+- Integrated the Track 02 left and right fibration classes, their anodyne classes, and closure of left/right fibrations under composition and base change. [lean-formalizations#3](https://github.com/higher-category-formalization/lean-formalizations/pull/3)

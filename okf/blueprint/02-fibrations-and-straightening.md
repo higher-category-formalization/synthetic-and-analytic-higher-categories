@@ -10,7 +10,7 @@ tags:
   - straightening-unstraightening
   - directed-univalence
   - amazing-covariance
-updated: "2026-12-10"
+updated: "2026-12-11"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/08-covariant.rzk.md::is-covariant
   - external/rzk-shott/src/simplicial-hott/09-yoneda.rzk.md::yoneda-lemma
@@ -39,6 +39,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/80-segal-telescope-criterion.rzk.md::is-segal-relative-inner-horn-telescope-from-stage-factorization
   - external/rzk-formalizations/src/categories/99o-yoneda-squares-of-cocartesian-arrows.rzk.md::is-equiv-gap-on-family-maps-of-cocartesian-yoneda-restrictions
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::leftFibrations
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::rightFibrations
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::leftAnodyneExtensions
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::rightAnodyneExtensions
   - external/rzk-lean-core/RzkCore/Syntax.lean::Modality
 ---
 
@@ -58,7 +62,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 
 | Concept | Synthetic (Rzk Seed in `rzk-shott`) | Analytic (Lean 4 Target) | Model | Hypotheses / Notes |
 |---|---|---|---|---|
-| Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | Planned (`lean-formalizations`) | Quasicategory / CSS | `fix/covariant-closures` proves orthogonality & closure fixes |
+| Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | `leftFibrations`, `rightFibrations`, and both anodyne classes (HTT Def. 2.0.0.3) | Quasicategory / CSS | Lean: arbitrary simplicial-set maps, with composition and base change for left/right fibrations. Rzk: `fix/covariant-closures` proves orthogonality and closure results. |
 | Inner / cartesian / cocartesian fibrations & composition | `is-inner-family`, `is-cocartesian-family` (`rzk-shott`), `is-cartesian-composite`, `is-cocartesian-composite` (`rzk-formalizations` `20`, `23`–`25`) | Planned (HTT §2.4) | Quasicategory / CSS | Closure under composition via relative inner tetrahedral horn fillers |
 | Discrete reflections & Quillen's Theorem B (canonicity, converse & small classifier) | `dual-quillen-B-base-change-left-fibration` (`35`), `quillen-B-comparison-agrees-with-arrow-based-comparison` (`43`), `equiv-on-reflected-slice-from-fiber-comparisons` (`47`), `quillen-B-with-small-classifier` (`49`) | Planned | Quasicategory / CSS | Complete synthetic Quillen B suite (`31`–`49`) under fibration base change |
 | Exponentiable families, Rezk $\Sigma$, inner-horn telescopes & cocartesian Yoneda pullbacks | `is-rezk-total-type-from-segal` (`50`), `is-segal-exponentiable-family-composition` (`55`), `iff-segal-exponentiable-cocartesian-families-and-covariant-representables` (`61`), `last-fiber-evaluation-adjunction` (`70`), `localization-total-type-at-lifted-marks-of-family-with-both-lifts` (`77`), `is-segal-relative-inner-horn-telescope-from-stage-factorization` (`80`), `is-equiv-gap-on-family-maps-of-cocartesian-yoneda-restrictions` (`99o`) | Planned (Conduché / Ayala–Francis / HTT) | Quasicategory / CSS | Dependent products, both-lift exponentiability, Segal telescopes & cocartesian Yoneda pullback squares (`50`–`99o`) |
