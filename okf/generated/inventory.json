@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 74,
-      "lean_decl_count": 419,
+      "lean_file_count": 75,
+      "lean_decl_count": 425,
       "rzk_files": [],
       "lean_files": [
         {
@@ -309,6 +309,17 @@
           "decls": [
             "IsSegalSpace",
             "IsSegalSpace.quasicategory_rowZero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/VerticalSimplexAdjunction.lean",
+          "decls": [
+            "verticalSimplexCopower",
+            "externalStandardSimplex",
+            "horizontalColumnFunctor",
+            "verticalSimplexCopowerAdjunction",
+            "verticalSimplexAdjunction",
+            "externalStandardSimplexZeroIso"
           ]
         },
         {
