@@ -40,6 +40,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99o-yoneda-squares-of-cocartesian-arrows.rzk.md::is-equiv-gap-on-family-maps-of-cocartesian-yoneda-restrictions
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::leftFibrations
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/NerveLeftFibrations.lean::cofiberedInGroupoids_iff_isLeftFibration_nerveMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftFibrations_iff_op_rightFibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftAnodyneExtensions_iff_op_rightAnodyneExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::rightFibrations
@@ -66,6 +67,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 | Concept | Synthetic (Rzk Seed in `rzk-shott`) | Analytic (Lean 4 Target) | Model | Hypotheses / Notes |
 |---|---|---|---|---|
 | Covariant / left fibrations & closures | `is-covariant` (`08-covariant.rzk.md`), `is-covariant-ext` (`03-cub-covariant.rzk.md`) | `leftFibrations`, `rightFibrations`, and both anodyne classes (HTT Def. 2.0.0.3) | Quasicategory / CSS | Lean: arbitrary simplicial-set maps, with composition and base change for left/right fibrations. Rzk: `fix/covariant-closures` proves orthogonality and closure results. |
+| Nerves of functors cofibered in groupoids (HTT Proposition 2.1.1.3) | — | `cofiberedInGroupoids_iff_isLeftFibration_nerveMap` | Ordinary categories and simplicial sets | The nerve map of an arbitrary ordinary functor is a left fibration exactly when there are lifts of base arrows from prescribed sources and the hom-set comparison is bijective. |
 | Left–right duality (HTT Remark 2.0.0.7) | — | **Proved**: `leftFibrations_iff_op_rightFibrations`, `leftAnodyneExtensions_iff_op_rightAnodyneExtensions` | `SSet` | Simplicial opposition reverses the horn index and exchanges the corresponding fibration and anodyne classes for arbitrary maps. |
 | One-sided factorizations (HTT Remark 2.0.0.6) | — | `hasFunctorialFactorization_leftAnodyne_leftFibration`, `hasFunctorialFactorization_rightAnodyne_rightFibration` | `SSet` | The small-object argument gives both functorial factorizations of arbitrary simplicial maps. |
 | Kan and one-sided fibrations (HTT Definition 2.0.0.3) | — | `kanFibrations_eq_left_inf_right` | `SSet` | The Kan class is the intersection of the left and right classes. Both one-sided anodyne classes lie in the ordinary anodyne class. |
