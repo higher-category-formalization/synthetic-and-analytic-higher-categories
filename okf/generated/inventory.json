@@ -119,8 +119,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 39,
-      "lean_decl_count": 227,
+      "lean_file_count": 40,
+      "lean_decl_count": 232,
       "rzk_files": [],
       "lean_files": [
         {
@@ -253,6 +253,16 @@
             "categoricalFibrations",
             "coherentSource_categoricalAnodyne",
             "categoricalFibrations_le_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalInverses.lean",
+          "decls": [
+            "functionSpaceIsoClass",
+            "functionSpaceIsoClass_surjective",
+            "pre_functionSpaceIsoClass",
+            "post_functionSpaceIsoClass",
+            "categoricalEquivalences_iff_exists_inverse"
           ]
         },
         {
