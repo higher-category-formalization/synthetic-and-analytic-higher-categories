@@ -28,6 +28,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Segal.lean::IsSegalSpace.quasicategory_rowZero
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::HomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::exists_edge
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean::SimplicialCotensor
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean::unit
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
 ---
 
@@ -54,6 +56,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
 | Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |
 | Homotopy 2-category | — | `HomotopyTwoCategory` and `HomotopyTwoCategory.exists_edge` | Simplicially enriched ordinary categories | The strict bicategory keeps the original objects and 1-cells and applies the homotopy category functor to each simplicial hom. A quasicategorical hom has a representative edge for each 2-cell with the given endpoints. [Riehl–Verity §1.4, Lean PR #17](https://github.com/higher-category-formalization/lean-formalizations/pull/17) |
+| Simplicial cotensor | — | `SimplicialCotensor` and `SimplicialCotensor.unit` | Simplicially enriched ordinary categories | The transpose of composition with evaluation gives the hom comparison. The enriched identity realizes the cotensor by the simplicial unit. [Riehl–Verity A.4.1, Lean PR #37](https://github.com/higher-category-formalization/lean-formalizations/pull/37) |
 
 For vertically discrete models, `SSet.fibration_of_const` proves that maps between constant simplicial sets are Kan fibrations. Horn evaluation at the vertex shared by the included faces supplies the lifts. This applies to matching maps between discrete levels. [Lean PR #30](https://github.com/higher-category-formalization/lean-formalizations/pull/30)
 
