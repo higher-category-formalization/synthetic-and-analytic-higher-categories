@@ -713,8 +713,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 129,
-      "rzk_decl_count": 1566,
+      "rzk_file_count": 130,
+      "rzk_decl_count": 1567,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3056,6 +3056,13 @@
           "decls": [
             "iso-from-covariant-hom-equivalences",
             "iso-from-suspension-of-loop"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zb-stable-suspension-equivalence.rzk.md",
+          "title": "Suspension is an equivalence in a stable Rezk type",
+          "decls": [
+            "is-equiv-suspension-chosen-stable-rezk"
           ]
         }
       ],
