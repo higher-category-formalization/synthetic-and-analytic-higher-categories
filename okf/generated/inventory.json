@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 78,
-      "lean_decl_count": 473,
+      "lean_file_count": 79,
+      "lean_decl_count": 483,
       "rzk_files": [],
       "lean_files": [
         {
@@ -973,6 +973,21 @@
             "terminalAugmentationJoinIso",
             "terminalAugmentationJoinIso_hom_app_of",
             "terminalAugmentationJoinIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean",
+          "decls": [
+            "simplicialJoinCutTerms",
+            "simplicialJoinCutTerms_eq",
+            "joinDegreeExtension",
+            "joinDegreeCofan",
+            "joinDegreeCofan_isColimit",
+            "simplicialJoinDegreeEquiv",
+            "simplicialJoinDegreeEquiv_mk",
+            "simplicialJoinDegreeEquiv_map",
+            "pointSimplex",
+            "mixedPoint"
           ]
         },
         {
