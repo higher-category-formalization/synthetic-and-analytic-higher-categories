@@ -182,8 +182,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 62,
-      "lean_decl_count": 350,
+      "lean_file_count": 63,
+      "lean_decl_count": 360,
       "rzk_files": [],
       "lean_files": [
         {
@@ -652,6 +652,21 @@
             "joinPoints_inl",
             "joinPoints_inr",
             "not_reversesWalkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean",
+          "decls": [
+            "unliftRestrictedYoneda",
+            "adjunctionFromColimitPreservation",
+            "adjunctionFromColimitPreservation_app",
+            "underMkIso",
+            "joinExtensionsIso",
+            "leftJoinExtensionsIso",
+            "simplicialJoinUnderLeftAdjunction",
+            "simplicialJoinUnderRightAdjunction",
+            "simplicialJoinUnderLeft_homEquiv_projection",
+            "simplicialJoinUnderRight_homEquiv_projection"
           ]
         },
         {
