@@ -112,8 +112,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 34,
-      "lean_decl_count": 199,
+      "lean_file_count": 35,
+      "lean_decl_count": 203,
       "rzk_files": [],
       "lean_files": [
         {
@@ -216,6 +216,7 @@
             "categoricalEquivalenceTest",
             "categoricalEquivalenceTest_iff",
             "map_pre_eq_of_coherentHomotopy",
+            "categoricalEquivalences_of_coherentDeformationRetraction",
             "categoricalEquivalence_of_rlp_monomorphisms",
             "innerAnodyneExtensions.categoricalEquivalence",
             "coherentIso.categoricalEquivalence_sourceInclusion",
@@ -318,6 +319,14 @@
             "finalVertices_trivialFibration",
             "finalVertices_kanComplex",
             "finalVertices_eq_bot_or_contractibleKan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceVertices.lean",
+          "decls": [
+            "functionSpaceVertexEquiv",
+            "functionSpaceVertexEquiv_pre",
+            "functionSpaceVertexEquiv_post"
           ]
         },
         {
