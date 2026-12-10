@@ -267,8 +267,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 105,
-      "lean_decl_count": 673,
+      "lean_file_count": 106,
+      "lean_decl_count": 676,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1160,6 +1160,14 @@
             "quasicategoryReplacementUnit",
             "innerAnodyneExtensions_quasicategoryReplacementUnit",
             "categoricalEquivalences_quasicategoryReplacement_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceEdgeInverses.lean",
+          "decls": [
+            "exists_leftInverse_of_rightHorn",
+            "rightMappingSpace_edgeHasInverse",
+            "rightMappingSpaceEdgeInvStruct"
           ]
         },
         {
