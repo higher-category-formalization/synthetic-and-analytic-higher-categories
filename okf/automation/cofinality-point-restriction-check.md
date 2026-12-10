@@ -55,7 +55,7 @@ Both commands passed without warnings. The new axiom checks list only `propext`,
 
 The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/7675942688ced8b34006c10cdb657f08fe16a419/test/RelativeSectionKan.lean) proves that if $p\colon E\to D$ is a Kan fibration, then the relative section space is Kan for every $f\colon A\to D$. It also proves this when $p$ satisfies both horn-lifting conditions, since together they cover every positive-dimensional horn. Taking $f=\mathrm{id}_D$ gives the Kan property for the usual section space. There is no quasicategory assumption on $D$ in this result.
 
-The test uses the Mathlib internal-hom fibration instance from [AnodyneExtensions/PushoutProduct](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean), pullback stability of the right lifting property, and fibrancy of the terminal tensor unit. The pinned pushout-product and internal-hom API there treats ordinary anodyne maps and Kan fibrations. For the single-sided statement over an arbitrary base, the next steps are to obtain same-sided horn lifting for internal-hom postcomposition and to complete the missing outer horns over a point. These are the exponentiation and terminal-base steps in [Kerodon Proposition 4.2.5.1](https://kerodon.net/tag/00TP) and [Proposition 4.4.2.1](https://kerodon.net/tag/019D). Together they give [Corollary 4.4.2.5](https://kerodon.net/tag/01GZ). That single-sided result, the general comma criterion, and the comparison of limits and colimits are still open in this Lean lane.
+The test uses the Mathlib internal-hom fibration instance from [AnodyneExtensions/PushoutProduct](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/PushoutProduct.lean), pullback stability of the right lifting property, and fibrancy of the terminal tensor unit. The pinned pushout-product and internal-hom API there treats ordinary anodyne maps and Kan fibrations. The next section records the additional one-sided check.
 
 For the negative point test, let both $f$ and the test projection $p$ be $\emptyset\to\Delta^0$. The projection satisfies both horn-lifting conditions, since any positive-dimensional horn has a vertex. The relative space has the identity of $\emptyset$ as a vertex, whereas a vertex in the section space would give a map $\Delta^0\to\emptyset$. Lean proves that there is no simplicial map in the reverse direction of restriction. Hence $f$ fails both section-based cofinality predicates. This checks the empty-domain obstruction. The connected $BC_2\to\Delta^0$ case from the test design still requires a separate verification.
 
@@ -71,3 +71,27 @@ lake env lean --root=. test/RelativeSectionKan.lean
 ```
 
 All three Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## One-sided lifting and terminal outer horns
+
+The [one-sided Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/5b6f6902f94288d8f04dc856c63d2baebb29be8e/test/RelativeSectionOneSided.lean) checks the pullback-hom of a monomorphism $i:A\hookrightarrow B$ with $p:E\to D$. If $p$ lifts against the left (respectively, right) horns, then so does the pullback-hom
+$\operatorname{Fun}(B,E)\to\operatorname{Fun}(B,D)\times_{\operatorname{Fun}(A,D)}\operatorname{Fun}(A,E)$.
+Taking $i$ to be the initial inclusion gives the same one-sided condition for postcomposition on the internal hom. Pulling that map back along the vertex of a fixed base map gives the one-sided condition for the relative section space over the point. This is the exponentiation step in [Kerodon Proposition 4.2.5.1](https://kerodon.net/tag/00TP).
+
+For a parameter horn $j=\Lambda^d_k\hookrightarrow\Delta^d$, the exact input to the parametrized adjunction is lifting of $i\square j$ against $p$. By braiding and Mathlib's boundary test for lifting against monomorphisms, the proof reduces this to lifting $(\Lambda^d_k\times\Delta^n)\cup(\Delta^d\times\partial\Delta^n)\hookrightarrow\Delta^d\times\Delta^n$ against $p$ for every $n\geq 0$. The existing regular pairing for the left horn uses indices strictly below the last index. For the right case, the proof uses the existing inner-anodyne result for the inner horns and reverses the zeroth-horn pairing for the last horn. This verifies the two sides with their original horn hypotheses. [Fixed Mathlib pairing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/UnionProd.lean) · [Inner pushout-product API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/PushoutProduct.lean)
+
+The separate terminal-base check fills either $1$-horn by a constant edge. Over a terminal object, a left fibration therefore acquires the right horn condition once it fills $\Lambda^d_d$ for $d\geq 2$, and a right fibration acquires the left condition once it fills $\Lambda^d_0$ for $d\geq 2$. The missing higher-dimensional fillers are the remaining input to obtain the full Kan conclusion of [Kerodon Corollary 4.4.2.5](https://kerodon.net/tag/01GZ) via [Proposition 4.4.2.1](https://kerodon.net/tag/019D). General Quillen A remains open in this Lean lane.
+
+### Reproduction
+
+At the linked test revision, run the three preceding commands, passing an output path when compiling the third test so that the new test can import it:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+lake env lean --root=. -o .lake/build/lib/lean/test/CofinalityRestriction.olean test/CofinalityRestriction.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionRestriction.olean test/RelativeSectionRestriction.lean
+lake env lean --root=. -o .lake/build/lib/lean/test/RelativeSectionKan.olean test/RelativeSectionKan.lean
+lake env lean --root=. test/RelativeSectionOneSided.lean
+```
+
+All four Lean commands passed without warnings. Axiom checks for the new theorems reported only `propext`, `Classical.choice`, and `Quot.sound`.
