@@ -21,6 +21,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::BisimplicialSet
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsSegalSpaceSpec
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsCompleteSegalSpaceSpec
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Reedy.lean::IsReedyFibrant
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Reedy.lean::IsReedyFibrant.kanComplex_objZero
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::HomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::exists_edge
 ---
@@ -41,6 +43,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Concept | Synthetic (Rzk) | Analytic (Lean 4) | Model | Hypotheses / Notes |
 |---|---|---|---|---|
 | $(\infty,1)$-category (Segal / Rezk type) | `hom`, `is-iso-arrow` (`05-segal-types`, `10-rezk-types`) | Mathlib `Quasicategory`; planned `CompleteSegalSpace` in `lean-formalizations` | Quasicategory & CSS | Synthetic uses Segal + Rezk completeness; CSS uses Reedy fibrancy |
+| Reedy fibrancy | — | `IsReedyFibrant`, `IsReedyFibrant.kanComplex_objZero` | Simplicial spaces on Mathlib `SSet` | Matching maps restrict horizontal simplex weights to their boundaries. The Kan fibration in degree zero gives a Kan object space. [Riehl–Verity E.2.1(i), Lean PR #21](https://github.com/higher-category-formalization/lean-formalizations/pull/21) |
 | $\infty$-groupoid / discrete type | `is-discrete` (`07-discrete.rzk.md`) | Mathlib `KanComplex`; discrete CSS | Kan / CSS | Local w.r.t. $\Delta^1 \to 1$ |
 | Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
 | Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |

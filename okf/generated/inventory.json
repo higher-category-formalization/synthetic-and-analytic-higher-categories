@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 16,
-      "lean_decl_count": 103,
+      "lean_file_count": 17,
+      "lean_decl_count": 113,
       "rzk_files": [],
       "lean_files": [
         {
@@ -108,6 +108,21 @@
             "BisimplicialSet",
             "IsSegalSpaceSpec",
             "IsCompleteSegalSpaceSpec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Reedy.lean",
+          "decls": [
+            "horizontalColumn",
+            "horizontalWeightedLimit",
+            "horizontalRestriction",
+            "horizontalWeightedLimitStdSimplex",
+            "matchingObject",
+            "matchingMap",
+            "IsReedyFibrant",
+            "initialBoundaryZero",
+            "matchingObjectZeroTerminal",
+            "IsReedyFibrant.kanComplex_objZero"
           ]
         },
         {
