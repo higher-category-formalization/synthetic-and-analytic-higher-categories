@@ -97,7 +97,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 28,
-      "lean_decl_count": 179,
+      "lean_decl_count": 181,
       "rzk_files": [],
       "lean_files": [
         {
@@ -237,7 +237,9 @@
           "decls": [
             "joinPoint_left",
             "joinPoint_right",
-            "exists_upperBound_of_isKappaFiltered_nerve"
+            "exists_upperBound_of_isKappaFiltered_nerve",
+            "isKappaFiltered_nerve_of_upperBounds",
+            "isKappaFiltered_nerve_iff"
           ]
         },
         {
