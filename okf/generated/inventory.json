@@ -104,8 +104,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 31,
-      "lean_decl_count": 193,
+      "lean_file_count": 32,
+      "lean_decl_count": 195,
       "rzk_files": [],
       "lean_files": [
         {
@@ -264,6 +264,13 @@
             "exists_upperBound_of_isKappaFiltered_nerve",
             "isKappaFiltered_nerve_of_upperBounds",
             "isKappaFiltered_nerve_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean",
+          "decls": [
+            "nonempty_joinExtensions_vertices_iff",
+            "isKappaFiltered_iff_nonempty_joinExtensions"
           ]
         },
         {
