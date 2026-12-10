@@ -119,7 +119,7 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 44,
+      "lean_file_count": 45,
       "lean_decl_count": 252,
       "rzk_files": [],
       "lean_files": [
@@ -226,6 +226,10 @@
             "isIso_exponentialCotensorComparison",
             "SimplicialCotensor.quasicategory"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryProducts.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean",
