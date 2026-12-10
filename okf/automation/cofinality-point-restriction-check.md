@@ -145,7 +145,7 @@ The [Lean test](https://github.com/higher-category-formalization/lean-formalizat
 
 The test also isolates the sufficient finite input for an edge $u:b\to c$. An inverse triangle $L=(b,c,b)$ must have $d_2L=u$ and $d_1L=s_0d_1u$. An alternating tetrahedron $A=(b,c,b,c)$ must have $d_1A=s_0u$, $d_2A=s_1u$, and $d_3A=L$. No separate condition on $d_0A$ is needed. Lean checks this data for the walking isomorphism using the codiscrete nerve's vertex description, then maps it into $X$. [Fixed coherent isomorphism](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Fixed codiscrete nerve](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/NerveCodiscrete.lean)
 
-The filler uses $\Lambda^3_1$ and $\Lambda^4_1$ on each of the faces $(0,2,3)$ and $(1,2,3)$ to adjoin the inverse and forward edges. It combines those extensions with face $(0,1,3)$ through $\Lambda^3_2$ and $\Lambda^4_2$. Face $d_2$ of the resulting 4-simplex is the desired filler. To use the finite theorem from homotopy-category invertibility alone, the remaining input for degree three is existence of $L,A$ with the listed faces. The tests do not derive such data from an arbitrary invertible edge, or cover the first 3-horn or higher-dimensional outer horns. [Fixed Mathlib horn gluing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean)
+The filler uses $\Lambda^3_1$ and $\Lambda^4_1$ on each of the faces $(0,2,3)$ and $(1,2,3)$ to adjoin the inverse and forward edges. It combines those extensions with face $(0,1,3)$ through $\Lambda^3_2$ and $\Lambda^4_2$. Face $d_2$ of the resulting 4-simplex is the desired filler. To use the finite theorem from homotopy-category invertibility alone, the remaining input for degree three is existence of $L,A$ with the listed faces. The tests do not derive such data from an arbitrary invertible edge or cover higher-dimensional outer horns. The next section transports the degree-three argument to the first horn. [Fixed Mathlib horn gluing](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/HornColimits.lean)
 
 ### Reproduction
 
@@ -160,3 +160,25 @@ lake env lean --root=. test/CoherentFinalEdgeThreeHorn.lean
 ```
 
 All seven Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## The first 3-horn and coherent extensions of edges
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/c222a992164bb2d698cf6861b95fc9bd201f1662/test/CoherentInitialEdgeThreeHorn.lean) fills $f:\Lambda^3_0\to X$ when $X$ is a quasicategory and the initial edge $(0,1)$ of $f$ extends to a specified map from the walking isomorphism. It transports the horn to $X^{\mathrm{op}}$, reverses the simplex order and exchanges the two vertices of the walking isomorphism, applies the existing last 3-horn filler, then transports that filler back. The proof reuses Mathlib's quasicategory criterion by horn lifting and the existing horn-reversal isomorphism from the degree-two test. The same result is checked for relative section spaces. [Fixed simplicial opposite API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Op.lean) · [Kerodon Theorem 4.4.2.6](https://kerodon.net/tag/019F)
+
+Mathlib supplies a coherent extension in the nerve of an ordinary category. For $e:x\to y$ with `[IsIso e]`, apply `WalkingIso.fromIso (asIso e)` and take its nerve; its forward edge is the simplex `ComposableArrows.mk₁ e`. For any simplicial set, the direction from a coherent extension to invertibility is also checked using `coherentIso.invStructOfEqMapHom` and the composition-triangle identities. [Fixed walking-isomorphism API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/CoherentIso.lean) · [Fixed nerve API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Nerve.lean)
+
+The general extension would take `[SSet.Quasicategory X]`, an edge `e : SSet.Edge x y`, and `IsIso (SSet.HomotopyCategory.homMk e)`, and return a map `g : SSet.coherentIso ⟶ X` with `g.app (op ⦋1⦌) SSet.coherentIso.hom.edge = e.edge`. No such direction was found in the pinned Mathlib sources. Rezk's proof uses the Kan core of the quasicategory and the anodyne inclusion of the forward edge into the walking isomorphism. The existing certification of invertible edges in the section spaces does not supply those two lifting inputs. Both 3-horns here still use their specified coherence data, and one-sided Kan fibrancy remains open in this Lean lane. [Rezk, Introduction to Quasicategories, Propositions 38.7–38.8](https://rezk.web.illinois.edu/quasicats.pdf#page=98)
+
+### Reproduction
+
+At the linked revision, with `HomotopyCat`, `CoherentIso`, and `NerveCodiscrete` available from the pinned Mathlib v4.35.0 build, run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+for name in CofinalityRestriction RelativeSectionRestriction RelativeSectionKan RelativeSectionOneSided TerminalOuterTwoHorns TerminalEdgeEquivalences CoherentFinalEdgeThreeHorn; do
+  lake env lean --root=. -o ".lake/build/lib/lean/test/$name.olean" "test/$name.lean"
+done
+lake env lean --root=. test/CoherentInitialEdgeThreeHorn.lean
+```
+
+All eight Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
