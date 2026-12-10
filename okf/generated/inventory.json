@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 28,
-      "lean_decl_count": 216,
+      "lean_file_count": 29,
+      "lean_decl_count": 227,
       "rzk_files": [],
       "lean_files": [
         {
@@ -122,6 +122,22 @@
             "HomotopyClass.refl_concat",
             "HomotopyClass.concat_refl",
             "intervalHomotopy"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyGroupoids.lean",
+          "decls": [
+            "edgeMap",
+            "edgeMap_src",
+            "edgeMap_tgt",
+            "triangle_of_leftOuterHorn",
+            "triangle_of_rightOuterHorn",
+            "isGroupoid_of_rightInverses",
+            "isGroupoid_of_leftInverses",
+            "homotopyCategory_isGroupoid_of_edgeCategory",
+            "quasicategory_and_homotopyGroupoid_of_leftHornFilling",
+            "quasicategory_and_homotopyGroupoid_of_rightHornFilling",
+            "homotopyCategory_isGroupoid_of_kanComplex"
           ]
         },
         {
