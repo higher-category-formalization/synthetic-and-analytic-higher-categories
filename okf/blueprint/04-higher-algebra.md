@@ -15,6 +15,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::postcompose-zero-morphism
+  - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::is-zero-object-final-iso-initial
+  - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::iso-initial-zero-object
 lean_refs: []
 ---
 
@@ -52,6 +54,8 @@ Target large-scale formalization track for Analytic Lean (`lean-formalizations` 
 | **HA-4** | $\mathrm{Pr}^L$ tensor product, $\mathrm{Sp}$ as universal presentable stable $\infty$-category, $\mathbb{E}_k$-algebras | Track 03 (Presentability) + HA-1 + HA-3 |
 
 For HA-1 in synthetic Rzk, a Segal type with a chosen initial and final object has zero morphisms. Every factorization through that object gives the specified zero morphism. Precomposition and postcomposition preserve zero, using extension extensionality for Segal associativity. These maps supply the legs for the fiber and cofiber squares in HA-W1. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2)
+
+An isomorphism from a chosen initial object to a chosen final object makes the final object zero in a Segal type, using extension extensionality. Conversely, if the final object is zero, the two objects are isomorphic by uniqueness of initial objects. This direction uses the Segal condition alone. [rzk-formalizations#3](https://github.com/higher-category-formalization/rzk-formalizations/pull/3)
 
 ## Dependencies
 
