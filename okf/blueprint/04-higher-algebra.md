@@ -26,6 +26,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::extend-morphism-to-exact-triangles
   - external/rzk-formalizations/src/categories/99z-loop-of-suspension.rzk.md::iso-to-loop-of-suspension
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinRight_preservesPushouts
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinLeft_preservesPushouts
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsZero
@@ -87,6 +89,8 @@ For chosen suspension and loop squares at every object, `is-transposing-adj-susp
 The Rzk `has-chosen-stable-structure` packages choices of fiber and cofiber squares for each arrow in a Segal type with `ExtExt` and a chosen zero object. It includes both implications between the two universal properties for the same specified nullhomotopy. `extend-morphism-to-exact-triangles` constructs exact triangles with the prescribed arrow as right leg and as top leg. Lurie HA, Definition 1.1.1.9. Cnossen, Definition 4.2.1. [rzk-formalizations#8](https://github.com/higher-category-formalization/rzk-formalizations/pull/8) · [Chosen-data comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104)
 
 For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` proves the objectwise isomorphism $X\cong\Omega\Sigma X$. It uses a Segal type with `ExtExt`, a chosen zero object and stable structure, and the specified suspension and loop squares. Stability preserves the suspension square’s coherence. Contravariant Yoneda identifies the two objects represented by its homotopy fiber. Cnossen, Theorem 4.2.2. [rzk-formalizations#9](https://github.com/higher-category-formalization/rzk-formalizations/pull/9)
+
+For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

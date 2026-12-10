@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 45,
-      "lean_decl_count": 252,
+      "lean_file_count": 46,
+      "lean_decl_count": 258,
       "rzk_files": [],
       "lean_files": [
         {
@@ -289,7 +289,8 @@
             "functionSpaceIsoClass_surjective",
             "pre_functionSpaceIsoClass",
             "post_functionSpaceIsoClass",
-            "categoricalEquivalences_iff_exists_inverse"
+            "categoricalEquivalences_iff_exists_inverse",
+            "categoricalEquivalences_iff_postcomposition"
           ]
         },
         {
@@ -583,6 +584,16 @@
             "simplicialJoinStdIso",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean",
+          "decls": [
+            "terminalAugmentation_preservesPushouts",
+            "finishAugmentedJoin",
+            "finishAugmentedJoin_preservesPushouts",
+            "simplicialJoinLeft_preservesPushouts",
+            "simplicialJoinRight_preservesPushouts"
           ]
         },
         {
