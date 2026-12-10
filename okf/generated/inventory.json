@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 16,
-      "lean_decl_count": 88,
+      "lean_file_count": 17,
+      "lean_decl_count": 91,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155,6 +155,14 @@
             "postcompose_simplex_bijective_of_horn",
             "postcompose_simplex_bijective_iff",
             "isIso_of_bijective_vertices_edges_of_uniqueInnerHornFillers"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/UniqueHornHomotopyCategory.lean",
+          "decls": [
+            "edgeClassComparison",
+            "eq_of_leftHomotopic_of_uniqueTwoHornFillers",
+            "homotopyCategory_homMk_bijective_of_uniqueTwoHornFillers"
           ]
         },
         {
