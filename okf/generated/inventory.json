@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 25,
-      "lean_decl_count": 183,
+      "lean_decl_count": 202,
       "rzk_files": [],
       "lean_files": [
         {
@@ -309,7 +309,26 @@
             "hornOfEdges_second",
             "horn_exists",
             "nerveMap_lifting_leftTwoHorn_iff",
-            "nerveMap_lifting_leftTwoHorn_iff_surjective"
+            "nerveMap_lifting_leftTwoHorn_iff_surjective",
+            "tetrahedronEquiv",
+            "tetrahedron",
+            "tetrahedron_face023",
+            "tetrahedron_face013",
+            "tetrahedron_face012",
+            "tetrahedron_exists",
+            "tetrahedron_map",
+            "tetrahedron_ext",
+            "leftThreeFace",
+            "leftThreeFace_",
+            "leftThreeFaces",
+            "leftThreeFaces_compatible",
+            "leftThreeHorn",
+            "leftThreeHorn_face",
+            "leftThreeHorn_faces",
+            "triangle_right_injective",
+            "square_at_leftThreeFace",
+            "nerveMap_lifting_leftThreeHorn_iff_injective",
+            "nerveMap_lifting_leftThreeHorn_iff_unique_factorization"
           ]
         },
         {
