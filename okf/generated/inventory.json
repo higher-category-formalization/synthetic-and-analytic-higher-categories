@@ -206,8 +206,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 120,
-      "rzk_decl_count": 1538,
+      "rzk_file_count": 121,
+      "rzk_decl_count": 1543,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -2467,6 +2467,17 @@
             "weighted-counit-comparison-before-reflection",
             "is-equiv-precompose-with-weighted-counit-before-reflection",
             "equiv-weighted-restriction-counit-of-reflected-values"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md",
+          "title": "Zero morphisms in pointed Segal types",
+          "decls": [
+            "is-zero-object",
+            "zero-morphism",
+            "zero-morphism-factorization",
+            "precompose-zero-morphism",
+            "postcompose-zero-morphism"
           ]
         }
       ],

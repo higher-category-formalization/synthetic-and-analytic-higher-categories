@@ -3,15 +3,18 @@ type: blueprint-topic
 title: 04. Stable ∞-Categories, ∞-Operads & Higher Algebra (HA)
 description: Roadmap for Lurie's Higher Algebra (Ch. 1–7): stable ∞-categories, t-structures, spectra, ∞-operads, symmetric monoidal ∞-categories, algebras, modules, Barr–Beck–Lurie monadicity, and Day convolution.
 track: ha
-status: planned
+status: in-progress
 tags:
   - higher-algebra
   - stable-infty-categories
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-10"
-rzk_refs: []
+updated: "2026-12-11"
+rzk_refs:
+  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
+  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
+  - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::postcompose-zero-morphism
 lean_refs: []
 ---
 
@@ -47,6 +50,8 @@ Target large-scale formalization track for Analytic Lean (`lean-formalizations` 
 | **HA-2** | $\infty$-Operads & symmetric monoidal $\infty$-categories over $\mathrm{Fin}_*$ | Track 02 (cocartesian fibrations, Straightening/Unstraightening) |
 | **HA-3** | Barr–Beck–Lurie monadicity, $\mathrm{Alg}_{\mathcal{O}}$, $\mathrm{LMod}_A$, relative tensor products | Track 01 (sifted colimits / geometric realizations) + HA-2 |
 | **HA-4** | $\mathrm{Pr}^L$ tensor product, $\mathrm{Sp}$ as universal presentable stable $\infty$-category, $\mathbb{E}_k$-algebras | Track 03 (Presentability) + HA-1 + HA-3 |
+
+For HA-1 in synthetic Rzk, a Segal type with a chosen initial and final object has zero morphisms. Every factorization through that object gives the specified zero morphism. Precomposition and postcomposition preserve zero, using extension extensionality for Segal associativity. These maps supply the legs for the fiber and cofiber squares in HA-W1. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2)
 
 ## Dependencies
 
