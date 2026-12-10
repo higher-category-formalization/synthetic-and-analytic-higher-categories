@@ -758,8 +758,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 130,
-      "rzk_decl_count": 1567,
+      "rzk_file_count": 131,
+      "rzk_decl_count": 1568,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3108,6 +3108,13 @@
           "title": "Suspension is an equivalence in a stable Rezk type",
           "decls": [
             "is-equiv-suspension-chosen-stable-rezk"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zc-pointed-functors.rzk.md",
+          "title": "Preservation of zero morphisms",
+          "decls": [
+            "ap-hom-zero-morphism"
           ]
         }
       ],

@@ -27,6 +27,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99z-loop-of-suspension.rzk.md::iso-to-loop-of-suspension
   - external/rzk-formalizations/src/categories/99za-suspension-of-loop.rzk.md::iso-from-suspension-of-loop
   - external/rzk-formalizations/src/categories/99zb-stable-suspension-equivalence.rzk.md::is-equiv-suspension-chosen-stable-rezk
+  - external/rzk-formalizations/src/categories/99zc-pointed-functors.rzk.md::ap-hom-zero-morphism
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_cospanCone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_spanCocone
@@ -100,6 +101,8 @@ The Rzk `has-chosen-stable-structure` packages choices of fiber and cofiber squa
 For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` and `iso-from-suspension-of-loop` prove the objectwise isomorphisms $X\cong\Omega\Sigma X$ and $\Sigma\Omega Y\cong Y$. Each uses a Segal type with `ExtExt`, a chosen zero object and stable structure, and the specified suspension and loop squares. Stability preserves both squares’ coherence. Contravariant Yoneda identifies the represented loop objects, and covariant Yoneda identifies the representing suspension objects. Cnossen, Theorem 4.2.2. [rzk-formalizations#9](https://github.com/higher-category-formalization/rzk-formalizations/pull/9) · [rzk-formalizations#10](https://github.com/higher-category-formalization/rzk-formalizations/pull/10)
 
 `is-equiv-suspension-chosen-stable-rezk` turns the two objectwise isomorphisms into inverse homotopies by Rezk completeness. It proves that the chosen suspension $S$ is an equivalence with the supplied loop function $O$ as inverse, assuming `ExtExt`, a Rezk type with a chosen zero object and chosen stable structure, and chosen suspension and loop squares at every object. Cnossen, Theorem 4.2.2. Lurie HA §1.1.2. [rzk-formalizations#11](https://github.com/higher-category-formalization/rzk-formalizations/pull/11)
+
+For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Segal types taking a specified zero object $z$ to a zero object $Fz$ sends each canonical zero morphism through $z$ to the canonical zero morphism through $Fz$. It uses the target Segal composition witness and zero-morphism factorization without additional extensionality or completeness premises. This supplies the comparison for image nullhomotopies. Cnossen, Proposition 4.2.5. Lurie HA, Proposition 1.1.4.1. [rzk-formalizations#12](https://github.com/higher-category-formalization/rzk-formalizations/pull/12)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 

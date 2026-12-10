@@ -22,7 +22,7 @@ Full per-file and per-declaration index for LLM/script lookup: [`inventory.json`
 |---|---:|---:|---:|---:|
 | `higher-topos-theory` | 0 | 0 | 13 | 77 |
 | `lean-formalizations` | 0 | 0 | 56 | 316 |
-| `rzk-formalizations` | 130 | 1567 | 0 | 0 |
+| `rzk-formalizations` | 131 | 1568 | 0 | 0 |
 | `rzk-lean-core` | 0 | 0 | 11 | 82 |
 | `rzk-shott` | 33 | 1784 | 0 | 0 |
-| **Total** | **163** | **3351** | **80** | **475** |
+| **Total** | **164** | **3352** | **80** | **475** |
