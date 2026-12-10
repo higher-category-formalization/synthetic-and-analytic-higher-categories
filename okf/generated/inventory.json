@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 72,
-      "lean_decl_count": 414,
+      "lean_file_count": 73,
+      "lean_decl_count": 416,
       "rzk_files": [],
       "lean_files": [
         {
@@ -416,6 +416,13 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalVertices.lean",
+          "decls": [
+            "homOrderHomEquiv_inl_val",
+            "homOrderHomEquiv_inr_val"
           ]
         },
         {
