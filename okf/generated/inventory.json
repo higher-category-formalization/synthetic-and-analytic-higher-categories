@@ -341,8 +341,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 116,
-      "lean_decl_count": 754,
+      "lean_file_count": 117,
+      "lean_decl_count": 759,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1132,6 +1132,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornOvercategoryRestriction.lean",
+          "decls": [
+            "rlp_monomorphisms_leftJoinExtensionsRestrict_horn"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean",
           "decls": [
             "leftHornInclusions",
@@ -1313,9 +1319,13 @@
           "decls": [
             "suffixPointJoin_lastVertex",
             "suffixPointJoinBoundary_lastVertex",
-            "rightMappingSpace_positiveBoundaryFilling_of_isFinal",
+            "suffixPointJoinBoundary_firstVertex",
+            "rightMappingSpace_boundaryFilling",
             "rightMappingSpace_boundaryFilling_of_isFinal",
-            "rightMappingSpace_terminal_rlp_of_isFinal"
+            "rightMappingSpace_boundaryFilling_of_isInitial",
+            "rightMappingSpace_terminal_rlp",
+            "rightMappingSpace_terminal_rlp_of_isFinal",
+            "rightMappingSpace_terminal_rlp_of_isInitial"
           ]
         },
         {
