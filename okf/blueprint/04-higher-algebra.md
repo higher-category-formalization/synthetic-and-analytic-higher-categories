@@ -92,6 +92,16 @@ For chosen suspension and loop squares at every object, `is-transposing-adj-susp
 
 [Barwick (2016), published version](https://raw.githubusercontent.com/clarkbar/clarkbar.github.io/98f299fbb29ebbd58593ad7d288d90aaad39a956/papers/OnthealgebraicKtheoryofhighercategories.pdf) · [Cnossen, Chapters 1 and 4](https://raw.githubusercontent.com/BastiaanCnossen/bastiaancnossen.github.io/62afa22d6bab4759eed317c60a7a3dca78f2502c/notes/stable-homotopy-higher-algebra.pdf)
 
+### BGT exact sequences and additive invariants
+
+| Stage | Statement and hypotheses | Dependencies for formalization |
+|---|---|---|
+| Exact and split-exact sequences (KT-1) | For small stable categories with exact functors $A\to B\to C$, exactness is defined by the Ind-completed sequence. It amounts to a zero composite, a fully faithful first functor and an equivalence $\mathrm{Idem}(B/A)\simeq\mathrm{Idem}(C)$ induced by the quotient. Split exactness also specifies exact right adjoints to the two functors, with the unit on $A$ and the counit on $C$ equivalences. BGT (2013), Definitions 5.12 and 5.18 and Proposition 5.13, at $\kappa=\omega$. | Requires the HA-1 exact-functor API, Ind-completion, Verdier quotients and idempotent completion. The idempotent-complete domain $\mathrm{Cat}^{\mathrm{perf}}_\infty$ uses the same exact functors. |
+| Universal additive invariant (KT-3) | BGT's additive invariants take values in a stable presentable ∞-category $D$, invert Morita equivalences, preserve filtered colimits, and carry split-exact sequences to direct sums via the splitting maps. Morita equivalences induce equivalences on idempotent completions. Precomposition with $\mathcal U_{\mathrm{add}}$ identifies colimit-preserving functors out of $\mathcal M_{\mathrm{add}}$ with these additive invariants. BGT (2013), Definitions 2.14 and 6.1 and Theorem 6.10. | Requires the Morita localization of the small stable domain and the stable presentable category of additive motives. Barwick's universal property above uses additive theories on Waldhausen categories, with the core functor as its input. |
+| Connective corepresentability (KT-3) | For $A$ small stable and $B$ a compact object of $\mathrm{Cat}^{\mathrm{perf}}_\infty$, the mapping spectrum from $\mathcal U_{\mathrm{add}}(B)$ to $\mathcal U_{\mathrm{add}}(A)$ is $K(\mathrm{Fun}^{\mathrm{ex}}(B,\mathrm{Idem}(A)))$. For $B=\mathrm{Sp}^{\omega}$ this is $K(\mathrm{Idem}(A))$, and for idempotent-complete $A$ it is $K(A)$. BGT (2013), Theorem 7.13. | Requires the connective K-theory construction, mapping spectra of motives and the compact spectrum object $\mathrm{Sp}^{\omega}$. Comparing with the Waldhausen route uses the maximal Waldhausen pair on stable categories and compatible coherent $S_\bullet$ constructions. |
+
+[BGT (2013), published citation](https://doi.org/10.2140/gt.2013.17.733) · [BGT paper source](https://github.com/kirill-kondrashov/raw/blob/f2e9d34b988732d789fdb7a9321b13ddacc6fca7/refs/blumberg-gepner-tabuada-universal-characterization-higher-algebraic-k-theory-1001.2282.tex)
+
 ## Dependencies
 
 - **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md), [03. Presentability & HTT](03-presentability-and-htt.md)
