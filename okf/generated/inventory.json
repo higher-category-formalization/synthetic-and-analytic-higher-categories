@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 24,
-      "lean_decl_count": 155,
+      "lean_file_count": 25,
+      "lean_decl_count": 167,
       "rzk_files": [],
       "lean_files": [
         {
@@ -320,6 +320,23 @@
             "leftFibrations_le_innerFibrations",
             "rightFibrations_le_innerFibrations",
             "terminalVertexInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PosetNerveCones.lean",
+          "decls": [
+            "topSimplex",
+            "appendTop",
+            "appendTop_left",
+            "appendTop_right",
+            "augmentedNerve_ext",
+            "map_topSimplex",
+            "map_appendTop",
+            "topConeUnit",
+            "topConeDesc",
+            "posetNerveConeRetraction",
+            "simplicialJoinInl_posetNerveConeRetraction",
+            "isKappaFiltered_nerve_of_orderTop"
           ]
         },
         {
