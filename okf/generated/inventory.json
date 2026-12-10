@@ -119,8 +119,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 38,
-      "lean_decl_count": 220,
+      "lean_file_count": 39,
+      "lean_decl_count": 227,
       "rzk_files": [],
       "lean_files": [
         {
@@ -176,6 +176,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentEndpointPushoutProduct.lean",
+          "decls": [
+            "coherentSource",
+            "coherentSource_mem_const",
+            "coherentSource_mem_contraction",
+            "categoricalEquivalence_unionCoherentSource",
+            "categoricalAnodyneExtensions_coherentSource_pushoutProduct"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean",
           "decls": [
             "cotensorComparison",
@@ -196,6 +206,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean",
           "decls": [
+            "pushoutProductRangeIso",
             "mono_pushoutProduct",
             "rlp_monomorphisms_leibnizCotensor"
           ]
@@ -390,6 +401,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean",
           "decls": [
             "coherentIso.sourceInclusion",
+            "coherentIso.sourceInclusion_eq_const",
             "coherentIso.homEquivVertices",
             "coherentIso.homEquivVertices_comp_apply",
             "coherentIso.rlp_terminal_from",
