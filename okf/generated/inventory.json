@@ -1662,8 +1662,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 149,
-      "rzk_decl_count": 1639,
+      "rzk_file_count": 150,
+      "rzk_decl_count": 1644,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4198,6 +4198,17 @@
             "spine-right-bracketing",
             "associativity-path-from-tetrahedron",
             "eq-associativity-path-from-tetrahedron"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zv-segal-associator-naturality.rzk.md",
+          "title": "Naturality of the Segal associator",
+          "decls": [
+            "ap-zig-zag-concat",
+            "zig-zag-concat-with-input-comparisons",
+            "reassociate-whiskered-triple-concat",
+            "whiskered-zig-zag-comparison",
+            "segal-associator-naturality"
           ]
         }
       ],

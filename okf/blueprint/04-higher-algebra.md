@@ -94,6 +94,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::spine-right-bracketing
   - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::associativity-path-from-tetrahedron
   - external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md::eq-associativity-path-from-tetrahedron
+  - external/rzk-formalizations/src/categories/99zv-segal-associator-naturality.rzk.md::segal-associator-naturality
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isFinal
@@ -256,6 +257,8 @@ The Rzk homotopy pullback pasting comparison factors the outer rectangle through
 `naturality-uniqueness-comp-is-segal` proves that the chosen-to-diagonal path of the actual image triangle is the canonical composition comparison followed by the image of the original path. Path induction is in the type carrying both the diagonal and its supplied triangle. This provides the triangle-level coherence for the naturality of the representable restriction comparison in Cnossen Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#31](https://github.com/higher-category-formalization/rzk-formalizations/pull/31)
 
 `associativity-path-from-tetrahedron` takes a tetrahedron with specified spine edges and computes the path between the two chosen Segal bracketings from its four actual triangular faces. With `ExtExt`, contractibility of tetrahedra on the fixed spine identifies the result with the existing Segal associator. Riehl–Shulman, Proposition 5.9 and its tetrahedron construction. This is used to compare restriction maps for Cnossen Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#32](https://github.com/higher-category-formalization/rzk-formalizations/pull/32)
+
+`segal-associator-naturality` shows that a map between Segal types preserves the actual associator by the two canonical composition comparisons. The equality uses the image of the chosen tetrahedron and the fixed-spine description of the target associator. Its hypotheses are the two Segal structures and explicit `ExtExt`. This is a coherence input for comparing the restriction maps of Cnossen, Exercise 1.3.11. [rzk-formalizations#33](https://github.com/higher-category-formalization/rzk-formalizations/pull/33)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
