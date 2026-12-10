@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 22,
-      "lean_decl_count": 138,
+      "lean_decl_count": 143,
       "rzk_files": [],
       "lean_files": [
         {
@@ -52,7 +52,12 @@
             "TargetHomotopyClass",
             "ofEdge",
             "comp",
-            "comp_of_triangle"
+            "comp_of_triangle",
+            "EdgeHomotopyCategory",
+            "vertexEquiv",
+            "homEquiv",
+            "homEquiv_id",
+            "homEquiv_comp"
           ]
         },
         {
