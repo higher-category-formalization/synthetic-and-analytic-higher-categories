@@ -98,6 +98,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinStdIso_base
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinHorn_image
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinHorn_sup_base
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SubcomplexRangePushout.lean::isPushout_of_range_sup_inf
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinUnderLeft
@@ -154,6 +155,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Images of simplicial join maps (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono` | `SSet` | Within each cut, the image of the join map is the product of the two augmented images. Joining monomorphisms gives a monomorphism. |
 | Vertex images of ordinal joins (HTT §1.2.8, CIS-1) | — | **Proved**: `tensor_mem_range_inl`, `tensor_mem_range_inr`, `joinCutObject_range_comp` | `AugmentedSimplexCategory` | A target vertex is hit exactly when its coordinate is hit in the matching block. Precomposition with the canonical index of a cut preserves the full image. |
 | Prefixed point-join horns (HTT §1.2.8–9, CIS-1) | — | **Proved**: `prefixPointJoinStdIso_base`, `prefixPointJoinHorn_image`, `prefixPointJoinHorn_sup_base` | `SSet` | With a point prepended, the joined positive-dimensional horn maps to the union of its shifted faces. Adding the base face gives the horn at the successor of the original omitted index. |
+| Pushouts from simplicial range unions (CIS-1) | — | **Proved**: `SSet.Subcomplex.isPushout_of_range_sup_inf` | `SSet` / subcomplex | A commuting square with monomorphic ambient legs and common composite presents the union as a pushout when their intersection equals the range of the common source. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
 | Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |
