@@ -1196,8 +1196,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 140,
-      "rzk_decl_count": 1594,
+      "rzk_file_count": 141,
+      "rzk_decl_count": 1595,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3633,6 +3633,13 @@
           "title": "The product square on the two coordinate inclusions",
           "decls": [
             "product-coordinate-square-is-pullback-and-stable-pushout"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zm-binary-semiadditivity.rzk.md",
+          "title": "The binary coproduct comparison is an isomorphism",
+          "decls": [
+            "is-iso-coproduct-to-product-comparison"
           ]
         }
       ],
