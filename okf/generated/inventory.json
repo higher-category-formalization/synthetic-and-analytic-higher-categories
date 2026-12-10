@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2,
-      "lean_decl_count": 5,
+      "lean_file_count": 3,
+      "lean_decl_count": 21,
       "rzk_files": [],
       "lean_files": [
         {
@@ -20,6 +20,27 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointHomotopies.lean",
+          "decls": [
+            "cylinderEnds",
+            "EndpointHomotopic",
+            "endpointHomotopySetoid",
+            "HomotopyClass",
+            "reverseTime",
+            "EndpointHomotopic.reverse",
+            "swapTimes",
+            "vary",
+            "vary_trans_apply",
+            "EndpointHomotopic.concat",
+            "HomotopyClass.reverse",
+            "HomotopyClass.concat",
+            "realEndpointHomotopic",
+            "addOne",
+            "linearHomotopy",
+            "quadraticHomotopy"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
         }
@@ -30,7 +51,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 12,
-      "lean_decl_count": 75,
+      "lean_decl_count": 77,
       "rzk_files": [],
       "lean_files": [
         {
@@ -141,6 +162,8 @@
             "simplicialJoin",
             "simplicialJoinInl",
             "simplicialJoinInr",
+            "simplicialJoinInl_naturality",
+            "simplicialJoinInr_naturality",
             "terminalAugmentationStdIso",
             "augmentedStdPairIso",
             "augmentedJoinStdUnit",
