@@ -156,3 +156,11 @@ Execute the following closed loop repeatedly without waiting for human confirmat
 6. **Loop & Exit Cleanly**:
    - Immediately proceed to the next cycle until the stop condition is reached. On exit, leave the working tree clean, ensure no stale leases remain, and report a concise ledger of merged PRs, closed Issues, newly created `kind:work-unit`/`kind:debt` Issues, and any `status:blocked` / `review:needs-human` items.
 ```
+
+### Three-Pillar Global Burner Preset (Stable/HA + HTT in Rzk + Rzk ↔ Lean Bridge)
+
+Use this ready-to-paste one-line launcher to run the Section 9 Burner across all three adopted backbone Pillars simultaneously—**Pillar 1** (#29: Stable $\infty$-Categories & Higher Algebra via Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), **Pillar 2** (#30: HTT in Synthetic Rzk via #24 + sHoTT Canon #27 + Martini–Wolf #10), and **Pillar 3** (#31: Rzk ↔ Lean Transport Bridge via #5 + #3 + #11 → `BR-1`–`BR-4`):
+
+```text
+Read AGENTS.md, okf/automation/prompts.md (Section 9), okf/automation/issue-planning.md, and Pillar Backbones #29 (Stable/HA: Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), #30 (HTT in Synthetic Rzk: #24 + sHoTT #27 + Martini–Wolf #10), and #31 (Rzk ↔ Lean Bridge: #5 + #3 + #11 -> BR-1..BR-4), then run as an Autonomous End-to-End Formalization Burner across all three Pillars. In each cycle, prefer the highest-leverage unblocked atomic work unit across Pillar 1 (`HA-W1`..`HA-W6`), Pillar 2 (`HTT-R1`..`HTT-R4`), and Pillar 3 (#5, #3, #11, `BR-1`..`BR-4`)—reusing `okf/generated/inventory.json`, avoiding active remote branches, creating an atomic `kind:work-unit` Issue if one does not yet exist for the chosen checklist item, implementing with zero `sorry`/`axiom`/`#postulate` (keeping `RzkCore` strictly Mathlib-free), running a fresh independent Adversarial Review, merging on `PASS`, checking off the Pillar item during serial Lane E hub sync (never auto-closing #29/#30/#31 or `kind:book-proposal` Issues), and looping cleanly.
+```
