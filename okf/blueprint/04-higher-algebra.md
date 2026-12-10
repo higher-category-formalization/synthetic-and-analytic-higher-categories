@@ -52,6 +52,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-of-coordinate-inclusions
   - external/rzk-formalizations/src/categories/99zk-product-coordinate-pullbacks.rzk.md::is-contr-homotopy-pullback-from-coordinate-inclusions
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_homEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_id
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceMap_comp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceVertexEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
@@ -184,6 +188,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `rightMappingSpace` defines the right mapping simplicial set as the fiber of the overcategory projection at its source vertex. `rightMappingSpaceHomEquiv` gives the join interpretation for maps from any test simplicial set, with constant restrictions at the source on the first factor and the target on the second factor. These constructions use same-universe simplicial sets. Lurie HTT §1.2.2 and Proposition 1.2.9.2. The stable application is Cnossen, Lemma 4.1.7. [lean-formalizations#91](https://github.com/higher-category-formalization/lean-formalizations/pull/91)
 
 `rightMappingSpaceHomEquiv_naturality` identifies precomposition in the test shape with precomposition by the actual join map with the identity on the point. `rightMappingSpaceVertexEquiv` identifies the vertices with directed edges using the two actual vertex inclusions into the standard 1-simplex. Same-universe simplicial sets suffice. Lurie HTT §1.2.2 and Proposition 1.2.9.2. [lean-formalizations#96](https://github.com/higher-category-formalization/lean-formalizations/pull/96)
+
+`rightMappingSpaceMap` sends a map of same-universe ambient simplicial sets to a map of right mapping simplicial sets with both endpoints mapped. It acts by postcomposition in the join description for every test shape and preserves the actual identity and composition maps. Lurie HTT §1.2.2. Cnossen, §1.7 and Lemma 4.1.7. [lean-formalizations#99](https://github.com/higher-category-formalization/lean-formalizations/pull/99)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
