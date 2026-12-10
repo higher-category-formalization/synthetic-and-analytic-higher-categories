@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 6,
-      "lean_decl_count": 44,
+      "lean_file_count": 7,
+      "lean_decl_count": 47,
       "rzk_files": [],
       "lean_files": [
         {
@@ -45,6 +45,14 @@
           "decls": [
             "constZero",
             "constOne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/FundamentalComponents.lean",
+          "decls": [
+            "pathComponentsEquivFundamentalGroupoid",
+            "pathComponentsEquivFundamentalGroupoid_mk",
+            "realUnitPath"
           ]
         },
         {
