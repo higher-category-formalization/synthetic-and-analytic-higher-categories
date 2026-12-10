@@ -163,8 +163,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 58,
-      "lean_decl_count": 330,
+      "lean_file_count": 59,
+      "lean_decl_count": 334,
       "rzk_files": [],
       "lean_files": [
         {
@@ -295,6 +295,15 @@
           "decls": [
             "quasicategory_and_isofibration_of_isPullback",
             "QCat.createsPullbackOfIsofibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean",
+          "decls": [
+            "ihomCurryIso_naturality",
+            "categoricalEquivalences.ihom_map",
+            "quasicategory_of_isTerminal",
+            "QCat.categoricalEquivalences_iff_representable"
           ]
         },
         {
