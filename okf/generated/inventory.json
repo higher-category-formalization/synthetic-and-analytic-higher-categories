@@ -263,7 +263,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 101,
-      "lean_decl_count": 647,
+      "lean_decl_count": 649,
       "rzk_files": [],
       "lean_files": [
         {
@@ -774,7 +774,9 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean",
           "decls": [
             "nonempty_joinExtensions_vertices_iff",
-            "isKappaFiltered_iff_nonempty_joinExtensions"
+            "isKappaFiltered_iff_nonempty_joinExtensions",
+            "IsKappaFiltered.extend_in_joinExtensions",
+            "IsKappaFiltered.joinExtensions_point"
           ]
         },
         {
