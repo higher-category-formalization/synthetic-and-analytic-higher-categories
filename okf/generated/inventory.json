@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 17,
-      "lean_decl_count": 91,
+      "lean_file_count": 18,
+      "lean_decl_count": 92,
       "rzk_files": [],
       "lean_files": [
         {
@@ -135,6 +135,12 @@
             "factor_of_nerveCospanHorn_filler",
             "nerve_outerTwoHornFilling_iff_triangle",
             "nerve_outerTwoHornFilling_iff_isGroupoid"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
+          "decls": [
+            "quasicategory_iff_innerHornFilling"
           ]
         },
         {
