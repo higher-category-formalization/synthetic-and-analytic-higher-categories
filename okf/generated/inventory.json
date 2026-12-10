@@ -217,7 +217,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 78,
-      "lean_decl_count": 471,
+      "lean_decl_count": 473,
       "rzk_files": [],
       "lean_files": [
         {
@@ -932,7 +932,9 @@
           "decls": [
             "rightMappingSpace",
             "homFiberAtVertexEquiv",
-            "rightMappingSpaceHomEquiv"
+            "rightMappingSpaceHomEquiv",
+            "rightMappingSpaceHomEquiv_naturality",
+            "rightMappingSpaceVertexEquiv"
           ]
         },
         {

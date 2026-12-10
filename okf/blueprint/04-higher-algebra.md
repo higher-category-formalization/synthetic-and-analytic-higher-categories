@@ -50,6 +50,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::restrict-to-binary-coproduct-legs
   - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::coproduct-to-product-comparison
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv_naturality
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceVertexEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::homFiberAtVertexEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpaceHomEquiv
@@ -176,6 +178,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `IsStableQuasicategory.exists_loopSquare` and `IsStableQuasicategory.exists_suspensionSquare` construct bicartesian squares for every vertex and a specified zero vertex in a same-universe stable quasicategory. Both legs of the loop cospan are the chosen edge out of zero. Both legs of the suspension span are the chosen edge into zero. The two completions have the required fiber and cofiber properties and the opposite universal properties on the same squares. Cnossen, Definition 4.1.6 and Lemma 4.1.7. Lurie HA §1.1.2. [lean-formalizations#86](https://github.com/higher-category-formalization/lean-formalizations/pull/86)
 
 `rightMappingSpace` defines the right mapping simplicial set as the fiber of the overcategory projection at its source vertex. `rightMappingSpaceHomEquiv` gives the join interpretation for maps from any test simplicial set, with constant restrictions at the source on the first factor and the target on the second factor. These constructions use same-universe simplicial sets. Lurie HTT §1.2.2 and Proposition 1.2.9.2. The stable application is Cnossen, Lemma 4.1.7. [lean-formalizations#91](https://github.com/higher-category-formalization/lean-formalizations/pull/91)
+
+`rightMappingSpaceHomEquiv_naturality` identifies precomposition in the test shape with precomposition by the actual join map with the identity on the point. `rightMappingSpaceVertexEquiv` identifies the vertices with directed edges using the two actual vertex inclusions into the standard 1-simplex. Same-universe simplicial sets suffice. Lurie HTT §1.2.2 and Proposition 1.2.9.2. [lean-formalizations#96](https://github.com/higher-category-formalization/lean-formalizations/pull/96)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
