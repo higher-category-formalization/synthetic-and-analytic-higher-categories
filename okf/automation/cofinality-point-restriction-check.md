@@ -182,3 +182,25 @@ lake env lean --root=. test/CoherentInitialEdgeThreeHorn.lean
 ```
 
 All eight Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
+
+## First attachment in the walking isomorphism filtration
+
+The [Lean test](https://github.com/higher-category-formalization/lean-formalizations/blob/ca928eb45c43d34082f23a24c7d5f55893d44d21/test/WalkingIsoFirstAttachment.lean) identifies the first attachment in Rezk's filtration. The stage $F_1$ is the range of the forward edge $(0,1)$ and $F_2$ is the range of the triangle $(0,1,0)$ in the walking isomorphism. The inverse image of $F_1$ in $\Delta^2$ is precisely $\Lambda^2_0$. In every simplicial degree the triangle map is injective outside this horn. The pushout criterion for a pullback square of types, applied degreewise, gives $F_1\hookrightarrow F_2$ as the pushout of $\Lambda^2_0\hookrightarrow\Delta^2$. [Rezk, Introduction to Quasicategories, Proposition 38.7](https://rezk.web.illinois.edu/quasicats.pdf#page=98) · [Fixed pushout criterion](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Limits/Types/Pushouts.lean)
+
+The attachment is anodyne for the all-horn class and has the left lifting property against left fibrations. The inner-anodyne horn generator in the pinned Mathlib requires $0<i<d$ and does not apply to this presentation, where $i=0$. For any simplicial set, an edge $e:x\to y$ with a reverse edge $r:y\to x$ and a specified composition triangle `SSet.Edge.CompStruct e r (SSet.Edge.id x)` extends to a map out of $F_2$. This verifies the extension for that finite input. [Fixed all-horn API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Basic.lean) · [Fixed inner-anodyne API](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/AnodyneExtensions/Inner/Basic.lean)
+
+The next stage is $F_2\hookrightarrow F_3$, adjoining $(0,1,0,1)$ along $\Lambda^3_0$ and introducing its opposite face $(1,0,1)$. The full extension would require the analogous pushouts for all following stages and their colimit. Rezk then uses the Kan core of a quasicategory to extend an arbitrary invertible edge. The finite result here supplies neither that core theorem nor the later attachments. [Rezk, Propositions 38.7–38.8](https://rezk.web.illinois.edu/quasicats.pdf#page=98)
+
+### Reproduction
+
+At the linked revision, with `HomotopyCat`, `CoherentIso`, and `NerveCodiscrete` from the pinned Mathlib v4.35.0 build available, run:
+
+```sh
+mkdir -p .lake/build/lib/lean/test
+for name in CofinalityRestriction RelativeSectionRestriction RelativeSectionKan RelativeSectionOneSided TerminalOuterTwoHorns TerminalEdgeEquivalences CoherentFinalEdgeThreeHorn CoherentInitialEdgeThreeHorn; do
+  lake env lean --root=. -o ".lake/build/lib/lean/test/$name.olean" "test/$name.lean"
+done
+lake env lean --root=. test/WalkingIsoFirstAttachment.lean
+```
+
+All nine Lean commands passed without warnings. The new axiom checks reported only `propext`, `Classical.choice`, and `Quot.sound`.
