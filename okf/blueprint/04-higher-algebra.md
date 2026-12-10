@@ -17,6 +17,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::postcompose-zero-morphism
   - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::is-zero-object-final-iso-initial
   - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::iso-initial-zero-object
+  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::is-fiber-square-with-zero-object
+  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::equiv-hom-fiber-is-fiber-square
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
@@ -66,6 +68,7 @@ An isomorphism from a chosen initial object to a chosen final object makes the f
 | Mathematical input | Synthetic Rzk | Analytic Lean 4 | Hypotheses |
 |---|---|---|---|
 | Initial, final and zero objects. Lurie, *Higher Algebra*, Definition 1.1.1.1 and *Higher Topos Theory*, Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.1. | `is-zero-object` packages contractible hom types in both directions. The zero-morphism laws use a chosen zero object. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2) | `IsInitial` applies `IsFinal` to the simplicial opposite. `isInitial_iff_boundary` gives the first-vertex boundary-filling condition, and `IsInitial.exists_hom` gives an outgoing edge to each vertex. `IsZero` conjoins initiality and finality, and `IsPointed` asserts existence of a zero vertex. [lean-formalizations#22](https://github.com/higher-category-formalization/lean-formalizations/pull/22) | The Lean predicates and results apply to arbitrary simplicial sets in a single universe, with the categorical interpretation on quasicategories. The synthetic zero-object predicate is defined on types. Its zero-morphism laws use the Segal condition and extension extensionality. |
+| Fiber squares and the representable fiber condition. Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5. | `is-fiber-square-with-zero-object` tests the pullback against all representables. `equiv-hom-fiber-is-fiber-square` identifies each hom type into the fiber with the homotopy fiber of postcomposition over the canonical zero morphism. [rzk-formalizations#4](https://github.com/higher-category-formalization/rzk-formalizations/pull/4) | The quasicategory route uses a simplicial square with a zero vertex and a limit cone on its cospan. [Hub #67](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/67) tracks the cone predicate. | Rzk uses a Segal type, explicit `ExtExt` for associativity, a chosen zero object, a specified nullhomotopy, and the pullback condition for the given square. |
 
 ## Dependencies
 
