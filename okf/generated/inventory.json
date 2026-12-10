@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 83,
-      "lean_decl_count": 506,
+      "lean_file_count": 84,
+      "lean_decl_count": 515,
       "rzk_files": [],
       "lean_files": [
         {
@@ -323,6 +323,14 @@
             "nerveRowObjIso",
             "coherentNerveCompRowZeroIso",
             "coherentNerveCompRowZeroIso_hom_app_apply"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveVerticalNaturality.lean",
+          "decls": [
+            "horizontalColumnFunctors",
+            "coherentNerveHorizontalColumnsIso",
+            "coherentNerveHorizontalColumnsIso_app"
           ]
         },
         {
@@ -489,7 +497,13 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalVertices.lean",
           "decls": [
             "homOrderHomEquiv_inl_val",
-            "homOrderHomEquiv_inr_val"
+            "homOrderHomEquiv_inr_val",
+            "tensorVertexEquiv",
+            "tensorVertexEquiv_inl",
+            "tensorVertexEquiv_inr",
+            "tensorVertexEquiv_naturality",
+            "homOrderHomEquiv_tensor_surjective_iff",
+            "epi_tensorHomOf"
           ]
         },
         {
