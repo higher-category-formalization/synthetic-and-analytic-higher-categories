@@ -217,7 +217,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 75,
-      "lean_decl_count": 425,
+      "lean_decl_count": 429,
       "rzk_files": [],
       "lean_files": [
         {
@@ -963,6 +963,10 @@
             "emptyOrdinalFunctor",
             "dayUnitEmptyAugmentation",
             "augmentedJoinDayConvolution",
+            "preservesJoinColimits_tensorRight",
+            "augmentedJoinDayMap",
+            "augmentedJoinAssociator",
+            "augmentedJoinAssociator_naturality",
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
