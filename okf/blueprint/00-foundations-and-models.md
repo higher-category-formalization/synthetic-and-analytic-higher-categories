@@ -44,6 +44,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryTowers.lean::QCat.createsLimitIsofibrationTower
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryEnrichedLimits.lean::sHomFunctorIso
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryEnrichedLimits.lean::preservesLimit_sHomFunctor
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalLimitOfCreated
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalPullbackOfIsofibration
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalLimitIsofibrationTower
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean::categoricalFibrations_inf_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.homEquivVertices
@@ -85,6 +88,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Pullbacks along coherent isofibrations | — | `QCat.createsPullbackOfIsofibration` | Mathlib quasicategories | Pulling back along a map from a quasicategory gives a quasicategory at the apex and retains both lifting properties on the pulled-back leg. The inclusion creates the ordinary pullback. [Lean PR #65](https://github.com/higher-category-formalization/lean-formalizations/pull/65) |
 | Countable coherent-isofibration towers | — | `quasicategoryIsofibrations_towerProjection` and `QCat.createsLimitIsofibrationTower` | Mathlib quasicategories | The canonical projection to stage zero satisfies both lifting conditions. The inclusion into simplicial sets creates the ordinary tower limit. [Riehl–Verity 1.2.1 and 1.2.10, Lean PR #68](https://github.com/higher-category-formalization/lean-formalizations/pull/68) |
 | Conical limit comparison for quasicategories | — | `QCat.preservesLimit_sHomFunctor` | Mathlib quasicategories | Each native simplicial representable is the internal hom after inclusion. It preserves the limits preserved by the inclusion, including the ambient-created small products, isofibration pullbacks and countable towers. [Riehl–Verity A.5.3, Lean PR #71](https://github.com/higher-category-formalization/lean-formalizations/pull/71) |
+| Conical limits of quasicategories | — | `QCat.hasConicalLimitOfCreated`, `QCat.hasConicalPullbackOfIsofibration`, `QCat.hasConicalLimitIsofibrationTower` | Mathlib quasicategories | Ambient-created limits are conical in the native simplicial enrichment. Small products include the conical terminal object. The pullback leg and each successive tower transition use the coherent-isofibration lifting criterion. [Riehl–Verity 1.2.1(i), Lean PR #74](https://github.com/higher-category-formalization/lean-formalizations/pull/74) |
 
 For vertically discrete models, `SSet.fibration_of_const` proves that maps between constant simplicial sets are Kan fibrations. Horn evaluation at the vertex shared by the included faces supplies the lifts. This applies to matching maps between discrete levels. [Lean PR #30](https://github.com/higher-category-formalization/lean-formalizations/pull/30)
 
