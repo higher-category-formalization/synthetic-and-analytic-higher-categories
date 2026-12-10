@@ -190,8 +190,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 65,
-      "lean_decl_count": 374,
+      "lean_file_count": 66,
+      "lean_decl_count": 376,
       "rzk_files": [],
       "lean_files": [
         {
@@ -828,6 +828,13 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdNaturality.lean",
+          "decls": [
+            "simplicialJoinStd_hom_ext",
+            "simplicialJoinStdIso_naturality"
           ]
         },
         {
