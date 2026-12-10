@@ -2775,8 +2775,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 10,
-      "lean_decl_count": 75,
+      "lean_file_count": 11,
+      "lean_decl_count": 82,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2812,6 +2812,18 @@
             "Judgment",
             "Derivable",
             "CertifyingChecker"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/ShapeSubstitution.lean",
+          "decls": [
+            "CubeSubst.lift",
+            "cubeSubst_eq",
+            "CubeSubst.lift_id",
+            "CubeSubst.lift_comp",
+            "Expr.substCube",
+            "Expr.substCube_id",
+            "Expr.substCube_comp"
           ]
         },
         {

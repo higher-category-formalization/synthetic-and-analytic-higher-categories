@@ -27,6 +27,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_sound
   - external/rzk-lean-core/RzkCore/Syntax.lean::Expr
+  - external/rzk-lean-core/RzkCore/ShapeSubstitution.lean::CubeSubst.lift
+  - external/rzk-lean-core/RzkCore/ShapeSubstitution.lean::Expr.substCube_comp
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
@@ -49,7 +51,7 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
    - **Universe layer**: Predicative object-level universe expressions (`zero`, `succ`, `max`, `var`) and decidable constraint checker, eliminating upstream Rzk's `U : U` paradox and separating object universes from MPL theorem schemas.
    - **Cube layer ($\Xi$)**: Directed interval `𝕀`, unit cube `1`, cube products, executable typechecking (`checkCubeTyping_sound` / completeness / uniqueness), and well-typed cube substitution (`CubeSubst`, `CubeTyping.subst`).
    - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$, cube-substitution preservation (`TopeEntails.subst`), and executable certificate checker `verifyTopeCert` covering all 16 rules including interval endpoints (`leZero`, `leOne`) with soundness proof `verifyTopeCert_sound` (aligned with Ahrens's tope certificate research).
-   - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`).
+   - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`). The raw cube action lifts substitutions through shape extents and bodies, and preserves identity and composition. [rzk-lean-core#2](https://github.com/higher-category-formalization/rzk-lean-core/pull/2)
 
 2. **`Semantics` (Path 2 — CCTT Direct Semantics + Bisimplicial Model)**:
    - **Abstract model**: `SplitComprehensionCat` (`CCTTsplit`, Najmaei–van der Weide–Ahrens–North POPL 2026) extended to `CCTTWithShapes` capturing the fibration tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$, free-standing restriction types, forgetful coercions, and strict reindexing.
