@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 88,
-      "lean_decl_count": 538,
+      "lean_file_count": 89,
+      "lean_decl_count": 545,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1082,6 +1082,18 @@
             "terminalAugmentationJoinIso",
             "terminalAugmentationJoinIso_hom_app_of",
             "terminalAugmentationJoinIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegeneracies.lean",
+          "decls": [
+            "IsDegenerate.reindex",
+            "isDegenerate_iff_mem_degenerate",
+            "not_isDegenerate_at_empty",
+            "joinGenerator",
+            "joinGenerator_map",
+            "joinGenerator_isDegenerate",
+            "simplicialJoinDegreeEquiv_mem_degenerate"
           ]
         },
         {
