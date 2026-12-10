@@ -17,7 +17,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::postcompose-zero-morphism
   - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::is-zero-object-final-iso-initial
   - external/rzk-formalizations/src/categories/99u-zero-objects.rzk.md::iso-initial-zero-object
-lean_refs: []
+lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsZero
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsPointed
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -56,6 +60,12 @@ Target large-scale formalization track for Analytic Lean (`lean-formalizations` 
 For HA-1 in synthetic Rzk, a Segal type with a chosen initial and final object has zero morphisms. Every factorization through that object gives the specified zero morphism. Precomposition and postcomposition preserve zero, using extension extensionality for Segal associativity. These maps supply the legs for the fiber and cofiber squares in HA-W1. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2)
 
 An isomorphism from a chosen initial object to a chosen final object makes the final object zero in a Segal type, using extension extensionality. Conversely, if the final object is zero, the two objects are isomorphic by uniqueness of initial objects. This direction uses the Segal condition alone. [rzk-formalizations#3](https://github.com/higher-category-formalization/rzk-formalizations/pull/3)
+
+## HA-1 Model Correspondence
+
+| Mathematical input | Synthetic Rzk | Analytic Lean 4 | Hypotheses |
+|---|---|---|---|
+| Initial, final and zero objects. Lurie, *Higher Algebra*, Definition 1.1.1.1 and *Higher Topos Theory*, Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.1. | `is-zero-object` packages contractible hom types in both directions. The zero-morphism laws use a chosen zero object. [rzk-formalizations#2](https://github.com/higher-category-formalization/rzk-formalizations/pull/2) | `IsInitial` applies `IsFinal` to the simplicial opposite. `isInitial_iff_boundary` gives the first-vertex boundary-filling condition, and `IsInitial.exists_hom` gives an outgoing edge to each vertex. `IsZero` conjoins initiality and finality, and `IsPointed` asserts existence of a zero vertex. [lean-formalizations#22](https://github.com/higher-category-formalization/lean-formalizations/pull/22) | The Lean predicates and results apply to arbitrary simplicial sets in a single universe, with the categorical interpretation on quasicategories. The synthetic zero-object predicate is defined on types. Its zero-morphism laws use the Segal condition and extension extensionality. |
 
 ## Dependencies
 
