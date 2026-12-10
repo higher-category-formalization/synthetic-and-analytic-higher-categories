@@ -135,8 +135,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 49,
-      "lean_decl_count": 285,
+      "lean_file_count": 50,
+      "lean_decl_count": 287,
       "rzk_files": [],
       "lean_files": [
         {
@@ -319,6 +319,13 @@
             "categoricalEquivalences.whiskerLeft",
             "categoricalEquivalences.whiskerRight",
             "categoricalEquivalences.tensorHom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalRestrictionEquivalences.lean",
+          "decls": [
+            "pre_ihomCurryFirst",
+            "categoricalEquivalences_iff_pre"
           ]
         },
         {
