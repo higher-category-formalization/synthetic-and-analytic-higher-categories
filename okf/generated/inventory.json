@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 15,
-      "lean_decl_count": 84,
+      "lean_file_count": 16,
+      "lean_decl_count": 88,
       "rzk_files": [],
       "lean_files": [
         {
@@ -146,6 +146,15 @@
             "cgTensorUnit_eq",
             "TopologicalCategory.",
             "twoObjects"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/UniqueHornComparison.lean",
+          "decls": [
+            "postcompose_horn_bijective",
+            "postcompose_simplex_bijective_of_horn",
+            "postcompose_simplex_bijective_iff",
+            "isIso_of_bijective_vertices_edges_of_uniqueInnerHornFillers"
           ]
         },
         {
