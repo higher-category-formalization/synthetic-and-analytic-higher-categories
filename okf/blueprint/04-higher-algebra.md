@@ -36,6 +36,12 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-cofiber-squares-exact-triangles
   - external/rzk-formalizations/src/categories/99zf-stability-of-zero-corner-squares.rzk.md::iff-pullback-pushout-at-zero-corner
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesZeroVertices
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPullbackSquares
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::PreservesPushoutSquares
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::IsExactFunctor
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::isExactFunctor_iff_preservesPullbacks
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ExactFunctors.lean::isExactFunctor_iff_preservesPushouts
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StableQuasicategories.lean::IsStableQuasicategory.exists_bicartesianCocone
@@ -135,6 +141,8 @@ For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJo
 Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal properties on the same coherent square. The cone equivalence restricts to the cospan. The cocone equivalence restricts to the span after precomposing with the inverse shape map. Both characterizations recover an arbitrary supplied cone or cocone. The shape and ambient simplicial set share a universe and the predicates have their categorical interpretation on quasicategories. Cnossen, Convention 1.7.15, Definition 1.7.16 and Theorem 4.2.2. [lean-formalizations#76](https://github.com/higher-category-formalization/lean-formalizations/pull/76)
 
 `IsStableQuasicategory` requires a pointed quasicategory, a limit cone on every cospan, a colimit cocone under every span, and agreement of the two universal properties on every coherent square. Both completion theorems extend the given diagram to a square satisfying both conditions. The ambient quasicategory and the shapes are in the same universe. This is Cnossen, Theorem 4.2.2(1), related to the zero-corner formulation of Definition 4.2.1 and Lurie HA, Definition 1.1.1.9. [lean-formalizations#79](https://github.com/higher-category-formalization/lean-formalizations/pull/79)
+
+`isExactFunctor_iff_preservesPullbacks` and `isExactFunctor_iff_preservesPushouts` show that, for a map between same-universe stable quasicategories, preserving zero vertices and either kind of square gives square exactness. Each property uses the actual image of every coherent square. This is the square-based criterion from Cnossen, Proposition 4.2.5, and Lurie HA, Proposition 1.1.4.1, with explicit zero preservation. [lean-formalizations#82](https://github.com/higher-category-formalization/lean-formalizations/pull/82)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
