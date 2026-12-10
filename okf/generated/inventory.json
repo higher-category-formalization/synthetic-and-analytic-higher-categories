@@ -262,8 +262,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 101,
-      "lean_decl_count": 649,
+      "lean_file_count": 103,
+      "lean_decl_count": 654,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1137,6 +1137,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceHorns.lean",
+          "decls": [
+            "rightMappingSpace_rightHornFilling"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean",
           "decls": [
             "rightMappingSpaceProductIso",
@@ -1297,6 +1303,15 @@
           "decls": [
             "simplicialJoinStd_hom_ext",
             "simplicialJoinStdIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexUnions.lean",
+          "decls": [
+            "terminalAugmentation_iSup_range_iff",
+            "simplicialJoin_range_iSup_right",
+            "simplicialJoin_range_iSup_left",
+            "adjacentFaces"
           ]
         },
         {
