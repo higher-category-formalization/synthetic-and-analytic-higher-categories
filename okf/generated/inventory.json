@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 27,
-      "lean_decl_count": 178,
+      "lean_file_count": 28,
+      "lean_decl_count": 179,
       "rzk_files": [],
       "lean_files": [
         {
@@ -192,6 +192,12 @@
             "categoricalFibrations",
             "coherentSource_categoricalAnodyne",
             "categoricalFibrations_le_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean",
+          "decls": [
+            "categoricalFibrations_inf_categoricalEquivalences"
           ]
         },
         {
