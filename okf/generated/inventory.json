@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 24,
-      "lean_decl_count": 162,
+      "lean_file_count": 25,
+      "lean_decl_count": 183,
       "rzk_files": [],
       "lean_files": [
         {
@@ -284,6 +284,32 @@
             "lifting_sourceCoface_iff",
             "nerveMap_lifting_sourceHorn_iff",
             "nerveMap_lifting_sourceHorn_iff_arrowLift"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveTriangleLifts.lean",
+          "decls": [
+            "edgeEquiv",
+            "edge",
+            "point",
+            "triangleEquiv",
+            "triangle",
+            "point_injective",
+            "edge_source",
+            "edge_map",
+            "triangle_face01",
+            "triangle_face02",
+            "triangle_face12",
+            "triangle_map",
+            "triangle_exists",
+            "horn_face01",
+            "horn_face02",
+            "hornOfEdges",
+            "hornOfEdges_first",
+            "hornOfEdges_second",
+            "horn_exists",
+            "nerveMap_lifting_leftTwoHorn_iff",
+            "nerveMap_lifting_leftTwoHorn_iff_surjective"
           ]
         },
         {
