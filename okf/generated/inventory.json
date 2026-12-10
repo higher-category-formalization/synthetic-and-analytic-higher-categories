@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 15,
-      "lean_decl_count": 95,
+      "lean_file_count": 16,
+      "lean_decl_count": 103,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155,7 +155,10 @@
             "IsFiltered",
             "isFiltered_iff",
             "isKappaFiltered_of_retract",
-            "isKappaFiltered_stdSimplexOne"
+            "isKappaFiltered_stdSimplexOne",
+            "IsKappaFiltered.of_retract",
+            "IsKappaFiltered.of_le",
+            "isKappaFiltered_iff_of_iso"
           ]
         },
         {
@@ -211,6 +214,16 @@
             "quasicategoryIsofibrations",
             "quasicategoryIsofibrations_iff",
             "quasicategoryIsofibrations_terminal_from"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean",
+          "decls": [
+            "joinExtensions",
+            "joinExtensionsSimplexEquiv",
+            "joinExtensionsProjection",
+            "joinPoints_inl",
+            "joinPoints_inr"
           ]
         },
         {
