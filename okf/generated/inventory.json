@@ -363,8 +363,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 123,
-      "lean_decl_count": 798,
+      "lean_file_count": 124,
+      "lean_decl_count": 808,
       "rzk_files": [],
       "lean_files": [
         {
@@ -769,6 +769,21 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedJoinReversal.lean",
+          "decls": [
+            "reversePair",
+            "reverseOrdinalSumIso",
+            "reverseExternalProductIso",
+            "augmentedJoinReverseUnit",
+            "isLeftKanExtension_augmentedJoinReverseUnit",
+            "augmentedJoinReverseIso",
+            "augmentedJoinReverseIso_fac",
+            "augmentedJoinReverseIso_app_unit",
+            "augmentedJoinReverseUnit_naturality",
+            "augmentedJoinReverseIso_naturality"
           ]
         },
         {
