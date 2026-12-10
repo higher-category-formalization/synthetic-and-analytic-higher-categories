@@ -23,13 +23,16 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
    - Represent unproved obligations as `Prop` / `structure` specs or OKF entries in `okf/open-problems/`.
    - Keep `RzkCore` strictly Mathlib-free inside `rzk-lean-core`.
 5. **Parallel multi-agent coordination (5 lanes + GitHub Issues + Adversarial Review)**:
-   - Claim tasks via GitHub Issues on this hub (`status:ready` → `status:claimed`) before coding; work in isolated child-repo worktrees/branches (`agent/<lane>/<issue>-<slug>`).
-   - **Never update hub submodule pins or `okf/log.md` from parallel production lanes (A/B/C)** — only **Lane E (Integrator)** syncs merged child-repo PRs into the hub.
-   - Every theorem/definition PR must pass an **independent Adversarial Statement-Fidelity Review** (`okf/automation/adversarial-review.md`) checking vacuity, source fidelity, unfolded definitions, `#print axioms`, and prior-art licenses; escalate to humans (`review:needs-human`) only for foundational public APIs, 3-round deadlocks, open-problem forks, or Palomar sign-off.
-6. **Keep OKF synchronized**: Whenever Lane E integrates a merged submodule PR, update the corresponding `okf/blueprint/*.md` topic file and `okf/log.md`.
+   - Claim `kind:work-unit` + `status:ready` tasks via GitHub Issues on this hub (`status:ready` → `status:claimed`) before coding; work in isolated child-repo worktrees/branches (`agent/<lane>/<issue>-<slug>`).
+   - **Never push ad-hoc hub branches or update hub submodule pins / `okf/log.md` from parallel production lanes (A/B/C)** — post notes on GitHub Issues, and let **Lane E (Integrator)** sync merged child-repo PRs onto latest hub `main`.
+   - Every theorem/definition PR must pass an **independent Adversarial Statement-Fidelity Review** (`okf/automation/adversarial-review.md`). On `PASS`, `kind:work-unit` PRs may be merged and closed autonomously (filing non-blocking follow-ups as `kind:debt`); escalate (`review:needs-human`) only for 3-round deadlocks, trusted-kernel/open-problem soundness forks, or Palomar sign-off. Never auto-close `kind:debt`, `kind:policy`, or `kind:book-proposal`.
+6. **Keep hand-written OKF minimal (Capstone-only Blueprint + Generated Inventory)**:
+   - Do **not** hand-transcribe every file or helper lemma into `okf/blueprint/*.md` or `okf/log.md`. Hand-maintained Blueprint files track only **capstone theorems, milestones, and Model/Hypotheses correspondence tables**.
+   - Exhaustive per-file/per-declaration indexing is generated mechanically into `okf/generated/inventory.json` via `python scripts/sync_inventory.py` (run by Lane E on submodule sync).
 
 ## 3. Required Verification Before Finishing a Task
 
 ```sh
+python scripts/sync_inventory.py
 python scripts/check_okf.py
 ```

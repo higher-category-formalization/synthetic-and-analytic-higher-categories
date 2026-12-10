@@ -37,10 +37,19 @@ All claimable tasks live as **GitHub Issues** in `higher-category-formalization/
 
 ### Required Labels
 
+- **Kind** *(separates agent-closable execution units from non-blocking long-term items)*:
+  - `kind:work-unit` — Atomic formalization task (**agent-closable** once gates + adversarial review `PASS` + Lane E sync succeed).
+  - `kind:debt` — Non-blocking engineering, refactor, or API-equivalence debt (never blocks other lanes; closed when resolved or by human decision).
+  - `kind:policy` — Architecture / repository-boundary / formalization-direction decisions.
+  - `kind:book-proposal` — Candidate books, papers, or features (with starter prompt) for contributors/orchestrators to pick up.
 - **Lane**: `lane:rzk`, `lane:lean`, `lane:core`, `lane:blueprint`, `lane:integrator`
 - **Status**: `status:ready`, `status:claimed`, `status:in-review`, `status:blocked`, `status:done`
 - **Review**: `review:adversarial-pending`, `review:adversarial-passed`, `review:changes-requested`, `review:needs-human`
-- **Priority / Track**: `track:00-foundations`, `track:01-basics`, `track:02-fibrations`, `track:03-htt`, `track:04-ha`, `track:05-bridge`
+- **Track**: `track:00-foundations`, `track:01-basics`, `track:02-fibrations`, `track:03-htt`, `track:04-ha`, `track:05-bridge`
+
+### Hub-Branch Discipline (Preventing Rewinds)
+- Do **not** push exploratory notes or test designs to ad-hoc hub branches off stale `main`; attach them as comments on the corresponding GitHub Issue.
+- Only **Lane E (Integrator)** updates hub `main`, always pulling latest `origin/main` first so submodule pointers and `okf/log.md` never rewind.
 
 ### Standard Issue Body (Atomic Work Unit Schema)
 
@@ -51,6 +60,11 @@ Every `status:ready` issue must specify:
 - **Expected Statement & Hypotheses**: precise mathematical statement and permitted assumptions.
 - **Prerequisites**: issue numbers or existing declarations that must already be on `main`.
 - **Definition of Done**: required mechanical gates + adversarial review pass.
+
+### Live Status & Atomic Lease Service (`hcf-status-service`)
+- **Live endpoint**: `https://hcf-status-service.evenstar.workers.dev` (source: `higher-category-formalization/hcf-status-service`; GitHub & OKF remain the permanent Source of Truth).
+- **CLI wrapper**: `python scripts/hcf_status.py status` (public read) and `claim` / `renew` / `release` / `event` (using `HCF_STATUS_TOKEN` env var).
+- Before claiming a work unit, check `python scripts/hcf_status.py status` to inspect recent Org pushes and active leases; when `HCF_STATUS_TOKEN` is available, acquire an atomic lease (`409 Conflict` prevents duplicate work across machines).
 
 ### Claim & Lease Rules (via `gh issue`)
 
@@ -75,14 +89,14 @@ Every `status:ready` issue must specify:
 6. **Respond to Adversarial Review**:
    - Launch a **fresh, independent reviewer agent** following [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md).
    - If verdict is `CHANGES_REQUESTED`, fix the statement/definitions/proof and re-run mechanical gates + re-review (max 3 rounds before escalating to `review:needs-human`).
-   - If verdict is `PASS`, label `review:adversarial-passed`; once merged to child `main`, notify/queue **Lane E (Integrator)**.
+   - If verdict is `PASS`, label `review:adversarial-passed`; for `kind:work-unit` issues, merge into child `main`, queue **Lane E (Integrator)**, and close the Issue autonomously (`status:done`). If non-blocking API/engineering debt remains (e.g., an equivalence with an alternate definition or a stricter temporary hypothesis), file a separate `kind:debt` issue instead of blocking merge.
 
 ---
 
 ## 4. Integrator Lifecycle (Lane E — Serial)
 
-1. Pull latest `main` in each updated child submodule under `external/`.
-2. Update `rzk_refs` / `lean_refs`, correspondence tables (including Model & Hypotheses columns), and `status` in the affected `okf/blueprint/*.md` files.
-3. Append a concise milestone entry to `okf/log.md`.
+1. Pull latest `main` in each updated child submodule under `external/` (always starting from latest hub `origin/main`).
+2. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
+3. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
 4. Run `python scripts/check_okf.py` and verify **0 errors**.
-5. Commit and push to hub `main` (or PR to hub `main`), and close the completed hub GitHub Issues (`status:done`).
+5. Commit and push to hub `main`, and close completed `kind:work-unit` GitHub Issues (`status:done`).

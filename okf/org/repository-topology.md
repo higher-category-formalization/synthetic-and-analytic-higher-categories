@@ -23,10 +23,16 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 | Repository (Org) | Mount Path in Hub | Role & Mathematical Scope | Toolchain / Dependencies | Palomar Unit |
 |---|---|---|---|---|
 | `synthetic-and-analytic-higher-categories` *(this repo)* | *(root)* | Pure OKF Bilingual Blueprint (HTT/HA/Bridge), Open Problems, drift checker, LLM workspace | Python 3 (stdlib only) | N/A (meta-repo) |
-| `rzk-shott` | `external/rzk-shott` *(live)* | Consolidated sHoTT foundation: HoTT, Segal/Rezk, covariant closures, `triangulated/` (`♭`/`ᵒᵖ`, tiny interval, directed univalence `S-is-rezk-II`) | `rzk` | N/A (Rzk) |
-| `rzk-formalizations` | `external/rzk-formalizations` *(live, Public)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, Fubini, fibrations, Quillen A/B, descent & marked localization (synthetic HTT & HA) | `rzk` + `sHoTT` | N/A (Rzk) |
-| `lean-formalizations` *(later splittable into `lean-htt`, `lean-ha`)* | `external/lean-formalizations` *(live)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories (`Mathlib.AlgebraicTopology.Quasicategory`), Complete Segal Spaces, HTT, HA | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
-| `rzk-lean-core` | `external/rzk-lean-core` *(live)* | Universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** (e.g., tope cert soundness, core soundness, CCTT model) |
+| `rzk-shott` | `external/rzk-shott` *(live, Public)* | Consolidated sHoTT foundation: HoTT, Segal/Rezk, covariant closures, `triangulated/` (`♭`/`ᵒᵖ`, tiny interval, directed univalence `S-is-rezk-II`) | `rzk` | N/A (Rzk) |
+| `rzk-formalizations` | `external/rzk-formalizations` *(live, Public)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, Fubini, fibrations, Quillen A/B, descent & marked localization | `rzk` + `sHoTT` | N/A (Rzk) |
+| `lean-formalizations` | `external/lean-formalizations` *(live, Public)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories, Complete Segal Spaces, model comparisons | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
+| `rzk-lean-core` | `external/rzk-lean-core` *(live, Public)* | Universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** |
+| `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(Public; empty, awaiting initial push)* | Full-book formalization of Lurie's *Higher Topos Theory* (Rzk + extensions), referencing core Org libraries | Rzk (+ extensions) | Book-level formalization repo |
+| `hcf-status-service` *(infra)* | *(standalone service; not a proof submodule)* | Live Cloudflare Workers + Durable Object status & atomic lease service (`https://hcf-status-service.evenstar.workers.dev`) | TypeScript / Wrangler | N/A (Infra) |
+
+### Dependency Direction (`Foundational Formalizations → Book Repos`)
+
+Core formalization libraries (`rzk-shott`, `rzk-formalizations`, `lean-formalizations`, `rzk-lean-core`) sit at the bottom; book-scale formalization repositories (`higher-topos-theory`, and future `higher-algebra`, `condensed-math`, etc.) reference and depend on them—never the reverse. Once a new book repo has an initial commit on `main`, mount it under `external/<repo>` and add a hub link in its `README.md`.
 
 ## Why Fresh Independent Org Repositories Beat a Monorepo at HTT/HA Scale
 
@@ -37,8 +43,11 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 
 ## Mounted Submodules Status
 
-All four Organization repositories are live and mounted under `external/`:
+All Organization repositories are **Public**. Currently mounted under `external/`:
 - `external/rzk-shott` (`https://github.com/higher-category-formalization/rzk-shott`)
-- `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`, Public, transferred from `Yonoha/rzk-synthetic-category-theory`)
+- `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`)
 - `external/lean-formalizations` (`https://github.com/higher-category-formalization/lean-formalizations`)
 - `external/rzk-lean-core` (`https://github.com/higher-category-formalization/rzk-lean-core`)
+
+Awaiting initial commit before submodule mount:
+- `higher-topos-theory` (`https://github.com/higher-category-formalization/higher-topos-theory`, empty)

@@ -84,12 +84,15 @@ The adversarial reviewer posts a structured comment on the PR/Issue containing:
 
 | Verdict | Labels Applied | Next Action | Human Needed? |
 |---|---|---|---|
-| **`PASS`** | `review:adversarial-passed` | Ready to merge into child `main` and queue **Lane E (Integrator)** | **No** (for routine theorem PRs within established APIs) |
-| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds) | **No** |
-| **`ESCALATE_TO_HUMAN`** | `review:needs-human` | Pause merge and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief | **Yes** |
+| **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: **agent-autonomous merge** into child `main` → **Lane E (Integrator)** → close Issue (`status:done`). File any non-blocking follow-ups as `kind:debt`. | **No** |
+| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds). | **No** |
+| **`ESCALATE_TO_HUMAN`** | `review:needs-human` | Pause merge and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
 
-### When `ESCALATE_TO_HUMAN` Is Mandatory
-1. **New foundational public APIs or core definitions** that future chapters will depend on (e.g., defining `CompleteSegalSpace`, `Straightening`, `InftyOperad`, or modifying `RzkCore.Derivable` / `CCTTWithShapes`).
-2. **Worker ↔ Reviewer deadlock** (unresolved after 3 review rounds).
-3. **Genuine mathematical / metatheoretic ambiguity** touching `okf/open-problems/` (e.g., Path 2 restriction rules, universe stratification tradeoffs, directed univalence resizing).
-4. **Palomar registry submission sign-off** (`Challenge.lean` / `formalization.yaml` publication).
+### Non-Blocking Debt Rule (Do Not Stall Throughput)
+- Introducing a clean public definition or proving a result under an explicitly disclosed assumption does **not** block merge if all 5 attacks pass. Instead, merge and close the `kind:work-unit` issue, and open a non-blocking **`kind:debt`** issue for future generalization, equivalence proofs, or refactoring.
+- Agents must **not** auto-close `kind:debt`, `kind:policy`, or `kind:book-proposal` issues without a resolving PR or explicit maintainer decision.
+
+### When `ESCALATE_TO_HUMAN` Is Mandatory (3 Narrow Conditions)
+1. **Worker ↔ Reviewer deadlock** (unresolved after 3 review rounds).
+2. **Trusted kernel / soundness-critical TCB changes** (e.g., modifying `RzkCore.Derivable` / `TopeEntails` rules or open-problem design forks in `okf/open-problems/`).
+3. **Palomar registry submission sign-off** (`Challenge.lean` / `formalization.yaml` public publication).

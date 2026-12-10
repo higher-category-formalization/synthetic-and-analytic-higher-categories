@@ -29,7 +29,8 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.
 - [Parallel LLM Automation Playbook](automation/index.md) — 5-lane parallel workflow, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, and mechanical verification gates.
-- [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking Rzk declarations, Lean declarations, models, and hypotheses.
+- [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking capstone Rzk/Lean declarations, models, and hypotheses (kept intentionally minimal).
+- [Auto-Generated Declaration Inventory](generated/index.md) — Mechanically extracted exhaustive index (`inventory.json`) of all `.rzk.md` / `.lean` declarations across `external/*` (`python scripts/sync_inventory.py`).
 - [Open Mathematical & Metatheoretic Problems](open-problems/index.md) — Tracked research problems around Path 2 (CCTT direct restriction semantics), universe hierarchies, strict stability, directed univalence, and normalization.
 - [External References & Prior Art](references/index.md) — Optional external Lean 4 $(\infty,1)$-category / HTT formalizations (`SerrePositivity`, `lean4-simplicial`, `TauCeti`, `atoms-formal`, `infinity-cosmos`, Mathlib4) for comparison or audited reuse.
 - [Change Log](log.md) — Chronological record of architectural decisions and milestones.

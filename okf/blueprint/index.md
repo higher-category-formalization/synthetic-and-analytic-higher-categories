@@ -12,10 +12,7 @@ updated: "2026-12-10"
 
 # Bilingual Blueprint (HTT / HA / Bridge)
 
-Organized by **mathematical architecture** rather than individual repository layouts. Each topic records:
-- Mathematical scope & primary references (Lurie HTT / HA, Kerodon, Riehl–Shulman, Riehl–Verity, GWB, CCW)
-- Bilingual correspondence table (**Concept | Synthetic Rzk | Analytic Lean | Model | Hypotheses**)
-- Machine-verified `rzk_refs` / `lean_refs` against mounted `external/` submodules
+Organized by **mathematical architecture** rather than individual repository layouts. Keep these hand-written Blueprint files **intentionally concise**: record only **capstone theorems, milestones, and Model/Hypotheses correspondence tables** here. For exhaustive per-file / per-declaration search across all submodules, query the machine-generated [`okf/generated/inventory.json`](../generated/index.md) (`python scripts/sync_inventory.py`) instead of hand-copying every lemma into Markdown.
 
 ## Mathematical Tracks
 
