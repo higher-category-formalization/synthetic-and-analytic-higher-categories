@@ -497,8 +497,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 125,
-      "rzk_decl_count": 1554,
+      "rzk_file_count": 126,
+      "rzk_decl_count": 1557,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -2804,6 +2804,15 @@
           "title": "The common-apex square in pushout descent",
           "decls": [
             "is-equiv-gap-of-canonical-pushout-descent-apex-left"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99x-suspension-loop.rzk.md",
+          "title": "Suspension and loop adjunction",
+          "decls": [
+            "is-suspension-square",
+            "is-loop-square",
+            "is-transposing-adj-suspension-loop"
           ]
         }
       ],
