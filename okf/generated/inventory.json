@@ -322,8 +322,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 113,
-      "lean_decl_count": 745,
+      "lean_file_count": 114,
+      "lean_decl_count": 751,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1619,6 +1619,17 @@
             "walkingIdempotentCocone",
             "idempotentEdge",
             "identityEdge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroBoundaryHornJoinPushout.lean",
+          "decls": [
+            "initialBoundaryZero",
+            "isIso_simplicialJoinInr_boundary_zero",
+            "zeroBoundaryJoinToHorn",
+            "zeroBoundaryJoinToHorn_comp_inclusion",
+            "zeroBoundaryHornJoin_isPushout",
+            "zeroBoundaryHornJoin_innerAnodyne"
           ]
         },
         {
