@@ -257,8 +257,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 92,
-      "lean_decl_count": 563,
+      "lean_file_count": 93,
+      "lean_decl_count": 574,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1173,6 +1173,22 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSmallness.lean",
+          "decls": [
+            "AugmentedNondegenerate",
+            "ordinary_isDegenerate_iff",
+            "augmentedNondegenerateEquiv",
+            "cutBlocks",
+            "joinNBlocks",
+            "joinNBlocks_mk",
+            "exists_mk_cut",
+            "cutBlocks_vertexCounts",
+            "joinNBlocks_injective",
+            "simplicialJoinNondegenerateEmbedding",
+            "IsKappaSmall.join"
           ]
         },
         {
