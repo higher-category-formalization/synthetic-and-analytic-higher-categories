@@ -257,8 +257,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 93,
-      "lean_decl_count": 574,
+      "lean_file_count": 94,
+      "lean_decl_count": 589,
       "rzk_files": [],
       "lean_files": [
         {
@@ -339,6 +339,26 @@
             "horizontalColumnFunctors",
             "coherentNerveHorizontalColumnsIso",
             "coherentNerveHorizontalColumnsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentRealizationProjection.lean",
+          "decls": [
+            "productRepresentable",
+            "productRepresentablePresheafIso",
+            "productRepresentableIso",
+            "tensorProductRepresentable",
+            "tensorProductRepresentableIso",
+            "productWeights",
+            "realizeExternalRepresentables",
+            "productWeightsAssocIso",
+            "compareOnProductRepresentables",
+            "projectionSource",
+            "projectionTarget",
+            "compareOnRepresentables",
+            "projectionAllPresheaves",
+            "coherentNerveRealizationProjectionIso",
+            "coherentNerveCotensorIso"
           ]
         },
         {
