@@ -363,8 +363,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 124,
-      "lean_decl_count": 808,
+      "lean_file_count": 125,
+      "lean_decl_count": 816,
       "rzk_files": [],
       "lean_files": [
         {
@@ -947,6 +947,19 @@
             "equivalenceCoreMap_",
             "equivalenceCoreFunctor",
             "equivalenceCoreInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreInnerFibration.lean",
+          "decls": [
+            "edge_invStruct_iff_isIso",
+            "Edge.CompStruct.invStruct_twoOutOfThree",
+            "edge_mem_equivalenceCore_iff",
+            "twoSimplex_mem_equivalenceCore",
+            "mem_equivalenceCore_of_horn",
+            "innerFibration_equivalenceCore_",
+            "quasicategory_equivalenceCore",
+            "edge_invStruct_equivalenceCore"
           ]
         },
         {
