@@ -147,7 +147,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 54,
-      "lean_decl_count": 302,
+      "lean_decl_count": 304,
       "rzk_files": [],
       "lean_files": [
         {
@@ -684,9 +684,11 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean",
           "decls": [
-            "terminalAugmentation_preservesPushouts",
+            "terminalAugmentation_preservesConnectedColimits",
             "finishAugmentedJoin",
-            "finishAugmentedJoin_preservesPushouts",
+            "finishAugmentedJoin_preservesColimits",
+            "simplicialJoinLeft_preservesConnectedColimits",
+            "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
           ]
