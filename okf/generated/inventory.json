@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 26,
-      "lean_decl_count": 205,
+      "lean_file_count": 27,
+      "lean_decl_count": 214,
       "rzk_files": [],
       "lean_files": [
         {
@@ -180,6 +180,20 @@
             "nerveComparison_bijective_edges",
             "isIso_homotopyCategoryNerveComparison_of_uniqueInnerHornFillers",
             "hasUniqueInnerHornFillers_iff_iso_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/OppositeEdgeHomotopies.lean",
+          "decls": [
+            "opEdge",
+            "opEdge_edge",
+            "opEdge_id",
+            "SourceHomotopic",
+            "opTriangle",
+            "unopTriangle",
+            "sourceHomotopic_iff_targetHomotopic_op",
+            "targetHomotopic_iff_sourceHomotopic",
+            "targetHomotopic_iff_op"
           ]
         },
         {
