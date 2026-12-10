@@ -1691,8 +1691,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 150,
-      "rzk_decl_count": 1644,
+      "rzk_file_count": 151,
+      "rzk_decl_count": 1647,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4238,6 +4238,15 @@
             "reassociate-whiskered-triple-concat",
             "whiskered-zig-zag-comparison",
             "segal-associator-naturality"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md",
+          "title": "Paths in homotopy pullbacks",
+          "decls": [
+            "compatible-homotopy-pullback-leg-paths",
+            "homotopy-pullback-path-with-leg-paths",
+            "construct-homotopy-pullback-path-with-leg-paths"
           ]
         }
       ],
