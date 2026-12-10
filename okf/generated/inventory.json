@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 4,
-      "lean_decl_count": 29,
+      "lean_file_count": 5,
+      "lean_decl_count": 42,
       "rzk_files": [],
       "lean_files": [
         {
@@ -51,6 +51,24 @@
             "HomotopyClass.refl_concat",
             "HomotopyClass.concat_refl",
             "intervalHomotopy"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/MappingCategory.lean",
+          "decls": [
+            "assocTime",
+            "assocTime_start",
+            "assocTime_middle",
+            "assocTime_end",
+            "firstHalf",
+            "secondHalf",
+            "trans_assoc_reparam",
+            "HomotopyClass.concat_assoc",
+            "MappingCategory",
+            "mappingCategoryObjEquiv",
+            "mappingCategoryHomEquiv",
+            "zeroMap",
+            "oneMap"
           ]
         },
         {
