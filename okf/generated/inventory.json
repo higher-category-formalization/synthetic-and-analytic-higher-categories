@@ -209,8 +209,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 67,
-      "lean_decl_count": 386,
+      "lean_file_count": 68,
+      "lean_decl_count": 394,
       "rzk_files": [],
       "lean_files": [
         {
@@ -771,6 +771,19 @@
           "decls": [
             "hornSubfamilyHasSmallObjectArgument",
             "collapse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean",
+          "decls": [
+            "prefixPointOrdinalIso",
+            "prefixPointOrdinalIso_value",
+            "pointInl_value",
+            "pointInr_value",
+            "inlPoint_value",
+            "inrPoint_value",
+            "tensorHomOf_point_delta",
+            "tensorHomOf_delta_point"
           ]
         },
         {
