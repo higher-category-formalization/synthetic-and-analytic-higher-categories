@@ -156,8 +156,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 57,
-      "lean_decl_count": 323,
+      "lean_file_count": 58,
+      "lean_decl_count": 330,
       "rzk_files": [],
       "lean_files": [
         {
@@ -388,6 +388,18 @@
             "alternatingSimplex_vertices",
             "alternatingSimplex_nonDegenerate",
             "nonDegenerateEquivBool"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean",
+          "decls": [
+            "CoherentSquare",
+            "squareConeEquiv",
+            "squareCoconeEquiv",
+            "IsPullbackSquare",
+            "IsPushoutSquare",
+            "isPullbackSquare_iff_isLimitCone",
+            "isPushoutSquare_iff_isColimitCocone"
           ]
         },
         {

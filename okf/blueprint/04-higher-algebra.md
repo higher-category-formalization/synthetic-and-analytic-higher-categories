@@ -30,6 +30,12 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zc-pointed-functors.rzk.md::ap-hom-zero-morphism
   - external/rzk-formalizations/src/categories/99zd-pointed-nullhomotopies.rzk.md::ap-hom-nullhomotopy
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareConeEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareCoconeEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::IsPullbackSquare
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::IsPushoutSquare
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::isPullbackSquare_iff_isLimitCone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::isPushoutSquare_iff_isColimitCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_cospanCone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_spanCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso
@@ -112,6 +118,8 @@ For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_prese
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
 
 `isPushout_cospanCone` and `isPushout_spanCocone` express the left cone on the cospan and the right cone on the span as pushouts of the same diagonal. The resulting `fiberCofiberSquareShapeIso` identifies the two shapes in same-universe simplicial sets. Its two triangle equations preserve the paths through the upper-right and lower-left corners, so both universal properties can use the same coherent square. Cnossen, Lemma 1.7.13, Exercise 1.7.14, Convention 1.7.15 and Definition 1.7.16. Barwick (2016), Definition 2.5. [lean-formalizations#73](https://github.com/higher-category-formalization/lean-formalizations/pull/73)
+
+Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal properties on the same coherent square. The cone equivalence restricts to the cospan. The cocone equivalence restricts to the span after precomposing with the inverse shape map. Both characterizations recover an arbitrary supplied cone or cocone. The shape and ambient simplicial set share a universe and the predicates have their categorical interpretation on quasicategories. Cnossen, Convention 1.7.15, Definition 1.7.16 and Theorem 4.2.2. [lean-formalizations#76](https://github.com/higher-category-formalization/lean-formalizations/pull/76)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
