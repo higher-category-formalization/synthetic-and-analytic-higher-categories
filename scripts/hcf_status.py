@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Thin stdlib-only CLI client for hcf-status-service.
 
-Environment variables:
+Environment variables (read from OS env first, then fallback to local `.env` or `~/.config/hcf/status.env`):
   HCF_STATUS_URL    Base URL (default: https://hcf-status-service.evenstar.workers.dev)
   HCF_STATUS_TOKEN  Shared Bearer token (required for claim/renew/release/event)
 
@@ -18,15 +18,66 @@ from __future__ import annotations
 import argparse
 import json
 import os
+from pathlib import Path
 import sys
 import urllib.error
 import urllib.request
 
 DEFAULT_URL = "https://hcf-status-service.evenstar.workers.dev"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _parse_env_file(path: Path) -> dict[str, str]:
+    values: dict[str, str] = {}
+    if not path.is_file():
+        return values
+    try:
+        for raw_line in path.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("export "):
+                line = line[len("export "):].strip()
+            if "=" not in line:
+                continue
+            key, val = line.split("=", 1)
+            key = key.strip()
+            val = val.strip()
+            if len(val) >= 2 and val[0] == val[-1] and val[0] in ("'", '"'):
+                val = val[1:-1]
+            if key:
+                values[key] = val
+    except OSError:
+        return values
+    return values
+
+
+def load_setting(name: str, default: str = "") -> str:
+    direct = os.environ.get(name, "").strip()
+    if direct:
+        return direct
+    candidates = [
+        Path.cwd() / ".env",
+        REPO_ROOT / ".env",
+        Path.home() / ".config" / "hcf" / "status.env",
+    ]
+    seen: set[Path] = set()
+    for path in candidates:
+        try:
+            resolved = path.resolve()
+        except OSError:
+            resolved = path
+        if resolved in seen:
+            continue
+        seen.add(resolved)
+        val = _parse_env_file(path).get(name, "").strip()
+        if val:
+            return val
+    return default
 
 
 def request_json(method: str, path: str, body: dict | None = None, auth: bool = False) -> tuple[int, dict]:
-    base = os.environ.get("HCF_STATUS_URL", DEFAULT_URL).rstrip("/")
+    base = load_setting("HCF_STATUS_URL", DEFAULT_URL).rstrip("/")
     url = f"{base}{path}"
     headers = {
         "Accept": "application/json",
@@ -37,9 +88,13 @@ def request_json(method: str, path: str, body: dict | None = None, auth: bool = 
         data = json.dumps(body).encode("utf-8")
         headers["Content-Type"] = "application/json"
     if auth:
-        token = os.environ.get("HCF_STATUS_TOKEN", "").strip()
+        token = load_setting("HCF_STATUS_TOKEN")
         if not token:
-            print("ERROR: HCF_STATUS_TOKEN environment variable is required for write calls.", file=sys.stderr)
+            print(
+                "ERROR: HCF_STATUS_TOKEN is required for write calls "
+                "(set env var or place HCF_STATUS_TOKEN=... in .env or ~/.config/hcf/status.env).",
+                file=sys.stderr,
+            )
             raise SystemExit(2)
         headers["Authorization"] = f"Bearer {token}"
 
