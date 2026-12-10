@@ -1234,8 +1234,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 141,
-      "rzk_decl_count": 1595,
+      "rzk_file_count": 142,
+      "rzk_decl_count": 1604,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3678,6 +3678,21 @@
           "title": "The binary coproduct comparison is an isomorphism",
           "decls": [
             "is-iso-coproduct-to-product-comparison"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zn-exact-functors.rzk.md",
+          "title": "Exact maps and coherent squares",
+          "decls": [
+            "ap-hom-square-path",
+            "preserves-square-property",
+            "preserves-zero-objects-segal-map",
+            "preserves-pullback-squares-segal-map",
+            "preserves-pushout-squares-segal-map",
+            "is-square-exact-segal-map",
+            "iff-preserves-pullback-pushout-squares-segal-map",
+            "iff-square-exact-preserves-pullbacks-segal-map",
+            "iff-square-exact-preserves-pushouts-segal-map"
           ]
         }
       ],
