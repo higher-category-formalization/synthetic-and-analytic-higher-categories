@@ -52,6 +52,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertices.lean::finalVertices_eq_bot_or_contractibleKan
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneVertices.lean::innerAnodyneExtensions.bijective_app_zero
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean::innerAnodyneExtensions.rlp_pre
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinStdIso
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -71,6 +72,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 |---|---|---|---|---|
 | Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
 | Space of final vertices (HTT Prop. 1.2.12.9) | — | **Proved**: `finalVertices_eq_bot_or_contractibleKan` | Quasicategory / `SSet` | The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3. |
+| Simplicial joins (HTT Def. 1.2.8.1) | — | **Constructed**: `simplicialJoinBifunctor`, `simplicialJoinStdIso` | `SSet` | The join applies to arbitrary same-universe simplicial sets, with inclusions given by the ordered blocks on representables. The construction supplies the joins used for cones and slices. |
 | Vertex invariant for inner anodyne extensions (CIS-1) | — | **Proved**: `SSet.innerAnodyneExtensions.bijective_app_zero` | `SSet` | An inner anodyne map between arbitrary simplicial sets is bijective in degree zero. This supplies the vertex condition for the comparison with categorical equivalences in [CIS-1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). |
 | Restriction along inner anodyne extensions (CIS-1) | — | **Proved**: [`SSet.innerAnodyneExtensions.rlp_pullbackObjObjπ`](https://github.com/higher-category-formalization/lean-formalizations/blob/05af4438e44902ea4240755f8f353ca7c0224e67/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean#L29), `rlp_pre` | `SSet` / quasicategory | For inner anodyne $A\to B$ and inner fibration $X\to Y$, the pullback-hom $X^B\to X^A\times_{Y^A}Y^B$ lifts against every monomorphism. At terminal base this gives restriction $Q^B\to Q^A$ for each quasicategory $Q$. |
 | Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |

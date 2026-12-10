@@ -29,8 +29,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 8,
-      "lean_decl_count": 43,
+      "lean_file_count": 9,
+      "lean_decl_count": 60,
       "rzk_files": [],
       "lean_files": [
         {
@@ -109,6 +109,28 @@
             "leftFibrations_le_innerFibrations",
             "rightFibrations_le_innerFibrations",
             "terminalVertexInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean",
+          "decls": [
+            "AugmentedSSet",
+            "terminalAugmentation",
+            "augmentedOrdinalSum",
+            "augmentedJoinBifunctor",
+            "augmentedJoinIsPointwiseLeftKanExtension",
+            "simplicialJoinBifunctor",
+            "simplicialJoin",
+            "simplicialJoinInl",
+            "simplicialJoinInr",
+            "terminalAugmentationStdIso",
+            "augmentedStdPairIso",
+            "augmentedJoinStdUnit",
+            "augmentedJoinStdIso",
+            "augmentedJoinStdIso_fac",
+            "simplicialJoinStdIso",
+            "simplicialJoinStdIso_inl",
+            "simplicialJoinStdIso_inr"
           ]
         },
         {
