@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 90,
-      "lean_decl_count": 546,
+      "lean_file_count": 91,
+      "lean_decl_count": 550,
       "rzk_files": [],
       "lean_files": [
         {
@@ -999,6 +999,15 @@
             "shiftedFaces_sup_base",
             "prefixPointJoinHorn_image",
             "prefixPointJoinHorn_sup_base"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHornIntersection.lean",
+          "decls": [
+            "preimage_face_delta",
+            "prefixPointJoinHorn_preimage_base",
+            "image_preimage_eq_inf_range",
+            "prefixPointJoinHorn_inf_base"
           ]
         },
         {
