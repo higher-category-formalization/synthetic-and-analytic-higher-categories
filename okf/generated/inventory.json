@@ -371,7 +371,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 128,
-      "lean_decl_count": 871,
+      "lean_decl_count": 874,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1002,6 +1002,9 @@
             "leftFibrations_iff_op_rightFibrations",
             "opOpArrowIso",
             "rightFibrations_iff_op_leftFibrations",
+            "innerHornIndex_rev",
+            "innerFibrations_iff_op_innerFibrations",
+            "quasicategory_op",
             "leftAnodyneExtensions_iff_op_rightAnodyneExtensions"
           ]
         },

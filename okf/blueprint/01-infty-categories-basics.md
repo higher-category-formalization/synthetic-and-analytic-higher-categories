@@ -141,6 +141,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean::simplicialJoinOpIso_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::leftJoinExtensionsOpIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::leftJoinExtensionsOpIso_projection
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::innerFibrations_iff_op_innerFibrations
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::quasicategory_op
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::rightFibrations_iff_op_leftFibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean::tensorHomOf_id_delta
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
@@ -216,6 +219,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Augmented simplicial join reversal (HTT Def. 1.2.8.1, CIS-1) | — | **Proved**: `augmentedJoinReverseIso`, `augmentedJoinReverseIso_app_unit`, `augmentedJoinReverseIso_naturality` | Augmented simplicial sets | Opposite reversal identifies the actual augmented join with the join of the exchanged reversed presheaves. The comparison exchanges the inputs of the defining Kan extension unit and is natural in both presheaves. |
 | Opposite of the ordinary simplicial join (HTT §§1.2.1, 1.2.8, CIS-1) | — | **Proved**: `simplicialJoinOpIso`, `simplicialJoinOpIso_inl`, `simplicialJoinOpIso_inr`, `simplicialJoinOpIso_naturality` | `SSet` | The opposite of the actual join is the join of the exchanged opposite factors, with the two canonical inclusions interchanged naturally. |
 | Opposite duality for simplicial slices (HTT Prop. 1.2.9.2, CIS-1) | — | **Proved**: `leftJoinExtensionsOpIso`, `leftJoinExtensionsOpIso_projection` | `SSet` | The actual opposite of an overcategory is the undercategory of the opposite diagram. The simplicial comparison intertwines the two ambient projections. |
+| Inner fibrations under opposite (HTT §§1.2.1, 2.0, CIS-1) | — | **Proved**: `innerFibrations_iff_op_innerFibrations`, `quasicategory_op` | `SSet` | Reversing simplices exchanges interior horn indices and preserves and reflects the inner fibration lifting property. The opposite of a quasicategory is a quasicategory. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
 | Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |
