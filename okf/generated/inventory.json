@@ -97,7 +97,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 23,
-      "lean_decl_count": 152,
+      "lean_decl_count": 154,
       "rzk_files": [],
       "lean_files": [
         {
@@ -295,6 +295,8 @@
             "leftJoinExtensions",
             "leftJoinExtensionsSimplexEquiv",
             "leftJoinExtensionsProjection",
+            "joinExtensionsArrow",
+            "leftJoinExtensionsArrow",
             "joinPoints_inl",
             "joinPoints_inr",
             "not_reversesWalkingArrow"
