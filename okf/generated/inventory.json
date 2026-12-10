@@ -1086,7 +1086,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 138,
-      "rzk_decl_count": 1590,
+      "rzk_decl_count": 1591,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3391,7 +3391,8 @@
           "path": "external/rzk-formalizations/src/categories/99x-pushout-descent-apex.rzk.md",
           "title": "The common-apex square in pushout descent",
           "decls": [
-            "is-equiv-gap-of-canonical-pushout-descent-apex-left"
+            "is-equiv-gap-of-canonical-pushout-descent-apex-left",
+            "is-equiv-gap-of-canonical-pushout-descent-apex-right"
           ]
         },
         {
