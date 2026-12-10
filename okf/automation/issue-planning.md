@@ -1,6 +1,6 @@
 ---
 type: workflow
-title: Planning Issues Backwards from Theorems and Book Proposals
+title: Planning the Main Blueprint and Cross-Lane Issues
 description: How Dot selects a mathematical goal, identifies missing prerequisites, and issues work across mathematics, type theory, and proof checking.
 tags:
   - automation
@@ -9,7 +9,19 @@ tags:
 updated: "2026-12-10"
 ---
 
-# Planning Issues Backwards from Theorems and Book Proposals
+# Planning the Main Blueprint and Cross-Lane Issues
+
+## From a project goal to a Blueprint draft and lane Issues
+
+Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
+
+| What Dot finds | What Dot drafts on the Hub | Who carries it forward |
+|---|---|---|
+| A project goal lacks a milestone with a checkable conclusion, or a cross-track dependency is unclear | A `kind:work-unit` / `lane:blueprint` Issue under the relevant track. Name the target OKF section and include a draft conclusion, source, model and hypotheses, immediate dependencies, consuming tracks and evidence that would establish completion. Identify the specific question if a field is unresolved. | D checks the sources and declarations and drafts the capstone or model/hypotheses change. E integrates the Hub update. |
+| An existing milestone already specifies the result | One Issue per missing, independently reviewable result in its owning repository. Link the milestone, prerequisites and the downstream proof step. Mark a unit ready when its direct prerequisites are available. | A owns synthetic Rzk proofs, B owns analytic Lean mathematics, C owns core judgments, checking and semantics. Independent branches can proceed together. |
+| A child PR has merged | Its handoff identifies the existing milestone and the declaration that now satisfies a prerequisite. | E syncs the pin and inventory, updates the relevant Blueprint and log, and runs the Hub checks. Dot then re-evaluates the dependent Issues. |
+
+For example, transporting covariant Yoneda into complete Segal spaces spans Tracks 00, 02 and 05. D compares the source and target evaluation maps and their hypotheses. The existing synthetic proof in A supplies the source. B supplies the CSS definitions (see #3) and the analytic evaluation map. C supplies verification and a sound interpretation of the fragment used by that proof (see #5 for part of the core rules). The transport theorem needs these results **and** an identification of the interpreted map with the analytic one. Check the actual declarations before issuing any of these tasks. A lane whose contribution is already available can be cited directly.
 
 ## What counts as reaching the goal?
 

@@ -18,7 +18,7 @@ Canonical prompt templates for multi-agent formalization across `higher-category
 
 See also: [Parallel Multi-Lane Workflow](parallel-workflow.md) · [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) · [Mechanical Verification Gates](verification-gates.md).
 
-For autonomous Issue creation, use [Planning Issues Backwards from Theorems and Book Proposals](issue-planning.md). Apply it whenever a prompt below calls for new Issues. Suggested batch sizes describe possible output when enough distinct, justified tasks exist.
+For autonomous Issue creation, use [Planning the Main Blueprint and Cross-Lane Issues](issue-planning.md). Apply it whenever a prompt below calls for new Issues. Suggested batch sizes describe possible output when enough distinct, justified tasks exist.
 
 ---
 
@@ -94,9 +94,12 @@ Read AGENTS.md, okf/org/repository-topology.md, okf/blueprint/index.md, okf/open
 
 ---
 
-## 8. Dot planner for Blueprint and book/paper Issues
+## 8. Dot planner for the main Blueprint and cross-lane Issues
 
 ```text
-Plan for every section of each adopted book or paper unless its scope was explicitly narrowed. Use the source coverage record to find outstanding results, including those outside the dependency chain of a major theorem. Reconcile each section with checked declarations before reporting the work complete.
-Read AGENTS.md, okf/index.md and okf/automation/issue-planning.md. Apply its decision procedure to the live Hub Blueprint, open problems, book/paper proposals and their recorded decisions. Select an active theorem, type-theoretic result or checker capability, give its acceptance criterion, and work backwards to missing prerequisites. Consult pinned declarations, target main, open/closed Issues and open PRs. Reuse shared work across consumers. Open a ready work unit only for an uncovered, independently reviewable result with available prerequisites. If a necessary comparison is unresolved, specify the exact Lane D question. Keep book-only implementation tied to adopted scope. Report the consumer, the dependency it needs, the evidence checked, and the Issue created or reused; report zero new Issues when appropriate. This is an Issue-planning run; claiming work, implementing proofs and integrating PRs belong to the worker and integrator prompts.
+Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md and okf/automation/issue-planning.md. Start from the project's HTT/HA, type-theory and theorem-prover goals across Tracks 00–05. Select a result, state its acceptance criterion, and trace its dependencies across lanes.
+
+If the milestone or its model correspondence needs drafting, open or reuse a bounded Lane D Blueprint Issue with the proposed track edit and the evidence needed to settle it. Where an existing milestone is precise, open or reuse work units directly in the Hub queue for Lane A (Rzk), B (analytic Lean) or C (core, checker and semantics). Check pinned declarations, target main, open/closed Issues and open PRs. Assign ready only to independent work whose direct prerequisites are available. E integrates reviewed results serially. Report the milestone, the dependency each unit supplies, the evidence checked and the Issues created or reused; zero new Issues is a valid outcome.
+
+Include adopted books and papers as downstream goals with section-by-section coverage, including results outside capstone dependency chains. Reconcile each section with checked declarations before reporting the work complete. Planning ends at the Issue handoff; use the worker and integrator prompts for execution.
 ```
