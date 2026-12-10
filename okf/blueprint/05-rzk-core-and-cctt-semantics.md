@@ -17,7 +17,12 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
   - external/rzk-lean-core/RzkCore/Universe.lean::LevelConstraint.check_sound
   - external/rzk-lean-core/RzkCore/Cube.lean::CubeTyping
+  - external/rzk-lean-core/RzkCore/Cube.lean::CubeSubst
+  - external/rzk-lean-core/RzkCore/Cube.lean::CubeTyping.subst
+  - external/rzk-lean-core/RzkCore/Cube.lean::checkCubeTyping
+  - external/rzk-lean-core/RzkCore/Cube.lean::checkCubeTyping_sound
   - external/rzk-lean-core/RzkCore/Tope.lean::TopeEntails
+  - external/rzk-lean-core/RzkCore/Tope.lean::TopeEntails.subst
   - external/rzk-lean-core/RzkCore/Tope.lean::TopeCert
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_sound
@@ -42,8 +47,8 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 
 1. **`RzkCore` (strictly Mathlib-free — fast build, minimal TCB)**:
    - **Universe layer**: Predicative object-level universe expressions (`zero`, `succ`, `max`, `var`) and decidable constraint checker, eliminating upstream Rzk's `U : U` paradox and separating object universes from MPL theorem schemas.
-   - **Cube layer ($\Xi$)**: Directed interval `𝕀`, unit cube `1`, cube products, and cube substitution.
-   - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$ and executable certificate checker `verifyTopeCert` with soundness proof (aligned with Ahrens's tope certificate research).
+   - **Cube layer ($\Xi$)**: Directed interval `𝕀`, unit cube `1`, cube products, executable typechecking (`checkCubeTyping_sound` / completeness / uniqueness), and well-typed cube substitution (`CubeSubst`, `CubeTyping.subst`).
+   - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$, cube-substitution preservation (`TopeEntails.subst`), and executable certificate checker `verifyTopeCert` covering all 16 rules including interval endpoints (`leZero`, `leOne`) with soundness proof `verifyTopeCert_sound` (aligned with Ahrens's tope certificate research).
    - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`).
 
 2. **`Semantics` (Path 2 — CCTT Direct Semantics + Bisimplicial Model)**:
