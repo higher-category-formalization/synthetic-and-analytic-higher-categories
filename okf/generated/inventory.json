@@ -282,8 +282,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 108,
-      "lean_decl_count": 697,
+      "lean_file_count": 109,
+      "lean_decl_count": 706,
       "rzk_files": [],
       "lean_files": [
         {
@@ -343,6 +343,20 @@
             "externalProductTensorIso",
             "realizationTensorLeftIso",
             "coherentNerveMappingSpaceExternalStandardSimplexIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveMatching.lean",
+          "decls": [
+            "weightedSimplexEquiv",
+            "weightedSimplexEquiv_apply",
+            "coherentNerveWeightedLimitIso",
+            "coherentNerveWeightedLimitIso_natural_weight",
+            "coherentNerveLevelIso",
+            "coherentNerveMatchingIso_square",
+            "coherentNerveMatchingArrowIso",
+            "coherentNerve_isReedyFibrant_iff",
+            "coherentNerve_isReedyFibrant_of_categoricalFibrations"
           ]
         },
         {
