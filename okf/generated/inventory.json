@@ -88,8 +88,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 14,
-      "lean_decl_count": 90,
+      "lean_file_count": 15,
+      "lean_decl_count": 94,
       "rzk_files": [],
       "lean_files": [
         {
@@ -100,6 +100,15 @@
             "BisimplicialSet",
             "IsSegalSpaceSpec",
             "IsCompleteSegalSpaceSpec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean",
+          "decls": [
+            "HomotopyTwoCategory",
+            "of",
+            "twoCellEquiv",
+            "exists_edge"
           ]
         },
         {

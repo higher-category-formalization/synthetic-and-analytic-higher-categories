@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-10"
+updated: "2026-12-11"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -21,6 +21,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::BisimplicialSet
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsSegalSpaceSpec
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsCompleteSegalSpaceSpec
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::HomotopyTwoCategory
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::exists_edge
 ---
 
 # 00. Foundations & Models of $(\infty,1)$-Categories
@@ -42,6 +44,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | $\infty$-groupoid / discrete type | `is-discrete` (`07-discrete.rzk.md`) | Mathlib `KanComplex`; discrete CSS | Kan / CSS | Local w.r.t. $\Delta^1 \to 1$ |
 | Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
 | Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |
+| Homotopy 2-category | — | `HomotopyTwoCategory` and `HomotopyTwoCategory.exists_edge` | Simplicially enriched ordinary categories | The strict bicategory keeps the original objects and 1-cells and applies the homotopy category functor to each simplicial hom. A quasicategorical hom has a representative edge for each 2-cell with the given endpoints. [Riehl–Verity §1.4, Lean PR #17](https://github.com/higher-category-formalization/lean-formalizations/pull/17) |
 
 ## Downstream & External Prior Art
 
