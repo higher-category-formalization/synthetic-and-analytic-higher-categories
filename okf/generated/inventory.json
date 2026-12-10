@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 85,
-      "lean_decl_count": 523,
+      "lean_file_count": 86,
+      "lean_decl_count": 526,
       "rzk_files": [],
       "lean_files": [
         {
@@ -383,7 +383,15 @@
             "horizontalColumnFunctor",
             "verticalSimplexCopowerAdjunction",
             "verticalSimplexAdjunction",
+            "verticalSimplexAdjunction_counit_app_apply",
             "externalStandardSimplexZeroIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/VerticalSimplexMates.lean",
+          "decls": [
+            "externalStandardSimplexFunctors",
+            "externalStandardSimplexFunctors_map_mate"
           ]
         },
         {
