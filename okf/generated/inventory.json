@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 81,
-      "lean_decl_count": 500,
+      "lean_file_count": 82,
+      "lean_decl_count": 502,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1070,6 +1070,13 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdEvaluation.lean",
+          "decls": [
+            "augmentedJoinStdUnit_apply",
+            "augmentedJoinStdIso_apply_index"
           ]
         },
         {
