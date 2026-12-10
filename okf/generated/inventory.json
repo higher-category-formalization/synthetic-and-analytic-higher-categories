@@ -19,8 +19,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 5,
-      "lean_decl_count": 33,
+      "lean_file_count": 6,
+      "lean_decl_count": 40,
       "rzk_files": [],
       "lean_files": [
         {
@@ -60,6 +60,18 @@
             "isFinal_stdSimplexOne_one",
             "not_isFinal_stdSimplexOne_zero",
             "isFinal_constFunctor_stdSimplexOne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertices.lean",
+          "decls": [
+            "finalVertices",
+            "mem_finalVertices_obj_zero",
+            "finalVertices_eq_bot_iff",
+            "finalVertices_boundaryFilling",
+            "finalVertices_trivialFibration",
+            "finalVertices_kanComplex",
+            "finalVertices_eq_bot_or_contractibleKan"
           ]
         },
         {

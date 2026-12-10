@@ -42,3 +42,4 @@ updated: "2026-12-11"
 
 - Integrated the Track 03 cardinal bounds on simplicial diagrams, with the finite case at $\aleph_0$ and descent along monomorphisms. Lean 4.35.0 build, axiom audit, and independent review all passed. [lean-formalizations#4](https://github.com/higher-category-formalization/lean-formalizations/pull/4)
 - Integrated the Track 02 left and right fibration classes, their anodyne classes, and closure of left/right fibrations under composition and base change. [lean-formalizations#3](https://github.com/higher-category-formalization/lean-formalizations/pull/3)
+- Integrated HTT Proposition 1.2.12.9 in Track 01. The full space of strongly final vertices is empty or a contractible Kan complex, with contractibility expressed by the trivial terminal projection. [lean-formalizations#2](https://github.com/higher-category-formalization/lean-formalizations/pull/2)

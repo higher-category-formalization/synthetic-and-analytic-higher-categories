@@ -49,6 +49,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor_quasicategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_stdSimplexOne_one
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::not_isFinal_stdSimplexOne_zero
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertices.lean::finalVertices_eq_bot_or_contractibleKan
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -67,6 +68,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
 |---|---|---|---|---|
 | Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
+| Space of final vertices (HTT Prop. 1.2.12.9) | — | **Proved**: `finalVertices_eq_bot_or_contractibleKan` | Quasicategory / `SSet` | The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3. |
 | Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |
 | Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | Assumes right adjoint to diagonal functor; evaluation yields counit cone |
 | Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`) | Planned (HTT §4.1.3 / Kerodon §§7.2.1–7.2.3; Issue #2) | Quasicategory / CSS | Rzk: `FunExt` (and `ExtExt`/Segalness for `05`; `81a`/`81b` need only `FunExt` for realised inner horn & interval endpoint cofinality); quantification over discrete `(S : U)` |
