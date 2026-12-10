@@ -27,6 +27,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99m-locality-of-reflective-sequential-colimits.rzk.md::realised-reflective-sequential-colimit-has-reflection-property
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CardinalSmallness.lean::isKappaSmall_aleph0_iff
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CardinalSmallness.lean::IsKappaSmall.vertexRange
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isFiltered_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isKappaFiltered_of_retract
