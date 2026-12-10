@@ -36,6 +36,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegeneracies.lean::simplicialJoinDegreeEquiv_mem_degenerate
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSmallness.lean::simplicialJoinNondegenerateEmbedding
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSmallness.lean::IsKappaSmall.join
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAssociativity.lean::simplicialJoinInl_comp_associator
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isFiltered_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isKappaFiltered_of_retract
@@ -86,6 +87,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Ordinal maps in join simplices (HTT Def. 1.2.8.1 and Lem. 5.3.1.21) | The join sizes are measured on nondegenerate simplices. | The vertex map of an ordered sum is surjective exactly when both block maps are surjective, including empty blocks. The ordered sum of two ordinary epimorphisms is an epimorphism. |
 | **HTT-2** | Degenerate blocks in joins (HTT Def. 1.2.8.1 and Lem. 5.3.1.21) | Ordinary block degeneracy is Mathlib simplicial-set degeneracy. | A degeneration in either factor of a cut makes the corresponding simplex of the actual join degenerate. The other block can be empty. |
 | **HTT-2** | Join smallness (HTT Lem. 5.3.1.21) | The size counts nondegenerate simplices in all degrees and is strictly less than an infinite $\kappa$. | A nondegenerate join simplex is determined by two blocks, each empty or carrying a nondegenerate simplex. The resulting injection proves `IsKappaSmall.join`. |
+| **HTT-2** | Join reassociation and slice inclusions (HTT Lem. 5.3.1.21) | The two bracketings use the actual joins. | The associator carries the left pair inclusion to the join of the identity of the first factor and the inclusion of the middle factor. |
 | **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), common-apex pullbacks for the canonical projection along both composites (`99x`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
