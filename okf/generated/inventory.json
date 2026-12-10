@@ -262,8 +262,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 99,
-      "lean_decl_count": 634,
+      "lean_file_count": 100,
+      "lean_decl_count": 640,
       "rzk_files": [],
       "lean_files": [
         {
@@ -391,6 +391,17 @@
             "horn.hom_to_const_eq",
             "horn.constHomEquiv",
             "fibration_of_const"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidAdjunction.lean",
+          "decls": [
+            "ordinalGroupoidRealization",
+            "ordinalGroupoidSingular",
+            "ordinalGroupoidSingularComparison",
+            "ordinalGroupoidAdjunction",
+            "ordinalGroupoidRealizationStdSimplexIso",
+            "coherentNerve_eq_ordinalGroupoidSingular"
           ]
         },
         {
