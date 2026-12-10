@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 3,
-      "lean_decl_count": 21,
+      "lean_file_count": 4,
+      "lean_decl_count": 29,
       "rzk_files": [],
       "lean_files": [
         {
@@ -38,6 +38,19 @@
             "addOne",
             "linearHomotopy",
             "quadraticHomotopy"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyClassUnits.lean",
+          "decls": [
+            "EndpointHomotopic.of_reparam",
+            "affineTime",
+            "trans_refl_endpointHomotopic",
+            "refl_trans_endpointHomotopic",
+            "HomotopyClass.refl",
+            "HomotopyClass.refl_concat",
+            "HomotopyClass.concat_refl",
+            "intervalHomotopy"
           ]
         },
         {
