@@ -97,7 +97,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 25,
-      "lean_decl_count": 167,
+      "lean_decl_count": 171,
       "rzk_files": [],
       "lean_files": [
         {
@@ -178,7 +178,11 @@
             "categoricalEquivalence_of_rlp_monomorphisms",
             "innerAnodyneExtensions.categoricalEquivalence",
             "coherentIso.categoricalEquivalence_sourceInclusion",
-            "coherentIso.not_innerAnodyne_sourceInclusion"
+            "coherentIso.not_innerAnodyne_sourceInclusion",
+            "categoricalAnodyneExtensions",
+            "categoricalFibrations",
+            "coherentSource_categoricalAnodyne",
+            "categoricalFibrations_le_quasicategoryIsofibrations"
           ]
         },
         {
