@@ -262,8 +262,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 98,
-      "lean_decl_count": 625,
+      "lean_file_count": 99,
+      "lean_decl_count": 634,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1326,6 +1326,20 @@
             "suffixPointJoinHorn_range",
             "suffixPointJoinHorn_image",
             "suffixPointJoinHorn_sup_base"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean",
+          "decls": [
+            "joinedHornMap",
+            "joinedHornMap_sup_base",
+            "joinedHornMap_preimage_base",
+            "joinedHornMap_inf_base",
+            "suffixPointJoinHornToHorn",
+            "suffixPointJoinBaseToHorn",
+            "suffixPointJoinHornToHorn_",
+            "suffixPointJoinBaseToHorn_",
+            "suffixPointJoinHorn_isPushout"
           ]
         },
         {
