@@ -54,6 +54,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zl-product-coordinate-squares.rzk.md::product-coordinate-square-is-pullback-and-stable-pushout
   - external/rzk-formalizations/src/categories/99zm-binary-semiadditivity.rzk.md::is-iso-coproduct-to-product-comparison
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::ZeroEdgeFactorization
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::zeroEdgeFactorization
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::rightMappingSpaceZeroVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean::rightMappingSpaceVertexEquiv_zeroVertex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso_hom_fst
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean::rightMappingSpaceProductIso_hom_snd
@@ -201,6 +205,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `rightMappingSpaceMap` sends a map of same-universe ambient simplicial sets to a map of right mapping simplicial sets with both endpoints mapped. It acts by postcomposition in the join description for every test shape and preserves the actual identity and composition maps. Lurie HTT §1.2.2. Cnossen, §1.7 and Lemma 4.1.7. [lean-formalizations#99](https://github.com/higher-category-formalization/lean-formalizations/pull/99)
 
 `rightMappingSpaceProductIso` identifies the right mapping simplicial set between paired vertices in a Cartesian product with the product of the two right mapping simplicial sets. Its two components are the actual maps induced by the ambient projections. The inverse pairs the two join maps for every test simplicial set. All simplicial sets share a universe. This is the product comparison used in the representable arguments of Cnossen, Definition 1.7.1 and §4.1. [lean-formalizations#107](https://github.com/higher-category-formalization/lean-formalizations/pull/107)
+
+`zeroEdgeFactorization` chooses an actual edge through a specified zero vertex of a quasicategory, with both factor edges and the composition triangle. `rightMappingSpaceZeroVertex` is the vertex corresponding to this edge under `rightMappingSpaceVertexEquiv`. The result uses the inner 2-horn filler in the ambient quasicategory and provides the base vertex for the pointed comparison. Lurie HA Remark 1.1.1.3 and Definition 1.1.1.6. Cnossen, Definitions 4.1.1 and 4.1.5 and Lemma 4.1.7. [lean-formalizations#112](https://github.com/higher-category-formalization/lean-formalizations/pull/112)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 87,
-      "lean_decl_count": 534,
+      "lean_file_count": 88,
+      "lean_decl_count": 538,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1215,6 +1215,15 @@
             "walkingIdempotentCocone",
             "idempotentEdge",
             "identityEdge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ZeroEdges.lean",
+          "decls": [
+            "ZeroEdgeFactorization",
+            "zeroEdgeFactorization",
+            "rightMappingSpaceZeroVertex",
+            "rightMappingSpaceVertexEquiv_zeroVertex"
           ]
         },
         {
