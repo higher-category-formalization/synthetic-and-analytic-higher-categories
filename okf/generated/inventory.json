@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 84,
-      "lean_decl_count": 520,
+      "lean_file_count": 85,
+      "lean_decl_count": 523,
       "rzk_files": [],
       "lean_files": [
         {
@@ -989,6 +989,14 @@
             "quasicategoryReplacementUnit",
             "innerAnodyneExtensions_quasicategoryReplacementUnit",
             "categoricalEquivalences_quasicategoryReplacement_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceProducts.lean",
+          "decls": [
+            "rightMappingSpaceProductIso",
+            "rightMappingSpaceProductIso_hom_fst",
+            "rightMappingSpaceProductIso_hom_snd"
           ]
         },
         {
