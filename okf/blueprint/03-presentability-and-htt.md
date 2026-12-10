@@ -35,6 +35,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isKappaFiltered_iff_of_iso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::isKappaSmall_const_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::constHomEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean::exists_upperBound_of_isKappaFiltered_nerve
 ---
 
 # 03. Presentability & Higher Topos Theory (HTT)
@@ -62,7 +63,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | Stage | Target Theorems | Synthetic (Rzk) Path | Analytic (Lean 4) Path |
 |---|---|---|---|
 | **HTT-1** | Universal property of $\mathcal{P}(\mathcal{C})$ | Built on `yoneda-lemma` + `pointwise-left-kan` + `S-is-rezk-II` | Built on Track 01 Kan extensions + Track 02 Straightening |
-| **HTT-2** | $\mathrm{Ind}_\kappa$, accessible & presentable $\infty$-categories, AFT | Requires stratified universes (`okf/open-problems/universe-hierarchy-and-strict-stability.md`) | The simplicial diagram bound counts nondegenerate simplices across all degrees, agrees with finiteness at $\aleph_0$, and descends to simplicial subsets. `IsKappaFiltered` asks for right-cone extensions of every small diagram in the target universe. At $\aleph_0$ the shapes are finite, and a retraction of the right-cone inclusion supplies the extensions. Filteredness descends to simplicial retracts and smaller regular cardinals. |
+| **HTT-2** | $\mathrm{Ind}_\kappa$, accessible & presentable $\infty$-categories, AFT | Requires stratified universes (`okf/open-problems/universe-hierarchy-and-strict-stability.md`) | The simplicial diagram bound counts nondegenerate simplices across all degrees, agrees with finiteness at $\aleph_0$, and descends to simplicial subsets. `IsKappaFiltered` asks for right-cone extensions of every small diagram in the target universe. At $\aleph_0$ the shapes are finite, and a retraction of the right-cone inclusion supplies the extensions. Filteredness descends to simplicial retracts and smaller regular cardinals. A filtered poset nerve gives a common upper bound for each sufficiently small subset. |
 | **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies

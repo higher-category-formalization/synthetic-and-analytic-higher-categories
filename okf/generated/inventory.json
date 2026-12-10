@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 20,
-      "lean_decl_count": 135,
+      "lean_file_count": 21,
+      "lean_decl_count": 138,
       "rzk_files": [],
       "lean_files": [
         {
@@ -189,6 +189,14 @@
             "IsKappaFiltered.of_retract",
             "IsKappaFiltered.of_le",
             "isKappaFiltered_iff_of_iso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean",
+          "decls": [
+            "joinPoint_left",
+            "joinPoint_right",
+            "exists_upperBound_of_isKappaFiltered_nerve"
           ]
         },
         {
