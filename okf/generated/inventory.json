@@ -363,8 +363,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 119,
-      "lean_decl_count": 766,
+      "lean_file_count": 120,
+      "lean_decl_count": 778,
       "rzk_files": [],
       "lean_files": [
         {
@@ -760,6 +760,23 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean",
+          "decls": [
+            "rev",
+            "revCompRevIso",
+            "revEquivalence",
+            "vertexCount_rev",
+            "revTensorIso",
+            "homOrderHomEquiv_eqToHom_val",
+            "revTensorIso_val",
+            "homOrderHomEquiv_rev_val",
+            "revTensorIso_inl",
+            "revTensorIso_inr",
+            "revTensorIso_naturality",
+            "revTensorNatIso"
           ]
         },
         {

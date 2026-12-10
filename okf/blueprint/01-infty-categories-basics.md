@@ -128,6 +128,10 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftHornOvercategoryRestriction.lean::rlp_monomorphisms_leftJoinExtensionsRestrict_horn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryLeftFibration.lean::leftFibrations_joinExtensionsProjection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryLeftFibration.lean::quasicategory_joinExtensions
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revEquivalence
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorIso_inl
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorIso_inr
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalJoinReversal.lean::revTensorNatIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean::tensorHomOf_id_delta
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
@@ -199,6 +203,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Lifting against overcategory restriction (HTT §2.1.2, CIS-1) | — | **Proved**: `hasLiftingProperty_leftJoinExtensionsRestrict_of_isPushout` | `SSet` | For a quasicategory target, an inner-anodyne map from the actual joined pushout gives lifting against restriction of overcategories by the join–slice adjunction. |
 | Overcategory restriction along left horns (HTT §2.1.2, CIS-1) | — | **Proved**: `rlp_monomorphisms_leftJoinExtensionsRestrict_horn` | `SSet` | For a diagram on a standard simplex in a quasicategory, the actual restriction to a left horn has the right lifting property against every simplicial monomorphism. |
 | Arbitrary undercategory projection (HTT Cor. 2.1.2.2, CIS-1) | — | **Proved**: `leftFibrations_joinExtensionsProjection`, `quasicategory_joinExtensions` | Quasicategories | For any simplicial diagram in a quasicategory, the actual undercategory projects by a left fibration and its domain is a quasicategory. |
+| Augmented ordinal join reversal (HTT §§1.2.1, 1.2.8, CIS-1) | — | **Proved**: `revEquivalence`, `revTensorNatIso`, `revTensorIso_inl`, `revTensorIso_inr` | `AugmentedSimplexCategory` | Simplex reversal extends to the empty ordinal and identifies the reversed sum naturally with the sum of the exchanged reversed factors, including both canonical block maps. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
 | Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |
