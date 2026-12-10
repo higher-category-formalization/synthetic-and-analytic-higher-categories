@@ -1437,8 +1437,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 145,
-      "rzk_decl_count": 1626,
+      "rzk_file_count": 146,
+      "rzk_decl_count": 1629,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3936,6 +3936,15 @@
             "map-homotopy-pullback-of-cospans",
             "is-equiv-map-fiber-of-equivalent-cospan",
             "is-equiv-map-homotopy-pullback-of-equivalent-cospans"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zr-zero-objects-under-equivalences.rzk.md",
+          "title": "Zero objects under equivalences",
+          "decls": [
+            "iff-is-initial-image-is-equiv",
+            "iff-is-final-image-is-equiv",
+            "iff-is-zero-object-image-is-equiv"
           ]
         }
       ],
