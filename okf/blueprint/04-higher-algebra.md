@@ -22,6 +22,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99w-cofiber-squares.rzk.md::is-cofiber-square-with-zero-object
   - external/rzk-formalizations/src/categories/99w-cofiber-squares.rzk.md::equiv-hom-cofiber-is-cofiber-square
   - external/rzk-formalizations/src/categories/99x-suspension-loop.rzk.md::is-transposing-adj-suspension-loop
+  - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::has-chosen-stable-structure
+  - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::extend-morphism-to-exact-triangles
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
@@ -80,6 +82,8 @@ An isomorphism from a chosen initial object to a chosen final object makes the f
 | Cofiber squares. Lurie, *Higher Algebra*, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, *Stable Homotopy Theory and Higher Algebra*, Definition 4.1.5. | `is-cofiber-square-with-zero-object` uses the shared representable pushout condition. `equiv-hom-cofiber-is-cofiber-square` identifies each hom type out of the cofiber with the homotopy fiber of precomposition over the canonical zero morphism. [rzk-formalizations#6](https://github.com/higher-category-formalization/rzk-formalizations/pull/6) | `IsCofiberSquare` specializes `IsColimitCocone` to the outer horn with common source and fixes the lower-left vertex to be zero. `IsCofiberSquare.exists_comparison` produces an edge from the cofiber cocone in the slice. [lean-formalizations#51](https://github.com/higher-category-formalization/lean-formalizations/pull/51) | Rzk uses a Segal type, explicit `ExtExt`, a chosen zero object, a specified nullhomotopy and the pushout condition for the square. Lean uses the dual join cocone formulation with the same universe convention. |
 
 For chosen suspension and loop squares at every object, `is-transposing-adj-suspension-loop` identifies the two hom types by reducing both to the loops at the canonical zero morphism. Its inputs are a Segal type, `ExtExt`, a chosen zero object and both families of square witnesses, including their specified nullhomotopies. Cnossen, Definition 4.1.6 and Lemmas 2.4.8 and 4.1.7. [rzk-formalizations#7](https://github.com/higher-category-formalization/rzk-formalizations/pull/7)
+
+The Rzk `has-chosen-stable-structure` packages choices of fiber and cofiber squares for each arrow in a Segal type with `ExtExt` and a chosen zero object. It includes both implications between the two universal properties for the same specified nullhomotopy. `extend-morphism-to-exact-triangles` constructs exact triangles with the prescribed arrow as right leg and as top leg. Lurie HA, Definition 1.1.1.9. Cnossen, Definition 4.2.1. [rzk-formalizations#8](https://github.com/higher-category-formalization/rzk-formalizations/pull/8) · [Chosen-data comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

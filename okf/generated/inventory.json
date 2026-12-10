@@ -558,8 +558,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 126,
-      "rzk_decl_count": 1557,
+      "rzk_file_count": 127,
+      "rzk_decl_count": 1562,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -2874,6 +2874,17 @@
             "is-suspension-square",
             "is-loop-square",
             "is-transposing-adj-suspension-loop"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md",
+          "title": "Stable structures with chosen fibers and cofibers",
+          "decls": [
+            "has-chosen-fibers",
+            "has-chosen-cofibers",
+            "is-exact-triangle",
+            "has-chosen-stable-structure",
+            "extend-morphism-to-exact-triangles"
           ]
         }
       ],
