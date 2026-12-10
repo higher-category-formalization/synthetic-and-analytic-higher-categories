@@ -296,8 +296,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 110,
-      "lean_decl_count": 716,
+      "lean_file_count": 111,
+      "lean_decl_count": 722,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1057,6 +1057,7 @@
             "simplicialJoinUnderLeftAdjunction",
             "simplicialJoinUnderRightAdjunction",
             "simplicialJoinUnderLeft_homEquiv_projection",
+            "simplicialJoinUnderRight_homEquiv_app_right",
             "simplicialJoinUnderRight_homEquiv_projection"
           ]
         },
@@ -1121,6 +1122,16 @@
             "leftMap",
             "rightMap",
             "recombine"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean",
+          "decls": [
+            "join_map_change_right",
+            "restrictJoinUnderRight",
+            "leftJoinExtensionsRestrict",
+            "leftJoinExtensionsRestrict_projection",
+            "leftJoinExtensionsRestrict_homEquiv"
           ]
         },
         {

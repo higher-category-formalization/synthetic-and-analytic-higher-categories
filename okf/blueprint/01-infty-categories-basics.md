@@ -114,6 +114,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoinIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoinIndex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean::standardBoundaryHornJoin_range_sup
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict_projection
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean::leftJoinExtensionsRestrict_homEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean::tensorHomOf_id_delta
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
@@ -179,6 +182,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Nonempty unions of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `simplicialJoin_range_iSup_left`, `simplicialJoin_range_iSup_right` | `SSet` | Joining with any fixed simplicial set distributes over the ambient images of nonempty subcomplex unions in either variable. |
 | Pushout of joined subcomplexes (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `simplicialJoin_range_subcomplex_inf`, `simplicialJoin_subcomplex_isPushout` | `SSet` | For subcomplexes of either factor, the joined images meet in the image of their join. Their ambient union is a pushout along the two actual joined inclusions. |
 | Standard boundary–horn join union (HTT Lem. 2.1.2.3, CIS-1) | — | **Proved**: `standardBoundaryHornJoin_range_sup` | `SSet` | For positive-dimensional standard factors, the images of the joined left boundary and right horn unite to the horn with the omitted index shifted by the left vertex count. Both endpoint indices are included. |
+| Overcategory restriction (HTT Prop. 1.2.9.2, CIS-1) | — | **Proved**: `leftJoinExtensionsRestrict`, `leftJoinExtensionsRestrict_projection`, `leftJoinExtensionsRestrict_homEquiv` | `SSet` | Restriction along a map of right-hand diagrams preserves the ambient projection. Under the join–slice adjunction it precomposes by the actual joined map for every free shape. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
 | Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |
