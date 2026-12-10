@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 21,
-      "lean_decl_count": 138,
+      "lean_file_count": 22,
+      "lean_decl_count": 145,
       "rzk_files": [],
       "lean_files": [
         {
@@ -108,6 +108,16 @@
             "BisimplicialSet",
             "IsSegalSpaceSpec",
             "IsCompleteSegalSpaceSpec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/DiscreteFibrations.lean",
+          "decls": [
+            "horn.distinguishedVertex",
+            "stdSimplex.hom_to_const_eq",
+            "horn.hom_to_const_eq",
+            "horn.constHomEquiv",
+            "fibration_of_const"
           ]
         },
         {
@@ -147,7 +157,9 @@
             "IsKappaSmall",
             "isKappaSmall_aleph0_iff",
             "IsKappaSmall.of_mono",
-            "IsKappaSmall.subcomplex"
+            "IsKappaSmall.subcomplex",
+            "IsKappaSmall.vertices",
+            "IsKappaSmall.vertexRange"
           ]
         },
         {
