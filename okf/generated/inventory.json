@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 70,
-      "lean_decl_count": 405,
+      "lean_file_count": 71,
+      "lean_decl_count": 413,
       "rzk_files": [],
       "lean_files": [
         {
@@ -786,6 +786,19 @@
           "decls": [
             "hornSubfamilyHasSmallObjectArgument",
             "collapse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean",
+          "decls": [
+            "exists_cut_bound",
+            "cut",
+            "cut_spec",
+            "cut_unique",
+            "cut_le",
+            "leftMap",
+            "rightMap",
+            "recombine"
           ]
         },
         {

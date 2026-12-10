@@ -78,6 +78,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdNaturality.lean::simplicialJoinStdIso_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean::tensorHomOf_point_delta
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean::tensorHomOf_delta_point
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::cut_spec
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::cut_unique
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalSumCuts.lean::recombine
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinUnderLeft
@@ -119,6 +122,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Join indexing for overcategories and undercategories (HTT §1.2.9, CIS-1) | — | **Constructed**: `simplicialJoinUnderLeft`, `simplicialJoinUnderRight` | `SSet` | For any fixed simplicial set $K$, the join with $K$ on either side is functorial under its canonical copy of $K$. Restriction to standard simplices gives the indexing used in the slice and coslice constructions. |
 | Naturality of joins of standard simplices (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoinStdIso_naturality` | `SSet` | Under the existing join comparison, the join of two arbitrary simplex-category maps is the standard-simplex map of their ordered sum. |
 | Cofaces in point joins (HTT §1.2.8, CIS-1) | — | **Proved**: `tensorHomOf_point_delta`, `tensorHomOf_delta_point` | `AugmentedSimplexCategory` | Prepending a point shifts the omitted vertex by one. Appending a point keeps the omitted vertex in the original block. |
+| Cuts of maps into ordered sums (HTT §1.2.8, CIS-1) | — | **Proved**: `OrdinalSum.cut_spec`, `OrdinalSum.cut_unique`, `OrdinalSum.recombine` | `Fin`, `OrderHom` | A finite monotone map splits at the unique cut into its two ordered-block restrictions. Recombining the restrictions recovers the original map. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Connected colimits of fixed-factor joins (HTT §§1.2.8–9, CIS-1) | — | **Proved**: `simplicialJoinLeft_preservesConnectedColimits`, `simplicialJoinRight_preservesConnectedColimits` | `SSet` | Joining with a fixed simplicial set on either side preserves connected colimits whose diagram objects are small in the simplicial-set universe. This includes pushouts and coequalizers. |
 | Small colimits in the category under the fixed factor (HTT Rem. 1.2.8.2, CIS-1) | — | **Proved**: `simplicialJoinUnderLeft_preservesColimitsOfShape`, `simplicialJoinUnderRight_preservesColimitsOfShape` | `SSet` / undercategory | Both join functors preserve all colimits whose diagram objects are small in the simplicial-set universe when valued in the category under the fixed factor. This includes empty and disconnected diagrams. |
