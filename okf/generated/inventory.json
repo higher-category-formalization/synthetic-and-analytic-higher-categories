@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 28,
-      "lean_decl_count": 181,
+      "lean_file_count": 29,
+      "lean_decl_count": 185,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158,6 +158,15 @@
             "of",
             "twoCellEquiv",
             "exists_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryCotensor.lean",
+          "decls": [
+            "exponentialCotensorEval",
+            "transpose_comp",
+            "isIso_exponentialCotensorComparison",
+            "SimplicialCotensor.quasicategory"
           ]
         },
         {
