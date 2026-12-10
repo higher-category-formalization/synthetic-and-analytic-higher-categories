@@ -119,8 +119,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 42,
-      "lean_decl_count": 242,
+      "lean_file_count": 43,
+      "lean_decl_count": 246,
       "rzk_files": [],
       "lean_files": [
         {
@@ -270,6 +270,15 @@
             "pre_functionSpaceIsoClass",
             "post_functionSpaceIsoClass",
             "categoricalEquivalences_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalProducts.lean",
+          "decls": [
+            "pre_ihomCurry",
+            "categoricalEquivalences.whiskerLeft",
+            "categoricalEquivalences.whiskerRight",
+            "categoricalEquivalences.tensorHom"
           ]
         },
         {
