@@ -100,6 +100,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::construct-homotopy-pullback-path-with-leg-paths
   - external/rzk-formalizations/src/categories/99zx-pullback-restriction-naturality.rzk.md::restrict-hom-to-pullback-cone-natural
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::exists_pointedContraction_of_terminal_rlp
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::rightMappingSpace_pointedContraction_fromZero
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::rightMappingSpace_pointedContraction_toZero
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isFinal
@@ -307,6 +310,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `rightMappingSpace_boundaryFilling_of_isFinal` shows that the actual right mapping simplicial set toward a final vertex fills all standard boundaries, including the empty boundary. The ambient simplex uses the actual last vertex and retains the source and target restrictions. The terminal map then lifts against Mathlib's generating boundary inclusions. The proof uses the final-vertex condition on the ambient simplicial set. Lurie HTT Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, Definition 1.7.7. [lean-formalizations#139](https://github.com/higher-category-formalization/lean-formalizations/pull/139)
 
 The right mapping simplicial set from an initial vertex fills all standard boundaries, including the empty boundary. The first vertex of the ambient boundary belongs to the full base leg of the appended-point pushout. The terminal map lifts against the actual generating boundary inclusions. This uses the initial-vertex boundary condition, with no ambient quasicategory instance. Lurie HTT Proposition 1.2.12.4 and Remark 1.2.12.6, and Cnossen Definition 1.7.7 by duality. [lean-formalizations#144](https://github.com/higher-category-formalization/lean-formalizations/pull/144)
+
+A terminal map with boundary lifting gives a relative simplicial contraction at a specified vertex. The cylinder lift extends the identity, the constant map, and the constant cylinder on the given vertex. For right mapping simplicial sets from or toward zero, the vertex is the actual chosen zero-edge factorization. Initiality or finality supplies lifting, and the quasicategory instance supplies the chosen zero composite. Lurie HA Definitions 1.1.1.1 and 1.1.1.6, and Cnossen Definition 1.7.7 and Lemma 4.1.7. [lean-formalizations#148](https://github.com/higher-category-formalization/lean-formalizations/pull/148)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

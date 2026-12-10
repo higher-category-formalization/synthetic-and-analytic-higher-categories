@@ -363,8 +363,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 120,
-      "lean_decl_count": 778,
+      "lean_file_count": 121,
+      "lean_decl_count": 787,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1389,6 +1389,20 @@
             "rightMappingSpaceProductIso",
             "rightMappingSpaceProductIso_hom_fst",
             "rightMappingSpaceProductIso_hom_snd"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean",
+          "decls": [
+            "boundaryOne_constant",
+            "const_app_eq_self_of_mem",
+            "pointedCylinderBoundary",
+            "pointedCylinderBoundaryMap",
+            "range_",
+            "range_",
+            "exists_pointedContraction_of_terminal_rlp",
+            "rightMappingSpace_pointedContraction_fromZero",
+            "rightMappingSpace_pointedContraction_toZero"
           ]
         },
         {
