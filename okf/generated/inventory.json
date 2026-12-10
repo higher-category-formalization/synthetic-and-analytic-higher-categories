@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 76,
-      "lean_decl_count": 435,
+      "lean_file_count": 78,
+      "lean_decl_count": 471,
       "rzk_files": [],
       "lean_files": [
         {
@@ -755,6 +755,40 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean",
+          "decls": [
+            "JoinIndex",
+            "indexMap",
+            "tensorCoords",
+            "tensorCoords_val",
+            "coords_eqToHom_val",
+            "cutTensorEq",
+            "joinCutObject",
+            "joinCutObject_left",
+            "joinIndexCut",
+            "joinIndexCut_spec",
+            "indexMap_w",
+            "coords_comp_apply",
+            "tensorCoords_inl_val",
+            "tensorCoords_inr_val",
+            "tensorVertexCases",
+            "tensorCoords_lt_iff",
+            "joinCutObject_cut",
+            "joinIndexCut_eq_of_hom",
+            "cutLeft_val",
+            "cutRight_val",
+            "cutLeft",
+            "cutRight",
+            "cutTensor_hom",
+            "joinIndexToCut",
+            "tensorHom_components",
+            "joinIndexToCut_index",
+            "joinIndexToCut_eq",
+            "joinCutFunctor_final",
+            "exampleIndex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean",
           "decls": [
             "joinExtensions",
@@ -925,6 +959,18 @@
             "simplicialJoinStdIso",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinAugmentation.lean",
+          "decls": [
+            "emptyJoinObject",
+            "emptyJoinObjectIsTerminal",
+            "augmentedJoinEmptyValueIso",
+            "augmentedJoinTerminalAtEmpty",
+            "terminalAugmentationJoinIso",
+            "terminalAugmentationJoinIso_hom_app_of",
+            "terminalAugmentationJoinIso_naturality"
           ]
         },
         {
