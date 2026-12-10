@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 27,
-      "lean_decl_count": 214,
+      "lean_file_count": 28,
+      "lean_decl_count": 216,
       "rzk_files": [],
       "lean_files": [
         {
@@ -277,6 +277,13 @@
           "decls": [
             "IsWeakHausdorff.prod",
             "IsWeakHausdorff.compactlyGenerated"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/GrothendieckGroupoids.lean",
+          "decls": [
+            "cofiberedInGroupoids_grothendieck_forget",
+            "isLeftFibration_nerveMap_grothendieck_forget"
           ]
         },
         {
