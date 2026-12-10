@@ -24,6 +24,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99x-suspension-loop.rzk.md::is-transposing-adj-suspension-loop
   - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::has-chosen-stable-structure
   - external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md::extend-morphism-to-exact-triangles
+  - external/rzk-formalizations/src/categories/99z-loop-of-suspension.rzk.md::iso-to-loop-of-suspension
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::isInitial_iff_boundary
@@ -84,6 +85,8 @@ An isomorphism from a chosen initial object to a chosen final object makes the f
 For chosen suspension and loop squares at every object, `is-transposing-adj-suspension-loop` identifies the two hom types by reducing both to the loops at the canonical zero morphism. Its inputs are a Segal type, `ExtExt`, a chosen zero object and both families of square witnesses, including their specified nullhomotopies. Cnossen, Definition 4.1.6 and Lemmas 2.4.8 and 4.1.7. [rzk-formalizations#7](https://github.com/higher-category-formalization/rzk-formalizations/pull/7)
 
 The Rzk `has-chosen-stable-structure` packages choices of fiber and cofiber squares for each arrow in a Segal type with `ExtExt` and a chosen zero object. It includes both implications between the two universal properties for the same specified nullhomotopy. `extend-morphism-to-exact-triangles` constructs exact triangles with the prescribed arrow as right leg and as top leg. Lurie HA, Definition 1.1.1.9. Cnossen, Definition 4.2.1. [rzk-formalizations#8](https://github.com/higher-category-formalization/rzk-formalizations/pull/8) · [Chosen-data comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104)
+
+For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` proves the objectwise isomorphism $X\cong\Omega\Sigma X$. It uses a Segal type with `ExtExt`, a chosen zero object and stable structure, and the specified suspension and loop squares. Stability preserves the suspension square’s coherence. Contravariant Yoneda identifies the two objects represented by its homotopy fiber. Cnossen, Theorem 4.2.2. [rzk-formalizations#9](https://github.com/higher-category-formalization/rzk-formalizations/pull/9)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
