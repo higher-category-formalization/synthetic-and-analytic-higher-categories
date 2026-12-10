@@ -107,6 +107,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::reassociate-outer-pasting-cone
   - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::map-left-to-outer-pasting-cones
   - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::is-equiv-map-left-to-outer-pasting-cones
+  - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplices-on-spine
+  - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplex-on-spine-is-segal
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToSource
@@ -293,6 +295,8 @@ The actual representable restriction to a pullback cone is natural under an ambi
 An ambient equivalence between Segal types preserves and reflects the representable pullback property of an arbitrary specified square. The comparison uses the actual image of the square path. It cancels the hom and cone equivalences at image test objects and transports along the section path for arbitrary target tests. This uses explicit extension extensionality and supplies the preservation of pullbacks by the inverse of the loop equivalence in Cnossen Theorem 4.2.2. [rzk-formalizations#36](https://github.com/higher-category-formalization/rzk-formalizations/pull/36)
 
 A right-hand representable pullback induces an equivalence of the actual left and outer cone types for the specified lower arrow. The map keeps the common leg and concatenates the actual right restriction path, the image of the left cone path, and the Segal associator at the lower composite. Comparing this map with restriction for the outer square is the remaining coherence step. Cnossen, Exercise 1.7.17, Lemma 1.3.15, and Theorem 4.2.2. [rzk-formalizations#37](https://github.com/higher-category-formalization/rzk-formalizations/pull/37)
+
+Four composable arrows in a Segal type are the consecutive edges of an actual standard four-simplex. The middle shuffle evaluates a tetrahedron in the Segal arrow type, and all four spine restrictions are part of the extension type. With explicit extension extensionality this gives the actual tetrahedral faces for comparing the associativity routes in horizontal pasting. Riehl–Shulman, Corollary 5.6 and Proposition 5.9. Cnossen, Exercise 1.7.17 and Theorem 4.2.2. [rzk-formalizations#38](https://github.com/higher-category-formalization/rzk-formalizations/pull/38)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 

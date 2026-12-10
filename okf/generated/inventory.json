@@ -1906,8 +1906,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 154,
-      "rzk_decl_count": 1662,
+      "rzk_file_count": 155,
+      "rzk_decl_count": 1665,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4495,6 +4495,15 @@
             "reassociate-outer-pasting-cone",
             "map-left-to-outer-pasting-cones",
             "is-equiv-map-left-to-outer-pasting-cones"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md",
+          "title": "A four-simplex on a Segal spine",
+          "decls": [
+            "Δ⁴",
+            "four-simplices-on-spine",
+            "four-simplex-on-spine-is-segal"
           ]
         }
       ],
