@@ -282,8 +282,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 107,
-      "lean_decl_count": 687,
+      "lean_file_count": 108,
+      "lean_decl_count": 697,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1423,6 +1423,21 @@
             "IsStableQuasicategory",
             "IsStableQuasicategory.exists_bicartesianCone",
             "IsStableQuasicategory.exists_bicartesianCocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoin.lean",
+          "decls": [
+            "standardBoundaryHornJoinIso",
+            "leftOmittedVertex",
+            "standardBoundaryHornJoinIndex",
+            "standardBoundaryHornJoinIndex_val",
+            "rightCofaceNormalized",
+            "range_isoHom_comp",
+            "joinLeftFaceRange",
+            "joinRightFaceRange",
+            "leftFaces_sup_rightFaces",
+            "standardBoundaryHornJoin_range_sup"
           ]
         },
         {
