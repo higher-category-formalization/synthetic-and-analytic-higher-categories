@@ -370,8 +370,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 125,
-      "lean_decl_count": 816,
+      "lean_file_count": 126,
+      "lean_decl_count": 828,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1572,6 +1572,23 @@
             "terminalAugmentation_map_injective",
             "simplicialJoin_map_mono",
             "missing_vertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinOpposite.lean",
+          "decls": [
+            "terminalAugmentationOpIso",
+            "T",
+            "ordinaryJoinReverseAugIso",
+            "simplicialJoinOpIso",
+            "ordinaryJoinReverseAugIso_unit",
+            "revTensorIso_star_left_hom",
+            "revTensorIso_star_right_hom",
+            "simplicialJoinOpIso_inl",
+            "simplicialJoinOpIso_inr",
+            "terminalAugmentationOpIso_inv_naturality",
+            "ordinaryJoinReverseAugIso_naturality",
+            "simplicialJoinOpIso_naturality"
           ]
         },
         {
