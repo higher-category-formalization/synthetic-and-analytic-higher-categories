@@ -173,8 +173,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 61,
-      "lean_decl_count": 344,
+      "lean_file_count": 62,
+      "lean_decl_count": 350,
       "rzk_files": [],
       "lean_files": [
         {
@@ -185,6 +185,17 @@
             "BisimplicialSet",
             "IsSegalSpaceSpec",
             "IsCompleteSegalSpaceSpec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerve.lean",
+          "decls": [
+            "ordinalGroupoidNerve",
+            "coherentNerve",
+            "coherentNerveSimplexEquiv",
+            "coherentNerveSimplexEquiv_horizontal",
+            "coherentNerveSimplexEquiv_vertical",
+            "coherentNerveSimplexEquiv_map"
           ]
         },
         {
