@@ -5,10 +5,26 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 10,
-      "lean_decl_count": 55,
+      "lean_file_count": 11,
+      "lean_decl_count": 66,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CompactlyGeneratedProducts.lean",
+          "decls": [
+            "testEvaluation",
+            "compactGeneration_isCompactlyGenerated",
+            "test_continuous_into_compactGeneration",
+            "continuous_into_compactGeneration",
+            "compactGeneration_refines",
+            "cgProduct",
+            "cgHom",
+            "cgMap",
+            "cgBinaryFan",
+            "cgBinaryFanIsLimit",
+            "finiteDiscreteCG"
+          ]
+        },
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CompactlyGeneratedWeakHausdorff.lean",
           "decls": [
