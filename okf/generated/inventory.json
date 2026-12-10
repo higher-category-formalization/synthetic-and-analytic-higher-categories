@@ -949,8 +949,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 134,
-      "rzk_decl_count": 1576,
+      "rzk_file_count": 135,
+      "rzk_decl_count": 1580,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3332,6 +3332,16 @@
           "title": "Stability for squares with arbitrary legs at zero",
           "decls": [
             "iff-pullback-pushout-at-zero-corner"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zg-bicartesian-square-structures.rzk.md",
+          "title": "Chosen bicartesian square structures",
+          "decls": [
+            "has-chosen-pullback-squares",
+            "has-chosen-pushout-squares",
+            "has-chosen-bicartesian-square-structure",
+            "has-chosen-stable-structure-from-bicartesian-squares"
           ]
         }
       ],
