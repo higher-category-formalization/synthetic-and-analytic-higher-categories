@@ -262,8 +262,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 97,
-      "lean_decl_count": 617,
+      "lean_file_count": 98,
+      "lean_decl_count": 625,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1027,6 +1027,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryLeftFibration.lean",
+          "decls": [
+            "leftFibrations_joinExtensionsProjection_point",
+            "quasicategory_joinExtensions_point"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PosetNerveCones.lean",
           "decls": [
             "topSimplex",
@@ -1161,7 +1168,11 @@
             "simplicialJoinAssociator",
             "augmentedJoinLeftComparison_naturality",
             "augmentedJoinRightComparison_naturality",
-            "simplicialJoinAssociator_naturality"
+            "simplicialJoinAssociator_naturality",
+            "restrict_augmentedJoinInl",
+            "terminalAugmentation_map_inl",
+            "restrict_terminalAugmentationJoinIso_hom",
+            "simplicialJoinInl_comp_associator"
           ]
         },
         {
@@ -1286,6 +1297,8 @@
             "augmentedJoinDayMap",
             "augmentedJoinAssociator",
             "augmentedJoinAssociator_naturality",
+            "augmentedJoinInl_naturality_left",
+            "augmentedJoinInl_comp_associator",
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
