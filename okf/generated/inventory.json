@@ -1716,8 +1716,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 151,
-      "rzk_decl_count": 1647,
+      "rzk_file_count": 152,
+      "rzk_decl_count": 1654,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4272,6 +4272,19 @@
             "compatible-homotopy-pullback-leg-paths",
             "homotopy-pullback-path-with-leg-paths",
             "construct-homotopy-pullback-path-with-leg-paths"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zx-pullback-restriction-naturality.rzk.md",
+          "title": "Naturality of representable pullback restriction",
+          "decls": [
+            "path-with-endpoint-comparisons",
+            "reverse-path-with-endpoint-comparisons",
+            "concat-three-paths-with-endpoint-comparisons",
+            "path-with-endpoint-comparisons-refl",
+            "ap-path-with-endpoint-comparisons-htpy",
+            "factor-endpoint-comparisons",
+            "restrict-hom-to-pullback-cone-natural"
           ]
         }
       ],

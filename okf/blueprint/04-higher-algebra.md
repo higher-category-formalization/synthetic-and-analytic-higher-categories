@@ -98,6 +98,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::compatible-homotopy-pullback-leg-paths
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::homotopy-pullback-path-with-leg-paths
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::construct-homotopy-pullback-path-with-leg-paths
+  - external/rzk-formalizations/src/categories/99zx-pullback-restriction-naturality.rzk.md::restrict-hom-to-pullback-cone-natural
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isInitial
@@ -266,6 +267,8 @@ The Rzk homotopy pullback pasting comparison factors the outer rectangle through
 `segal-associator-naturality` shows that a map between Segal types preserves the actual associator by the two canonical composition comparisons. The equality uses the image of the chosen tetrahedron and the fixed-spine description of the target associator. Its hypotheses are the two Segal structures and explicit `ExtExt`. This is a coherence input for comparing the restriction maps of Cnossen, Exercise 1.3.11. [rzk-formalizations#33](https://github.com/higher-category-formalization/rzk-formalizations/pull/33)
 
 The actual nested homotopy pullback has paths with both prescribed leg projections when the two leg paths and the two commutativity paths form a commuting square. This uses identity induction for three types and two maps. See Cnossen Axiom C.2 and Remark 1.3.8 for the path data, and Exercise 1.3.11 for the representable use. [rzk-formalizations#34](https://github.com/higher-category-formalization/rzk-formalizations/pull/34)
+
+The actual representable restriction to a pullback cone is natural under an ambient map between Segal types. The path compares the restriction of the image arrow with the image of its restriction and has the canonical composition comparisons as its two projections. The proof uses the supplied square path, the naturality of the two actual associators, and explicit extension extensionality. Cnossen, Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#35](https://github.com/higher-category-formalization/rzk-formalizations/pull/35)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
