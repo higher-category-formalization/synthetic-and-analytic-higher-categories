@@ -27,3 +27,7 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 - [Parallel Multi-Lane Workflow & GitHub Issues Protocol](parallel-workflow.md) — Lanes A–E, issue labels, claim/lease rules, worktree isolation, and the 6-step Work Unit lifecycle.
 - [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) — Independent reviewer persona, 5 adversarial attack vectors, non-trivial witness checks, verdicts, and human escalation criteria.
 - [Mechanical Verification Gates & Prior-Art Audit](verification-gates.md) — Per-lane automated checks (`rzk typecheck`, `lake build`, `#print axioms`, `check_okf.py`) and external reuse audit rules.
+
+## Cycle Logs
+
+- [Orchestrator Initial Cycle (2026-12-10)](initial-cycle-2026-12-10.md) — Initial queue audit, baseline OKF verification, and quasicategory cofinality proposal.

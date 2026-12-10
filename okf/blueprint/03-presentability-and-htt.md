@@ -19,6 +19,12 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/54-exponentiable-descent.rzk.md::grothendieck-localization-of-descent-total-over-discrete-base
   - external/rzk-formalizations/src/categories/66-flattening-homotopy-pushouts.rzk.md::is-equiv-flattening-comparison
   - external/rzk-formalizations/src/categories/67-fibers-of-covariant-triangle-comparison.rzk.md::is-equiv-restrict-maps-to-covariant-horn-from-contractible-fiber-joins
+  - external/rzk-formalizations/src/categories/82-flattening-sequential-colimits.rzk.md::is-equiv-flattening-sequential-colimit-comparison
+  - external/rzk-formalizations/src/categories/96-rezk-target-criteria-for-cocartesian-descent.rzk.md::grothendieck-localization-of-descent-total-from-representable-rezk-target-tests
+  - external/rzk-formalizations/src/categories/99e-pushout-base-change-and-descent.rzk.md::is-equiv-gap-of-canonical-pushout-descent-left
+  - external/rzk-formalizations/src/categories/99f-artin-gluing-adjunctions.rzk.md::is-rezk-artin-gluing
+  - external/rzk-formalizations/src/categories/99i-descent-of-artin-gluing-colimits.rzk.md::artin-gluing-into-arrows-preserves-colimits
+  - external/rzk-formalizations/src/categories/99m-locality-of-reflective-sequential-colimits.rzk.md::realised-reflective-sequential-colimit-has-reflection-property
 lean_refs: []
 ---
 
@@ -48,7 +54,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 |---|---|---|---|
 | **HTT-1** | Universal property of $\mathcal{P}(\mathcal{C})$ | Built on `yoneda-lemma` + `pointwise-left-kan` + `S-is-rezk-II` | Built on Track 01 Kan extensions + Track 02 Straightening |
 | **HTT-2** | $\mathrm{Ind}_\kappa$, accessible & presentable $\infty$-categories, AFT | Requires stratified universes (`okf/open-problems/universe-hierarchy-and-strict-stability.md`) | Size/cardinal management via Mathlib `Cardinal` & universes |
-| **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening & marked localization, object classifiers | Seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `grothendieck-localization-of-descent-total-over-discrete-base` (`54`), `is-equiv-flattening-comparison` (`66`), `is-equiv-restrict-maps-to-covariant-horn-from-contractible-fiber-joins` (`67`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
+| **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
 
