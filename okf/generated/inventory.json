@@ -1471,8 +1471,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 146,
-      "rzk_decl_count": 1629,
+      "rzk_file_count": 147,
+      "rzk_decl_count": 1633,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3979,6 +3979,16 @@
             "iff-is-initial-image-is-equiv",
             "iff-is-final-image-is-equiv",
             "iff-is-zero-object-image-is-equiv"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md",
+          "title": "Representable pullback cones under equivalences",
+          "decls": [
+            "ap-hom-pullback-cone-composition",
+            "pullback-hom-cones-image",
+            "ap-pullback-hom-cones",
+            "is-equiv-ap-pullback-hom-cones-is-equiv"
           ]
         }
       ],
