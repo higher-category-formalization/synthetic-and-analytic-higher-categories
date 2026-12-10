@@ -42,10 +42,16 @@ Start navigating at [`okf/index.md`](okf/index.md).
 
 This Organization is designed for parallel multi-agent formalization across 4 independent production lanes (`lane:rzk`, `lane:lean`, `lane:core`, `lane:blueprint`) plus a serial hub Integrator (`lane:integrator`), coordinated via GitHub Issues and gated by an independent **Adversarial Statement-Fidelity Reviewer**.
 
-To launch an Orchestrator session (Codex, Antigravity, Claude Code, etc.), paste:
+To launch a parallel **Orchestrator** session (Codex, Antigravity, Claude Code, etc.), paste:
 
 ```text
 Read AGENTS.md and okf/automation/prompts.md, then act as the Orchestrator for higher-category-formalization.
+```
+
+To launch an **Autonomous End-to-End Formalization Burner** (creates/claims Issues, writes code, dispatches a fresh independent Adversarial Reviewer subagent, merges on `PASS`, syncs the hub, and loops), paste:
+
+```text
+Read AGENTS.md and okf/automation/prompts.md (Section 9), then run as an Autonomous End-to-End Formalization Burner for higher-category-formalization.
 ```
 
 - Canonical prompts (Orchestrator, Workers, Adversarial Reviewer, Integrator): [`okf/automation/prompts.md`](okf/automation/prompts.md)

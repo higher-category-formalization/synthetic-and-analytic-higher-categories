@@ -9,7 +9,7 @@ tags:
   - orchestrator
   - adversarial-review
   - book-proposals
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Copy-Paste LLM Prompts
@@ -102,4 +102,57 @@ Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md
 If the milestone or its model correspondence needs drafting, open or reuse a bounded Lane D Blueprint Issue with the proposed track edit and the evidence needed to settle it. Where an existing milestone is precise, open or reuse work units directly in the Hub queue for Lane A (Rzk), B (analytic Lean) or C (core, checker and semantics). Check pinned declarations, target main, open/closed Issues and open PRs. Assign ready only to independent work whose direct prerequisites are available. E integrates reviewed results serially. Report the milestone, the dependency each unit supplies, the evidence checked and the Issues created or reused; zero new Issues is a valid outcome.
 
 Include adopted books and papers as downstream goals with section-by-section coverage, including results outside capstone dependency chains. Reconcile each section with checked declarations before reporting the work complete. Planning ends at the Issue handoff; use the worker and integrator prompts for execution.
+```
+
+---
+
+## 9. Autonomous End-to-End Formalization Burner (Self-Contained Loop)
+
+Use this prompt when you want a single autonomous agent session (Antigravity, Codex, Claude Code, etc.) to run continuously end-to-end: survey remote state, open/claim atomic `kind:work-unit` Issues when needed, write and verify the formalization code itself, dispatch a **fresh independent subagent** for Adversarial Statement-Fidelity Review (never self-reviewing), merge on `PASS`, perform serial Lane E hub sync, and loop to the next work unit.
+
+### One-Line Launcher (Copy-Paste)
+
+```text
+Read AGENTS.md and okf/automation/prompts.md (Section 9), then run as an Autonomous End-to-End Formalization Burner for higher-category-formalization.
+```
+
+*(Optional inline overrides — append e.g. `Scope: lane:lean and lane:core; stop after 3 merged PRs.`)*
+
+### Full Template
+
+```text
+Read AGENTS.md, okf/index.md, okf/automation/index.md (parallel-workflow.md, adversarial-review.md, verification-gates.md, issue-planning.md), okf/blueprint/index.md, and okf/open-problems/index.md. Act as an Autonomous End-to-End Formalization Burner for `higher-category-formalization` (Scope: all lanes unless narrowed by the user; Stop condition: continue cycling until the user's stop/budget limit is reached or no safe unblocked work units remain).
+
+Execute the following closed loop repeatedly without waiting for human confirmation between cycles:
+
+1. **Sync & Survey**:
+   - Pull latest `origin/main` on the hub (`git pull --ff-only`) and inspect `python scripts/hcf_status.py status` (non-blocking if `HCF_STATUS_TOKEN` is unset or unreachable), remote Org branches/PRs, open GitHub Issues, and `okf/generated/inventory.json`.
+   - Never collide with active leases, open PRs, or remote working branches owned by other contributors or agents.
+
+2. **Select or Create an Atomic Work Unit**:
+   - Prefer an unclaimed `kind:work-unit` + `status:ready` Issue whose prerequisites are already merged on `main`.
+   - If no suitable ready Issue exists in scope, follow `okf/automation/issue-planning.md` to decompose the next crisp, non-overlapping theorem group (1 module / 1–3 capstone theorems) from `okf/blueprint/*.md` (or an adopted `kind:book-proposal` Issue) and open a new Hub Issue labeled `kind:work-unit`, `lane:*`, `status:ready`, `track:*` using the Standard Issue Body schema.
+   - Claim the Issue (`status:ready` -> `status:claimed` with branch name and 4h lease; also run `python scripts/hcf_status.py claim ...` when `HCF_STATUS_TOKEN` is available).
+
+3. **Implement Directly in an Isolated Child-Repo Branch**:
+   - Work strictly inside the target child repository under `external/<repo>` on a fresh branch/worktree `agent/<lane>/<issue>-<slug>` based on latest child `origin/main`. Never commit directly to `main` and never modify hub files while coding.
+   - Draft exact theorem signatures first and verify every hypothesis against the mathematical source (HTT / HA / Kerodon / Rzk).
+   - Complete the proof with zero `sorry`, zero custom `axiom`, zero new `#postulate`, and strict Mathlib-free purity for `RzkCore` (when working in `rzk-lean-core`).
+   - Pass every mechanical gate in `okf/automation/verification-gates.md` (`lake build`, `#print axioms`, `rzk typecheck`, etc.).
+   - **Anti-stall rule**: If blocked on a genuine mathematical gap or repeated proof failure after reasonable effort, do NOT weaken the statement or leave `sorry`; post diagnostics on the Issue (and update `okf/open-problems/` if appropriate), swap the label to `status:blocked`, release any lease, and move immediately to the next cycle with a different Issue.
+
+4. **Open PR & Dispatch Fresh Independent Adversarial Review (Mandatory)**:
+   - Push the child branch and open a structured PR referencing the Hub Issue (`Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`), setting labels `status:in-review` + `review:adversarial-pending`.
+   - **Never self-review in your own context.** Spawn a fresh, independent Adversarial Statement-Fidelity Reviewer subagent (or an optional external cross-model reviewer if configured in your environment) following `okf/automation/adversarial-review.md` to inspect the actual diff, transitively unfold all exported definitions, and run all 5 mandatory attacks.
+   - Post the reviewer's structured report on the PR.
+   - On `CHANGES_REQUESTED`: fix the code/statements, re-run all mechanical gates, and dispatch another fresh review (max 3 rounds).
+   - On `ESCALATE_TO_HUMAN` (3-round deadlock, trusted-kernel/open-problem soundness fork, or Palomar sign-off): label `review:needs-human`, leave the PR unmerged, release the lease, and advance to the next independent Issue.
+
+5. **Autonomous Merge & Serial Lane E Hub Sync (On `PASS`)**:
+   - File any non-blocking follow-ups flagged by the reviewer as separate `kind:debt` Issues.
+   - Merge the approved PR into the child repository's `main`.
+   - Pull latest hub `origin/main` (`git pull --ff-only`), fast-forward `external/<repo>` to `origin/main`, run `python scripts/sync_inventory.py`, update ONLY capstone theorems/correspondence tables in `okf/blueprint/*.md` plus a 1-line milestone entry in `okf/log.md`, verify `python scripts/check_okf.py` passes with 0 errors, commit and push hub `main`, release any active lease, and close the completed `kind:work-unit` Issue (`status:done`; never auto-close `kind:debt`, `kind:policy`, or `kind:book-proposal`).
+
+6. **Loop & Exit Cleanly**:
+   - Immediately proceed to the next cycle until the stop condition is reached. On exit, leave the working tree clean, ensure no stale leases remain, and report a concise ledger of merged PRs, closed Issues, newly created `kind:work-unit`/`kind:debt` Issues, and any `status:blocked` / `review:needs-human` items.
 ```
