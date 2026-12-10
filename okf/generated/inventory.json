@@ -1579,8 +1579,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 148,
-      "rzk_decl_count": 1634,
+      "rzk_file_count": 149,
+      "rzk_decl_count": 1639,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4104,6 +4104,17 @@
           "title": "Naturality of Segal composition comparison paths",
           "decls": [
             "naturality-uniqueness-comp-is-segal"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zu-tetrahedron-associators.rzk.md",
+          "title": "The Segal associator from a tetrahedron",
+          "decls": [
+            "uniqueness-comp-is-segal-chosen-is-refl",
+            "spine-left-bracketing",
+            "spine-right-bracketing",
+            "associativity-path-from-tetrahedron",
+            "eq-associativity-path-from-tetrahedron"
           ]
         }
       ],
