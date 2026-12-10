@@ -370,8 +370,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 126,
-      "lean_decl_count": 828,
+      "lean_file_count": 128,
+      "lean_decl_count": 871,
       "rzk_files": [],
       "lean_files": [
         {
@@ -586,8 +586,11 @@
             "groupoidHornCover",
             "ordinalGroupoidRealizationHornIso",
             "ordinalGroupoidRealizationHornIso_hom_",
+            "ordinalGroupoidRealizationHornArrowIso",
             "ordinalGroupoidRealization_horn_categoricalAnodyne",
             "ordinalGroupoidSingular_fibration",
+            "ordinalGroupoidRealization_horn_anodyne",
+            "ordinalGroupoidSingular_fibration_of_fibration",
             "ordinalGroupoidBoundary",
             "standardBoundaryCover",
             "groupoidBoundaryCover",
@@ -613,6 +616,8 @@
             "pointProjectionGroupoidSimplex",
             "pointProjectionHorn",
             "categoricalAnodyneExtensions_ordinalGroupoidHorn",
+            "anodyneExtensions_of_compatible_deformation",
+            "anodyneExtensions_ordinalGroupoidHorn",
             "categoricalAnodyneExtensions_ordinalGroupoidHorn_pushoutProduct",
             "mem_face_range_iff",
             "ordinalGroupoidHorn_eq_iSup_faces",
@@ -1304,6 +1309,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean",
+          "decls": [
+            "stdSimplex_opIso_inv_naturality",
+            "oppositeJoinSimplexIso",
+            "oppositeJoinSimplexIso_fixed",
+            "oppositeJoinSimplexIso_free",
+            "opFullyFaithful",
+            "oppositeJoinSimplexHomEquiv",
+            "oppositeJoinSimplexHomEquiv_apply",
+            "overcategoryOpSimplexEquiv",
+            "join_map_right_comp",
+            "oppositeJoinSimplexIso_inv_naturality",
+            "leftJoinExtensionsOpIso",
+            "oppositeJoinSimplexIso_inv_free",
+            "yonedaEquiv_map_op",
+            "leftJoinExtensionsOpIso_projection"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRestriction.lean",
           "decls": [
             "join_map_change_right",
@@ -1437,6 +1461,35 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceHorns.lean",
           "decls": [
             "rightMappingSpace_rightHornFilling"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean",
+          "decls": [
+            "leftJoinExtensions_transport_projection",
+            "leftJoinExtensions_transport_app_right",
+            "leftJoinExtensionsRestrict_comp",
+            "isIso_leftJoinExtensionsRestrict",
+            "firstVertexHornIso",
+            "firstVertexHornIso_hom_",
+            "rlp_leftJoinExtensionsRestrict_firstVertex",
+            "rightMappingSpaceOverEdge",
+            "restrictOverVertexMap",
+            "restrictOverVertexMap_projection",
+            "restrictOverVertex",
+            "rightMappingSpaceOverEdgeToSource",
+            "rightMappingSpaceOverEdgeToTarget",
+            "rlp_rightMappingSpaceOverEdgeToSource",
+            "rightMappingSpaceOverEdge_sectionExists",
+            "rightMappingSpaceOverEdgeSection",
+            "rightMappingSpaceOverEdgeSection_comp",
+            "rightMappingSpacePostcompose",
+            "rightMappingSpaceVertexEquiv_edge",
+            "restrictOverVertex_vertex",
+            "pointJoinEdge_delta",
+            "pointJoinEdge_opposite",
+            "rightMappingSpaceOverEdgeTriangle",
+            "rightMappingSpacePostcompose_triangle"
           ]
         },
         {
