@@ -64,7 +64,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 14,
-      "lean_decl_count": 86,
+      "lean_decl_count": 88,
       "rzk_files": [],
       "lean_files": [
         {
@@ -196,6 +196,8 @@
             "simplicialJoinInr",
             "simplicialJoinInl_naturality",
             "simplicialJoinInr_naturality",
+            "simplicialJoinUnderLeft",
+            "simplicialJoinUnderRight",
             "terminalAugmentationStdIso",
             "augmentedStdPairIso",
             "augmentedJoinStdUnit",
