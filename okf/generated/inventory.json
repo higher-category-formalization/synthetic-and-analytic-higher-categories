@@ -296,8 +296,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 109,
-      "lean_decl_count": 706,
+      "lean_file_count": 110,
+      "lean_decl_count": 716,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1472,6 +1472,21 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubcomplexRangePushout.lean",
           "decls": [
             "isPushout_of_range_sup_inf"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean",
+          "decls": [
+            "joinedBoundaryMap",
+            "range_precomp_iso",
+            "joinedBoundaryMap_image",
+            "joinedBoundaryMap_sup_base",
+            "joinedBoundaryMap_inf_base",
+            "suffixPointJoinBoundaryToBoundary",
+            "suffixPointJoinBaseToBoundary",
+            "suffixPointJoinBoundaryToBoundary_",
+            "suffixPointJoinBaseToBoundary_",
+            "suffixPointJoinBoundary_isPushout"
           ]
         },
         {
