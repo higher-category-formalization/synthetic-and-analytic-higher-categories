@@ -18,6 +18,8 @@ Canonical prompt templates for multi-agent formalization across `higher-category
 
 See also: [Parallel Multi-Lane Workflow](parallel-workflow.md) · [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) · [Mechanical Verification Gates](verification-gates.md).
 
+For autonomous Issue creation, use [Planning Issues Backwards from Theorems and Book Proposals](issue-planning.md). Apply it whenever a prompt below calls for new Issues. Suggested batch sizes describe possible output when enough distinct, justified tasks exist.
+
 ---
 
 ## 1. Orchestrator (Top-Level Parallel Coordinator)
@@ -82,10 +84,19 @@ Human request: <HUMAN_REQUEST>
 
 ---
 
-## 7. Literature Scout & Proposal Generator (for `dot` / Scheduled Research Agents)
+## 7. Literature Scout & Proposal Generator (for literature discovery)
 
-Use this prompt in an automated research agent (e.g., `dot` or a periodic literature scout) to discover high-value books or papers in higher category theory, higher algebra, derived/condensed mathematics, or synthetic $(\infty,1)$-category theory and queue them as `kind:book-proposal` Issues on the hub:
+Use this prompt when the assignment is to discover books or papers. For recurring planning from existing goals and proposals, use the Dot planner in section 8.
 
 ```text
 Read AGENTS.md, okf/org/repository-topology.md, okf/blueprint/index.md, okf/open-problems/index.md, and okf/references/lean-infty-prior-art.md in `higher-category-formalization/synthetic-and-analytic-higher-categories`. List all existing `kind:book-proposal` Issues on `higher-category-formalization/synthetic-and-analytic-higher-categories` and check existing repositories under `https://github.com/higher-category-formalization`. Identify 1–3 high-impact books or foundational papers in synthetic or analytic higher category theory, higher algebra, derived/condensed geometry, or ∞-category metatheory that are NOT yet formalized end-to-end and are NOT already tracked as an open `kind:book-proposal` Issue. For each strong candidate, verify whether partial formalization prior art exists (Lean 4 / Mathlib, Rzk, Agda, Rocq/Coq) and its license, then open a GitHub Issue on `higher-category-formalization/synthetic-and-analytic-higher-categories` labeled `kind:book-proposal` + the matching `track:*` label (never `status:ready`). Every proposal Issue MUST include: (1) exact citation and why it multiplies value for the Org, (2) staged milestone breakdown and prerequisites in our existing Org repos (respecting dependency direction `foundational formalizations -> book repos`), (3) recommended formalization medium (Rzk, Lean 4/Mathlib, or bilingual) and optional prior-art references, and (4) a self-contained copy-paste **Starter Prompt** that a collaborator can feed directly to an LLM agent to initialize or kick off the project.
+```
+
+---
+
+## 8. Dot planner for Blueprint and book/paper Issues
+
+```text
+Plan for every section of each adopted book or paper unless its scope was explicitly narrowed. Use the source coverage record to find outstanding results, including those outside the dependency chain of a major theorem. Reconcile each section with checked declarations before reporting the work complete.
+Read AGENTS.md, okf/index.md and okf/automation/issue-planning.md. Apply its decision procedure to the live Hub Blueprint, open problems, book/paper proposals and their recorded decisions. Select an active theorem, type-theoretic result or checker capability, give its acceptance criterion, and work backwards to missing prerequisites. Consult pinned declarations, target main, open/closed Issues and open PRs. Reuse shared work across consumers. Open a ready work unit only for an uncovered, independently reviewable result with available prerequisites. If a necessary comparison is unresolved, specify the exact Lane D question. Keep book-only implementation tied to adopted scope. Report the consumer, the dependency it needs, the evidence checked, and the Issue created or reused; report zero new Issues when appropriate. This is an Issue-planning run; claiming work, implementing proofs and integrating PRs belong to the worker and integrator prompts.
 ```

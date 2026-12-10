@@ -1,0 +1,53 @@
+---
+type: workflow
+title: Planning Issues Backwards from Theorems and Book Proposals
+description: How Dot selects a mathematical goal, identifies missing prerequisites, and issues work across mathematics, type theory, and proof checking.
+tags:
+  - automation
+  - blueprint
+  - book-proposals
+updated: "2026-12-10"
+---
+
+# Planning Issues Backwards from Theorems and Book Proposals
+
+## What counts as reaching the goal?
+
+| Goal | Evidence of completion | Work backwards through |
+|---|---|---|
+| HTT, HA and other adopted books or papers | The default scope is the entire work. Every definition and construction has a formal counterpart, and every stated result (including lemmas, propositions and corollaries) has a machine-checked proof with its original hypotheses and size bounds. For bilingual milestones, identify both formulations and prove the promised correspondence. | For Giraud, relate descent conditions to left-exact accessible localization of a presheaf category. For relative tensor products, construct the two-sided bar object and establish its universal property under the required colimit hypotheses. Finite limits and colimits already support early stability results independently of Giraud. |
+| Type theory | For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits. | Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../open-problems/index.md). |
+| Theorem prover | A named Rzk source declaration and its dependencies produce a checked core judgment, which Lean can interpret as the intended mathematical theorem. The regression example includes its hypotheses and expected failures. | Identify the source-to-core correspondence, certificate generation and the soundness of executable verification. Join checker soundness and model soundness at the same judgment. Full normalization becomes a prerequisite when the promised result requires a total decision procedure. |
+
+Record major outcomes, models and hypotheses in the [Blueprint](../blueprint/index.md). Keep a proposal's book-specific milestones on its Issue. Shared results live in their foundational library; book repositories import that library. A result in another model supplies a candidate comparison theorem until its hypotheses and interpretation have been matched.
+
+Track coverage by edition and section in the book or paper project, linked from the proposal. Count an existing checked declaration when it matches the source. Keep unexamined sections and gaps visible, including results that no later theorem uses. A milestone sets the order of work. Only an explicit scope decision narrows the whole-work default; record its source range and rationale. Deferred work stays open for coverage purposes.
+
+## Existing proposals as consumers of results
+
+These are planning examples from the five proposal bodies. Re-read the live proposal, decisions and linked work on each run. Each row describes possible demand; acceptance and current implementation status are checked separately.
+
+| Proposal and target | Shared prerequisites to look up | Additional work particular to the proposal |
+|---|---|---|
+| [#6 Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6), HA-1 through HA-4 | Finite limits/colimits and adjunctions for stability. Cocartesian fibrations for operads. Geometric realizations for relative tensor products. Presentability for the universal property of spectra. | Verify the specific stabilization or operadic universal property. Treat algebras, modules, monadicity and higher commutative algebra as distinct milestones. |
+| [#7 Condensed Mathematics](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/7), CM-1 through CM-3 | Audit the pinned Mathlib declarations for profinite/light profinite sites and condensed sets, abelian groups and modules. Space-valued sheaves enter for condensed anima. Derived algebra and tensor products enter later. | Identify the chosen site, size convention and an actual missing statement. For example, solidification needs a specified reflective subcategory; gaseous modules require the chosen analytic ring. Liquid is an explicitly deferred option. |
+| [#8 Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8), RV-1 through RV-4 | Simplicial enrichment, isofibrations, cotensors and weighted limits for an ∞-cosmos; comma constructions for adjunctions and Yoneda. | Build the homotopy 2-category, then the relevant model instances and cosmological comparison. [#3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3) supplies CSS definitions to the CSS branch. The abstract work has separate prerequisites. |
+| [#9 Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9), CIS-1 through CIS-4 | Inner anodyne maps, joins/slices, cofinality, fibrations, Kan extensions and localization in quasicategories. | Route the common Theorem A statement through [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2). Identify the precise extra result before issuing work on Cisinski's proof route or calculus of fractions. |
+| [#10 Martini–Wolf / Weinberger](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10), MW-1 through MW-4 | Synthetic Yoneda, cartesian and two-sided fibrations, pointwise Kan extensions, universes and presentability. | Internal Yoneda requires a specified ambient ∞-topos and the appropriate change-of-base behavior. MW-4 requires an interpretation in that setting. A single external CSS model supplies a different conclusion. |
+
+## Decision procedure for Dot
+
+1. **Select a consumer.** Start with an active Blueprint milestone, an explicitly requested target, or a milestone of an accepted proposal. Record its link, theorem or rule, model and intended use. Review other proposals for consumers of the same result. A starter prompt and an open proposal are evidence of interest; use a recorded decision or an explicit instruction as evidence of adoption. A shared dependency can already be justified by an active Blueprint milestone.
+2. **Choose a proof route.** Work backwards from the intended conclusion. For each immediate prerequisite write “the proof uses X to establish Y” with a source section, theorem or declaration. Distinguish required premises, alternative proofs and optional applications. Split model-specific statements when they need different hypotheses. If the chain is circular, expose the missing independent basis or compare routes as a Lane D task.
+3. **Resolve each prerequisite against evidence.** Search the generated inventory, read the declaration and its hypotheses at the pinned revision, then check the target repository's main, open PRs, and open **and closed** Hub Issues. Check Mathlib or external prior art where relevant, including version and license for code reuse. A stub, a structure field asking for the result, or a similarly named theorem in another model does not discharge the premise.
+4. **Decide what to publish.** For a proved prerequisite, record its declaration and continue. For an existing Issue or PR, reuse its link. For a missing prerequisite with unmet parents, keep the dependency on the milestone and descend to those parents. For an unresolved source, model or equivalence question, issue a bounded Lane D investigation if it has a concrete deliverable. Put an open mathematical question in the open-problem catalog through the existing workflow. Route a genuine policy or trusted-kernel decision through the existing governance protocol.
+5. **Issue the executable work.** Use one independently reviewable outcome per work unit. Confirm its prerequisite declarations are available on the target base and check live Issues and PRs again immediately before creation. Use the [standard Issue body](parallel-workflow.md) and its existing labels. Add the consumer milestone(s), direct prerequisite declarations/Issues, the proof step unlocked, and a witness or failure case where meaningful. Choose a child repo for proofs and Lane D for a scoped research deliverable. Leave unadopted book-specific work on its proposal.
+6. **Choose among eligible results.** Honor an explicit project priority first. Otherwise prefer a missing result that directly unblocks several active milestones; next prefer one that completes an end-to-end theorem, model or checker example. Break remaining ties by the earliest active consumer Issue, then source order. Count speculative applications separately. A run may yield only existing links, a focused mathematical question, or no new Issue. Re-evaluate affected consumers after a merge, a proposal decision or a changed hypothesis.
+
+For a new book or paper, state its endpoint, source, staged prerequisites, target medium, evidence of reuse and starter prompt on a `kind:book-proposal` Issue. A single paper may supply a proof route for an existing goal; attach its citation there when the intended outcome is already tracked. Preserve [the established repository boundaries](../org/repository-topology.md) and [review gates](adversarial-review.md).
+
+## Worked routing decisions
+
+- **CIS-2 asks for right cofinality.** Compare the slice orientation and colimit statement with #2. If they agree, #2 serves both consumers. A missing localization theorem would have a different statement and its own dependency chain.
+- **MW-2 asks for internal Yoneda.** Read the existing covariant Yoneda declaration and identify the ambient base, reindexing and hypotheses of the internal theorem in the paper. If their correspondence is unknown, Lane D can deliver the two signatures and the exact missing comparison. That comparison can then justify a proof Issue.
+- **A synthetic proof uses boundary conversion.** Trace the proof to the required core rule in [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5). A certificate-checker Issue can depend on that rule once available. A concrete interpretation of the rule is a separate semantic obligation. An end-to-end transport milestone depends on both.
