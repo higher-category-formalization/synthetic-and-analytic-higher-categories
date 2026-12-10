@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 9,
-      "lean_decl_count": 53,
+      "lean_file_count": 10,
+      "lean_decl_count": 55,
       "rzk_files": [],
       "lean_files": [
         {
@@ -100,6 +100,13 @@
             "IsWeakHausdorff.isClosed_singleton",
             "IsWeakHausdorff.isClosedMap",
             "IsWeakHausdorff.t2Space_range"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHausdorffProducts.lean",
+          "decls": [
+            "IsWeakHausdorff.prod",
+            "IsWeakHausdorff.compactlyGenerated"
           ]
         },
         {
