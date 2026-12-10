@@ -99,6 +99,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::homotopy-pullback-path-with-leg-paths
   - external/rzk-formalizations/src/categories/99zw-homotopy-pullback-paths.rzk.md::construct-homotopy-pullback-path-with-leg-paths
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isInitial
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_boundaryFilling_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rightMappingSpace_terminal_rlp_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryToBoundary
@@ -300,6 +302,8 @@ Lean's `IsPullbackSquare` and `IsPushoutSquare` evaluate the two universal prope
 `suffixPointJoinBoundary_isPushout` presents the next standard-simplex boundary as the pushout of the appended-point join of the previous boundary and the full positive-dimensional base. The ambient equations `suffixPointJoinBoundaryToBoundary_ι` and `suffixPointJoinBaseToBoundary_ι` preserve the joined inclusion and last coface. This supplies the boundary gluing for right mapping simplicial sets into a final vertex. Lurie HTT §1.2.2, Proposition 1.2.12.4 and Definition 1.2.8.1. Cnossen, Definition 1.7.7. [lean-formalizations#134](https://github.com/higher-category-formalization/lean-formalizations/pull/134)
 
 `rightMappingSpace_boundaryFilling_of_isFinal` shows that the actual right mapping simplicial set toward a final vertex fills all standard boundaries, including the empty boundary. The ambient simplex uses the actual last vertex and retains the source and target restrictions. The terminal map then lifts against Mathlib's generating boundary inclusions. The proof uses the final-vertex condition on the ambient simplicial set. Lurie HTT Definition 1.2.12.3 and Proposition 1.2.12.4. Cnossen, Definition 1.7.7. [lean-formalizations#139](https://github.com/higher-category-formalization/lean-formalizations/pull/139)
+
+The right mapping simplicial set from an initial vertex fills all standard boundaries, including the empty boundary. The first vertex of the ambient boundary belongs to the full base leg of the appended-point pushout. The terminal map lifts against the actual generating boundary inclusions. This uses the initial-vertex boundary condition, with no ambient quasicategory instance. Lurie HTT Proposition 1.2.12.4 and Remark 1.2.12.6, and Cnossen Definition 1.7.7 by duality. [lean-formalizations#144](https://github.com/higher-category-formalization/lean-formalizations/pull/144)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
