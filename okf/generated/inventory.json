@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 23,
-      "lean_decl_count": 153,
+      "lean_file_count": 24,
+      "lean_decl_count": 162,
       "rzk_files": [],
       "lean_files": [
         {
@@ -270,6 +270,20 @@
           "decls": [
             "nerveMap_existsUnique_innerHornLift",
             "innerFibration_nerveMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveSourceLifts.lean",
+          "decls": [
+            "sourceHornIso",
+            "nervePoint",
+            "nerveArrow",
+            "nerveArrow_source",
+            "nervePoint_map",
+            "nerveArrow_map",
+            "lifting_sourceCoface_iff",
+            "nerveMap_lifting_sourceHorn_iff",
+            "nerveMap_lifting_sourceHorn_iff_arrowLift"
           ]
         },
         {
