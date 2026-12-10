@@ -163,8 +163,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 59,
-      "lean_decl_count": 334,
+      "lean_file_count": 60,
+      "lean_decl_count": 341,
       "rzk_files": [],
       "lean_files": [
         {
@@ -751,6 +751,18 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnderColimits.lean",
+          "decls": [
+            "extendCocone",
+            "extendIsColimit",
+            "restrictIsColimit",
+            "preservesColimitsOfShape_of_withInitial",
+            "smallWithInitial",
+            "simplicialJoinUnderLeft_preservesColimitsOfShape",
+            "simplicialJoinUnderRight_preservesColimitsOfShape"
           ]
         },
         {
