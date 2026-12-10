@@ -820,8 +820,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 132,
-      "rzk_decl_count": 1569,
+      "rzk_file_count": 133,
+      "rzk_decl_count": 1575,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3184,6 +3184,18 @@
           "title": "Transport of nullhomotopies by pointed functors",
           "decls": [
             "ap-hom-nullhomotopy"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md",
+          "title": "Preservation of fiber squares, cofiber squares, and exact triangles",
+          "decls": [
+            "preserves-nullsequence-property",
+            "preserves-fiber-squares-with-zero-object",
+            "preserves-cofiber-squares-with-zero-object",
+            "preserves-exact-triangles",
+            "iff-preserves-fiber-squares-exact-triangles",
+            "iff-preserves-cofiber-squares-exact-triangles"
           ]
         }
       ],

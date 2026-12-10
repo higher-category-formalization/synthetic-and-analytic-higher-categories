@@ -29,6 +29,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zb-stable-suspension-equivalence.rzk.md::is-equiv-suspension-chosen-stable-rezk
   - external/rzk-formalizations/src/categories/99zc-pointed-functors.rzk.md::ap-hom-zero-morphism
   - external/rzk-formalizations/src/categories/99zd-pointed-nullhomotopies.rzk.md::ap-hom-nullhomotopy
+  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-fiber-squares-with-zero-object
+  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-cofiber-squares-with-zero-object
+  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::preserves-exact-triangles
+  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-fiber-squares-exact-triangles
+  - external/rzk-formalizations/src/categories/99ze-preservation-of-exact-triangles.rzk.md::iff-preserves-cofiber-squares-exact-triangles
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareConeEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareLimits.lean::squareCoconeEquiv
@@ -112,6 +117,8 @@ For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` an
 For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Segal types taking a specified zero object $z$ to a zero object $Fz$ sends each canonical zero morphism through $z$ to the canonical zero morphism through $Fz$. It uses the target Segal composition witness and zero-morphism factorization without additional extensionality or completeness premises. This supplies the comparison for image nullhomotopies. Cnossen, Proposition 4.2.5. Lurie HA, Proposition 1.1.4.1. [rzk-formalizations#12](https://github.com/higher-category-formalization/rzk-formalizations/pull/12)
 
 `ap-hom-nullhomotopy` takes the specified path from a composite to zero to a path between the target composite and the zero through the image zero object. It applies the induced map on homs to the supplied path and uses the composite and zero comparisons at its endpoints. It needs Segal structures and the zero-object witnesses in the source and target. Cnossen, Definition 4.1.5 and Proposition 4.2.5. Lurie HA, Definitions 1.1.1.6 and 1.1.1.9 and Proposition 1.1.4.1. [rzk-formalizations#13](https://github.com/higher-category-formalization/rzk-formalizations/pull/13)
+
+`iff-preserves-fiber-squares-exact-triangles` and `iff-preserves-cofiber-squares-exact-triangles` relate the zero-corner preservation conditions. The map carries the chosen source zero to the image zero. Both types are Segal with `ExtExt` and chosen stable structures. Each comparison uses the actual source path and its image from `ap-hom-nullhomotopy`. This gives the zero-corner part of Cnossen, Proposition 4.2.5 and Lurie HA, Proposition 1.1.4.1. [rzk-formalizations#14](https://github.com/higher-category-formalization/rzk-formalizations/pull/14)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
