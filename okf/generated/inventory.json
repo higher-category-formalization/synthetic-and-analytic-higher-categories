@@ -104,8 +104,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 32,
-      "lean_decl_count": 195,
+      "lean_file_count": 33,
+      "lean_decl_count": 197,
       "rzk_files": [],
       "lean_files": [
         {
@@ -166,6 +166,13 @@
             "of",
             "twoCellEquiv",
             "exists_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean",
+          "decls": [
+            "mono_pushoutProduct",
+            "rlp_monomorphisms_leibnizCotensor"
           ]
         },
         {
