@@ -37,6 +37,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::isKappaSmall_const_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::constHomEquiv
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean::exists_upperBound_of_isKappaFiltered_nerve
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PosetSimplexAppend.lean::appendUpperBound
 ---
 
 # 03. Presentability & Higher Topos Theory (HTT)

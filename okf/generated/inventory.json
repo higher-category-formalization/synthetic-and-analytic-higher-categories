@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 22,
-      "lean_decl_count": 149,
+      "lean_file_count": 23,
+      "lean_decl_count": 152,
       "rzk_files": [],
       "lean_files": [
         {
@@ -312,6 +312,14 @@
             "leftFibrations_le_innerFibrations",
             "rightFibrations_le_innerFibrations",
             "terminalVertexInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PosetSimplexAppend.lean",
+          "decls": [
+            "appendUpperBound",
+            "nerve_map_inl'_appendUpperBound",
+            "nerve_map_inr'_appendUpperBound"
           ]
         },
         {
