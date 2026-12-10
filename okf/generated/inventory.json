@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 14,
-      "lean_decl_count": 79,
+      "lean_file_count": 15,
+      "lean_decl_count": 84,
       "rzk_files": [],
       "lean_files": [
         {
@@ -125,6 +125,16 @@
           "decls": [
             "strictSegal_existsUnique_innerHornFiller",
             "existsUnique_innerHornFiller_of_iso_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/NerveOuterHorns.lean",
+          "decls": [
+            "nerve_mk",
+            "nerveCospanHorn",
+            "factor_of_nerveCospanHorn_filler",
+            "nerve_outerTwoHornFilling_iff_triangle",
+            "nerve_outerTwoHornFilling_iff_isGroupoid"
           ]
         },
         {
