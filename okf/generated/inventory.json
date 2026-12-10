@@ -342,7 +342,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 117,
-      "lean_decl_count": 759,
+      "lean_decl_count": 761,
       "rzk_files": [],
       "lean_files": [
         {
@@ -567,6 +567,7 @@
             "pointProjectionGroupoidSimplex",
             "pointProjectionHorn",
             "categoricalAnodyneExtensions_ordinalGroupoidHorn",
+            "categoricalAnodyneExtensions_ordinalGroupoidHorn_pushoutProduct",
             "mem_face_range_iff",
             "ordinalGroupoidHorn_eq_iSup_faces",
             "faceTestEdge"
@@ -637,7 +638,8 @@
             "coherentSource",
             "coherentSource_mem_const",
             "coherentSource_mem_contraction",
-            "categoricalEquivalence_unionCoherentSource",
+            "categoricalEquivalence_unionOfCoherentContraction",
+            "categoricalAnodyneExtensions_pushoutProduct_of_coherentContraction",
             "categoricalAnodyneExtensions_coherentSource_pushoutProduct"
           ]
         },
