@@ -216,8 +216,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 75,
-      "lean_decl_count": 429,
+      "lean_file_count": 76,
+      "lean_decl_count": 435,
       "rzk_files": [],
       "lean_files": [
         {
@@ -254,6 +254,17 @@
             "nervePresheafIso",
             "coherentNerveAdjunction",
             "coherentNerveRealizationRepresentableIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveExternalProduct.lean",
+          "decls": [
+            "columnSimplexEquiv",
+            "columnSimplexEquiv_apply",
+            "columnObjIso",
+            "coherentNerveHorizontalColumnIso",
+            "coherentNerveHorizontalColumnIso_hom_app_apply",
+            "coherentNerveRealizationExternalStandardSimplexIso"
           ]
         },
         {
