@@ -363,8 +363,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 121,
-      "lean_decl_count": 787,
+      "lean_file_count": 123,
+      "lean_decl_count": 797,
       "rzk_files": [],
       "lean_files": [
         {
@@ -532,6 +532,15 @@
             "ordinalGroupoidAdjunction",
             "ordinalGroupoidRealizationStdSimplexIso",
             "coherentNerve_eq_ordinalGroupoidSingular"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidCore.lean",
+          "decls": [
+            "nonempty_invStruct_codiscrete",
+            "ordinalGroupoidNerve_range_le_equivalenceCore",
+            "equivalenceCoreSingularIso",
+            "equivalenceCoreSingularIso_hom"
           ]
         },
         {
@@ -912,6 +921,17 @@
             "constNonDegenerateEquiv",
             "isKappaSmall_const_iff",
             "constHomEquiv"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCore.lean",
+          "decls": [
+            "equivalenceCore",
+            "equivalenceCore_range",
+            "equivalenceCoreMap",
+            "equivalenceCoreMap_",
+            "equivalenceCoreFunctor",
+            "equivalenceCoreInclusion"
           ]
         },
         {
