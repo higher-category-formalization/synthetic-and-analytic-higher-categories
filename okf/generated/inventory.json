@@ -1834,8 +1834,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 153,
-      "rzk_decl_count": 1657,
+      "rzk_file_count": 154,
+      "rzk_decl_count": 1662,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4412,6 +4412,17 @@
             "image-pullback-restriction",
             "iff-is-equiv-pullback-restriction-at-image",
             "iff-has-pullback-hom-mapping-property-image-is-equiv"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md",
+          "title": "Representable cone comparison for horizontal pasting",
+          "decls": [
+            "right-pasting-restriction-path",
+            "outer-pasting-composed-cone-type",
+            "reassociate-outer-pasting-cone",
+            "map-left-to-outer-pasting-cones",
+            "is-equiv-map-left-to-outer-pasting-cones"
           ]
         }
       ],

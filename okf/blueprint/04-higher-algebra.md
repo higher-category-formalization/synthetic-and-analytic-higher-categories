@@ -102,6 +102,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::image-pullback-restriction
   - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::iff-is-equiv-pullback-restriction-at-image
   - external/rzk-formalizations/src/categories/99zy-pullbacks-under-equivalences.rzk.md::iff-has-pullback-hom-mapping-property-image-is-equiv
+  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::right-pasting-restriction-path
+  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::outer-pasting-composed-cone-type
+  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::reassociate-outer-pasting-cone
+  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::map-left-to-outer-pasting-cones
+  - external/rzk-formalizations/src/categories/99zz-pasting-representable-cones.rzk.md::is-equiv-map-left-to-outer-pasting-cones
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::exists_pointedContraction_of_terminal_rlp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceZeroContraction.lean::rightMappingSpace_pointedContraction_fromZero
@@ -277,6 +282,8 @@ The actual nested homotopy pullback has paths with both prescribed leg projectio
 The actual representable restriction to a pullback cone is natural under an ambient map between Segal types. The path compares the restriction of the image arrow with the image of its restriction and has the canonical composition comparisons as its two projections. The proof uses the supplied square path, the naturality of the two actual associators, and explicit extension extensionality. Cnossen, Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#35](https://github.com/higher-category-formalization/rzk-formalizations/pull/35)
 
 An ambient equivalence between Segal types preserves and reflects the representable pullback property of an arbitrary specified square. The comparison uses the actual image of the square path. It cancels the hom and cone equivalences at image test objects and transports along the section path for arbitrary target tests. This uses explicit extension extensionality and supplies the preservation of pullbacks by the inverse of the loop equivalence in Cnossen Theorem 4.2.2. [rzk-formalizations#36](https://github.com/higher-category-formalization/rzk-formalizations/pull/36)
+
+A right-hand representable pullback induces an equivalence of the actual left and outer cone types for the specified lower arrow. The map keeps the common leg and concatenates the actual right restriction path, the image of the left cone path, and the Segal associator at the lower composite. Comparing this map with restriction for the outer square is the remaining coherence step. Cnossen, Exercise 1.7.17, Lemma 1.3.15, and Theorem 4.2.2. [rzk-formalizations#37](https://github.com/higher-category-formalization/rzk-formalizations/pull/37)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
