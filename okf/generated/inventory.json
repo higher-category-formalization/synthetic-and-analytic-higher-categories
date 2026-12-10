@@ -119,8 +119,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 40,
-      "lean_decl_count": 232,
+      "lean_file_count": 42,
+      "lean_decl_count": 242,
       "rzk_files": [],
       "lean_files": [
         {
@@ -209,6 +209,13 @@
             "pushoutProductRangeIso",
             "mono_pushoutProduct",
             "rlp_monomorphisms_leibnizCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizIsofibrations.lean",
+          "decls": [
+            "quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration",
+            "rlp_monomorphisms_leibnizCotensor_coherentSource_of_categoricalFibration"
           ]
         },
         {
@@ -376,6 +383,19 @@
             "functionSpaceVertexEquiv",
             "functionSpaceVertexEquiv_pre",
             "functionSpaceVertexEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IdempotentSimplexAppend.lean",
+          "decls": [
+            "appendArrow",
+            "appendFunctor",
+            "appendIdempotentBlock",
+            "idemHomTransport",
+            "idemMap_eq_of_indices",
+            "nerve_map_inl'_appendIdempotentBlock",
+            "nerve_map_inr'_appendIdempotentBlock",
+            "appendIdempotentBlock_map_cross"
           ]
         },
         {

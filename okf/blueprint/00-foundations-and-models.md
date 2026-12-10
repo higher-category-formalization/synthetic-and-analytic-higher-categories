@@ -36,6 +36,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean::rlp_monomorphisms_leibnizCotensor
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean::categoricalEquivalences_of_coherentDeformationRetraction
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentEndpointPushoutProduct.lean::categoricalAnodyneExtensions_coherentSource_pushoutProduct
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizIsofibrations.lean::quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizIsofibrations.lean::rlp_monomorphisms_leibnizCotensor_coherentSource_of_categoricalFibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean::categoricalFibrations_inf_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.homEquivVertices
@@ -72,6 +74,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Leibniz cotensor of a trivial fibration | — | `rlp_monomorphisms_leibnizCotensor` | Simplicial sets | The pushout-product of two monomorphisms is mono. The two-variable lifting adjunction then gives the trivial fibration property for the Leibniz cotensor along a mono. [Riehl–Verity 1.1.29, Lean PR #46](https://github.com/higher-category-formalization/lean-formalizations/pull/46) |
 | Coherent deformation retraction | — | `categoricalEquivalences_of_coherentDeformationRetraction` | Simplicial sets | A split retraction with a homotopy along the walking isomorphism between the reverse composite and the identity gives categorical equivalences in both directions. [Riehl–Verity 1.1.23, Lean PR #49](https://github.com/higher-category-formalization/lean-formalizations/pull/49) |
 | Coherent endpoint pushout-product | — | `categoricalAnodyneExtensions_coherentSource_pushoutProduct` | Simplicial sets | The pushout-product of a simplicial mono with the coherent source inclusion is categorically anodyne. Restricting the interval contraction to the union gives the categorical-equivalence test. [Lean PR #55](https://github.com/higher-category-formalization/lean-formalizations/pull/55) |
+| Coherent lifting for Leibniz cotensors | — | `quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration` | Simplicial sets | A categorical fibration gives the coherent-isofibration criterion after Leibniz cotensoring by a mono. At the coherent source inclusion the comparison is a trivial fibration. [Riehl–Verity D.5.2, Lean PR #59](https://github.com/higher-category-formalization/lean-formalizations/pull/59) |
 
 For vertically discrete models, `SSet.fibration_of_const` proves that maps between constant simplicial sets are Kan fibrations. Horn evaluation at the vertex shared by the included faces supplies the lifts. This applies to matching maps between discrete levels. [Lean PR #30](https://github.com/higher-category-formalization/lean-formalizations/pull/30)
 
