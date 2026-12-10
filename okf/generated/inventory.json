@@ -1083,8 +1083,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 137,
-      "rzk_decl_count": 1588,
+      "rzk_file_count": 138,
+      "rzk_decl_count": 1590,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3496,6 +3496,14 @@
             "has-binary-coproduct-hom-mapping-property",
             "has-binary-product-from-pullback-over-final",
             "has-binary-coproduct-from-pushout-under-initial"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md",
+          "title": "The comparison from a coproduct to a product",
+          "decls": [
+            "restrict-to-binary-coproduct-legs",
+            "coproduct-to-product-comparison"
           ]
         }
       ],

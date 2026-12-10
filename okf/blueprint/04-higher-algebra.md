@@ -47,6 +47,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-hom-mapping-property
   - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-product-from-pullback-over-final
   - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-from-pushout-under-initial
+  - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::restrict-to-binary-coproduct-legs
+  - external/rzk-formalizations/src/categories/99zj-coproduct-to-product.rzk.md::coproduct-to-product-comparison
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::homFiberAtVertexEquiv
@@ -156,6 +158,8 @@ For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Sega
 `chosen-suspension-square-from-stability` and `chosen-loop-square-from-stability` use the canonical arrows into and out of the chosen zero and transport the dependent coherence and universal property to the other canonical leg. For a Rezk type with `ExtExt` and chosen stability, `chosen-suspension-equivalence-from-stability` constructs both functions and proves suspension is an equivalence. Its two inverse maps are the constructed loop. Cnossen, Definition 4.1.6 and Theorem 4.2.2. Lurie HA §1.1.2. [rzk-formalizations#17](https://github.com/higher-category-formalization/rzk-formalizations/pull/17)
 
 For the HA-W2 semiadditivity prerequisites, `has-binary-product-from-pullback-over-final` and `has-binary-coproduct-from-pushout-under-initial` identify the actual projection and inclusion comparisons on hom types. In a Segal type with `ExtExt`, the common terminal or initial corner gives contractible equality fibers, and forgetting the supplied path recovers the binary product or coproduct property. Both apply at the chosen zero. Cnossen, Lemma 4.2.17. Lurie HA, Proposition 1.1.3.4. [rzk-formalizations#18](https://github.com/higher-category-formalization/rzk-formalizations/pull/18)
+
+`coproduct-to-product-comparison` constructs the comparison in a Segal type with a chosen zero and supplied binary product and coproduct hom comparisons. The section homotopies identify the diagonal components with identity morphisms and the off-diagonal components with the canonical zero morphisms. Cnossen, Definition 4.2.15 and Lemma 4.2.17. [rzk-formalizations#19](https://github.com/higher-category-formalization/rzk-formalizations/pull/19)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
