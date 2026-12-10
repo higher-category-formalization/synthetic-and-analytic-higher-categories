@@ -3,7 +3,7 @@ type: blueprint-topic
 title: 01. Basic (∞,1)-Categories, Limits, Cofinality & Kan Extensions
 description: Functor categories, final/initial objects, adjunctions, limits and colimits, Quillen's Theorem A, pointwise Kan extensions, and Beck–Chevalley conditions across synthetic Rzk and analytic Lean models.
 track: infty-categories
-status: rzk-seeded
+status: bilingual-in-progress
 tags:
   - infty-categories
   - adjunctions
@@ -39,6 +39,13 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::milestoneFinalConstantFunctor
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::boundaryLastVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::IsFinal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::constFunctorVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor_quasicategory
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_stdSimplexOne_one
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::not_isFinal_stdSimplexOne_zero
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -56,7 +63,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 | Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
 |---|---|---|---|---|
-| Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Milestone 1** (first Quasicategory theorem) | Quasicategory (direct) / CSS (via Track 05) | Rzk: `FunExt`; Lean Quasicategory: internal hom $B^A$ is quasicategory |
+| Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
 | Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |
 | Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | Assumes right adjoint to diagonal functor; evaluation yields counit cone |
 | Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05-quillen-theorem-a.rzk.md`) | Planned (HTT §4.1.3) | Quasicategory / CSS | Rzk: `FunExt`, `ExtExt`, Segalness, quantification over discrete `(S : U)` |

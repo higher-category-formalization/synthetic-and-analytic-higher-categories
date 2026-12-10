@@ -22,7 +22,7 @@ Organized by **mathematical architecture** rather than individual repository lay
 | Track | Topic Node | Synthetic (Rzk) | Analytic (Lean 4) |
 |---|---|---|---|
 | **00** | [Foundations & Models of $(\infty,1)$-Categories](00-foundations-and-models.md) | `sHoTT` / RSTT / `simpliciality` (seeded) | Mathlib `Quasicategory` + CSS (planned) |
-| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Proved in `rzk-formalizations` (adjunctions, limits, Quillen A, Kan, Beck–Chevalley, Fubini, weighted counit) | First targets: `is-final-constant-is-final` & Quasicategory cofinality |
+| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Proved in `rzk-formalizations` (adjunctions, limits, Quillen A, Kan, Beck–Chevalley, Fubini, weighted counit) | **Milestone 1 proved** (`isFinal_constFunctor` on Mathlib `v4.35.0`); next: Quasicategory cofinality (#2) |
 | **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Yoneda, covariant closures, `S-is-rezk-II` (`rzk-shott`); cartesian/cocartesian composition, full Quillen B, exponentiability, Segal telescopes & cocartesian Yoneda pullbacks (`rzk-formalizations` `20`–`99o`) | Planned (HTT Ch. 2–3) |
 | **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Deeply seeded in `rzk-formalizations` (cocartesian/pushout/sequential descent, flattening, reflective colimits, Artin gluing `99f`–`99n`, marked localization) | Planned (HTT Ch. 5–7) |
 | **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Planned | Planned (HA Ch. 1–7) |
