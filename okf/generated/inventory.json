@@ -267,8 +267,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 103,
-      "lean_decl_count": 654,
+      "lean_file_count": 104,
+      "lean_decl_count": 670,
       "rzk_files": [],
       "lean_files": [
         {
@@ -407,6 +407,27 @@
             "ordinalGroupoidAdjunction",
             "ordinalGroupoidRealizationStdSimplexIso",
             "coherentNerve_eq_ordinalGroupoidSingular"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidFaceRealization.lean",
+          "decls": [
+            "ordinalGroupoidFace",
+            "faceIndex",
+            "groupoidNerve_map_mono",
+            "ordinalGroupoidFace_range",
+            "ordinalGroupoidFaceIndexIso",
+            "ordinalGroupoidFaceIndexIso_hom_",
+            "stdFaceIso",
+            "stdFaceIso_hom_",
+            "realizationIsoOfOrderIso",
+            "realizationIsoOfOrderIso_hom_",
+            "ordinalGroupoidFace_empty",
+            "realizationEmptyFaceIso",
+            "ordinalGroupoidRealizationFaceIso",
+            "ordinalGroupoidRealizationFaceIso_hom_",
+            "ordinalGroupoidFace_mono",
+            "ordinalGroupoidRealizationFaceIso_naturality"
           ]
         },
         {
