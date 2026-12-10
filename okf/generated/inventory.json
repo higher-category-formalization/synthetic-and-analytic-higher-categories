@@ -1525,8 +1525,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 147,
-      "rzk_decl_count": 1633,
+      "rzk_file_count": 148,
+      "rzk_decl_count": 1634,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4043,6 +4043,13 @@
             "pullback-hom-cones-image",
             "ap-pullback-hom-cones",
             "is-equiv-ap-pullback-hom-cones-is-equiv"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zt-segal-comparison-naturality.rzk.md",
+          "title": "Naturality of Segal composition comparison paths",
+          "decls": [
+            "naturality-uniqueness-comp-is-segal"
           ]
         }
       ],

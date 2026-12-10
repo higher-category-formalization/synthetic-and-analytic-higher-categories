@@ -88,6 +88,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::pullback-hom-cones-image
   - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::ap-pullback-hom-cones
   - external/rzk-formalizations/src/categories/99zs-pullback-cones-under-equivalences.rzk.md::is-equiv-ap-pullback-hom-cones-is-equiv
+  - external/rzk-formalizations/src/categories/99zt-segal-comparison-naturality.rzk.md::naturality-uniqueness-comp-is-segal
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceEdgeInverses.lean::rightMappingSpaceEdgeInvStruct
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceHorns.lean::rightMappingSpace_rightHornFilling
@@ -241,6 +242,8 @@ The Rzk homotopy pullback pasting comparison factors the outer rectangle through
 `iff-is-zero-object-image-is-equiv` proves that an equivalence of same-universe simplicial types with `ExtExt` preserves and reflects zero objects, via the corresponding initial and final statements. For arbitrary target test objects, preservation transports the actual hom contraction along the section path of the given equivalence. This supplies the zero comparison for the loop equivalence. Lurie HA, Definition 1.1.1.1. Cnossen, Definition 4.1.1 and Theorem 4.2.2. [rzk-formalizations#29](https://github.com/higher-category-formalization/rzk-formalizations/pull/29)
 
 `ap-pullback-hom-cones` maps both legs of a representable pullback cone and its supplied path by the actual Segal square action. For an ambient equivalence the three induced hom maps are equivalences using `ExtExt`. The comparison for equivalent cospans then applies, with a reassociation identifying its path with the actual path of the image cone. Cnossen, Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#30](https://github.com/higher-category-formalization/rzk-formalizations/pull/30)
+
+`naturality-uniqueness-comp-is-segal` proves that the chosen-to-diagonal path of the actual image triangle is the canonical composition comparison followed by the image of the original path. Path induction is in the type carrying both the diagonal and its supplied triangle. This provides the triangle-level coherence for the naturality of the representable restriction comparison in Cnossen Exercise 1.3.11 and Theorem 4.2.2. [rzk-formalizations#31](https://github.com/higher-category-formalization/rzk-formalizations/pull/31)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
