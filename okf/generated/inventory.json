@@ -119,8 +119,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 43,
-      "lean_decl_count": 246,
+      "lean_file_count": 44,
+      "lean_decl_count": 252,
       "rzk_files": [],
       "lean_files": [
         {
@@ -526,6 +526,17 @@
             "appendUpperBound",
             "nerve_map_inl'_appendUpperBound",
             "nerve_map_inr'_appendUpperBound"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/QuasicategoryReplacement.lean",
+          "decls": [
+            "innerFactorization",
+            "terminalArrows",
+            "quasicategoryReplacement",
+            "quasicategoryReplacementUnit",
+            "innerAnodyneExtensions_quasicategoryReplacementUnit",
+            "categoricalEquivalences_quasicategoryReplacement_map_iff"
           ]
         },
         {
