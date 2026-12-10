@@ -257,8 +257,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 96,
-      "lean_decl_count": 601,
+      "lean_file_count": 97,
+      "lean_decl_count": 617,
       "rzk_files": [],
       "lean_files": [
         {
@@ -386,6 +386,27 @@
             "horn.hom_to_const_eq",
             "horn.constHomEquiv",
             "fibration_of_const"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidHorns.lean",
+          "decls": [
+            "groupoidSimplex",
+            "vertexOf",
+            "ordinalGroupoidHorn",
+            "apex",
+            "const_vertexOf",
+            "contraction",
+            "contraction_zero",
+            "contraction_one",
+            "contraction_range",
+            "const_mem_horn",
+            "pointProjectionGroupoidSimplex",
+            "pointProjectionHorn",
+            "categoricalAnodyneExtensions_ordinalGroupoidHorn",
+            "mem_face_range_iff",
+            "ordinalGroupoidHorn_eq_iSup_faces",
+            "faceTestEdge"
           ]
         },
         {
