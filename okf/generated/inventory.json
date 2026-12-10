@@ -63,8 +63,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 12,
-      "lean_decl_count": 76,
+      "lean_file_count": 13,
+      "lean_decl_count": 82,
       "rzk_files": [],
       "lean_files": [
         {
@@ -91,6 +91,17 @@
           "decls": [
             "categoricalEquivalences",
             "innerAnodyneExtensions.categoricalEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean",
+          "decls": [
+            "opHornIso",
+            "hasLiftingProperty_opHorn_iff",
+            "leftFibrations_iff_op_rightFibrations",
+            "opOpArrowIso",
+            "rightFibrations_iff_op_leftFibrations",
+            "leftAnodyneExtensions_iff_op_rightAnodyneExtensions"
           ]
         },
         {
