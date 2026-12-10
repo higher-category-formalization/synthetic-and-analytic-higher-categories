@@ -146,8 +146,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 54,
-      "lean_decl_count": 304,
+      "lean_file_count": 55,
+      "lean_decl_count": 313,
       "rzk_files": [],
       "lean_files": [
         {
@@ -370,6 +370,20 @@
             "alternatingSimplex_vertices",
             "alternatingSimplex_nonDegenerate",
             "nonDegenerateEquivBool"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean",
+          "decls": [
+            "joinPointLeft",
+            "joinPointRight",
+            "cospanConeTriangle",
+            "spanCoconeTriangle",
+            "isPushout_cospanCone",
+            "isPushout_spanCocone",
+            "fiberCofiberSquareShapeIso",
+            "fiberCofiberSquareShapeIso_first_triangle",
+            "fiberCofiberSquareShapeIso_second_triangle"
           ]
         },
         {

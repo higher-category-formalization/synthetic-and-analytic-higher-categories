@@ -28,6 +28,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99za-suspension-of-loop.rzk.md::iso-from-suspension-of-loop
   - external/rzk-formalizations/src/categories/99zb-stable-suspension-equivalence.rzk.md::is-equiv-suspension-chosen-stable-rezk
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_cospanCone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::isPushout_spanCocone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso_first_triangle
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSquareShapes.lean::fiberCofiberSquareShapeIso_second_triangle
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinPoint_target_diagonal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinSource_point_diagonal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinRight_preservesPushouts
@@ -99,6 +104,8 @@ For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` an
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
+
+`isPushout_cospanCone` and `isPushout_spanCocone` express the left cone on the cospan and the right cone on the span as pushouts of the same diagonal. The resulting `fiberCofiberSquareShapeIso` identifies the two shapes in same-universe simplicial sets. Its two triangle equations preserve the paths through the upper-right and lower-left corners, so both universal properties can use the same coherent square. Cnossen, Lemma 1.7.13, Exercise 1.7.14, Convention 1.7.15 and Definition 1.7.16. Barwick (2016), Definition 2.5. [lean-formalizations#73](https://github.com/higher-category-formalization/lean-formalizations/pull/73)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
