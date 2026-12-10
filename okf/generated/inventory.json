@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 91,
-      "lean_decl_count": 550,
+      "lean_file_count": 92,
+      "lean_decl_count": 563,
       "rzk_files": [],
       "lean_files": [
         {
@@ -298,7 +298,8 @@
             "columnObjIso",
             "coherentNerveHorizontalColumnIso",
             "coherentNerveHorizontalColumnIso_hom_app_apply",
-            "coherentNerveRealizationExternalStandardSimplexIso"
+            "coherentNerveRealizationExternalStandardSimplexIso",
+            "coherentNerveRealizationExternalStandardSimplexIso_eq"
           ]
         },
         {
@@ -331,6 +332,23 @@
             "horizontalColumnFunctors",
             "coherentNerveHorizontalColumnsIso",
             "coherentNerveHorizontalColumnsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentRealizationVerticalNaturality.lean",
+          "decls": [
+            "sourceAdj",
+            "targetAdj",
+            "comparisonAt",
+            "sourceMate",
+            "targetMate",
+            "comparisonMate",
+            "realizationTensorLeftIso",
+            "tensoringSymmetryIso",
+            "coherentNerveRealizationExternalStandardSimplexFunctorsIso",
+            "conjugateEquiv_leftComparison",
+            "comparisonAt_eq_leftAdjointUniq",
+            "coherentNerveRealizationExternalStandardSimplexFunctorsIso_app"
           ]
         },
         {
