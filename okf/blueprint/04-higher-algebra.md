@@ -42,6 +42,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-square-from-stability
   - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-loop-square-from-stability
   - external/rzk-formalizations/src/categories/99zh-chosen-suspension-and-loop.rzk.md::chosen-suspension-equivalence-from-stability
+  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::equiv-homotopy-pullback-over-contractible
+  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-product-hom-mapping-property
+  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-hom-mapping-property
+  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-product-from-pullback-over-final
+  - external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md::has-binary-coproduct-from-pushout-under-initial
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::rightMappingSpace
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaces.lean::homFiberAtVertexEquiv
@@ -149,6 +154,8 @@ For the exactness part of HA-W2, `ap-hom-zero-morphism` shows that a map of Sega
 `has-chosen-bicartesian-square-structure` packages chosen pullbacks and pushouts of every cospan and span and agreement of the two properties on each coherent square, for a Segal type with `ExtExt`. With a chosen zero, `has-chosen-stable-structure-from-bicartesian-squares` obtains the chosen stable structure, transporting each incident zero leg with the dependent path and universal property. This is the chosen-data direction of Cnossen, Theorem 4.2.2(1) to (2), and Lurie HA, Proposition 1.1.3.4. [rzk-formalizations#16](https://github.com/higher-category-formalization/rzk-formalizations/pull/16)
 
 `chosen-suspension-square-from-stability` and `chosen-loop-square-from-stability` use the canonical arrows into and out of the chosen zero and transport the dependent coherence and universal property to the other canonical leg. For a Rezk type with `ExtExt` and chosen stability, `chosen-suspension-equivalence-from-stability` constructs both functions and proves suspension is an equivalence. Its two inverse maps are the constructed loop. Cnossen, Definition 4.1.6 and Theorem 4.2.2. Lurie HA §1.1.2. [rzk-formalizations#17](https://github.com/higher-category-formalization/rzk-formalizations/pull/17)
+
+For the HA-W2 semiadditivity prerequisites, `has-binary-product-from-pullback-over-final` and `has-binary-coproduct-from-pushout-under-initial` identify the actual projection and inclusion comparisons on hom types. In a Segal type with `ExtExt`, the common terminal or initial corner gives contractible equality fibers, and forgetting the supplied path recovers the binary product or coproduct property. Both apply at the chosen zero. Cnossen, Lemma 4.2.17. Lurie HA, Proposition 1.1.3.4. [rzk-formalizations#18](https://github.com/higher-category-formalization/rzk-formalizations/pull/18)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 

@@ -1022,8 +1022,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 136,
-      "rzk_decl_count": 1583,
+      "rzk_file_count": 137,
+      "rzk_decl_count": 1588,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3424,6 +3424,17 @@
             "chosen-suspension-square-from-stability",
             "chosen-loop-square-from-stability",
             "chosen-suspension-equivalence-from-stability"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zi-products-and-coproducts.rzk.md",
+          "title": "Products and coproducts from universal squares",
+          "decls": [
+            "equiv-homotopy-pullback-over-contractible",
+            "has-binary-product-hom-mapping-property",
+            "has-binary-coproduct-hom-mapping-property",
+            "has-binary-product-from-pullback-over-final",
+            "has-binary-coproduct-from-pushout-under-initial"
           ]
         }
       ],
