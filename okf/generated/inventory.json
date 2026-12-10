@@ -112,8 +112,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 36,
-      "lean_decl_count": 211,
+      "lean_file_count": 37,
+      "lean_decl_count": 215,
       "rzk_files": [],
       "lean_files": [
         {
@@ -248,6 +248,15 @@
             "constNonDegenerateEquiv",
             "isKappaSmall_const_iff",
             "constHomEquiv"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean",
+          "decls": [
+            "IsFiberSquare",
+            "IsCofiberSquare",
+            "IsFiberSquare.exists_comparison",
+            "IsCofiberSquare.exists_comparison"
           ]
         },
         {
