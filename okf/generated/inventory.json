@@ -156,8 +156,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 56,
-      "lean_decl_count": 316,
+      "lean_file_count": 57,
+      "lean_decl_count": 323,
       "rzk_files": [],
       "lean_files": [
         {
@@ -723,6 +723,18 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinUnit.lean",
+          "decls": [
+            "emptyAugmentation",
+            "emptyOrdinalFunctor",
+            "dayUnitEmptyAugmentation",
+            "augmentedJoinDayConvolution",
+            "preservesColimitsOfShape_tensorRight",
+            "isIso_simplicialJoinInl_initial",
+            "isIso_simplicialJoinInr_initial"
           ]
         },
         {
