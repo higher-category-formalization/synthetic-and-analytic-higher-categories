@@ -29,8 +29,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 10,
-      "lean_decl_count": 67,
+      "lean_file_count": 12,
+      "lean_decl_count": 75,
       "rzk_files": [],
       "lean_files": [
         {
@@ -50,6 +50,24 @@
             "isKappaSmall_aleph0_iff",
             "IsKappaSmall.of_mono",
             "IsKappaSmall.subcomplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean",
+          "decls": [
+            "categoricalEquivalences",
+            "innerAnodyneExtensions.categoricalEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean",
+          "decls": [
+            "IsKappaFiltered",
+            "IsFiltered",
+            "isFiltered_iff",
+            "simplicialJoinInl_naturality",
+            "isKappaFiltered_of_retract",
+            "isKappaFiltered_stdSimplexOne"
           ]
         },
         {
