@@ -112,8 +112,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 37,
-      "lean_decl_count": 215,
+      "lean_file_count": 38,
+      "lean_decl_count": 220,
       "rzk_files": [],
       "lean_files": [
         {
@@ -149,6 +149,16 @@
             "initialBoundaryZero",
             "matchingObjectZeroTerminal",
             "IsReedyFibrant.kanComplex_objZero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroAdjunction.lean",
+          "decls": [
+            "verticallyDiscrete",
+            "rowZero",
+            "verticalConstAdj",
+            "verticallyDiscreteAdjRowZero_counit_app",
+            "verticallyDiscreteAdjRowZero_unit_isIso"
           ]
         },
         {
