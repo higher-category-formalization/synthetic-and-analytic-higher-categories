@@ -322,8 +322,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 115,
-      "lean_decl_count": 753,
+      "lean_file_count": 116,
+      "lean_decl_count": 754,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1165,6 +1165,12 @@
             "leftMap",
             "rightMap",
             "recombine"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryJoinLifting.lean",
+          "decls": [
+            "hasLiftingProperty_leftJoinExtensionsRestrict_of_isPushout"
           ]
         },
         {
