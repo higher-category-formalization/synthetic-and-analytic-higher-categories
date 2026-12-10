@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 17,
-      "lean_decl_count": 113,
+      "lean_file_count": 18,
+      "lean_decl_count": 116,
       "rzk_files": [],
       "lean_files": [
         {
@@ -150,6 +150,14 @@
             "categoricalEquivalenceTest",
             "categoricalEquivalenceTest_iff",
             "innerAnodyneExtensions.categoricalEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean",
+          "decls": [
+            "constNonDegenerateEquiv",
+            "isKappaSmall_const_iff",
+            "constHomEquiv"
           ]
         },
         {

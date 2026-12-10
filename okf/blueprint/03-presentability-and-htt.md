@@ -33,6 +33,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered.of_retract
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered.of_le
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isKappaFiltered_iff_of_iso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::isKappaSmall_const_iff
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::constHomEquiv
 ---
 
 # 03. Presentability & Higher Topos Theory (HTT)
