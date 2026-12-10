@@ -5,10 +5,20 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1,
-      "lean_decl_count": 0,
+      "lean_file_count": 2,
+      "lean_decl_count": 5,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/ConjugationGroupoid.lean",
+          "decls": [
+            "conjugationAction",
+            "ConjugationGroupoid",
+            "conjugationObjEquiv",
+            "conjugationHomEquiv",
+            "conjugationIso_iff"
+          ]
+        },
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
