@@ -267,8 +267,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 104,
-      "lean_decl_count": 670,
+      "lean_file_count": 105,
+      "lean_decl_count": 673,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1329,6 +1329,14 @@
           "decls": [
             "simplicialJoinStd_hom_ext",
             "simplicialJoinStdIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean",
+          "decls": [
+            "augmented_id_mem_range",
+            "simplicialJoin_range_subcomplex_inf",
+            "simplicialJoin_subcomplex_isPushout"
           ]
         },
         {
