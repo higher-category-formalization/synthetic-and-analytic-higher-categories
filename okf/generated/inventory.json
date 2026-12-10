@@ -104,8 +104,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 29,
-      "lean_decl_count": 187,
+      "lean_file_count": 30,
+      "lean_decl_count": 191,
       "rzk_files": [],
       "lean_files": [
         {
@@ -360,6 +360,15 @@
             "leftFibrations_le_innerFibrations",
             "rightFibrations_le_innerFibrations",
             "terminalVertexInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LimitCones.lean",
+          "decls": [
+            "IsLimitCone",
+            "IsColimitCocone",
+            "IsLimitCone.exists_comparison",
+            "IsColimitCocone.exists_comparison"
           ]
         },
         {
