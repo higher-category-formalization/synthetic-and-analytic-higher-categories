@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 21,
-      "lean_decl_count": 131,
+      "lean_file_count": 22,
+      "lean_decl_count": 133,
       "rzk_files": [],
       "lean_files": [
         {
@@ -41,6 +41,13 @@
             "conjugationObjEquiv",
             "conjugationHomEquiv",
             "conjugationIso_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EdgeHomotopies.lean",
+          "decls": [
+            "TargetHomotopic",
+            "targetHomotopic_equivalence"
           ]
         },
         {
