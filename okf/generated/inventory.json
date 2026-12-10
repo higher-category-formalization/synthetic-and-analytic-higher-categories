@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 13,
-      "lean_decl_count": 77,
+      "lean_file_count": 14,
+      "lean_decl_count": 79,
       "rzk_files": [],
       "lean_files": [
         {
@@ -118,6 +118,13 @@
             "mappingCategoryHomEquiv",
             "zeroMap",
             "oneMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/NerveHornFillers.lean",
+          "decls": [
+            "strictSegal_existsUnique_innerHornFiller",
+            "existsUnique_innerHornFiller_of_iso_nerve"
           ]
         },
         {
