@@ -33,6 +33,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryCotensor.lean::SimplicialCotensor.quasicategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean::categoricalFibrations_inf_categoricalEquivalences
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.homEquivVertices
 ---
 
 # 00. Foundations & Models of $(\infty,1)$-Categories
@@ -53,6 +54,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | $(\infty,1)$-category (Segal / Rezk type) | `hom`, `is-iso-arrow` (`05-segal-types`, `10-rezk-types`) | Mathlib `Quasicategory`; planned `CompleteSegalSpace` in `lean-formalizations` | Quasicategory & CSS | Synthetic uses Segal + Rezk completeness; CSS uses Reedy fibrancy |
 | Boundary factorization of simplicial maps | — | `boundary_rlp_llp_eq_monomorphisms` and `hasFunctorialFactorization_monomorphisms_rlp` | `SSet` | The small-object argument at $\aleph_0$ gives a functorial factorization into a monomorphism and a map with right lifting against all simplicial monomorphisms. This uses finite presentability of the boundaries. |
 | Categorical trivial fibrations (CIS-1) | — | **Proved**: `categoricalFibrations_inf_categoricalEquivalences` | `SSet` | The categorical fibrations passing the categorical-equivalence test are exactly the maps with right lifting against every simplicial mono. The boundary factorization and arrow retract argument give the equality. |
+| Maps to the coherent interval (CIS-1) | — | **Constructed**: `coherentIso.homEquivVertices` | `SSet` | Every function from the vertices to the objects of `WalkingIso` extends uniquely to a map of simplicial sets. This equivalence is natural under precomposition and gives the interval's terminal lifting theorem. |
 | Reedy fibrancy | — | `IsReedyFibrant`, `IsReedyFibrant.kanComplex_objZero` | Simplicial spaces on Mathlib `SSet` | Matching maps restrict horizontal simplex weights to their boundaries. The Kan fibration in degree zero gives a Kan object space. [Riehl–Verity E.2.1(i), Lean PR #21](https://github.com/higher-category-formalization/lean-formalizations/pull/21) |
 | Segal space and zero row | — | `IsSegalSpace`, `IsSegalSpace.quasicategory_rowZero` | Simplicial spaces on Mathlib `SSet` | Reedy fibrancy and trivial Kan fibrations for horizontal inner-horn restrictions imply that the horizontal row of vertical vertices is a quasicategory. This is the object assignment for the zero-row model comparison. [Riehl–Verity E.2.1(ii), Lean PR #25](https://github.com/higher-category-formalization/lean-formalizations/pull/25) |
 | $\infty$-groupoid / discrete type | `is-discrete` (`07-discrete.rzk.md`) | Mathlib `KanComplex`; discrete CSS | Kan / CSS | Local w.r.t. $\Delta^1 \to 1$ |
