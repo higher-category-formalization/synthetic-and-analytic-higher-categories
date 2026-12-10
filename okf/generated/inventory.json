@@ -112,8 +112,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 35,
-      "lean_decl_count": 205,
+      "lean_file_count": 36,
+      "lean_decl_count": 211,
       "rzk_files": [],
       "lean_files": [
         {
@@ -489,6 +489,17 @@
             "exists_section_of_rlp_mono",
             "exists_coherentSection_of_rlp_monomorphisms",
             "bijective_hoIsoClasses_of_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean",
+          "decls": [
+            "WalkingIdempotentEnd",
+            "WalkingIdempotent",
+            "Idem",
+            "walkingIdempotentCocone",
+            "idempotentEdge",
+            "identityEdge"
           ]
         },
         {

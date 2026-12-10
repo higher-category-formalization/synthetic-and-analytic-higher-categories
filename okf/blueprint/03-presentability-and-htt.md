@@ -40,6 +40,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean::exists_upperBound_of_isKappaFiltered_nerve
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredPosets.lean::isKappaFiltered_nerve_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean::isKappaFiltered_iff_nonempty_joinExtensions
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::Idem
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::walkingIdempotentCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PosetSimplexAppend.lean::appendUpperBound
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PosetNerveCones.lean::isKappaFiltered_nerve_of_orderTop
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PosetNerveSubsets.lean::exists_lift_nerveSubset
