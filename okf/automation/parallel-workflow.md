@@ -63,8 +63,9 @@ Every `status:ready` issue must specify:
 
 ### Live Status & Atomic Lease Service (`hcf-status-service`)
 - **Live endpoint**: `https://hcf-status-service.evenstar.workers.dev` (source: `higher-category-formalization/hcf-status-service`; GitHub & OKF remain the permanent Source of Truth).
-- **CLI wrapper**: `python scripts/hcf_status.py status` (public read) and `claim` / `renew` / `release` / `event` (using `HCF_STATUS_TOKEN` env var).
-- Before claiming a work unit, check `python scripts/hcf_status.py status` to inspect recent Org pushes and active leases; when `HCF_STATUS_TOKEN` is available, acquire an atomic lease (`409 Conflict` prevents duplicate work across machines).
+- **CLI wrapper**: `python scripts/hcf_status.py status` (public read) and `claim` / `renew` / `release` / `event` (reads `HCF_STATUS_TOKEN` from OS env first, then local `.env` or `~/.config/hcf/status.env`).
+- **Best-effort / Non-blocking rule**: Before claiming a work unit, check `python scripts/hcf_status.py status` to inspect recent Org pushes and active leases; when `HCF_STATUS_TOKEN` is available, acquire an atomic lease (`409 Conflict` prevents duplicate work across machines). **Never halt or stall work solely because `HCF_STATUS_TOKEN` is unset** (for example, in cloud sandboxes where Secrets are stripped after setup): if public `GET /status` and GitHub (Issues, open PRs, remote branches) show no conflicting active work, proceed normally using isolated branches and GitHub Issue claims.
+- **Codex Cloud note**: Codex Cloud strips **Secrets** before the agent phase begins. To allow agent-phase `claim`/`event` writes, configure `HCF_STATUS_TOKEN` under **Environment variables** (not Secrets) — this token only grants write access to the shared lease board and holds no GitHub or Cloudflare admin permissions.
 
 ### Claim & Lease Rules (via `gh issue`)
 
