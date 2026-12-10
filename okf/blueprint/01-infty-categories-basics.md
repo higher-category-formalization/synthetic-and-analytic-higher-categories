@@ -90,6 +90,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_mk
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegreewise.lean::simplicialJoinDegreeEquiv_map
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinStdEvaluation.lean::augmentedJoinStdIso_apply_index
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mem_range_iff
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean::simplicialJoin_map_mono
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInl_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinInr_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoin.lean::simplicialJoinUnderLeft
@@ -143,6 +145,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Cut objects in the join index (HTT §1.2.8, CIS-1) | — | **Proved**: `joinIndexToCut_index`, `joinIndexToCut_eq`, `joinCutFunctor_final` | `CostructuredArrow augmentedOrdinalSum` | Each index admits exactly one arrow to the canonical split of its cut, and only to that split. The discrete cut family is final for the pointwise join. |
 | Degreewise simplicial join (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoinDegreeEquiv`, `simplicialJoinDegreeEquiv_mk`, `simplicialJoinDegreeEquiv_map` | `SSet` | In each ordinary degree the join simplices form the dependent sum of products over all vertex cuts. The inclusion maps are the actual Kan cocone legs, and input maps act on the matching factors within each cut. |
 | Evaluation of the standard-simplex join comparison (HTT §1.2.8, CIS-1) | — | **Proved**: `augmentedJoinStdIso_apply_index` | `AugmentedSimplexCategory` | The comparison evaluates each actual cocone generator by composing its index map with the ordered sum of the two augmented representable maps. |
+| Images of simplicial join maps (HTT §1.2.8, CIS-1) | — | **Proved**: `simplicialJoin_map_mem_range_iff`, `simplicialJoin_map_mono` | `SSet` | Within each cut, the image of the join map is the product of the two augmented images. Joining monomorphisms gives a monomorphism. |
 | Empty simplicial set as join unit (HTT §1.2.8, CIS-1) | — | **Proved**: `isIso_simplicialJoinInl_initial`, `isIso_simplicialJoinInr_initial` | `SSet` | The actual canonical map from a simplicial set into its join with the empty simplicial set is an isomorphism on either side. |
 | Augmented join associativity (HTT §1.2.8) | — | `augmentedJoinAssociator` and `augmentedJoinAssociator_naturality` | Augmented simplicial sets | Day convolution of the ordered sum gives the isomorphism between both bracketings, natural in all three factors. |
 | Join and terminal augmentation (HTT §1.2.8) | — | `augmentedJoinEmptyValueIso`, `terminalAugmentationJoinIso`, and `terminalAugmentationJoinIso_naturality` | Augmented simplicial sets | The join value at the empty ordinal is the product of the two augmented values. For terminal augmentations the comparison with the ordinary join is natural and has identity components in ordinary degrees. |

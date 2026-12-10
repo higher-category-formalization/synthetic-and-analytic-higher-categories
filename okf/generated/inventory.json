@@ -250,8 +250,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 82,
-      "lean_decl_count": 502,
+      "lean_file_count": 83,
+      "lean_decl_count": 506,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1058,6 +1058,15 @@
             "joinPoints_hom_ext",
             "simplicialJoinPoint_target_diagonal",
             "simplicialJoinSource_point_diagonal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean",
+          "decls": [
+            "simplicialJoin_map_mem_range_iff",
+            "terminalAugmentation_map_injective",
+            "simplicialJoin_map_mono",
+            "missing_vertex"
           ]
         },
         {
