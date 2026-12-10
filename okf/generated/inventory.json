@@ -296,8 +296,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 111,
-      "lean_decl_count": 722,
+      "lean_file_count": 112,
+      "lean_decl_count": 730,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1414,6 +1414,8 @@
           "decls": [
             "augmented_id_mem_range",
             "simplicialJoin_range_subcomplex_inf",
+            "subcomplex_image_inf_of_mono",
+            "simplicialJoin_subcomplex_isPushout_comp_iso",
             "simplicialJoin_subcomplex_isPushout"
           ]
         },
@@ -1477,6 +1479,17 @@
             "joinRightFaceRange",
             "leftFaces_sup_rightFaces",
             "standardBoundaryHornJoin_range_sup"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardBoundaryHornJoinPushout.lean",
+          "decls": [
+            "standardBoundaryJoinToHorn",
+            "standardHornJoinToHorn",
+            "standardBoundaryJoinToHorn_comp_inclusion",
+            "standardHornJoinToHorn_comp_inclusion",
+            "standardBoundaryHornJoin_isPushout",
+            "standardBoundaryHornJoin_innerAnodyne"
           ]
         },
         {
