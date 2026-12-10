@@ -1420,8 +1420,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 144,
-      "rzk_decl_count": 1622,
+      "rzk_file_count": 145,
+      "rzk_decl_count": 1626,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -3909,6 +3909,16 @@
             "ap-iso-segal-map",
             "iff-square-exact-right-square-exact-segal-map",
             "iff-square-exact-left-square-exact-segal-map"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md",
+          "title": "Homotopy pullbacks of equivalent cospans",
+          "decls": [
+            "map-fiber-of-cospan",
+            "map-homotopy-pullback-of-cospans",
+            "is-equiv-map-fiber-of-equivalent-cospan",
+            "is-equiv-map-homotopy-pullback-of-equivalent-cospans"
           ]
         }
       ],

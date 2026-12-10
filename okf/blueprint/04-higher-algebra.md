@@ -77,6 +77,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::is-left-square-exact-segal-map
   - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::iff-square-exact-right-square-exact-segal-map
   - external/rzk-formalizations/src/categories/99zp-left-and-right-exact.rzk.md::iff-square-exact-left-square-exact-segal-map
+  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::map-fiber-of-cospan
+  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::map-homotopy-pullback-of-cospans
+  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::is-equiv-map-fiber-of-equivalent-cospan
+  - external/rzk-formalizations/src/categories/99zq-homotopy-pullback-equivalences.rzk.md::is-equiv-map-homotopy-pullback-of-equivalent-cospans
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinHornToHorn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinHornPushout.lean::suffixPointJoinBaseToHorn
@@ -222,6 +226,8 @@ The Rzk homotopy pullback pasting comparison factors the outer rectangle through
 `chosen-loop-square-from-fibers` uses chosen fibers and `chosen-suspension-square-from-cofibers` uses chosen cofibers in a Segal type with `ExtExt` and a chosen zero. With both types of data, `is-transposing-adj-chosen-suspension-loop` gives the hom equivalence for the two actual selected object maps and coherent squares. The stability constructors recover these same definitions by projection. This gives the loop map used in the weaker hypothesis of Cnossen, Definition 4.1.6, Lemma 4.1.7 and Theorem 4.2.2(3). Lurie HA §1.1.2. [rzk-formalizations#26](https://github.com/higher-category-formalization/rzk-formalizations/pull/26)
 
 `iff-square-exact-right-square-exact-segal-map` and `iff-square-exact-left-square-exact-segal-map` give the initial-object and pushout criterion and the final-object and pullback criterion for square exactness. The source and target are Segal types in the same universe with `ExtExt`, chosen zeros and chosen bicartesian square structures. Zero and initial/final preservation are related by transporting along the actual isomorphisms supplied by the chosen zeros. Cnossen, Proposition 4.2.5. Lurie HA, Proposition 1.1.4.1 for the finite-limit and finite-colimit context. [rzk-formalizations#27](https://github.com/higher-category-formalization/rzk-formalizations/pull/27)
+
+`map-homotopy-pullback-of-cospans` maps the actual nested fiber description of a pullback along maps of all three corners. Its path is the specified left comparison, the image of the input path, and the specified right comparison in that order. If the three corner maps are equivalences, the induced map is an equivalence by the fiberwise and total-space comparisons. This is a result for types in one universe. Cnossen, Exercise 1.3.11, Definition 1.3.13 and Theorem 4.2.2. [rzk-formalizations#28](https://github.com/higher-category-formalization/rzk-formalizations/pull/28)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
