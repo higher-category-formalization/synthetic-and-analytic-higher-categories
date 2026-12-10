@@ -96,8 +96,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 18,
-      "lean_decl_count": 118,
+      "lean_file_count": 20,
+      "lean_decl_count": 131,
       "rzk_files": [],
       "lean_files": [
         {
@@ -123,6 +123,13 @@
             "initialBoundaryZero",
             "matchingObjectZeroTerminal",
             "IsReedyFibrant.kanComplex_objZero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Segal.lean",
+          "decls": [
+            "IsSegalSpace",
+            "IsSegalSpace.quasicategory_rowZero"
           ]
         },
         {
@@ -214,6 +221,22 @@
             "finalVertices_trivialFibration",
             "finalVertices_kanComplex",
             "finalVertices_eq_bot_or_contractibleKan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean",
+          "decls": [
+            "IsInitial",
+            "IsZero",
+            "IsPointed",
+            "boundaryFirstVertex",
+            "opBoundaryIso",
+            "opBoundaryIso_inv_",
+            "opBoundaryIso_hom_",
+            "opBoundary_last",
+            "opFullyFaithful",
+            "isInitial_iff_boundary",
+            "IsInitial.exists_hom"
           ]
         },
         {

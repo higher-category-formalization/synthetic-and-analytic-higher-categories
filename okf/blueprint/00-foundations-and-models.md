@@ -23,6 +23,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsCompleteSegalSpaceSpec
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Reedy.lean::IsReedyFibrant
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Reedy.lean::IsReedyFibrant.kanComplex_objZero
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Segal.lean::IsSegalSpace
+  - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Segal.lean::IsSegalSpace.quasicategory_rowZero
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::HomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategory.lean::exists_edge
 ---
@@ -44,6 +46,7 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 |---|---|---|---|---|
 | $(\infty,1)$-category (Segal / Rezk type) | `hom`, `is-iso-arrow` (`05-segal-types`, `10-rezk-types`) | Mathlib `Quasicategory`; planned `CompleteSegalSpace` in `lean-formalizations` | Quasicategory & CSS | Synthetic uses Segal + Rezk completeness; CSS uses Reedy fibrancy |
 | Reedy fibrancy | — | `IsReedyFibrant`, `IsReedyFibrant.kanComplex_objZero` | Simplicial spaces on Mathlib `SSet` | Matching maps restrict horizontal simplex weights to their boundaries. The Kan fibration in degree zero gives a Kan object space. [Riehl–Verity E.2.1(i), Lean PR #21](https://github.com/higher-category-formalization/lean-formalizations/pull/21) |
+| Segal space and zero row | — | `IsSegalSpace`, `IsSegalSpace.quasicategory_rowZero` | Simplicial spaces on Mathlib `SSet` | Reedy fibrancy and trivial Kan fibrations for horizontal inner-horn restrictions imply that the horizontal row of vertical vertices is a quasicategory. This is the object assignment for the zero-row model comparison. [Riehl–Verity E.2.1(ii), Lean PR #25](https://github.com/higher-category-formalization/lean-formalizations/pull/25) |
 | $\infty$-groupoid / discrete type | `is-discrete` (`07-discrete.rzk.md`) | Mathlib `KanComplex`; discrete CSS | Kan / CSS | Local w.r.t. $\Delta^1 \to 1$ |
 | Simpliciality reflection | `is-simplicial`, `simp-monad` (`06-simpliciality.rzk.md`) | Planned (`rzk-lean-core` / triangulated model) | Cubical-simplicial | Uses `totality-shape` over cubical interval `𝕀` |
 | Quasicategory ↔ CSS comparison | N/A (external) | Planned (`lean-formalizations`) | Joyal–Tierney | Bridges Yonoha's Quasicategory track with Track 05 bisimplicial soundness |
