@@ -27,6 +27,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99z-loop-of-suspension.rzk.md::iso-to-loop-of-suspension
   - external/rzk-formalizations/src/categories/99za-suspension-of-loop.rzk.md::iso-from-suspension-of-loop
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinPoint_target_diagonal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDiagonals.lean::simplicialJoinSource_point_diagonal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinRight_preservesPushouts
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinPushouts.lean::simplicialJoinLeft_preservesPushouts
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InitialObjects.lean::IsInitial
@@ -92,6 +94,8 @@ The Rzk `has-chosen-stable-structure` packages choices of fiber and cofiber squa
 For the HA-W2 stability-to-equivalence direction, `iso-to-loop-of-suspension` and `iso-from-suspension-of-loop` prove the objectwise isomorphisms $X\cong\Omega\Sigma X$ and $\Sigma\Omega Y\cong Y$. Each uses a Segal type with `ExtExt`, a chosen zero object and stable structure, and the specified suspension and loop squares. Stability preserves both squares’ coherence. Contravariant Yoneda identifies the represented loop objects, and covariant Yoneda identifies the representing suspension objects. Cnossen, Theorem 4.2.2. [rzk-formalizations#9](https://github.com/higher-category-formalization/rzk-formalizations/pull/9) · [rzk-formalizations#10](https://github.com/higher-category-formalization/rzk-formalizations/pull/10)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
+
+For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
