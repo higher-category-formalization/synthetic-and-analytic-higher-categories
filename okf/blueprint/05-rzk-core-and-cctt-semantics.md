@@ -35,10 +35,12 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/RzkCore/Bounded.lean::Derivable.no_univ_self
+  - external/rzk-lean-core/RzkCore/Instantiation.lean::SchemaInstance.check_iff
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
   - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
+  - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
   - external/rzk-lean-core/Semantics/Soundness.lean::ModelInterpretation
   - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel
   - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet
@@ -63,7 +65,7 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 2. **`Semantics` (Path 2 — CCTT Direct Semantics + Bisimplicial Model)**:
    - **Abstract model**: `SplitComprehensionCat` (`CCTTsplit`, Najmaei–van der Weide–Ahrens–North POPL 2026) extended to `CCTTWithShapes` capturing the fibration tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$, free-standing restriction types, forgetful coercions, and strict reindexing.
    - **Terms and substitution** interpret terms as sections in split cartesian comprehension. Pairing and its inverse use the actual context projection. The generic variable recovers the paired section after substitution, with explicit transports for identity and composition. [rzk-lean-core#7](https://github.com/higher-category-formalization/rzk-lean-core/pull/7)
-   - **Universes**: Finite-height `UniverseStack` (SynthLean/HoTTLean strategy) for concrete proof-relevant interpretation in Lean.
+   - **Universes**: The finite-height stack has a decoding interface for sections of the code types. The model laws give strict agreement of lifting, decoding and reindexing, and code a universe at a strictly higher level. The concrete classifier construction and closure proofs are tracked separately. [rzk-lean-core#9](https://github.com/higher-category-formalization/rzk-lean-core/pull/9) · [Concrete size and stability specification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/552#issuecomment-7627182917)
    - **Concrete model**: Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
 3. **Transport Bridge (`rzk-lean-core` → `lean-formalizations`)**:
@@ -73,7 +75,7 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 
 | Boundary | Pinned evidence | Required for source-to-model coverage |
 |---|---|---|
-| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, strict meta-prefix diagnostics, and reproducible safe-mode acceptance and rejection cases. The organizational sHoTT corpus is pinned separately at `76c5b0c`. | Verify the source-to-core translation, concrete schema instances, and the declaration dependency closure. |
+| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, strict meta-prefix diagnostics, and reproducible safe-mode acceptance and rejection cases. The organizational sHoTT corpus is pinned separately at `76c5b0c`. The supplied-instance checker validates a fixed level assignment, exact schema arguments and raw object scope. | Verify the source-to-core translation and the declaration dependency closure. |
 | Bounded core | Structural scope and substitution, finite level batches, tope certificates, and checked initial universe and variable rules. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
 | Model and extensions | CCTT contracts, sections with split substitution, and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
 

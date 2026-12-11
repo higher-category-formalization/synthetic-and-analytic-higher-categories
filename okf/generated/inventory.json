@@ -8502,8 +8502,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 16,
-      "lean_decl_count": 200,
+      "lean_file_count": 18,
+      "lean_decl_count": 254,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8553,6 +8553,39 @@
             "CubeSubst.single",
             "CubeTerm.subst_id",
             "CubeTerm.subst_comp"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Instantiation.lean",
+          "decls": [
+            "SchemaKind",
+            "SchemaArg",
+            "SchemaArg.kind",
+            "SchemaArg.checkScope",
+            "SchemaArgsMatch",
+            "checkSchemaArgs",
+            "checkSchemaArgs_iff",
+            "SchemaSignature",
+            "SchemaInstance",
+            "SchemaInstance.limits",
+            "Expr.levels",
+            "SchemaArg.levels",
+            "Judgment.context",
+            "Judgment.levels",
+            "Judgment.checkObjectScope",
+            "SchemaInstance.usedLevels",
+            "SchemaInstance.LevelsAdmissible",
+            "SchemaInstance.Admissible",
+            "SchemaInstance.check",
+            "SchemaInstance.check_iff",
+            "SchemaSignature.ForEveryInstance",
+            "levelSchema",
+            "levelInstance",
+            "topeFamily",
+            "typeFamily",
+            "extextPrefix",
+            "extextKind",
+            "reducedInstance"
           ]
         },
         {
@@ -8771,6 +8804,37 @@
             "boolTypes",
             "boolSquare",
             "boolComprehension"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/DecodedUniverses.lean",
+          "decls": [
+            "StableUniverseStack",
+            "Code",
+            "reindexCode",
+            "liftCode",
+            "DecodedUniverses",
+            "decode_reindex_lift",
+            "decode_lift_reindex",
+            "decode_reindex_lowerCode",
+            "noLevelAboveTop",
+            "UniverseClosure",
+            "FiniteType",
+            "FiniteType.carrier",
+            "FiniteType.encode",
+            "FiniteType.decode",
+            "FiniteType.encode_decode",
+            "FiniteType.decode_encode",
+            "finiteFamilies",
+            "finiteModel",
+            "sigma_transport",
+            "square_lift_eq",
+            "finiteSquare",
+            "finiteComprehension",
+            "finiteUniverses",
+            "finiteDecoded",
+            "twoUniverses",
+            "varyingCode"
           ]
         },
         {

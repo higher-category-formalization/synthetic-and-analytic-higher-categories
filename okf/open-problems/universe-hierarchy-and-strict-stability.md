@@ -9,7 +9,7 @@ tags:
   - universe-hierarchy
   - strict-stability
   - bisimplicial-sets
-updated: "2026-12-10"
+updated: "2026-12-12"
 rzk_refs:
   - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
 lean_refs:
@@ -36,5 +36,6 @@ Meanwhile, Weinberger (*Strict stability of extension types*, TAC 2026) proved s
 
 ## Architectural Impact in This Repo
 
+- The finite concrete specification uses the elegant Reedy classifier theorems for ordinary type formers and the fixed-shape extension theorem of Riehl–Shulman. It states the cardinal and split stability assumptions, separates the lower-universe code from inclusion of classifiers, and identifies the bidegree fiber equivalence needed to transport smallness under pullback. [Reviewed specification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/552#issuecomment-7627182917)
 - Keep `RzkCore.Universe` fully polymorphic over `Level` in `rzk-lean-core`, while interpreting concrete proofs into `UniverseStack M N` for sufficient finite $N$.
 - **Blueprint links**: [05. Stratified Rzk Core & CCTT Semantics](../blueprint/05-rzk-core-and-cctt-semantics.md), [01. Basic $(\infty,1)$-Categories](../blueprint/01-infty-categories-basics.md), [03. Presentability & HTT](../blueprint/03-presentability-and-htt.md).
