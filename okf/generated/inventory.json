@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 232,
-      "lean_decl_count": 1735,
+      "lean_file_count": 233,
+      "lean_decl_count": 1738,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1508,6 +1508,14 @@
             "orientedCoherentIsoEdge",
             "hasLift_coreMap_oneHorn",
             "fibration_equivalenceCoreMap_of_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean",
+          "decls": [
+            "kanComplex_pullback_of_coreMap_fibration",
+            "isPullback_equivalenceCoreMap_of_fibration",
+            "isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations"
           ]
         },
         {

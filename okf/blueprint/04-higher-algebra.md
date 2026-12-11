@@ -281,6 +281,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::equiv-outgoing-cospan-is-equiv
   - external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md::actual-outgoing-cospan-of-chosen-completion-agrees
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_fibration
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_equivalenceCore_inclusion
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_of_rlp_equivalenceCoreMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::exists_coherentCylinder_of_functionSpaceIsoClass_eq
@@ -899,6 +901,8 @@ For HA-W4, `pointFatJoinUnderAdjunction` presents the actual fat point join unde
 For HA-W4, `hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences` constructs a single actual simplicial inverse up to homotopy on both sides for the induced map of equivalence cores of a categorical equivalence of quasicategories. The entire coherent cylinders factor through the core inclusions with their specified endpoint maps. `rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences` shows that the core map of an isofibration with quasicategory target and categorical equivalence lifts all monomorphisms. Riehl–Verity, Corollary 1.1.16 and Definitions 1.1.17 and 1.1.23. [Hub #474](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/474) · [lean-formalizations#300](https://github.com/higher-category-formalization/lean-formalizations/pull/300)
 
 For HA-W4, `bijective_hoIsoClasses_equivalenceCore_inclusion` identifies the actual equivalence core isomorphism classes with the ambient quasicategory isomorphism classes. The two lifts are the original point and coherent interval with both specified endpoints. `bijective_hoIsoClasses_of_rlp_equivalenceCoreMap` transfers monomorphism lifting on the actual core map to a bijection on ambient isomorphism classes. Riehl–Verity, Corollary 1.1.16 and the maximal Kan subcomplex discussion in §1.1. [Hub #479](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/479) · [lean-formalizations#304](https://github.com/higher-category-formalization/lean-formalizations/pull/304)
+
+For HA-W4, `isPullback_equivalenceCoreMap_of_fibration` shows that the actual equivalence cores of a supplied simplicial pullback form a pullback when one core map is a Kan fibration and the opposite source is a quasicategory. The comparison retains both given projections. `isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations` specializes this to an isofibration with quasicategory base. Riehl–Verity, Corollary 1.1.16 and §§1.1, 1.3.7. [Hub #482](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/482) · [lean-formalizations#307](https://github.com/higher-category-formalization/lean-formalizations/pull/307)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
