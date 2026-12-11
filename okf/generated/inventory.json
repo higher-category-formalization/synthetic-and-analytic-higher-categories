@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 189,
-      "lean_decl_count": 1316,
+      "lean_file_count": 190,
+      "lean_decl_count": 1330,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1815,6 +1815,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean",
+          "decls": [
+            "leftMappingSpaceHomEquiv",
+            "leftMappingSpaceHomEquiv_naturality",
+            "comparisonOfSimplexMaps",
+            "comp_comparisonOfSimplexMaps",
+            "rightCylinderSimplex",
+            "leftCylinderSimplex",
+            "rightCylinderFamily",
+            "leftCylinderFamily",
+            "rightCylinderFamily_naturality",
+            "leftCylinderFamily_naturality",
+            "rightMappingSpaceToCylinderFiber",
+            "leftMappingSpaceToCylinderFiber",
+            "rightMappingSpaceToCylinderFiber_computation",
+            "leftMappingSpaceToCylinderFiber_computation"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean",
           "decls": [
             "opPoint_diagram_eq",
@@ -2782,8 +2801,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 183,
-      "rzk_decl_count": 1804,
+      "rzk_file_count": 184,
+      "rzk_decl_count": 1807,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5687,6 +5706,15 @@
           "decls": [
             "transport-fiber-over-target-computation",
             "equiv-hom-fiber-computation-by-absorption"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md",
+          "title": "Precomposition of the actual representable fiber classifier",
+          "decls": [
+            "path-in-homotopy-fiber-from-source-path",
+            "precompose-representable-fiber-data",
+            "equiv-hom-fiber-precomposition"
           ]
         }
       ],
