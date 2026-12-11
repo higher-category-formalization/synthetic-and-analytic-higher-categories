@@ -1019,8 +1019,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 326,
-      "lean_decl_count": 2586,
+      "lean_file_count": 327,
+      "lean_decl_count": 2590,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4722,6 +4722,15 @@
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothMaps.lean",
+          "decls": [
+            "smoothMaps",
+            "smoothMaps_of_isIso",
+            "smoothMaps_comp",
+            "smoothMaps_of_isPullback"
           ]
         },
         {
