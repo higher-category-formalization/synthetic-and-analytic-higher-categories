@@ -730,8 +730,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 277,
-      "lean_decl_count": 2049,
+      "lean_file_count": 278,
+      "lean_decl_count": 2053,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1166,6 +1166,15 @@
             "simplexContraction",
             "groupoidContraction",
             "anodyneExtensions_simplexToOrdinalGroupoid"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Products.lean",
+          "decls": [
+            "horizontalWeightedLimitFunctor",
+            "horizontalRestrictionNatTrans",
+            "matchingMapNatTrans",
+            "hasLiftingProperty_app_of_isLimit"
           ]
         },
         {
