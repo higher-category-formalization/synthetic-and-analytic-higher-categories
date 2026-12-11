@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 63,
-      "lean_decl_count": 667,
+      "lean_decl_count": 677,
       "rzk_files": [],
       "lean_files": [
         {
@@ -790,6 +790,16 @@
           "decls": [
             "simplicialOvercategoryProjection",
             "simplicialOvercategoryProjection_homEquiv",
+            "sharedUnderHomEquiv",
+            "sharedOvercategoryHomEquiv",
+            "sharedOvercategoryHomEquiv_naturality",
+            "simplicialOvercategoryIsoShared",
+            "simplicialOvercategoryIsoShared_homEquiv",
+            "simplicialOvercategoryIsoShared_projection",
+            "isPullback_simplicialOvercategoryShared",
+            "simplicialOvercategoryPullbackIsoShared",
+            "simplicialOvercategoryPullbackIsoShared_hom_fst",
+            "simplicialOvercategoryPullbackIsoShared_hom_snd",
             "isRightFibration_simplicialOvercategoryProjection",
             "quasicategory_simplicialOvercategory"
           ]
