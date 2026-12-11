@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 154,
-      "lean_decl_count": 1032,
+      "lean_file_count": 155,
+      "lean_decl_count": 1036,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1590,6 +1590,15 @@
             "inrPoint_value",
             "tensorHomOf_point_delta",
             "tensorHomOf_delta_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointOvercategoryFinal.lean",
+          "decls": [
+            "pointOvercategoryIdentity",
+            "leftJoinExtensionsProjection_app_identity",
+            "lastOuterHornFinalEdge_eq_join",
+            "isFinal_pointOvercategoryIdentity"
           ]
         },
         {
