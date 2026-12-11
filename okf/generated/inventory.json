@@ -405,8 +405,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 136,
-      "lean_decl_count": 934,
+      "lean_file_count": 137,
+      "lean_decl_count": 939,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1318,6 +1318,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean",
+          "decls": [
+            "limitConeRestriction",
+            "limitConeRestriction_projection",
+            "rlp_limitConeRestriction",
+            "limitConeRestrictionAtVertex",
+            "rlp_limitConeRestrictionAtVertex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LimitCones.lean",
           "decls": [
             "IsLimitCone",
@@ -1416,6 +1426,7 @@
             "restrictJoinUnderRight",
             "leftJoinExtensionsRestrict",
             "leftJoinExtensionsRestrict_projection",
+            "leftJoinExtensions_transport_projection",
             "leftJoinExtensionsRestrict_homEquiv"
           ]
         },
@@ -1566,7 +1577,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean",
           "decls": [
-            "leftJoinExtensions_transport_projection",
             "leftJoinExtensions_transport_app_right",
             "leftJoinExtensionsRestrict_comp",
             "isIso_leftJoinExtensionsRestrict",

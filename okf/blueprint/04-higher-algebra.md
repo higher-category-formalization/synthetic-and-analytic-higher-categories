@@ -125,6 +125,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-restrictions-with-leg-paths
   - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::iff-left-outer-representable-pullbacks
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction_projection
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::rlp_limitConeRestriction
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestrictionAtVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::rlp_limitConeRestrictionAtVertex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::overcategoryConeDiagram
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::simplicialJoinInr_overcategoryConeDiagram
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::iteratedOvercategoryIso
@@ -369,6 +374,8 @@ Fixing the free source of extensions over an actual edge yields a simplicial set
 The actual overcategory projection at a final vertex lifts against all simplicial monomorphisms. In a generating boundary square the bottom simplex may be arbitrary. The positive-dimensional pushout and the edge into the final vertex in degree zero give the two required lifting equations. Finality is the existing boundary condition on an arbitrary simplicial set. This specializes to the overcategory of a chosen limit cone. Lurie HTT Definitions 1.2.12.3 and 1.2.13.4, and Cnossen Definitions 1.7.1 and 1.7.7. [lean-formalizations#159](https://github.com/higher-category-formalization/lean-formalizations/pull/159)
 
 For an arbitrary diagram of simplicial sets and a chosen cone vertex, the iterated overcategory is simplicially isomorphic to extensions of the whole cone. Its projection to the original overcategory is restriction along the diagram inclusion into the join after the proved diagram equality. The construction uses the actual join associator and assumes only a common universe. Lurie HTT Proposition 1.2.9.2 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#166](https://github.com/higher-category-formalization/lean-formalizations/pull/166)
+
+Extensions of a chosen limit cone restrict to the original overcategory with the right lifting property against all simplicial monomorphisms. The restriction preserves the ambient source projection. Its base change to any specified source vertex has the same lifting property on the strict simplicial fibers. The maps require only the cone data, while the lifting theorems use its finality in the overcategory. Lurie HTT Proposition 1.2.9.2, Proposition 1.2.12.4 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#169](https://github.com/higher-category-formalization/lean-formalizations/pull/169)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
