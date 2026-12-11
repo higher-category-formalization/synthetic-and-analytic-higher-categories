@@ -36,6 +36,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/RzkCore/Bounded.lean::Derivable.no_univ_self
   - external/rzk-lean-core/RzkCore/Instantiation.lean::SchemaInstance.check_iff
+  - external/rzk-lean-core/RzkCore/Declarations.lean::checkDeclarations_sound
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -75,11 +76,11 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 
 | Boundary | Pinned evidence | Required for source-to-model coverage |
 |---|---|---|
-| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, strict meta-prefix diagnostics, and reproducible safe-mode acceptance and rejection cases. The organizational sHoTT corpus is pinned separately at `76c5b0c`. The supplied-instance checker validates a fixed level assignment, exact schema arguments and raw object scope. | Verify the source-to-core translation and the declaration dependency closure. |
+| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, and the separately pinned organizational sHoTT corpus at `76c5b0c`. The supplied-instance checker validates fixed level assignments, exact schema arguments and raw object scope. The ordered environment checks earlier references and reports the transitive assumptions in certified proof and conversion dependencies. | Bind each source claim and its elaboration to the checked instance and its certified footprint. |
 | Bounded core | Structural scope and substitution, finite level batches, tope certificates, and checked initial universe and variable rules. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
 | Model and extensions | CCTT contracts, sections with split substitution, and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
 
-The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266)
+The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
 ### Covariant Yoneda evaluation in complete Segal spaces
 
