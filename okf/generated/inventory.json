@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 63,
-      "lean_decl_count": 677,
+      "lean_decl_count": 690,
       "rzk_files": [],
       "lean_files": [
         {
@@ -558,7 +558,20 @@
             "firstOuterHornInitialEdge",
             "firstOuterHornInitialEdge_ι",
             "sourceHorn_hasLift_of_equivalence",
-            "exists_firstOuterHornExtension_of_equivalence"
+            "exists_firstOuterHornExtension_of_equivalence",
+            "edgeMap",
+            "triangleMap",
+            "triangleMap_d₂",
+            "triangleMap_d₁",
+            "triangleMap_d₀",
+            "firstOuterHornInitialEdge_two",
+            "firstOuterHornInitialEdge_three",
+            "fillsFirstOuterHorns",
+            "leftInverse_of_firstOuterHornFillers",
+            "inverseHornFace",
+            "inverseHornFace_compatible",
+            "rightInverse_of_firstOuterHornFillers",
+            "isIso_homMk_iff_fillsFirstOuterHorns"
           ]
         },
         {
