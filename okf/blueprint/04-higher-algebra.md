@@ -631,6 +631,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::leftFibrations_fiberwiseBasedLoopsProjection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::fiberwiseBasedLoopsVertexFiberIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowHorn.lean::rightFibrations_twistedArrowProjection
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowZeroSection.lean::exists_twistedArrowZeroSection
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -1040,6 +1041,8 @@ For HA-W4, `rlp_monomorphisms_zeroFactorizationTrianglesEndpoints` proves that t
 For HA-W4, `leftFibrations_fiberwiseBasedLoopsProjection` constructs a left fibration of actual vertical based loops from any left fibration of simplicial sets with a specified simplicial section. The base is arbitrary, the base path is constant, and both endpoints are the actual section. `fiberwiseBasedLoopsVertexFiberIso` identifies every strict vertex fiber with the strict cylinder loop space of the original vertex fiber at the section value. The computation theorem retains the entire vertical path. This supplies the based loop family for the varying mapping spaces. Lurie HA Remark 1.1.2.8 and HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/608) · [lean-formalizations#373](https://github.com/higher-category-formalization/lean-formalizations/pull/373)
 
 For HA-W4, `rightFibrations_twistedArrowProjection` proves that the actual twisted-arrow endpoint projection of any quasicategory is a right fibration over the product with its opposite. The relative lift retains the prescribed twisted horn and both full endpoint simplices. This supplies the mapping-space family with both endpoints varying. Lurie HA §5.2.1, Construction 5.2.1.1 and Proposition 5.2.1.3. [Hub #614](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/614) · [lean-formalizations#378](https://github.com/higher-category-formalization/lean-formalizations/pull/378)
+
+For HA-W4, `exists_twistedArrowZeroSection` constructs a simplicial section of the actual twisted-arrow endpoint projection in any quasicategory with a specified zero vertex. One coherent joined map defines both the section and its zero-middle triangles. Each selected vertex is exactly the long edge of the corresponding triangle. This supplies the actual moving zero basepoint. Lurie HA Definition 1.1.1.1, Remark 1.1.2.8 and Construction 5.2.1.1. [Hub #623](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/623) · [lean-formalizations#382](https://github.com/higher-category-formalization/lean-formalizations/pull/382)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

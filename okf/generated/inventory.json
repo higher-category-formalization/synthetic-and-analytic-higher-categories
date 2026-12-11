@@ -871,8 +871,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 306,
-      "lean_decl_count": 2406,
+      "lean_file_count": 307,
+      "lean_decl_count": 2425,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4700,6 +4700,30 @@
             "extend_hornDomainMap",
             "twistedArrow_hasLiftingProperty_horn",
             "rightFibrations_twistedArrowProjection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowZeroSection.lean",
+          "decls": [
+            "joinedSimplexMap",
+            "joinedSimplexMap_left",
+            "joinedSimplexMap_right",
+            "joinedSimplexMap_naturality",
+            "twistedArrowOfJoinMap",
+            "twistedArrowOfJoinMap_section",
+            "opJoinPointIso",
+            "opJoinPointIso_inr",
+            "rightAnodyneExtensions_simplicialJoinInr_point",
+            "exists_leftCone_of_isInitial",
+            "exists_joined_factorization_from_cones",
+            "joinedLongEdgeMap",
+            "joinedMiddleVertex",
+            "joinedLongEdgeMap_left",
+            "joinedLongEdgeMap_right",
+            "triangleFromJoinedFactorization",
+            "triangleFromJoinedFactorization_middle",
+            "triangleFromJoinedFactorization_longEdge",
+            "exists_twistedArrowZeroSection"
           ]
         },
         {
