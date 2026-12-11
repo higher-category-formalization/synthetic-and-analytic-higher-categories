@@ -921,8 +921,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 313,
-      "lean_decl_count": 2491,
+      "lean_file_count": 314,
+      "lean_decl_count": 2498,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3925,6 +3925,18 @@
             "isPullback_relativeComparison_baseChange",
             "leftJoinExtensionsRestrictTo_comp",
             "isPullback_leftJoinExtensionsRelativeComparison_baseChange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeOvercategoryPushouts.lean",
+          "decls": [
+            "leftJoinExtensionsRestrictTo_postcomp",
+            "pullbackMapOverCommonParameter",
+            "pullbackMapOverCommonParameter_fst",
+            "pullbackMapOverCommonParameter_snd",
+            "isPullback_pairedPullbacksOverCommonParameter",
+            "postcomposeRestrictionCondition",
+            "isPullback_relativeOvercategoryRestrictions_of_isPushout"
           ]
         },
         {
