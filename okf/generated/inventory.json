@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 223,
-      "lean_decl_count": 1667,
+      "lean_file_count": 225,
+      "lean_decl_count": 1679,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1155,6 +1155,15 @@
             "exists_rightCone_iff_precomp_of_categoricalEquivalence",
             "forall_exists_rightCone_iff_of_categoricalEquivalence",
             "IsKappaFiltered.extend_of_categoricallySmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianFibrations.lean",
+          "decls": [
+            "IsCocartesianEdge",
+            "cocartesianFibrations",
+            "isCocartesianEdge_of_leftFibrations",
+            "cocartesianFibrations_of_leftFibrations"
           ]
         },
         {
@@ -2592,6 +2601,19 @@
             "pointOvercategoryPullbackVertexFiberIso_fst",
             "pointOvercategoryPullbackVertexFiberIso_snd",
             "IsKappaRightExact.rlp_monomorphisms_rightMappingSpace_of_isInitial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightExactInitialVertices.lean",
+          "decls": [
+            "boundaryOne_firstVertex_eq",
+            "boundaryOne_lastVertex_eq",
+            "oneBoundaryFill",
+            "suffixBoundary_apex",
+            "suffixBoundary_firstVertex",
+            "higherBoundaryFill",
+            "isInitial_iff_rlp_monomorphisms_rightMappingSpace",
+            "IsKappaRightExact.isInitial_image"
           ]
         },
         {
