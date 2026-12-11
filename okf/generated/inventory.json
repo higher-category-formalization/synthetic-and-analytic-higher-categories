@@ -797,8 +797,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 290,
-      "lean_decl_count": 2172,
+      "lean_file_count": 291,
+      "lean_decl_count": 2179,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1633,6 +1633,18 @@
             "cartesianFibrations",
             "isCartesianEdge_of_rightFibrations",
             "cartesianFibrations_of_rightFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianFixedBaseTriangle.lean",
+          "decls": [
+            "join_point_face",
+            "join_point_degeneracy",
+            "postcomp_app_right",
+            "map_right",
+            "exists_edgeInOvercategory_of_fixedBaseTriangle",
+            "lastOuterHornFinalEdge_zero_eq",
+            "cartesianFibrations_factors_edge"
           ]
         },
         {
