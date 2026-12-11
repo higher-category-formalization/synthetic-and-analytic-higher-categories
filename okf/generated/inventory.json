@@ -8581,8 +8581,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 19,
-      "lean_decl_count": 313,
+      "lean_file_count": 24,
+      "lean_decl_count": 344,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8961,7 +8961,12 @@
             "decode_lift_reindex",
             "decode_reindex_lowerCode",
             "noLevelAboveTop",
-            "UniverseClosure",
+            "UniverseClosure"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/Examples/FiniteUniverses.lean",
+          "decls": [
             "FiniteType",
             "FiniteType.carrier",
             "FiniteType.encode",
@@ -8977,7 +8982,14 @@
             "finiteUniverses",
             "finiteDecoded",
             "twoUniverses",
-            "varyingCode"
+            "varyingCode",
+            "testLimits",
+            "rawCtx",
+            "interpretedCtx",
+            "modelExample",
+            "contextReady",
+            "newestSection",
+            "olderSection"
           ]
         },
         {
@@ -8988,8 +9000,52 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Semantics/Validity.lean",
+          "decls": [
+            "InterpretedTelescope",
+            "InterpretedContext",
+            "InterpretedTerm",
+            "depth",
+            "lookup",
+            "lookup_exists",
+            "PartialInterpretation",
+            "ContextReady",
+            "TermDenotes",
+            "termDenotes_unique",
+            "Valid",
+            "section_of_valid",
+            "code_of_valid",
+            "type_eq_of_valid",
+            "term_eq_of_valid",
+            "coercion_of_valid",
+            "valid_variable",
+            "valid_newest_variable"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Semantics.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/soundness/cases/RejectSelfMembership.lean",
+          "decls": [
+            "limits",
+            "context"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/soundness/cases/RejectShortStack.lean",
+          "decls": [
+            "limits",
+            "context"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/soundness/cases/UniverseFormation.lean",
+          "decls": [
+            "limits",
+            "context"
+          ]
         }
       ]
     },
