@@ -1242,8 +1242,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 375,
-      "lean_decl_count": 3003,
+      "lean_file_count": 376,
+      "lean_decl_count": 3008,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3017,6 +3017,16 @@
             "covariantMappingSimplexProductRestriction_snd",
             "isPushout_covariantMappingSimplex_of_face_zero_le_range",
             "isPushout_covariantMappingSimplex_firstCoface"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexMarkedEdgeCoordinates.lean",
+          "decls": [
+            "markedEdgeAt",
+            "covariantMappingSimplexMarkedEdgeEquiv",
+            "covariantMappingSimplexMarkedEdgeEquiv_apply_val",
+            "covariantMappingSimplexMarkedEdgeEquiv_source",
+            "covariantMappingSimplexMarkedEdgeEquiv_target"
           ]
         },
         {
