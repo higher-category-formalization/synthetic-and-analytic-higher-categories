@@ -797,8 +797,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 291,
-      "lean_decl_count": 2179,
+      "lean_file_count": 292,
+      "lean_decl_count": 2204,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1892,6 +1892,36 @@
             "fiberCofiberSquareShapeIso",
             "fiberCofiberSquareShapeIso_first_triangle",
             "fiberCofiberSquareShapeIso_second_triangle"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentZeroTriangles.lean",
+          "decls": [
+            "triangleCylinderVertex",
+            "triangleCylinderVertex_naturality",
+            "triangleVertex",
+            "curry_triangleVertex",
+            "zeroFactorizationTriangles",
+            "triangleInclusion",
+            "zeroFactorizationTrianglesEndpoints",
+            "zeroFactorizationTrianglesHomEquiv",
+            "zeroFactorizationTrianglesHomEquiv_naturality",
+            "zeroFactorizationTrianglesHomEquiv_atVertex",
+            "rlp_monomorphisms_fixedSourceArrowsTarget_of_isInitial",
+            "exists_fixedSourceCylinderExtension",
+            "reverseCylinderEquiv",
+            "reverseCylinderEquiv_apply",
+            "reverseCylinderEquiv_endpoint",
+            "reverseCylinderEquiv_naturality",
+            "exists_fixedTargetCylinderExtension",
+            "edgeFace_whiskerRight",
+            "triangleCylinderVertex_of_face",
+            "zeroFactorizationTrianglesLongEdge",
+            "zeroFactorizationTrianglesLongEdge_endpoints",
+            "exists_relative_triangle_from_edges",
+            "exists_relative_zero_triangle",
+            "rlp_monomorphisms_zeroFactorizationTrianglesEndpoints",
+            "exists_zeroFactorizationTrianglesSection"
           ]
         },
         {
