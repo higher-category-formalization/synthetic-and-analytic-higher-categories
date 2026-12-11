@@ -577,8 +577,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 251,
-      "lean_decl_count": 1839,
+      "lean_file_count": 252,
+      "lean_decl_count": 1845,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1208,6 +1208,17 @@
             "opEdgeMap",
             "IsCartesianEdge",
             "isCocartesianEdge_iff_isCartesianEdge_op"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianFibrationOpposite.lean",
+          "decls": [
+            "opVertexMap",
+            "opEdgeMap_endpoint",
+            "opEdgeMap_comp",
+            "opVertexMap_comp",
+            "opStdSimplexMap_bijective",
+            "cocartesianFibrations_iff_op_cartesianFibrations"
           ]
         },
         {
