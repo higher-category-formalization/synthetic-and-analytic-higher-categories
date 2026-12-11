@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 227,
-      "lean_decl_count": 1706,
+      "lean_file_count": 228,
+      "lean_decl_count": 1709,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2018,6 +2018,14 @@
             "IsLeftExact",
             "quasicategory_of_op",
             "isKappaLeftExact_iff_op_rightExact"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExactFinalVertices.lean",
+          "decls": [
+            "IsKappaLeftExact.comp",
+            "isKappaLeftExact_of_isIso",
+            "IsKappaLeftExact.isFinal_image"
           ]
         },
         {
