@@ -1,14 +1,14 @@
 ---
 type: workflow
 title: Adversarial Statement-Fidelity Reviewer Protocol
-description: Independent adversarial LLM review protocol that actively attempts to falsify formal theorem statements, catch hidden hypothesis inflation or vacuity, and eliminate human review bottlenecks except for foundational APIs and disputes.
+description: Independent checks for vacuity, hidden hypotheses and statement drift, including agent review of Lane C soundness decisions.
 status: active
 tags:
   - automation
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
@@ -74,25 +74,38 @@ The adversarial reviewer posts a structured comment on the PR/Issue containing:
 - **Attack 3 (Conclusion & transitive defs)**: PASS / FAIL — <unfolded defs checked>
 - **Attack 4 (Axioms / sorry / RzkCore purity)**: PASS / FAIL — <`#print axioms` output>
 - **Attack 5 (Prior-art & license)**: PASS / N/A / FAIL
-- **Verdict**: `PASS` | `CHANGES_REQUESTED` | `ESCALATE_TO_HUMAN`
+- **Verdict**: `PASS` | `CHANGES_REQUESTED` | `ESCALATE_TO_HUMAN` (§5 only)
 - **Blocking Findings**: <numbered list or "None">
 ```
 
 ---
 
-## 4. Verdict Action Matrix & Human Escalation Boundary
+## 4. Lane C repository review
+
+Agents decide Lane C repository work, including the initial fragment in Hub #5 and the full verification work in #530. This section supersedes older review boilerplate in issues, comments and handoffs. Keep any substantive objections open until resolved. Never request human approval or use `review:needs-human` for these decisions.
+
+1. **Classify the diff.** One fresh independent reviewer runs §§1–3. Require a second fresh agent, independent of both author and first reviewer, for changes to trusted rules, checker acceptance, foundational model APIs or soundness assumptions, including choices about open problems. If the scope is unclear, use both reviewers.
+2. **Challenge the change.** The second agent checks the changed contract against the source and its consumers. Trace the assumptions from accepted inputs to the result. Try a counterexample or rejected case alongside a valid witness. Record evidence, remaining obligations and a verdict on the same commit. A missing proof required by the issue, a weakened target or a circular model assumption blocks the PR even if disclosed.
+3. **Decide on the current head.** The coordinator keeps `review:adversarial-pending` while reports are missing unless a reviewer raises a blocking finding. Any blocking finding means `CHANGES_REQUESTED`. Only the combination of all required `PASS` reports on the exact head, successful [mechanical gates](verification-gates.md) and resolution of all objections permits autonomous merge. Record the head SHA and reviewer roles. Re-run checks and reviews after a push. Respect repository protections.
+4. **Resolve disagreements.** After three unsuccessful rounds, dispatch a fresh independent agent to isolate the disputed premise and propose a discriminating test or proof. A resolution still requires the checks and reviews above. If unresolved, keep the PR unmerged, mark the work unit `status:blocked`, link a focused follow-up with the evidence needed to resume, release the lease and continue independent work. Never waive a finding by majority vote or timeout.
+
+## 5. Verdict actions and external approvals
+
+For Lane C, apply these actions to the combined decision in §4. Public Palomar submission is a separate action. Its approval never gates an internal Lane C merge.
 
 | Verdict | Labels Applied | Next Action | Human Needed? |
 |---|---|---|---|
 | **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: **agent-autonomous merge** into child `main` → **Lane E (Integrator)** → close Issue (`status:done`). Label engineering follow-ups `kind:debt` and suspected errors in the cited source `source:erratum`. | **No** |
 | **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds). | **No** |
-| **`ESCALATE_TO_HUMAN`** | `review:needs-human` | Pause merge and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
+| **`ESCALATE_TO_HUMAN`** (cases below only) | `review:needs-human` | Pause only the affected action (publication for Palomar) and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
 
 ### Non-Blocking Debt Rule (Do Not Stall Throughput)
+
+For Lane C this applies only after the agreed target and every condition in §4 are satisfied.
 - Introducing a clean public definition or proving a result under an explicitly disclosed assumption does **not** block merge if all 5 attacks pass. Instead, merge and close the `kind:work-unit` issue, and open a non-blocking **`kind:debt`** issue for future generalization, equivalence proofs, or refactoring.
 - Agents must **not** auto-close `kind:debt`, `kind:policy`, or `kind:book-proposal` issues without a resolving PR or explicit maintainer decision.
 
-### When `ESCALATE_TO_HUMAN` Is Mandatory (3 Narrow Conditions)
-1. **Worker ↔ Reviewer deadlock** (unresolved after 3 review rounds).
-2. **Trusted kernel / soundness-critical TCB changes** (e.g., modifying `RzkCore.Derivable` / `TopeEntails` rules or open-problem design forks in `okf/open-problems/`).
+### When `ESCALATE_TO_HUMAN` Is Mandatory
+1. Outside Lane C, unresolved worker–reviewer deadlock after three rounds.
+2. Outside Lane C, trusted kernel or soundness-critical changes, including open-problem design forks.
 3. **Palomar registry submission sign-off** (`Challenge.lean` / `formalization.yaml` public publication).
