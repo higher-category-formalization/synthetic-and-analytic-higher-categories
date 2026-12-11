@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 30,
-      "lean_decl_count": 243,
+      "lean_file_count": 31,
+      "lean_decl_count": 280,
       "rzk_files": [],
       "lean_files": [
         {
@@ -311,6 +311,48 @@
           "decls": [
             "cofiberedInGroupoids_grothendieck_forget",
             "isLeftFibration_nerveMap_grothendieck_forget"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodynePrism.lean",
+          "decls": [
+            "mem_initialEndpoint",
+            "prismWalk_apply",
+            "prismWalk_index",
+            "prismWalk_injective",
+            "mem_range_prismWalk",
+            "prismSimplex_app",
+            "mem_range_prismSimplex",
+            "range_le_prismStage",
+            "prismStage_step",
+            "prismStage_start",
+            "prismStage_end",
+            "prismWalk_fst_of_le",
+            "prismWalk_fst_of_lt",
+            "prismWalk_snd_of_le",
+            "prismWalk_snd_of_lt",
+            "prismWalk_unique_fst",
+            "prismWalk_at_upper",
+            "prismStage_preimage",
+            "prismStage_step_le",
+            "prismSimplex_range_le_stage",
+            "prismAttachingMap",
+            "prismStage_isPushout",
+            "prism_lifts_of_isLeftFibration",
+            "initialPushoutProduct_lifts_of_prism_lifting",
+            "hornFoldAtZero",
+            "hornFoldAtZero_le",
+            "hornFoldAtZero_monotone",
+            "hornFold",
+            "hornFold_apply",
+            "hornPrismRetraction",
+            "hornPrismRetraction_app",
+            "hornPrismSection",
+            "hornPrismSection_app",
+            "hornPrismRetraction_mem",
+            "leftHornPrismRetract",
+            "isLeftFibration_iff_initialEndpoint_pushoutProduct",
+            "isLeftFibration_iff_initialPrism"
           ]
         },
         {
