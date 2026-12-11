@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 29,
-      "lean_decl_count": 227,
+      "lean_decl_count": 232,
       "rzk_files": [],
       "lean_files": [
         {
@@ -134,10 +134,15 @@
             "triangle_of_rightOuterHorn",
             "isGroupoid_of_rightInverses",
             "isGroupoid_of_leftInverses",
+            "isGroupoid_of_category_equivalence",
             "homotopyCategory_isGroupoid_of_edgeCategory",
             "quasicategory_and_homotopyGroupoid_of_leftHornFilling",
             "quasicategory_and_homotopyGroupoid_of_rightHornFilling",
-            "homotopyCategory_isGroupoid_of_kanComplex"
+            "homotopyCategory_isGroupoid_of_kanComplex",
+            "leftOuterHorn_edges",
+            "rightOuterHorn_edges",
+            "leftTwoHornFilling_of_homotopyGroupoid",
+            "rightTwoHornFilling_of_homotopyGroupoid"
           ]
         },
         {
