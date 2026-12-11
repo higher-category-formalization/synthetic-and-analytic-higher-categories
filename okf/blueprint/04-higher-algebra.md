@@ -570,6 +570,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitCones.lean::IsColimitCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsFiberSquare
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsCofiberSquare
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodynePushouts.lean::categoricalAnodyneExtensions_of_isPushout
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -925,6 +926,8 @@ For HA-W4, `bijective_hoIsoClasses_equivalenceCore_inclusion` identifies the act
 For HA-W4, `isPullback_equivalenceCoreMap_of_fibration` shows that the actual equivalence cores of a supplied simplicial pullback form a pullback when one core map is a Kan fibration and the opposite source is a quasicategory. The comparison retains both given projections. `isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations` specializes this to an isofibration with quasicategory base. Riehl–Verity, Corollary 1.1.16 and §§1.1, 1.3.7. [Hub #482](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/482) · [lean-formalizations#307](https://github.com/higher-category-formalization/lean-formalizations/pull/307)
 
 For HA-W4, `isPullback_pre_of_isPushout` sends a supplied simplicial pushout to the actual pullback of the four internal hom restrictions into an arbitrary fixed simplicial target. The proof uses tensoring the pushout and uncurrying, with both actual projections. `quasicategoryIsofibrations_pre_of_mono` gives the isofibration condition for restriction along a monomorphism into a quasicategory. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/486) · [lean-formalizations#310](https://github.com/higher-category-formalization/lean-formalizations/pull/310)
+
+For HA-W4, `categoricalAnodyneExtensions_of_isPushout` proves that a supplied pushout of a categorical anodyne extension is categorical anodyne, with the corresponding stability instance. For each quasicategory the actual core of the restriction is a pullback, so base change transfers lifting against all monomorphisms and hence bijectivity on ambient homotopy-category isomorphism classes. The simplicial sets and the test quasicategories lie in a common universe. Lurie HTT, §2.2.5 and Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #491](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/491) · [lean-formalizations#315](https://github.com/higher-category-formalization/lean-formalizations/pull/315)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
