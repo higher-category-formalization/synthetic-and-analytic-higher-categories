@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 80,
-      "lean_decl_count": 901,
+      "lean_file_count": 81,
+      "lean_decl_count": 902,
       "rzk_files": [],
       "lean_files": [
         {
@@ -502,6 +502,12 @@
             "simplicialNerveHomSimplexEquiv_naturality",
             "simplicialNerveFunctor",
             "simplicialNerveFunctorIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialNerveFibrations.lean",
+          "decls": [
+            "simplicialNerveMap_innerFibration"
           ]
         },
         {
