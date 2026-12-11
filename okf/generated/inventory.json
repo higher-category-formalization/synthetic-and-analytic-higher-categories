@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 191,
-      "lean_decl_count": 1337,
+      "lean_file_count": 192,
+      "lean_decl_count": 1341,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1233,6 +1233,15 @@
             "rlp_monomorphisms_edgeSectionEvaluation_source",
             "leftFibrations_edgeSectionEvaluation_target",
             "fibration_edgeSectionEvaluation_target"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransport.lean",
+          "decls": [
+            "comp_pointCotensorNatIso_hom_app",
+            "edgeSectionEvaluation_fst_eq_family",
+            "exists_section_edgeSectionEvaluation_source",
+            "exists_edgeTransport_coherentHomotopy_of_sections"
           ]
         },
         {
