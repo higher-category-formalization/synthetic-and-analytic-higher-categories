@@ -883,8 +883,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 307,
-      "lean_decl_count": 2425,
+      "lean_file_count": 308,
+      "lean_decl_count": 2434,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4560,6 +4560,20 @@
             "vertexZero_cofaces",
             "vertexTwo_cofaces",
             "exists_diagonalEdgeSection_of_leftFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleOvercategoryVertices.lean",
+          "decls": [
+            "triangle_with_given_spine",
+            "join_zero_two_faces",
+            "join_zero_three_faces",
+            "join_point_edge_inr",
+            "join_point_triangle_inr",
+            "join_point_face",
+            "surjective_triangle_restrict_of_fill",
+            "surjective_vertices_triangle_overcategory_restrict_long",
+            "surjective_vertices_triangle_overcategory_restrict_first"
           ]
         },
         {
