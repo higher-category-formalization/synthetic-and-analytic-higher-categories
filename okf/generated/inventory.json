@@ -1107,8 +1107,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 337,
-      "lean_decl_count": 2625,
+      "lean_file_count": 338,
+      "lean_decl_count": 2632,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1397,6 +1397,18 @@
             "completeSegalSpace_preservesLimit_eCoyoneda",
             "createsPullbackOfReedyFibration",
             "hasConicalPullbackOfReedyFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalConicalTowers.lean",
+          "decls": [
+            "createsLimitReedyTower",
+            "isReedyFibration_limitπ_zero_of_reedyTower",
+            "hasConicalLimitReedyTower",
+            "conicalTowerExampleProjection",
+            "conicalTowerExampleStage",
+            "conicalTowerExampleTransition",
+            "conicalTowerExample"
           ]
         },
         {

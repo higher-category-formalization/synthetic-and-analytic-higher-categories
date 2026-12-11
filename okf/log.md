@@ -650,3 +650,4 @@ updated: "2026-12-12"
 - Proved stage-zero Reedy projection and complete Segal closure for actual ambient limits of countable Reedy towers. [lean-formalizations#411](https://github.com/higher-category-formalization/lean-formalizations/pull/411)
 - Constructed the covariant mapping simplex and its actual projection to the standard simplex. [lean-formalizations#413](https://github.com/higher-category-formalization/lean-formalizations/pull/413)
 - Verified that strict vertex fibers of the Book undercategories are Kan, with Kan restriction along monomorphisms and trivial Kan restriction to each final vertex, for HTT 2.4.5.1. [higher-topos-theory#83](https://github.com/higher-category-formalization/higher-topos-theory/pull/83)
+- Constructed the conical limit and Reedy stage-zero projection of countable Reedy towers of complete Segal spaces. [lean-formalizations#414](https://github.com/higher-category-formalization/lean-formalizations/pull/414)
