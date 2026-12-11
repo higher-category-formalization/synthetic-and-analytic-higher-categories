@@ -51,13 +51,22 @@ lean_refs:
 
 ## Purpose & Target Repository
 
-This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted at `external/rzk-lean-core` once created), designed to turn synthetic HTT/HA proofs written in Rzk into machine-verified analytic theorems usable inside Lean 4 (`lean-formalizations`).
+[Full stratified Rzk soundness (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share an initial core. They have distinct completion criteria.
+
+| Result | Evidence required |
+|---|---|
+| Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) integrates the local rule proofs into a fundamental theorem over explicit model laws. |
+| First transports | BR-1 checks a bounded derivation and its dependencies. BR-2 supplies the concrete interpretation. BR-3 identifies the checked source judgment with an analytic final-object or Yoneda statement. Each result records its assumptions. |
+| Full language | For every admitted rule in the pinned profile, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
+| Library use | Replay the upstream-dependent formalizations and the organizational sHoTT fork separately. Link each result to its revision, checked imports and assumptions. Export validated HTT and HA statements to downstream Lean consumers. |
+
+Use [the live queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) for dependencies and evidence. As each affected rule lands, replay both the failing example and its valid control. A parser failure or unsupported rule leaves the corresponding soundness test open.
 
 ## Layered Architecture (`rzk-lean-core`)
 
 1. **`RzkCore` (strictly Mathlib-free — fast build, minimal TCB)**:
    - **Universe layer**: Predicative universe-level expressions (`zero`, `succ`, `max`, `var`) and a batch checker for level scope, constraint satisfaction at a fixed valuation, and strict bounds on the supplied levels. Universe formation uses the successor level as well. [rzk-lean-core#4](https://github.com/higher-category-formalization/rzk-lean-core/pull/4)
-   - **Cube layer ($\Xi$)**: Directed interval `𝕀`, unit cube `1`, cube products, executable typechecking (`checkCubeTyping_sound` / completeness / uniqueness), and well-typed cube substitution (`CubeSubst`, `CubeTyping.subst`).
+   - **Cube layer ($\Xi$)**: Directed interval `2` (the auxiliary lattice interval `𝕀` is a separate extension), unit cube `1`, cube products, executable typechecking (`checkCubeTyping_sound` / completeness / uniqueness), and well-typed cube substitution (`CubeSubst`, `CubeTyping.subst`).
    - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$, cube-substitution preservation (`TopeEntails.subst`), and executable certificate checker `verifyTopeCert` covering all 16 rules including interval endpoints (`leZero`, `leOne`) with soundness proof `verifyTopeCert_sound` (aligned with Ahrens's tope certificate research).
    - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`). The raw cube action lifts substitutions through shape extents and bodies, and preserves identity and composition. [rzk-lean-core#2](https://github.com/higher-category-formalization/rzk-lean-core/pull/2)
    - **Structural scope and substitution** check tope formulas over the cube context and telescope annotations over preceding entries. Ordinary substitution avoids capture in both binder classes, preserves raw scope with scoped images, and interchanges with cube substitution by reindexing the images. [rzk-lean-core#3](https://github.com/higher-category-formalization/rzk-lean-core/pull/3) · [rzk-lean-core#5](https://github.com/higher-category-formalization/rzk-lean-core/pull/5)
@@ -67,9 +76,10 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
    - **Abstract model**: `SplitComprehensionCat` (`CCTTsplit`, Najmaei–van der Weide–Ahrens–North POPL 2026) extended to `CCTTWithShapes` capturing the fibration tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$, free-standing restriction types, forgetful coercions, and strict reindexing.
    - **Terms and substitution** interpret terms as sections in split cartesian comprehension. Pairing and its inverse use the actual context projection. The generic variable recovers the paired section after substitution, with explicit transports for identity and composition. [rzk-lean-core#7](https://github.com/higher-category-formalization/rzk-lean-core/pull/7)
    - **Universes**: The finite-height stack has a decoding interface for sections of the code types. The model laws give strict agreement of lifting, decoding and reindexing, and code a universe at a strictly higher level. The concrete classifier construction and closure proofs are tracked separately. [rzk-lean-core#9](https://github.com/higher-category-formalization/rzk-lean-core/pull/9) · [Concrete size and stability specification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/552#issuecomment-7627182917)
-   - **Concrete model**: Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
+   - **Target concrete model** — Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
-3. **Transport Bridge (`rzk-lean-core` → `lean-formalizations`)**:
+3. **Transport Bridge**
+   - The [planned downstream Lake package](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/675) in `rzk-lean-core/Bridge` imports the core and a compatible pinned `lean-formalizations`. Lane B supplies reusable CSS APIs in the analytic foundation. Lane C assembles the concrete semantics and transport proofs downstream. Neither foundation imports the bridge.
    - Prove definition correspondences (`is-segal` ↔ Segal space, `is-rezk` ↔ Complete Segal space, `is-final`, `is-covariant`, pointwise Kan extensions) so synthetic proofs verified by `RzkCore` yield analytic theorems in CSS and (via Track 00 Joyal–Tierney comparison) in Mathlib Quasicategories.
 
 ### Source-to-model boundary
