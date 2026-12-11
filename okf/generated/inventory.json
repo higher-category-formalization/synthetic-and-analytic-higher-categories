@@ -1236,8 +1236,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 370,
-      "lean_decl_count": 2980,
+      "lean_file_count": 371,
+      "lean_decl_count": 2988,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5520,6 +5520,19 @@
             "simplicialPullbackComparisonNatTrans_app_fst",
             "simplicialPullbackComparisonNatTrans_app_snd",
             "categoricalEquivalences_simplicialPullbackComparison_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonSimplexTests.lean",
+          "decls": [
+            "skeletonInclusion",
+            "skeletonOver",
+            "comparisonEquivalence",
+            "comparisonEquivalence_of_initial",
+            "comparisonEquivalence_of_iso",
+            "comparisonEquivalence_coproduct",
+            "comparisonEquivalence_skeleton",
+            "categoricalEquivalences_simplicialPullbackComparison_iff_simplex_tests"
           ]
         },
         {
