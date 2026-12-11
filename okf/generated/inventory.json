@@ -2179,8 +2179,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 162,
-      "rzk_decl_count": 1708,
+      "rzk_file_count": 163,
+      "rzk_decl_count": 1709,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4862,6 +4862,13 @@
           "title": "Chosen fiber corners of a span",
           "decls": [
             "chosen-span-fiber-corners"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzi-span-loop-corners.rzk.md",
+          "title": "The two chosen loop corners of a span",
+          "decls": [
+            "chosen-span-loop-corners"
           ]
         }
       ],
