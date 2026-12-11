@@ -1208,8 +1208,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 358,
-      "lean_decl_count": 2796,
+      "lean_file_count": 359,
+      "lean_decl_count": 2803,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2933,6 +2933,18 @@
             "IsCovariantMappingSimplexQuasiEquivalence",
             "categoricalEquivalences_covariantMappingSimplexFiberComparison_zero_iff",
             "IsCovariantMappingSimplexQuasiEquivalence.categoricalEquivalence_zero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexQuasiEquivalenceRestriction.lean",
+          "decls": [
+            "isPullback_restrictionVertex",
+            "covariantMappingSimplexRestrictionVertexFiberIso",
+            "covariantMappingSimplexRestrictionVertexFiberIso_hom_fst",
+            "covariantMappingSimplexRestrictionVertexFiberIso_hom_snd",
+            "covariantMappingSimplexVertexInclusion_map",
+            "covariantMappingSimplexFiberComparison_restriction",
+            "IsCovariantMappingSimplexQuasiEquivalence.restriction"
           ]
         },
         {
