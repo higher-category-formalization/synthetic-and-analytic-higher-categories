@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 242,
-      "lean_decl_count": 1767,
+      "lean_file_count": 243,
+      "lean_decl_count": 1785,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1594,7 +1594,8 @@
             "innerHornIndex_rev",
             "innerFibrations_iff_op_innerFibrations",
             "quasicategory_op",
-            "leftAnodyneExtensions_iff_op_rightAnodyneExtensions"
+            "leftAnodyneExtensions_iff_op_rightAnodyneExtensions",
+            "rlp_monomorphisms_op_iff"
           ]
         },
         {
@@ -2682,6 +2683,29 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeSliceOpposite.lean",
+          "decls": [
+            "leftJoinExtensions_eqToHom_app_right",
+            "leftJoinExtensionsPostcomp_app_right",
+            "op_joinExtensionsPostcomp_app_right",
+            "joinExtensionsOpIso_postcomp",
+            "op_joinExtensionsAssocIso_app_right",
+            "joinExtensionsOpIso_assoc",
+            "leftJoinExtensionsPostcomp_eqToHom",
+            "leftJoinExtensionsRestrict_eqToHom",
+            "leftJoinExtensionsAssocIso_hom_eqToHom",
+            "alignedOppositeSlice",
+            "alignedOppositeSlice_restrict",
+            "alignedOppositeSlice_postcomp",
+            "alignedOppositeSlice_assoc",
+            "alignedOppositeSlice_relative_first",
+            "joinExtensionsRelativeComparisonOpIso",
+            "joinExtensionsRelativeComparisonOpIso_hom_right_fst",
+            "joinExtensionsRelativeComparisonOpIso_hom_right_snd",
+            "rlp_monomorphisms_relativeComparison_op_iff"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean",
           "decls": [
             "rlp_leftJoinExtensionsRestrict_of_iso_factorization",
@@ -3393,7 +3417,6 @@
             "stdQuasicategory",
             "hasLift_positiveBoundary_of_trivial_initialFiber",
             "rlp_monomorphisms_of_rightFibrations_of_trivial_vertexFibers",
-            "rlp_monomorphisms_op_iff",
             "rlp_monomorphisms_of_leftFibrations_of_trivial_vertexFibers"
           ]
         },
