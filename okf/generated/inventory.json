@@ -996,8 +996,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 322,
-      "lean_decl_count": 2543,
+      "lean_file_count": 324,
+      "lean_decl_count": 2577,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1283,6 +1283,17 @@
           "decls": [
             "quasicategory_transposeHorizontalWeightedLimit_of_isSegalSpace",
             "isCompleteSegalSpaceSpec_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalPullbacks.lean",
+          "decls": [
+            "relativeHorizontalRestriction_rlp_of_isPullback",
+            "isReedyFibration_of_isPullback",
+            "horizontalRestriction_rlp_of_isPullback",
+            "isReedyFibrant_of_isPullback",
+            "isSegalSpace_of_isPullback",
+            "isCompleteSegalSpaceSpec_of_isPullback"
           ]
         },
         {
@@ -2007,6 +2018,39 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianLastOuterHorn.lean",
           "decls": [
             "isCartesianEdge_iff_hasLift_lastOuterHorn"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianTriangleCancellation.lean",
+          "decls": [
+            "parameter",
+            "relativeSlice",
+            "restrictedDiagram",
+            "restrictedBaseDiagram",
+            "parameter_comp",
+            "restrict",
+            "restrict_comp",
+            "restrict_congr",
+            "reindexedRestriction_property",
+            "restrict_property",
+            "restrict_right",
+            "restrict_trivial",
+            "surjective_vertices_of_trivial",
+            "parameter_vertex_surjective",
+            "firstEdgeInTriangle",
+            "lastEdgeInTriangle",
+            "longEdgeInTriangle",
+            "firstEndpoint",
+            "lastEndpoint",
+            "innerHornInTriangle",
+            "hornFirst",
+            "hornLast",
+            "sharedMiddle",
+            "sharedEnd",
+            "hornRelativePullback",
+            "triangleRestrictionRoutes",
+            "cartesian_iff_relativeRestriction",
+            "isCartesianEdge_first_iff_long_of_isCartesianEdge_last"
           ]
         },
         {
