@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 65,
-      "lean_decl_count": 708,
+      "lean_file_count": 66,
+      "lean_decl_count": 712,
       "rzk_files": [],
       "lean_files": [
         {
@@ -588,6 +588,15 @@
             "initialEndpointComparison_fst",
             "initialEndpointComparison_snd",
             "isLeftFibration_iff_initialEndpointComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/JoinedAnodyneExtensions.lean",
+          "decls": [
+            "joinedPushout_property_of_shared",
+            "innerAnodyneExtensions_of_isPushout_rightAnodyne_join",
+            "innerAnodyneExtensions_of_isPushout_join_leftAnodyne",
+            "isLeftAnodyne_of_isPushout_leftAnodyne_join"
           ]
         },
         {
