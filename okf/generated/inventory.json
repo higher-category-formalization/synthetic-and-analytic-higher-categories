@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 228,
-      "lean_decl_count": 1709,
+      "lean_file_count": 229,
+      "lean_decl_count": 1714,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1444,6 +1444,16 @@
             "equivalenceCoreMap_",
             "equivalenceCoreFunctor",
             "equivalenceCoreInclusion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean",
+          "decls": [
+            "exists_coherentCylinder_of_functionSpaceIsoClass_eq",
+            "kanComplex_tensor_coherentIso",
+            "homotopy_equivalenceCoreMap_of_coherentCylinder",
+            "hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences",
+            "rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences"
           ]
         },
         {

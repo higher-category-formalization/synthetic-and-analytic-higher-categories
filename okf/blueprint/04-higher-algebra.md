@@ -266,6 +266,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md::compare-cone-path-along-zero-absorptions
   - external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md::restrict-hom-to-pullback-cone-at-zero
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::exists_coherentCylinder_of_functionSpaceIsoClass_eq
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::homotopy_equivalenceCoreMap_of_coherentCylinder
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::pointFatJoinUnderLeft
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::fixedSourceArrowsMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean::fixedSourceArrowsMap_onCylinder
@@ -868,6 +872,8 @@ For HA-W4, `exists_leftInverseTriangle_of_vertex_constant_homotopy` constructs t
 For HA-W4, `categoricalEquivalences_of_vertex_constant_deformation` proves the categorical equivalence of a simplicial map with a strict section and a vertex-constant deformation, by producing both inverse relations in the homotopy category of maps into every quasicategory. `categoricalEquivalences_pointFatJoinComparison_stdSimplex` applies this test to the actual fat-to-ordinary point join comparison on every standard simplex. The simplicial sets and test quasicategories are in one universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #467](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/467) · [lean-formalizations#293](https://github.com/higher-category-formalization/lean-formalizations/pull/293)
 
 For HA-W4, `pointFatJoinUnderAdjunction` presents the actual fat point join under its point as left adjoint to the strict source fiber of the arrow simplicial set. Its hom equivalence computes the entire cylinder, with naturality in the simplicial set being joined and the pointed target. `pointFatJoinUnderLeft_preservesColimits` gives colimit preservation under the point for arbitrary diagram universes. The underlying simplicial sets use one common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #470](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/470) · [lean-formalizations#298](https://github.com/higher-category-formalization/lean-formalizations/pull/298)
+
+For HA-W4, `hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences` constructs a single actual simplicial inverse up to homotopy on both sides for the induced map of equivalence cores of a categorical equivalence of quasicategories. The entire coherent cylinders factor through the core inclusions with their specified endpoint maps. `rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences` shows that the core map of an isofibration with quasicategory target and categorical equivalence lifts all monomorphisms. Riehl–Verity, Corollary 1.1.16 and Definitions 1.1.17 and 1.1.23. [Hub #474](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/474) · [lean-formalizations#300](https://github.com/higher-category-formalization/lean-formalizations/pull/300)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
