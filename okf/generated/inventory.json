@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 33,
-      "lean_decl_count": 291,
+      "lean_file_count": 34,
+      "lean_decl_count": 300,
       "rzk_files": [],
       "lean_files": [
         {
@@ -458,6 +458,20 @@
             "square_at_leftThreeFace",
             "nerveMap_lifting_leftThreeHorn_iff_injective",
             "nerveMap_lifting_leftThreeHorn_iff_unique_factorization"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OneSidedFibrationDuality.lean",
+          "decls": [
+            "IsRightFibration",
+            "IsLeftAnodyne",
+            "IsRightAnodyne",
+            "oppositeHornInclusionIso",
+            "lifts_oppositeHorn_iff",
+            "isLeftFibration_iff_op_isRightFibration",
+            "isLeftFibration_op_of_isRightFibration",
+            "doubleOppositeArrowIso",
+            "isLeftAnodyne_iff_op_isRightAnodyne"
           ]
         },
         {
