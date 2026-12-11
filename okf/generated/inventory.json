@@ -797,8 +797,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 293,
-      "lean_decl_count": 2207,
+      "lean_file_count": 295,
+      "lean_decl_count": 2218,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1309,6 +1309,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RezkRestrictionTranspose.lean",
+          "decls": [
+            "isRezkComplete_iff_transpose_coherentSource",
+            "isCompleteSegalSpaceSpec_iff_transpose_isofibrations"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroAdjunction.lean",
           "decls": [
             "verticallyDiscrete",
@@ -1571,6 +1578,20 @@
           "decls": [
             "isCartesianEdge_of_isPullback",
             "cartesianFibrations_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianCoherentSlicePath.lean",
+          "decls": [
+            "swapVertexLabel",
+            "swapCoherentVertices",
+            "swapCoherentVertices_label",
+            "swapCoherentVertices_involutive",
+            "swap_source",
+            "leftAnodyneExtensions_coherentTarget",
+            "innerFibration_leftJoinExtensionsPostcomp",
+            "rlp_monomorphisms_relativeProjection_coherentEndpoints_iff",
+            "isCartesianEdge_iff_coherentPath_in_strictSliceFiber"
           ]
         },
         {
