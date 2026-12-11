@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 172,
-      "lean_decl_count": 1169,
+      "lean_file_count": 173,
+      "lean_decl_count": 1177,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2385,6 +2385,19 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean",
+          "decls": [
+            "leftMappingSpaceOverEdge",
+            "edgeDiagram_source",
+            "leftMappingSpaceOverEdgeToSource",
+            "fibration_leftMappingSpaceOverEdgeToSource",
+            "suspensionSpanCoconeFiber",
+            "suspensionSpanCoconeFiberToFirst",
+            "suspensionSpanCoconeFiberToSecond",
+            "isPullback_suspensionSpanCoconeFiber"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionLoopSquares.lean",
           "decls": [
             "loopCospan",
@@ -2505,8 +2518,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 175,
-      "rzk_decl_count": 1780,
+      "rzk_file_count": 176,
+      "rzk_decl_count": 1781,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5338,6 +5351,13 @@
             "source-loop-to-pointed-fiber-boundary-fiber",
             "equiv-pointed-fiber-boundary-recovers-source-loop",
             "is-equiv-source-loop-to-pointed-fiber-boundary-fiber"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzv-actual-loop-second-fiber.rzk.md",
+          "title": "The actual loop map in the second representable fiber",
+          "decls": [
+            "represented-chosen-loop-map-second-fiber"
           ]
         }
       ],
