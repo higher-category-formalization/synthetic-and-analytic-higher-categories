@@ -1236,8 +1236,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 362,
-      "lean_decl_count": 2814,
+      "lean_file_count": 364,
+      "lean_decl_count": 2833,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1651,6 +1651,18 @@
           "decls": [
             "quasicategory_transposeHorizontalWeightedLimit_of_isSegalSpace",
             "isCompleteSegalSpaceSpec_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalCotensorMaps.lean",
+          "decls": [
+            "eHomWhiskerRight_eq_rowZero_pre",
+            "completeSegalSpaceCotensorEval_restriction",
+            "completeSegalSpaceCotensorEval_map",
+            "completeSegalSpaceSimplicialCotensor_restrict",
+            "completeSegalSpaceSimplicialCotensor_postcompose",
+            "completeSegalSpaceSimplicialCotensor_hasConicalLeibnizPullback",
+            "completeSegalSpaceSimplicialCotensor_leibniz_isReedyFibration"
           ]
         },
         {
@@ -2259,6 +2271,23 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorMaps.lean",
+          "decls": [
+            "homEquiv",
+            "homEquiv_apply",
+            "restrict",
+            "postcompose",
+            "eval_restrict",
+            "eval_postcompose",
+            "restrict_postcompose",
+            "restrict_id",
+            "restrict_comp",
+            "postcompose_id",
+            "postcompose_comp",
+            "leibnizMap"
           ]
         },
         {
