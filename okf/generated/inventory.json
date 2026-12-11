@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 49,
-      "lean_decl_count": 530,
+      "lean_file_count": 50,
+      "lean_decl_count": 533,
       "rzk_files": [],
       "lean_files": [
         {
@@ -712,6 +712,14 @@
             "simplicialUndercategoryRelativeComparison",
             "simplicialUndercategoryRelativeComparison_fst",
             "simplicialUndercategoryRelativeComparison_snd"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RelativeUndercategoryLifting.lean",
+          "decls": [
+            "relativeUndercategory_lift_of_join",
+            "join_lift_of_relativeUndercategory",
+            "hasLiftingProperty_join_iff_relativeUndercategory"
           ]
         },
         {
