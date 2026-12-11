@@ -115,6 +115,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::compare-left-bracketing-to-tetrahedron
   - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::compare-right-bracketing-to-tetrahedron
   - external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md::associator-via-tetrahedron-with-spine-comparisons
+  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::fourfold-left-association
+  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::fourfold-right-association
+  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-pentagon-short-path
+  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-pentagon-long-path
+  - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-associator-pentagon
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rlp_leftJoinExtensionsProjection_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge
@@ -306,6 +311,8 @@ A right-hand representable pullback induces an equivalence of the actual left an
 Four composable arrows in a Segal type are the consecutive edges of an actual standard four-simplex. The middle shuffle evaluates a tetrahedron in the Segal arrow type, and all four spine restrictions are part of the extension type. With explicit extension extensionality this gives the actual tetrahedral faces for comparing the associativity routes in horizontal pasting. Riehl–Shulman, Corollary 5.6 and Proposition 5.9. Cnossen, Exercise 1.7.17 and Theorem 4.2.2. [rzk-formalizations#38](https://github.com/higher-category-formalization/rzk-formalizations/pull/38)
 
 Specified paths from three original arrows to the spine of an actual tetrahedron give recursive comparisons from the two Segal bracketings to the tetrahedron’s actual long edge. The existing associator equals the zig-zag of these comparisons. This uses all three supplied paths, the four actual faces, and explicit extension extensionality. Riehl–Shulman Proposition 5.9 and Cnossen Exercise 1.7.17. [rzk-formalizations#39](https://github.com/higher-category-formalization/rzk-formalizations/pull/39)
+
+The actual chosen Segal associator satisfies the pentagon for four specified composable arrows. The two routes, including the two whiskered associators, telescope through the actual long edge of one four-simplex. The proof uses its five actual tetrahedral faces, the Segal structure and explicit extension extensionality. Riehl–Shulman Proposition 5.9, and Cnossen Exercise 1.7.17 and Theorem 4.2.2 for pasting. [rzk-formalizations#40](https://github.com/higher-category-formalization/rzk-formalizations/pull/40)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 

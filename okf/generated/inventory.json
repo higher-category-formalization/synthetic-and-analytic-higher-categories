@@ -1940,8 +1940,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 156,
-      "rzk_decl_count": 1671,
+      "rzk_file_count": 157,
+      "rzk_decl_count": 1679,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4550,6 +4550,20 @@
             "compare-left-bracketing-to-tetrahedron",
             "compare-right-bracketing-to-tetrahedron",
             "associator-via-tetrahedron-with-spine-comparisons"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md",
+          "title": "The pentagon for the chosen Segal associator",
+          "decls": [
+            "concat-zig-zags-through-common-target",
+            "zig-zag-with-shared-suffix",
+            "ap-zig-zag-with-shared-suffix",
+            "fourfold-left-association",
+            "fourfold-right-association",
+            "segal-pentagon-short-path",
+            "segal-pentagon-long-path",
+            "segal-associator-pentagon"
           ]
         }
       ],
