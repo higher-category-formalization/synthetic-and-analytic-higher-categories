@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 233,
-      "lean_decl_count": 1738,
+      "lean_file_count": 234,
+      "lean_decl_count": 1740,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2744,6 +2744,13 @@
             "exists_leftInverse_of_rightHorn",
             "rightMappingSpace_edgeHasInverse",
             "rightMappingSpaceEdgeInvStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFibrations.lean",
+          "decls": [
+            "rightFibrations_rightMappingSpaceMap",
+            "fibration_rightMappingSpaceMap"
           ]
         },
         {
