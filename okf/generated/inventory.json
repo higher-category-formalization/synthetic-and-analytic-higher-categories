@@ -1236,8 +1236,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 373,
-      "lean_decl_count": 2991,
+      "lean_file_count": 374,
+      "lean_decl_count": 2994,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2934,6 +2934,14 @@
           "decls": [
             "covariantMappingSimplexMap",
             "isPullback_covariantMappingSimplexMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexBaseChangeDetection.lean",
+          "decls": [
+            "covariantMappingSimplexComparisonRestriction_arrowIso",
+            "categoricalEquivalences_covariantMappingSimplexComparison_iff_restrictions",
+            "IsCovariantMappingSimplexQuasiEquivalence.categoricalEquivalence_pointPullback"
           ]
         },
         {
