@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 208,
-      "lean_decl_count": 1557,
+      "lean_file_count": 210,
+      "lean_decl_count": 1575,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1335,6 +1335,27 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransportComposition.lean",
+          "decls": [
+            "edgeMap_source",
+            "edgeMap_target",
+            "edgeSourceEvaluation",
+            "edgeTargetEvaluation",
+            "exists_sourceSection",
+            "transportOnEdge",
+            "transportOnEdge_eq_of_sourceSection",
+            "pullback_fst_congr",
+            "exists_constantEdgeSection",
+            "identity_edgeMap",
+            "exists_section_id",
+            "transportOnEdge_id",
+            "edgeSourceEvaluation_fst",
+            "edgeTargetEvaluation_fst",
+            "exists_diagonalSection_of_compStruct",
+            "transportOnEdge_comp"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransportKanCriterion.lean",
           "decls": [
             "HasSimplicialHomotopyInverse",
@@ -1896,6 +1917,13 @@
             "IsLeftExact",
             "quasicategory_of_op",
             "isKappaLeftExact_iff_op_rightExact"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExactPoints.lean",
+          "decls": [
+            "isKappaCofiltered_pointUndercategory",
+            "IsKappaLeftExact.pointUndercategoryPullback"
           ]
         },
         {
