@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 74,
-      "lean_decl_count": 810,
+      "lean_file_count": 75,
+      "lean_decl_count": 819,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1101,6 +1101,20 @@
             "simplicialUndercategoryFiberIsoShared_postcomp",
             "sharedUndercategoryFiberPostcompTo",
             "simplicialUndercategoryFiberIsoShared_postcompTo"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberSkeletal.lean",
+          "decls": [
+            "hasSimplicialHomotopyInverse_of_diagramIso",
+            "skeletonOfMono_eq_top_if_dim",
+            "emptyInclusion",
+            "sk",
+            "IsGood",
+            "goodCoproduct",
+            "goodSimplex",
+            "goodOfSkeletalStageAll",
+            "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_of_points"
           ]
         },
         {
