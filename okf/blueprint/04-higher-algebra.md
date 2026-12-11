@@ -214,7 +214,25 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-fiber-inclusion-at-test-to-first-projection
   - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-hom-chosen-loop-to-inclusion-test-fiber
   - external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md::equiv-hom-chosen-loop-to-inclusion-test-fiber-projection
+  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-fiber
+  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-equivalence-identity-data
+  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::zero-square-test-equivalence-determined-by-identity
+  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::fiber-square-from-test-equivalence-with-actual-leg
+  - external/rzk-formalizations/src/categories/99zzzk-boundary-fiber-of-inclusion.rzk.md::realized-chosen-loop-boundary-is-fiber-of-inclusion
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::leftCylinderEndpoint_zero_cylinderToPrefixJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::leftCylinderEndpoint_one_cylinderToPrefixJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin_naturality
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::cylinderToPrefixJoin_stdSimplex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinCylinder
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinPoint
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_onCylinder
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_onPoint
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean::pointFatJoinComparison_naturality
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean::cylinderMappingFiberHomEquiv_uncurry
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_uncurry
   - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::pointUndercategoryToFixedSourceArrows
@@ -624,6 +642,8 @@ For HA-W2, `chosen-loop-boundary-fiber-square` makes the actual `ap-hom` loop ma
 
 For HA-W2, `equiv-hom-chosen-loop-to-inclusion-test-fiber` identifies arrows into the chosen target loop with the actual test fiber of postcomposition by the supplied fiber inclusion over the zero arrow. It uses the actual representable classifier, its first projection and canonical absorption. Its first projection agrees with postcomposition by the actual realized boundary. The assumptions are a Segal type, explicit extension extensionality, a chosen zero, chosen fibers and a supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. HoTT Book, §2.7. [Hub #425](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/425) · [rzk-formalizations#76](https://github.com/higher-category-formalization/rzk-formalizations/pull/76)
 
+For HA-W2, `realized-chosen-loop-boundary-is-fiber-of-inclusion` proves the representable fiber square with top leg the actual realized boundary and right leg the actual supplied inclusion. It extracts the specified nullhomotopy from the test equivalence at the identity and uses pointwise contravariant Yoneda to identify the entire comparison. It assumes a Segal type with extension extensionality, a chosen zero and chosen fibers, and the supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. [Hub #429](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/429) · [rzk-formalizations#77](https://github.com/higher-category-formalization/rzk-formalizations/pull/77)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -729,6 +749,8 @@ For HA-W4, `cylinderMappingFiber_kanComplex` proves the Kan condition for the ac
 For HA-W4, `fixedSourceArrows` is the actual strict fiber of source evaluation, with actual target evaluation `fixedSourceArrowsTarget`. Its target is a base change of the simultaneous endpoint map. `exists_cylinder_firstHornExtension_fixedSource` lifts the first outer horn while holding the source fixed and giving the prescribed target, so `leftFibrations_fixedSourceArrowsTarget` is the left fibration of this family in a quasicategory. Lurie HTT, Notation 1.2.7.2, Remark 1.2.2.5 and Definition 2.0.0.3. [Hub #416](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/416) · [lean-formalizations#259](https://github.com/higher-category-formalization/lean-formalizations/pull/259)
 
 For HA-W4, `pointUndercategoryToFixedSourceArrows` compares the actual point undercategory to the strict source fiber of the arrow simplicial set and preserves the actual projection to the target. On every simplex it uses the actual join map and the prefix collapse. `fixedSourceTargetFiberIso` identifies the strict target fiber with the ordered endpoint pullback, and `pointUndercategoryToFixedSourceArrowsFiber_comp_iso` identifies the induced fiber map with the actual left mapping comparison. The statement holds for arbitrary simplicial sets in one common universe. Lurie HTT, Remark 1.2.2.5, Notation 1.2.7.2, Proposition 1.2.9.2 and Remark 1.2.9.5. [Hub #423](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/423) · [lean-formalizations#264](https://github.com/higher-category-formalization/lean-formalizations/pull/264)
+
+For HA-W4, `pointFatJoin` is the actual cylinder pushout collapsing the lower endpoint, and `pointFatJoinComparison` is its canonical map to the ordinary point join. The comparison agrees with the cylinder collapse on standard simplices, preserves the point and both endpoint formulas, and is natural for arbitrary simplicial maps in one common universe. Lurie HTT, Remark 1.2.2.5, Definition 4.2.1.1 and construction in Proposition 4.2.1.2. [Hub #428](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/428) · [lean-formalizations#269](https://github.com/higher-category-formalization/lean-formalizations/pull/269)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
