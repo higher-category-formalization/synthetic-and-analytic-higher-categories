@@ -976,8 +976,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 319,
-      "lean_decl_count": 2522,
+      "lean_file_count": 320,
+      "lean_decl_count": 2525,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1263,6 +1263,14 @@
           "decls": [
             "quasicategory_transposeHorizontalWeightedLimit_of_isSegalSpace",
             "isCompleteSegalSpaceSpec_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalRelativeRestriction.lean",
+          "decls": [
+            "relativeHorizontalRestriction_rlp_monomorphisms_of_absolute",
+            "relativeHorizontalRestriction_innerHorn_rlp_monomorphisms",
+            "relativeHorizontalRestriction_coherentSource_rlp_monomorphisms"
           ]
         },
         {
