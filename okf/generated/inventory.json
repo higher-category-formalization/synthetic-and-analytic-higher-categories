@@ -484,8 +484,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 178,
-      "lean_decl_count": 1217,
+      "lean_file_count": 179,
+      "lean_decl_count": 1226,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1121,6 +1121,20 @@
           "decls": [
             "rlp_joinExtensionsPostcomp_point_of_leftFibration",
             "leftAnodyneExtensions_simplicialJoinInl_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean",
+          "decls": [
+            "leftJoinExtensionsRestrictTo",
+            "leftJoinExtensionsRestrictTo_app_right",
+            "leftJoinExtensionsRestrictTo_projection",
+            "isPullback_leftJoinExtensionsRestrictTo_of_isPushout",
+            "leftJoinExtensionsOverRestrictTo",
+            "coneFiberRestrictTo",
+            "coneFiberRestrictTo_fst",
+            "coneFiberRestrictTo_snd",
+            "isPullback_coneFiberRestrictTo_of_isPushout"
           ]
         },
         {
@@ -2597,8 +2611,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 178,
-      "rzk_decl_count": 1786,
+      "rzk_file_count": 179,
+      "rzk_decl_count": 1788,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5454,6 +5468,14 @@
             "zero-factorization-at-canonical-initial-leg",
             "whisker-zero-factorization-at-canonical-initial-leg",
             "precompose-zero-morphism-composite"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzy-represented-loop-precomposition.rzk.md",
+          "title": "Precomposition of represented loop paths",
+          "decls": [
+            "ap-conjugate-loop-along-path",
+            "represented-path-in-loop-square-precomposition"
           ]
         }
       ],
