@@ -1153,8 +1153,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 346,
-      "lean_decl_count": 2673,
+      "lean_file_count": 347,
+      "lean_decl_count": 2672,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2119,8 +2119,6 @@
             "sourceEndpoint_eq_pre",
             "rlp_monomorphisms_sourceEndpoint",
             "rlp_monomorphisms_fixedSourceArrows_terminal",
-            "kanFibration_pullback_fst",
-            "kanFibration_pullback_snd",
             "isoOfHomotopyInverse",
             "isoOfSimplicialIso",
             "kanComplex_terminal",
@@ -3537,17 +3535,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberEquivalence.lean",
           "decls": [
-            "fibration_pullback_fst",
-            "fibration_pullback_snd",
-            "directMap",
-            "changeBase",
-            "directMap_isPullback",
-            "changeBase_isPullback",
-            "classOf_isIso_simplicial",
-            "changeBase_equivalence_of_anodyne",
-            "directMap_equivalence_of_fibration_test",
-            "directMap_equivalence",
-            "hasSimplicialHomotopyInverse_pullbackMap_of_kanFibrations",
             "isofibration_of_leftFibration",
             "coreIsoOfKan",
             "strictFiber_kanComplex",
@@ -3591,6 +3578,23 @@
             "rlp_monomorphisms_of_fibration_of_fiberwiseHomotopy",
             "anodyneExtensions_initialCylinder",
             "rlp_monomorphisms_of_fibration_of_homotopyInverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackCospans.lean",
+          "decls": [
+            "kanFibration_pullback_fst",
+            "kanFibration_pullback_snd",
+            "kanPullbackMapOver",
+            "changeBase",
+            "directMap_isPullback",
+            "changeBase_isPullback",
+            "isIso_kanHomotopyClass_of_isIso",
+            "changeBase_equivalence_of_anodyne",
+            "directMap_equivalence_of_fibration_test",
+            "directMap_equivalence",
+            "hasSimplicialHomotopyInverse_pullbackMap_of_kanFibrations",
+            "hasSimplicialHomotopyInverse_pullbackMap_of_kanCospans"
           ]
         },
         {
