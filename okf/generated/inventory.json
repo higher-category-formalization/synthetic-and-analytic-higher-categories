@@ -921,8 +921,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 314,
-      "lean_decl_count": 2498,
+      "lean_file_count": 315,
+      "lean_decl_count": 2505,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1452,6 +1452,18 @@
             "horizontalRestriction_fibration_of_isReedyFibrant",
             "mono_tensorLeft_map",
             "isReedyFibrant_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RelativeHorizontalRestriction.lean",
+          "decls": [
+            "relativeHorizontalRestrictionTarget",
+            "relativeHorizontalRestriction",
+            "relativeHorizontalRestriction_fst",
+            "relativeHorizontalRestriction_snd",
+            "relativeHorizontalRestrictionBoundaryTargetIso",
+            "relativeHorizontalRestrictionBoundaryArrowIso",
+            "isReedyFibration_iff_relativeHorizontalRestriction_boundary"
           ]
         },
         {
