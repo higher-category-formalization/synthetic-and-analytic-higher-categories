@@ -11,8 +11,9 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-11"
+updated: "2026-12-12"
 rzk_refs:
+  - external/rzk-formalizations/src/categories/99p-discrete-reflection-of-pullbacks.rzk.md::is-discrete-reflection-product-of-reflections
   - external/rzk-formalizations/src/categories/01-final-objects.rzk.md::is-final-constant-is-final
   - external/rzk-formalizations/src/categories/02-adjunctions.rzk.md::is-transposing-adj-postcomp
   - external/rzk-formalizations/src/categories/03-pointwise-limits.rzk.md::pointwise-limit
@@ -41,6 +42,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99r-left-kan-cartesian-comma-squares.rzk.md::equiv-pointwise-left-kan-reflected-comma-pullback
   - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_preservesFiniteProducts
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::isIso_toKanHomotopyCategory_map_iff_of_kan
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::kanHomotopyEnrichmentMap
   - external/higher-topos-theory/HigherToposTheory/Chapter1/FundamentalGroupoidComparison.lean::homotopyCategoryIsoFundamentalGroupoid
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::kanComplex_iff_quasicategory_and_isGroupoid
   - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::leftFibrations_terminal_iff_kanComplex
@@ -284,6 +288,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Inner fibration of simplicial nerves (HTT Remark 1.1.5.11) | — | **Proved**: `CategoryTheory.SimplicialNerve.innerFibration_map`. **Reused in the Book**: `simplicialNerveMap_innerFibration` | Shared and Book simplicial categories and `SSet` | If a simplicial functor induces a Kan fibration on each mapping simplicial set, the actual nerve map lifts every inner horn over the prescribed bottom simplex. The Book uses the shared relative construction through its definitionally identical postcomposition map. |
 | Book topological nerve is a quasicategory (HTT Corollary 1.1.5.12) | — | **Proved**: `topologicalNerve_quasicategory` | Book topological categories and `SSet` | For any topological category, the actual singular mapping simplicial sets are Kan by their natural comparison with ordinary singular sets. The shared locally Kan nerve theorem then gives inner-horn fillers in the actual topological nerve. |
 | Simplicial categories and their degreewise description (HTT Definition 1.1.4.1 and Remark 1.1.4.2) | — | **Reused**: `SmallSimplicialCategory`. **Proved**: `degreewiseCategoriesFullyFaithful`, `degreewiseCategoryOfFixedObjectsIso`, `exists_degreewiseCategoriesIso_iff_constantObjects` | Book `SSet`-enriched categories and simplicial diagrams of `Cat` | A diagram arises from a simplicial enrichment exactly when its underlying object simplicial set is isomorphic to a constant diagram. The reconstruction recovers the whole diagram, and natural transformations correspond to enriched functors. |
+| Homotopy enrichment via Kan replacement (HTT §1.1.4) | `is-discrete-reflection-product-of-reflections` | **Proved in the Kan model**: `toKanHomotopyCategory_preservesFiniteProducts`, `isIso_toKanHomotopyCategory_map_iff_of_kan`, `kanHomotopyEnrichmentMap` | Synthetic discrete reflection and the simplicial homotopy category of Kan complexes | Rzk assumes FunExt and two given reflections. Lean constructs an anodyne replacement for every simplicial set and transports enriched functors. Invertibility detects actual homotopy inverses between Kan inputs. The synthetic comparison, identification with the geometric localization H and Definitions 1.1.4.4 and 1.1.5.14 remain open. |
 | Coherent realization and its objects (HTT §1.1.5 and object labels of Definition 1.1.5.14) | — | **Proved**: `coherentRealization`, `coherentRealizationAdjunction`, `coherentRealizationStdSimplexIso`, `coherentRealizationObjectsIso`, `coherentRealizationObjectsIso_stdSimplex` | Book simplicial categories and `SSet` | Small colimits of simplicial categories are formed degreewise. The pointwise extension of the ordinal thickening is left adjoint to the simplicial nerve. Its objects are naturally the vertices of the original simplicial set, with the canonical ordinal labels on standard simplices. |
 | Book right mapping spaces are Kan (HTT Proposition 1.2.2.3) | — | **Proved**: `rightMappingSpaceStdSimplexEquiv`, `rightMappingSpaceStdSimplexEquiv_naturality`, `rightMappingSpace_kanComplex` | Book `SSet` | The strict fiber has the actual ambient simplices with constant prefix and prescribed last vertex. Every simplex operator acts on the prefix and fixes that vertex. Any pair of vertices of a quasicategory gives a Kan complex. |
 | Book first outer horn criterion for equivalence (HTT Proposition 1.2.4.3) | — | **Proved**: `isIso_homMk_iff_fillsFirstOuterHorns`, `firstOuterHornInitialEdge_ι` | Book `SSet` | In any quasicategory a map from the standard edge is invertible in the homotopy category exactly when every first outer horn of dimension at least two with that initial edge extends. The converse uses the actual first outer horns in dimensions two and three to obtain both inverse triangles. |

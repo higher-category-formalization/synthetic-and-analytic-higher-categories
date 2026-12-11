@@ -1322,8 +1322,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 389,
-      "lean_decl_count": 3188,
+      "lean_file_count": 390,
+      "lean_decl_count": 3221,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4224,6 +4224,44 @@
             "hasSimplicialHomotopyInverse_of_rlp_monomorphisms",
             "fibration_pullback_fst_of_fibration",
             "hasSimplicialHomotopyInverse_pullback_snd_of_fibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean",
+          "decls": [
+            "terminalArrow",
+            "J",
+            "hornFactorization",
+            "kanReplacement",
+            "kanReplacementUnit",
+            "kanComplex_kanReplacement",
+            "anodyneExtensions_kanReplacementUnit",
+            "hasSimplicialHomotopyInverse_kanReplacementUnit",
+            "replacementClassObj",
+            "toKanHomotopyCategory",
+            "isIso_toKanHomotopyCategory_map_iff_of_kan",
+            "homotopic_of_equal_after_anodyne",
+            "homotopyInverse_of_anodyne_comparison",
+            "anodyneExtensions_whiskerRight",
+            "anodyneExtensions_whiskerLeft",
+            "anodyneExtensions_tensorHom",
+            "kanComplex_tensor",
+            "kanReplacementTensorComparison",
+            "kanReplacementTensorComparison_unit",
+            "homotopyInverse_kanReplacementTensorComparison",
+            "kanTensor",
+            "homotopyPair",
+            "kanTensorPair",
+            "kanBinaryFan",
+            "kanBinaryFanIsLimit",
+            "toKanHomotopyCategory_preservesPair",
+            "kanComplex_terminal",
+            "kanTerminal",
+            "kanTerminalIsTerminal",
+            "toKanHomotopyCategory_preservesTerminal",
+            "toKanHomotopyCategory_preservesFiniteProducts",
+            "kanHomotopyCartesian",
+            "kanHomotopyEnrichmentMap"
           ]
         },
         {
