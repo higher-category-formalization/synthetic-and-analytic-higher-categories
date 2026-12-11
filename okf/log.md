@@ -740,3 +740,4 @@ updated: "2026-12-12"
 - Proved naturality of the enriched collage bridge on full simplicial homs. [lean-formalizations#464](https://github.com/higher-category-formalization/lean-formalizations/pull/464)
 - Proved fixed-shape diagonal cofinality by weak contractibility of cocone types, its final-object case, and preservation and reflection of colimit cocones after restriction to a slice diagonal. [rzk-formalizations#107](https://github.com/higher-category-formalization/rzk-formalizations/pull/107)
 - Bind parsed dependent applications to their checked judgments. [rzk-lean-core#36](https://github.com/higher-category-formalization/rzk-lean-core/pull/36)
+- Constructed the enriched collage descent functor and verified its restrictions and bridge images. [lean-formalizations#465](https://github.com/higher-category-formalization/lean-formalizations/pull/465)
