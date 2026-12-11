@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 206,
-      "lean_decl_count": 1530,
+      "lean_file_count": 207,
+      "lean_decl_count": 1542,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2857,7 +2857,12 @@
             "cylinderOrdinalBlocks_apply_zero",
             "cylinderOrdinalBlocks_apply_nonzero",
             "isSplitEpi_cylinderToSuffixPointJoin",
-            "isSplitEpi_cylinderToPrefixPointJoin"
+            "prefixPointJoinCylinderSection",
+            "prefixPointJoinCylinderSection_comp",
+            "isSplitEpi_cylinderToPrefixPointJoin",
+            "prefixCylinderDeformationOrdinal",
+            "prefixCylinderDeformation",
+            "upper_prefixCylinderDeformation"
           ]
         },
         {
@@ -2955,6 +2960,18 @@
             "suspensionSpan_zero_corner",
             "IsStableQuasicategory.exists_loopSquare",
             "IsStableQuasicategory.exists_suspensionSquare"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleEndpointEvaluation.lean",
+          "decls": [
+            "edgeSectionEvaluationToTotal",
+            "pointInsertion",
+            "pointInsertion_leftInverse",
+            "edgeSectionEvaluationToTotal_comp",
+            "vertexZero_cofaces",
+            "vertexTwo_cofaces",
+            "exists_diagonalEdgeSection_of_leftFibrations"
           ]
         },
         {
