@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 69,
-      "lean_decl_count": 767,
+      "lean_file_count": 70,
+      "lean_decl_count": 774,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1016,6 +1016,18 @@
             "standardHornBoundaryJoinIso_firstEdge",
             "standardHornBoundaryJoinArrowIso",
             "standardHornBoundaryJoin_innerAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberHomotopy.lean",
+          "decls": [
+            "simplicialUndercategoryChange_comp",
+            "simplicialUndercategoryFiberChange_comp",
+            "simplicialUndercategoryFiberPostcomp",
+            "simplicialUndercategoryFiberRestrict_naturality",
+            "isIso_simplicialUndercategoryFiber_snd_of_isInitial",
+            "isIso_simplicialUndercategoryFiberPostcomp_of_isInitial",
+            "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_iff_finalVertex"
           ]
         },
         {
