@@ -622,8 +622,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 267,
-      "lean_decl_count": 1941,
+      "lean_file_count": 268,
+      "lean_decl_count": 1947,
       "rzk_files": [],
       "lean_files": [
         {
@@ -921,6 +921,17 @@
             "coherentNerveOnQCatCompRowZeroIso",
             "coherentNerveOnQCatCompRowZeroIso_hom_app_hom",
             "rowZeroOnCompleteSegalSpaces_essSurj"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelCotensorComparison.lean",
+          "decls": [
+            "horizontalWeightedLimitIso",
+            "horizontalRestrictionArrowIso",
+            "quasicategoryCotensorFunctor",
+            "coherentNerveCotensorOnQCat",
+            "coherentNerveOnQCatCotensorIso",
+            "coherentNerveOnQCatCotensorIso_hom_app_hom"
           ]
         },
         {
