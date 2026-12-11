@@ -498,8 +498,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 182,
-      "lean_decl_count": 1240,
+      "lean_file_count": 183,
+      "lean_decl_count": 1251,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2558,6 +2558,22 @@
             "exists_section_of_rlp_mono",
             "exists_coherentSection_of_rlp_monomorphisms",
             "bijective_hoIsoClasses_of_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TrivialVertexFiberCriterion.lean",
+          "decls": [
+            "firstOneHorn_eq_lowerFace",
+            "swappedPrism",
+            "prismSwap",
+            "prismSwap_",
+            "cornerMap",
+            "cornerMap_swap_",
+            "stdQuasicategory",
+            "hasLift_positiveBoundary_of_trivial_initialFiber",
+            "rlp_monomorphisms_of_rightFibrations_of_trivial_vertexFibers",
+            "rlp_monomorphisms_op_iff",
+            "rlp_monomorphisms_of_leftFibrations_of_trivial_vertexFibers"
           ]
         },
         {
