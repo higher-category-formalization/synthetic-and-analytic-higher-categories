@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 155,
-      "lean_decl_count": 1036,
+      "lean_decl_count": 1047,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1538,7 +1538,18 @@
             "leftJoinExtensionsOpIso",
             "oppositeJoinSimplexIso_inv_free",
             "yonedaEquiv_map_op",
-            "leftJoinExtensionsOpIso_projection"
+            "leftJoinExtensionsOpIso_projection",
+            "oppositeUnderJoinSimplexIso",
+            "oppositeUnderJoinSimplexIso_fixed",
+            "oppositeUnderJoinSimplexIso_free",
+            "oppositeUnderJoinSimplexHomEquiv",
+            "oppositeUnderJoinSimplexHomEquiv_apply",
+            "undercategoryOpSimplexEquiv",
+            "join_map_left_comp",
+            "oppositeUnderJoinSimplexIso_inv_naturality",
+            "joinExtensionsOpIso",
+            "oppositeUnderJoinSimplexIso_inv_free",
+            "joinExtensionsOpIso_projection"
           ]
         },
         {

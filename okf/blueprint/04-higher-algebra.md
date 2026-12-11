@@ -135,6 +135,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzi-span-loop-corners.rzk.md::chosen-span-loop-corners
   - external/rzk-formalizations/src/categories/99zzj-span-apex-loop.rzk.md::chosen-span-apex-loop-corner
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso_projection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApexRestriction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::rlp_limitConeApexRestriction
@@ -422,6 +424,8 @@ For two arbitrary shape maps, a lift of the corresponding undercategory restrict
 In a quasicategory, restricting the undercategory along a monomorphism is a left fibration. The relative comparison is applied over the terminal simplicial set and the terminal undercategories identify its first projection with an isomorphism. The actual transfer of joined lifts then gives the right lifting property against every monomorphism for restriction of overcategories along any left anodyne map. Lurie HTT Definition 2.0.0.3 and Propositions 1.2.9.2 and 2.1.2.1, and Cnossen Definition 1.7.1. [lean-formalizations#184](https://github.com/higher-category-formalization/lean-formalizations/pull/184)
 
 For a chosen limit cone in a quasicategory, extensions of the whole cone with a specified source have actual restrictions to the right mapping simplicial set into its apex and to the strict simplicial set of cones from that source. Each lift exists against every monomorphism. A section on the apex side composes with diagram restriction to give a categorical equivalence in the repository model. The apex restriction uses the quasicategory hypothesis, and the diagram restriction uses finality of the cone. Lurie HTT Proposition 1.2.9.2, Definition 1.2.13.4 and §2.1.2, and Cnossen Definition 1.7.1. [lean-formalizations#188](https://github.com/higher-category-formalization/lean-formalizations/pull/188)
+
+The opposite of an actual undercategory is simplicially isomorphic to the overcategory of the opposite diagram, and its projection becomes the opposite of the original projection. The comparison uses the existing join and standard simplex reversals for an arbitrary diagram of simplicial sets. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and Remark 1.2.9.5. [lean-formalizations#192](https://github.com/higher-category-formalization/lean-formalizations/pull/192)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
