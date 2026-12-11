@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 195,
-      "lean_decl_count": 1391,
+      "lean_file_count": 196,
+      "lean_decl_count": 1398,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1243,6 +1243,18 @@
             "curry_arrowEndpoints_iff",
             "cylinderMappingFiberHomEquiv",
             "cylinderMappingFiberHomEquiv_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean",
+          "decls": [
+            "boundaryOne_vertex_eq",
+            "boundaryOneValues",
+            "boundaryEndpointSimplex",
+            "boundaryOne_is_endpoint",
+            "boundaryOneValues_app_endpoint",
+            "first_horn_cylinderMappingFiber",
+            "cylinderMappingFiber_kanComplex"
           ]
         },
         {
@@ -2887,8 +2899,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 186,
-      "rzk_decl_count": 1817,
+      "rzk_file_count": 187,
+      "rzk_decl_count": 1820,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5823,6 +5835,15 @@
             "conjugate-reflexive-loop",
             "equiv-hom-fiber-classifies-zero",
             "chosen-loop-map-followed-by-boundary-is-zero"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzg-loop-boundary-fiber-tests.rzk.md",
+          "title": "Test homotopy fibers of the actual boundary",
+          "decls": [
+            "equiv-boundary-test-fiber-to-second-fiber",
+            "equiv-hom-chosen-loop-to-boundary-test-fiber",
+            "equiv-hom-chosen-loop-to-boundary-test-fiber-projection"
           ]
         }
       ],
