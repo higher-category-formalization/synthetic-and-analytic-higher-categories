@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 152,
-      "lean_decl_count": 1027,
+      "lean_file_count": 153,
+      "lean_decl_count": 1031,
       "rzk_files": [],
       "lean_files": [
         {
@@ -962,6 +962,15 @@
             "alternatingSimplex_vertices",
             "alternatingSimplex_nonDegenerate",
             "nonDegenerateEquivBool"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentIsomorphismExtensions.lean",
+          "decls": [
+            "ordinalGroupoidOneIso",
+            "ordinalGroupoidOneIso_forwardEdge",
+            "anodyneExtensions_coherentIso_forwardEdge",
+            "nonempty_invStruct_iff_exists_coherentIso_extension"
           ]
         },
         {
