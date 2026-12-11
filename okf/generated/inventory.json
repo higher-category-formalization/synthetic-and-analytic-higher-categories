@@ -935,8 +935,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 315,
-      "lean_decl_count": 2505,
+      "lean_file_count": 316,
+      "lean_decl_count": 2512,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2669,6 +2669,8 @@
             "IsFinal",
             "IsFinal.map_iso",
             "map_const_zero_self",
+            "boundaryOneOfVertices",
+            "boundaryOneOfVertices_face",
             "IsFinal.exists_hom",
             "homEquivIhomObj₀",
             "constFunctorVertex",
@@ -3586,7 +3588,6 @@
           "decls": [
             "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_of_leftAnodyne",
             "rlp_monomorphisms_iff_of_split_baseChange",
-            "rlp_monomorphisms_of_trivial_first",
             "restrictTo_comp_retraction",
             "pullback_transport_fst",
             "pullback_transport_snd",
@@ -4104,6 +4105,17 @@
             "rightFibrations_reflect_edgeInvStruct",
             "rightFibrations_lift_invEdge",
             "rightFibrations_hasLift_hornOneZero_of_edgeInvStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationTrivialLiftingCancellation.lean",
+          "decls": [
+            "exists_edge_over_constant_of_rlp_monomorphisms",
+            "functionSpaceDiagramPoint_bijective",
+            "functionSpaceDiagramPoint_pre",
+            "functionSpaceDiagramPoint_post",
+            "rlp_monomorphisms_of_rightFibrations_of_rlp_comp",
+            "rlp_monomorphisms_of_rlp_precomp"
           ]
         },
         {
