@@ -236,7 +236,23 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::second-mixed-span-boundary-test
   - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::realized-first-mixed-span-boundary
   - external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md::realized-second-mixed-span-boundary
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-component-paths-of-product
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-transport-component-paths-of-product
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::transport-fiber-source-with-trailing-loop
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-pointed-fiber
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::first-simultaneous-loop-boundary
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::second-simultaneous-loop-boundary
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-boundary-cones
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-first-coordinate
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-loop-second-coordinate
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-simultaneous-boundary-path-to-coordinates
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::equiv-simultaneous-loop-boundary-cones-to-loops
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-source-loop-coordinate-data
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::source-loop-to-simultaneous-boundary-cone
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::simultaneous-boundary-cone-source-loop-roundtrip
+  - external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md::is-equiv-source-loop-to-simultaneous-boundary-cone
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornSkeletalStage.lean::exists_firstOuterTwoHorn_extension_of_attach_family
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::firstOuterTwoHornPrismHornCorner
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::exists_firstOuterTwoHorn_extension_of_attach
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixCylinderDeformation_fst
@@ -684,6 +700,8 @@ For HA-W2, `equiv-hom-mixed-span-fiber-to-simultaneous-tests` uses the two actua
 
 For HA-W2, `realized-first-mixed-span-boundary` and `realized-second-mixed-span-boundary` give actual arrows from both endpoint loop objects into the mixed span fiber. Via pointwise representable Yoneda their simultaneous classifiers are computed at every test arrow, appending the represented loop to the first null path and the reversed loop to the second null path, respectively. The statement uses a Segal type, explicit extension extensionality, a chosen zero and chosen fibers. Cnossen, Definition 4.1.5 and Theorem 4.2.2. Riehl–Shulman, §9. HoTT Book, §2.7. [Hub #445](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/445) · [rzk-formalizations#82](https://github.com/higher-category-formalization/rzk-formalizations/pull/82)
 
+For HA-W2, `equiv-simultaneous-loop-boundary-cones-to-loops` computes the actual homotopy pullback of the two oriented loop boundaries in a simultaneous fiber. A path splits into a source loop and two coordinate transport equations. For each source loop the coordinate witnesses are independently contractible. The explicit inverse has the two positive conjugate loops as its coordinate projections. No Segal structure or extensionality enters this type-level calculation. HoTT Book, §§2.7 and 4.7. Cnossen, Definition 1.3.13 and Theorem 4.2.2. [Hub #447](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/447) · [rzk-formalizations#83](https://github.com/higher-category-formalization/rzk-formalizations/pull/83)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -796,7 +814,9 @@ For HA-W4, `prefixPointJoinCylinderSection` is the concrete section of the actua
 
 For HA-W4, the actual standard fat point join comparison has the strict section `pointFatJoinStdSection`. The cylinder homotopy descends through its defining pushout, using preservation by right tensor. The endpoint declarations `ι₀_pointFatJoinStdDeformation` and `ι₁_pointFatJoinStdDeformation` identify comparison followed by section and the identity. The homotopy is constant at every vertex by `pointFatJoinStdDeformation_onVertex`. These are simplicial-set statements in a common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #443](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/443) · [lean-formalizations#276](https://github.com/higher-category-formalization/lean-formalizations/pull/276)
 
-For HA-W4, `exists_firstOuterTwoHorn_extension_of_attach` extends the actual first outer two-horn across a supplied positive-dimensional simplex attachment into a quasicategory. The indicated initial corner edge has an inverse with both triangles. The result preserves the old triangle and the entire given horn under the actual restriction maps. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Corollaries D.4.6 and D.4.16. [Hub #446](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/446) · [lean-formalizations#279](https://github.com/higher-category-formalization/lean-formalizations/pull/279)
+For HA-W4, `exists_firstOuterTwoHorn_extension_of_attach` extends the actual first outer two-horn across a supplied positive-dimensional simplex attachment into a quasicategory. The indicated initial corner edge has an inverse with both triangles. The result preserves the old triangle and the entire given horn under the actual restriction maps. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #446](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/446) · [lean-formalizations#279](https://github.com/higher-category-formalization/lean-formalizations/pull/279)
+
+For HA-W4, `exists_firstOuterTwoHorn_extension_of_attach_family` glues the entire positive-dimensional stage of a simplicial skeletal attachment. For each cell its actual corner edge is invertible in the target quasicategory. The extension preserves the whole prior triangle and the supplied horn via the actual tensor and coproduct maps. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #450](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/450) · [lean-formalizations#281](https://github.com/higher-category-formalization/lean-formalizations/pull/281)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

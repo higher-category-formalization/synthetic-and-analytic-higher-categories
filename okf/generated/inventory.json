@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 212,
-      "lean_decl_count": 1599,
+      "lean_file_count": 213,
+      "lean_decl_count": 1604,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1647,6 +1647,16 @@
             "firstOuterTwoHornPrismHornCorner",
             "firstOuterTwoHornPrismHornCorner_",
             "exists_firstOuterTwoHorn_extension_of_attach"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornSkeletalStage.lean",
+          "decls": [
+            "tensorLeftSigmaCocone",
+            "tensorLeftSigmaDesc",
+            "tensorLeftSigmaDesc_",
+            "tensorLeftSigma_hom_ext",
+            "exists_firstOuterTwoHorn_extension_of_attach_family"
           ]
         },
         {
@@ -3190,8 +3200,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 196,
-      "rzk_decl_count": 1856,
+      "rzk_file_count": 197,
+      "rzk_decl_count": 1871,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6225,6 +6235,27 @@
             "second-mixed-span-boundary-test",
             "realized-first-mixed-span-boundary",
             "realized-second-mixed-span-boundary"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzq-simultaneous-fiber-loop-pullback.rzk.md",
+          "title": "A two-coordinate loop pullback in a simultaneous fiber",
+          "decls": [
+            "equiv-component-paths-of-product",
+            "equiv-transport-component-paths-of-product",
+            "transport-fiber-source-with-trailing-loop",
+            "simultaneous-pointed-fiber",
+            "first-simultaneous-loop-boundary",
+            "second-simultaneous-loop-boundary",
+            "simultaneous-loop-boundary-cones",
+            "simultaneous-loop-first-coordinate",
+            "simultaneous-loop-second-coordinate",
+            "equiv-simultaneous-boundary-path-to-coordinates",
+            "equiv-simultaneous-loop-boundary-cones-to-loops",
+            "simultaneous-source-loop-coordinate-data",
+            "source-loop-to-simultaneous-boundary-cone",
+            "simultaneous-boundary-cone-source-loop-roundtrip",
+            "is-equiv-source-loop-to-simultaneous-boundary-cone"
           ]
         }
       ],
