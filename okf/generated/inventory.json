@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 226,
-      "lean_decl_count": 1690,
+      "lean_file_count": 227,
+      "lean_decl_count": 1703,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2390,6 +2390,24 @@
           "decls": [
             "rightFibrations_leftJoinExtensionsProjection",
             "quasicategory_leftJoinExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAdjunction.lean",
+          "decls": [
+            "pointFatJoinUnderLeft",
+            "pointHom_eq_const",
+            "comp_pointHom_eq_const",
+            "postcomposeSourceFixedCylinder",
+            "fixedSourceArrowsMap",
+            "fixedSourceArrowsMap_onCylinder",
+            "fixedSourceArrowsFunctor",
+            "pointFatJoinCylinderHomEquiv",
+            "pointFatJoinUnderHomEquiv",
+            "pointFatJoinUnderHomEquiv_onCylinder",
+            "pointFatJoinUnderAdjunction",
+            "pointFatJoinUnderAdjunction_homEquiv",
+            "pointFatJoinUnderLeft_preservesColimits"
           ]
         },
         {
