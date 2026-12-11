@@ -622,8 +622,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 266,
-      "lean_decl_count": 1939,
+      "lean_file_count": 267,
+      "lean_decl_count": 1941,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1276,6 +1276,13 @@
             "IsKappaSmall.subcomplex",
             "IsKappaSmall.vertices",
             "IsKappaSmall.vertexRange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianBaseChange.lean",
+          "decls": [
+            "isCartesianEdge_of_isPullback",
+            "cartesianFibrations_of_isPullback"
           ]
         },
         {
