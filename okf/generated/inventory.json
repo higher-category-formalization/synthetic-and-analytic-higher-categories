@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 194,
-      "lean_decl_count": 1361,
+      "lean_decl_count": 1369,
       "rzk_files": [],
       "lean_files": [
         {
@@ -612,6 +612,10 @@
             "coherentNerveLevelIso",
             "coherentNerveMatchingIso_square",
             "coherentNerveMatchingArrowIso",
+            "coherentNerveLevelIso_natural",
+            "boundaryCotensor",
+            "coherentNerveRelativeMatchingPullback",
+            "coherentNerveRelativeMatchingArrowIso",
             "coherentNerve_isReedyFibrant_iff",
             "coherentNerve_isReedyFibrant_of_categoricalFibrations"
           ]
@@ -805,8 +809,12 @@
             "horizontalWeightedLimitMap",
             "horizontalRestriction",
             "horizontalWeightedLimitStdSimplex",
+            "horizontalWeightedLimitStdSimplex_natural",
             "matchingObject",
             "matchingMap",
+            "matchingMap_natural",
+            "relativeMatchingObject",
+            "relativeMatchingMap",
             "IsReedyFibrant",
             "initialBoundaryZero",
             "matchingObjectZeroTerminal",
