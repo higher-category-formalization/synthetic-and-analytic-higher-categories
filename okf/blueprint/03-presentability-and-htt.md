@@ -70,6 +70,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertexFilteredness.lean::isKappaFiltered_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExact.lean::isKappaLeftExact_iff_op_rightExact
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExactPoints.lean::isKappaCofiltered_pointUndercategory
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExactPoints.lean::IsKappaLeftExact.pointUndercategoryPullback
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact.comp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaRightExact_of_isIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryIso
@@ -128,6 +130,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | $\kappa$-right exact functors (HTT Def. 5.3.2.1 and Prop. 5.3.2.4) | Functors between quasicategories and a regular $\kappa$. | The predicate tests the actual pullback along each right fibration with $\kappa$-filtered domain. It is closed under composition and holds for simplicial isomorphisms. |
 | **HTT-2** | κ-left exactness (HTT Remark 5.3.2.2) | Functors between quasicategories and a regular cardinal κ. | Left exactness tests the actual pullback along each left fibration with κ-cofiltered domain. It is equivalent to right exactness of the simplicial opposite. |
 | **HTT-2** | Point-overcategory test for right exactness (HTT Prop. 5.3.2.5, forward implication) | The functor is $\kappa$-right exact. | At each target vertex the point overcategory is $\kappa$-filtered and projects by a right fibration, so the actual pullback is $\kappa$-filtered. |
+| **HTT-2** | Point undercategories for left exactness (dual of HTT Proposition 5.3.2.5, forward implication) | The functor is κ-left exact. The regular cardinal and simplicial sets can inhabit independent universes. | The point undercategory is κ-cofiltered by opposition and projects by a left fibration. The actual pullback of the functor along that projection is κ-cofiltered. |
 | **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), common-apex pullbacks for the canonical projection along both composites (`99x`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
