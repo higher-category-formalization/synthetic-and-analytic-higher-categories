@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 62,
-      "lean_decl_count": 652,
+      "lean_decl_count": 654,
       "rzk_files": [],
       "lean_files": [
         {
@@ -709,13 +709,15 @@
             "IsRightFibration",
             "IsLeftAnodyne",
             "IsRightAnodyne",
+            "isLeftFibration_iff_leftFibrations",
+            "isRightFibration_iff_rightFibrations",
+            "isLeftAnodyne_iff_leftAnodyneExtensions",
+            "isRightAnodyne_iff_rightAnodyneExtensions",
             "oppositeHornInclusionIso",
-            "lifts_oppositeHorn_iff",
             "quasicategory_op",
             "isLeftFibration_iff_op_isRightFibration",
-            "isLeftFibration_op_of_isRightFibration",
             "isRightFibration_iff_op_isLeftFibration",
-            "doubleOppositeArrowIso",
+            "isLeftFibration_op_of_isRightFibration",
             "isLeftAnodyne_iff_op_isRightAnodyne"
           ]
         },
