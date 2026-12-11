@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 176,
-      "lean_decl_count": 1190,
+      "lean_file_count": 177,
+      "lean_decl_count": 1204,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1596,6 +1596,7 @@
           "decls": [
             "isTerminal_joinExtensions_of_terminal",
             "leftFibrations_joinExtensionsRestrict_of_mono",
+            "rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne",
             "rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne"
           ]
         },
@@ -1998,6 +1999,16 @@
             "rightAnodyneExtensions_cartesianPushoutProduct",
             "rightFibrations_internalHomComparison",
             "rlp_monomorphisms_internalHomComparison_of_rightAnodyne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneCylinderEndpoint.lean",
+          "decls": [
+            "terminalHornIso",
+            "terminalHornIso_hom_",
+            "rightAnodyneExtensions_terminalCylinderEndpoint",
+            "exists_cylinderLift_of_rightFibrations",
+            "exists_boundaryCylinderLift_of_rightFibrations"
           ]
         },
         {
@@ -2417,8 +2428,16 @@
           "decls": [
             "leftMappingSpaceOverEdge",
             "edgeDiagram_source",
+            "isPullback_coconeFiberRestrictTo",
             "leftMappingSpaceOverEdgeToSource",
             "fibration_leftMappingSpaceOverEdgeToSource",
+            "lastVertexHornIso",
+            "lastVertexHornIso_hom_",
+            "rightAnodyneExtensions_lastVertex",
+            "edgeDiagram_target",
+            "leftMappingSpaceOverEdgeToTarget",
+            "rlp_monomorphisms_leftMappingSpaceOverEdgeToTarget",
+            "leftMappingSpaceOverEdge_terminal_rlp_of_isInitial",
             "suspensionSpanCoconeFiber",
             "suspensionSpanCoconeFiberToFirst",
             "suspensionSpanCoconeFiberToSecond",
