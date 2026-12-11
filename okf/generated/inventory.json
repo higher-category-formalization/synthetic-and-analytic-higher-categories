@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 159,
-      "lean_decl_count": 1070,
+      "lean_file_count": 160,
+      "lean_decl_count": 1078,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1510,6 +1510,19 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean",
+          "decls": [
+            "map_const_vertex",
+            "isPullback_oppositeVertexFiber",
+            "oppositeVertexFiberIso",
+            "oppositeVertexFiberIso_hom_fst",
+            "oppositeVertexFiberIso_hom_snd",
+            "oppositeCoconeFiberIso",
+            "oppositeCoconeFiberIso_hom_fst",
+            "oppositeCoconeFiberIso_hom_snd"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OrdinalJoinCofaces.lean",
           "decls": [
             "joinLeftCofaceOrdinalIso",
@@ -2278,8 +2291,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 166,
-      "rzk_decl_count": 1714,
+      "rzk_file_count": 167,
+      "rzk_decl_count": 1719,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4991,6 +5004,17 @@
             "ap-eval-edge-family-ext-htpy",
             "chosen-loop-zero-naturality-path",
             "chosen-loop-nullhomotopy-naturality"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md",
+          "title": "The represented path of a loop arrow",
+          "decls": [
+            "transport-both-ends-of-image-loop",
+            "represented-path-in-loop-square",
+            "represented-path-in-loop-square-computation",
+            "is-equiv-represented-path-in-loop-square",
+            "eq-of-represented-paths-in-loop-square"
           ]
         }
       ],

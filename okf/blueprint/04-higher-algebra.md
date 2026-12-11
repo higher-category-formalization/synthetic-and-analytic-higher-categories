@@ -137,7 +137,17 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzk-span-loop-pullback.rzk.md::chosen-span-loop-pullback
   - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-zero-naturality-path
   - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-nullhomotopy-naturality
+  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::represented-path-in-loop-square
+  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::represented-path-in-loop-square-computation
+  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::is-equiv-represented-path-in-loop-square
+  - external/rzk-formalizations/src/categories/99zzm-represented-loop-path.rzk.md::eq-of-represented-paths-in-loop-square
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso_hom_fst
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeVertexFiberIso_hom_snd
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso_hom_fst
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean::oppositeCoconeFiberIso_hom_snd
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::colimitCoconeApex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::oppositeConeOfCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::isLimitCone_oppositeConeOfCocone
@@ -378,6 +388,8 @@ The chosen span data gives an actual representable pullback whose upper, left, a
 
 For HA-W2, `chosen-loop-zero-naturality-path` is the actual Segal naturality square of the canonical zero maps from the chosen loops. `chosen-loop-nullhomotopy-naturality` uses extension extensionality on the specified edge to identify the two ways of whiskering the supplied loop nullhomotopies around that square. The assumptions are a Segal type, explicit extension extensionality, a chosen zero object and chosen fibers. Riehl–Shulman, Proposition 6.6. Cnossen, Definition 4.1.6 and Theorem 4.2.2. [Hub #322](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/322) · [rzk-formalizations#50](https://github.com/higher-category-formalization/rzk-formalizations/pull/50)
 
+For HA-W2, `represented-path-in-loop-square-computation` identifies the universal loop comparison with whiskering the given nullhomotopy between the associator and its reverse, then conjugating by the contraction of the hom type into zero. `is-equiv-represented-path-in-loop-square` and `eq-of-represented-paths-in-loop-square` make this formula an equivalence and give equality of arrows with equal represented paths. The assumptions are Segal structure, explicit extension extensionality, a chosen zero object and the supplied canonical-leg loop square. Cnossen, Definition 4.1.6, Lemmas 2.4.8 and 4.1.7, and Theorem 4.2.2. [Hub #329](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/329) · [rzk-formalizations#51](https://github.com/higher-category-formalization/rzk-formalizations/pull/51)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -439,6 +451,8 @@ For a chosen limit cone in a quasicategory, extensions of the whole cone with a 
 The opposite of an actual undercategory is simplicially isomorphic to the overcategory of the opposite diagram, and its projection becomes the opposite of the original projection. The comparison uses the existing join and standard simplex reversals for an arbitrary diagram of simplicial sets. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and Remark 1.2.9.5. [lean-formalizations#192](https://github.com/higher-category-formalization/lean-formalizations/pull/192)
 
 For HA-W4, `oppositeConeOfCocone` and `isLimitCone_oppositeConeOfCocone` send a specified initial cocone to a final cone of the opposite diagram using the actual simplicial undercategory isomorphism. `limitConeApex_oppositeConeOfCocone` identifies the apex with the opposite of `colimitCoconeApex` by the actual source and target projections. The duality uses same-universe simplicial sets and the specified colimit condition. Lurie HTT, Proposition 1.2.9.2, Remark 1.2.9.5 and Definitions 1.2.12.3 and 1.2.13.4. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #319](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/319) · [lean-formalizations#198](https://github.com/higher-category-formalization/lean-formalizations/pull/198)
+
+For HA-W4, `oppositeVertexFiberIso` identifies the opposite of a strict vertex fiber with the strict fiber of the opposite map. `oppositeCoconeFiberIso` specializes this to the actual undercategory projection, from a fixed-target cocone fiber to a fixed-source cone fiber. The projection equations retain the standard simplex identification of the point and the actual opposite slice comparison. The comparisons work for arbitrary same-universe simplicial sets. Lurie HTT, §1.2.2 and Proposition 1.2.9.2. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #326](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/326) · [lean-formalizations#201](https://github.com/higher-category-formalization/lean-formalizations/pull/201)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
