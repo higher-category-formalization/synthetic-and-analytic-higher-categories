@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 48,
-      "lean_decl_count": 524,
+      "lean_file_count": 49,
+      "lean_decl_count": 530,
       "rzk_files": [],
       "lean_files": [
         {
@@ -701,6 +701,17 @@
             "fibration_iff_isLeftFibration_and_isRightFibration",
             "anodyneExtensions_eq_saturation_oneSidedAnodyne",
             "anodyneExtensions_pushoutProduct"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RelativeUndercategories.lean",
+          "decls": [
+            "simplicialUndercategoryChange",
+            "simplicialUndercategoryHomEquiv_change",
+            "relativeSimplicialUndercategory",
+            "simplicialUndercategoryRelativeComparison",
+            "simplicialUndercategoryRelativeComparison_fst",
+            "simplicialUndercategoryRelativeComparison_snd"
           ]
         },
         {
