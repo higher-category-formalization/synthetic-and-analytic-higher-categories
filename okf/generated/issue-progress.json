@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T18:15:13+00:00",
+  "as_of": "2026-12-11T18:19:38+00:00",
   "lanes": {
     "rzk": {
       "ready": 4,
@@ -14,13 +14,13 @@
       "claimed": 2,
       "in-review": 1,
       "blocked": 1,
-      "day": 471,
+      "day": 470,
       "week": 501
     },
     "core": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 1,
-      "in-review": 0,
+      "in-review": 1,
       "blocked": 42,
       "day": 16,
       "week": 16
@@ -36,10 +36,10 @@
     "integrator": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 2,
+      "in-review": 0,
       "blocked": 0,
-      "day": 0,
-      "week": 0
+      "day": 2,
+      "week": 2
     }
   },
   "projects": {
@@ -116,19 +116,18 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 19/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 20/71 child boxes checked",
       "ready": [
-        539,
         664,
         667,
         683,
         684
       ],
       "claimed": [
-        540
+        539
       ],
       "in-review": [
-        668
+        540
       ],
       "blocked": [
         5,
@@ -215,6 +214,11 @@
       "Informal proof · A sharp finite test for directed tope inclusions"
     ],
     [
+      679,
+      7630388546,
+      "Informal proof · Fiber transport is canonical for any chosen pullback and composes under base change"
+    ],
+    [
       680,
       7630165336,
       "Counterexample · A forgetting witness cannot determine its target type"
@@ -223,6 +227,11 @@
       681,
       7630266932,
       "Conditional proof · One generic lift gives substitution-stable based J for named motives"
+    ],
+    [
+      686,
+      7630392567,
+      "Informal proof · Split comprehension on presented Reedy displays has the required square equations"
     ],
     [
       687,
@@ -243,6 +252,16 @@
       692,
       7630172266,
       "Informal proof · The guarded shape display realizes point and dependent elimination"
+    ],
+    [
+      693,
+      7630306793,
+      "Conditional proof · A vertical path over a constructor and a transported-endpoint method have equivalent spaces of witnesses"
+    ],
+    [
+      694,
+      7630333058,
+      "Partial result · Opposite acts on Reedy displays, while naïve flat can destroy fibrancy"
     ],
     [
       695,
