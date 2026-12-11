@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 40,
-      "lean_decl_count": 363,
+      "lean_file_count": 41,
+      "lean_decl_count": 369,
       "rzk_files": [],
       "lean_files": [
         {
@@ -301,6 +301,17 @@
             "simplicialJoinStdIso",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean",
+          "decls": [
+            "simplicialJoinUnderRight",
+            "simplicialOvercategory",
+            "simplicialOvercategorySimplexEquiv",
+            "simplicialOvercategorySimplexEquiv_naturality",
+            "simplicialOvercategoryStdHomEquiv",
+            "simplicialOvercategoryStdHomEquiv_naturality"
           ]
         },
         {
