@@ -386,8 +386,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 129,
-      "lean_decl_count": 878,
+      "lean_file_count": 131,
+      "lean_decl_count": 888,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1247,6 +1247,7 @@
             "leftJoinExtensionsIso",
             "simplicialJoinUnderLeftAdjunction",
             "simplicialJoinUnderRightAdjunction",
+            "simplicialJoinUnderLeft_homEquiv_app_right",
             "simplicialJoinUnderLeft_homEquiv_projection",
             "simplicialJoinUnderRight_homEquiv_app_right",
             "simplicialJoinUnderRight_homEquiv_projection"
@@ -1459,6 +1460,15 @@
             "quasicategoryReplacementUnit",
             "innerAnodyneExtensions_quasicategoryReplacementUnit",
             "categoricalEquivalences_quasicategoryReplacement_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationEdgeInverses.lean",
+          "decls": [
+            "rightHorn",
+            "rightFibrations_reflect_edgeInvStruct",
+            "rightFibrations_lift_invEdge",
+            "rightFibrations_hasLift_hornOneZero_of_edgeInvStruct"
           ]
         },
         {
@@ -1874,6 +1884,16 @@
           "decls": [
             "leftFibrations_joinExtensionsProjection",
             "quasicategory_joinExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRestriction.lean",
+          "decls": [
+            "join_map_change_left",
+            "restrictJoinUnderLeft",
+            "joinExtensionsRestrict",
+            "joinExtensionsRestrict_projection",
+            "joinExtensionsRestrict_homEquiv"
           ]
         },
         {
