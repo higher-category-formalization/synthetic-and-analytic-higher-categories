@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 206,
-      "lean_decl_count": 1529,
+      "lean_decl_count": 1530,
       "rzk_files": [],
       "lean_files": [
         {
@@ -859,7 +859,8 @@
             "rowZero",
             "verticalConstAdj",
             "verticallyDiscreteAdjRowZero_counit_app",
-            "verticallyDiscreteAdjRowZero_unit_isIso"
+            "verticallyDiscreteAdjRowZero_unit_isIso",
+            "rowZero_rlp_monomorphisms_of_isReedyTrivialFibration"
           ]
         },
         {
