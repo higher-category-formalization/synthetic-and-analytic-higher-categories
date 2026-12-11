@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 51,
-      "lean_decl_count": 534,
+      "lean_file_count": 52,
+      "lean_decl_count": 562,
       "rzk_files": [],
       "lean_files": [
         {
@@ -782,6 +782,39 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialJoin.lean",
+          "decls": [
+            "vertex",
+            "firstEdge",
+            "lastTriangle",
+            "joinIso",
+            "leftBlock",
+            "rightBlock",
+            "up",
+            "down",
+            "leftMap",
+            "rightMap",
+            "joinMap",
+            "leftNaturality",
+            "rightNaturality",
+            "pointSimplex",
+            "atVertex",
+            "mapVertex",
+            "degree",
+            "Cut",
+            "cutPair",
+            "input",
+            "output",
+            "CutEquations",
+            "cutEquations",
+            "CheckedCut",
+            "degreeOneCuts",
+            "diagram",
+            "lift",
+            "underRestriction"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialOvercategories.lean",
