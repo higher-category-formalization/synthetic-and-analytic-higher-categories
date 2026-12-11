@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 142,
-      "lean_decl_count": 985,
+      "lean_file_count": 143,
+      "lean_decl_count": 990,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1323,6 +1323,16 @@
             "simplicialJoinUnderLeft_homEquiv_projection",
             "simplicialJoinUnderRight_homEquiv_app_right",
             "simplicialJoinUnderRight_homEquiv_projection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinHornAnodyneExtensions.lean",
+          "decls": [
+            "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn_of_rightFibration",
+            "rightAnodyneExtensions_of_isPushout_join_horn",
+            "simplicialJoinOpIsoWithFirst",
+            "simplicialJoinOpIsoWithFirst_naturality",
+            "leftAnodyneExtensions_of_isPushout_horn_join"
           ]
         },
         {
