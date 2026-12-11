@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 139,
-      "lean_decl_count": 973,
+      "lean_file_count": 140,
+      "lean_decl_count": 982,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1035,6 +1035,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean",
           "decls": [
             "opHornIso",
+            "opHornIso_inv_right",
             "hasLiftingProperty_opHorn_iff",
             "leftFibrations_iff_op_rightFibrations",
             "opOpArrowIso",
@@ -1323,6 +1324,19 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LastOuterHornFilling.lean",
+          "decls": [
+            "nonempty_invStruct_op",
+            "finalEdge_card",
+            "lastOuterHornFinalEdge",
+            "lastOuterHornFinalEdge_comp_inclusion",
+            "yonedaEquiv_opEdgeMap",
+            "reverse_initialStandardEdge",
+            "opHornIso_at_reversedIndex",
+            "exists_lastOuterHornExtension_of_invStruct"
           ]
         },
         {
