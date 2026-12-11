@@ -8833,8 +8833,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 33,
-      "lean_decl_count": 552,
+      "lean_file_count": 36,
+      "lean_decl_count": 639,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9306,8 +9306,13 @@
           "decls": [
             "SimplexObj",
             "SimplexHom",
+            "SimplexHom.id",
+            "SimplexHom.comp",
             "BisimplicialSet",
-            "BisimplicialHom"
+            "BisimplicialHom",
+            "BisimplicialHom.id",
+            "BisimplicialHom.comp",
+            "BisimplicialSet.IsDiagram"
           ]
         },
         {
@@ -9394,6 +9399,86 @@
             "contextReady",
             "newestSection",
             "olderSection"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/Examples/HorizontalInterval.lean",
+          "decls": [
+            "simplex_ext",
+            "endpoint",
+            "horizontalDiagram",
+            "pointwiseLE",
+            "threshold_total",
+            "horizontalInterval"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/ShapeContexts.lean",
+          "decls": [
+            "DirectedInterval",
+            "Value",
+            "Value.HasSort",
+            "Value.fst",
+            "Value.snd",
+            "Value.HasSort.fst",
+            "Value.HasSort.snd",
+            "Value.HasSort.isStar",
+            "Value.HasSort.isPoint",
+            "Value.map",
+            "Value.map_id",
+            "Value.map_comp",
+            "Value.HasSort.map",
+            "Points",
+            "eval",
+            "eval_hasSort",
+            "reindex",
+            "eval_subst",
+            "reindex_id",
+            "reindex_comp",
+            "eval_map",
+            "mapPoints",
+            "reindex_natural",
+            "cubeDiagram",
+            "cubeDiagram_laws",
+            "cubeSubstitution",
+            "cubeTermMap",
+            "valueLE",
+            "valueLE_points",
+            "valueLE_trans",
+            "valueLE_antisymm",
+            "eval_interval",
+            "holds",
+            "satisfies",
+            "holds_le_iff",
+            "satisfies_cons",
+            "entails_sound",
+            "certificate_sound",
+            "holds_map",
+            "holds_subst",
+            "Subobject",
+            "domain",
+            "domain_laws",
+            "inclusion",
+            "ofSubset",
+            "inter",
+            "union",
+            "empty",
+            "pullback",
+            "pullbackMap",
+            "pullback_inter",
+            "pullback_union",
+            "pullback_empty",
+            "pullbackLift",
+            "pullback_lift_unique",
+            "topeSubobject",
+            "topeContext",
+            "guard_inter",
+            "refine",
+            "tope_pullback",
+            "context_pullback",
+            "InterpretedTelescope.baseObject",
+            "ShapeRealization",
+            "ShapeRealization.valid_context_base"
           ]
         },
         {
@@ -9527,6 +9612,23 @@
             "pairTyping",
             "sndBeta",
             "varLookup"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/shape/Semantics.lean",
+          "decls": [
+            "Ξ",
+            "ltFace",
+            "gtFace",
+            "cover",
+            "emptyPoint",
+            "risingSubst",
+            "risingPoint",
+            "swap",
+            "risingLeft",
+            "risingRight",
+            "endpoints",
+            "edge"
           ]
         },
         {
