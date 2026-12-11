@@ -228,7 +228,17 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzm-pullback-cone-at-identity.rzk.md::restrict-hom-to-pullback-cone-at-identity
   - external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md::pullback-test-equivalence-identity-data
   - external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md::pullback-square-from-test-equivalence-with-actual-legs
+  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::simultaneous-zero-fiber-tests
+  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::equiv-hom-mixed-span-fiber-to-simultaneous-tests
+  - external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md::equiv-hom-mixed-span-fiber-first-projection
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixCylinderDeformation_fst
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdSection
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdSection_comp
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onCylinder
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onPoint
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean::pointFatJoinStdDeformation_onVertex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixPointJoinCylinderSection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixPointJoinCylinderSection_comp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::prefixCylinderDeformation
@@ -663,6 +673,8 @@ For HA-W2, `restrict-hom-to-pullback-cone-at-identity` computes the full value o
 
 For HA-W2, `pullback-square-from-test-equivalence-with-actual-legs` constructs the original square’s commutation witness using the coordinate paths from the identity test to its two prescribed legs. Pointwise contravariant Yoneda transfers the equivalences to the canonical restriction with its full cone path. It needs a Segal type and explicit function and extension extensionality, with no choice of pullbacks required. Cnossen, Definition 1.3.13 and Theorem 4.2.2. Riehl–Shulman, §9. [Hub #438](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/438) · [rzk-formalizations#80](https://github.com/higher-category-formalization/rzk-formalizations/pull/80)
 
+For HA-W2, `equiv-hom-mixed-span-fiber-to-simultaneous-tests` uses the two actual classifiers to express the test hom into the chosen mixed span fiber as an arrow into the span apex equipped with both null paths. Its first projection is postcomposition with the actual composite inclusion. It assumes a Segal type, explicit extension extensionality, a chosen zero and chosen fibers. Cnossen, Definition 4.1.5 and Theorem 4.2.2. HoTT Book, §§2.7 and 4.7. [Hub #441](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/441) · [rzk-formalizations#81](https://github.com/higher-category-formalization/rzk-formalizations/pull/81)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -772,6 +784,8 @@ For HA-W4, `pointUndercategoryToFixedSourceArrows` compares the actual point und
 For HA-W4, `pointFatJoin` is the actual cylinder pushout collapsing the lower endpoint, and `pointFatJoinComparison` is its canonical map to the ordinary point join. The comparison agrees with the cylinder collapse on standard simplices, preserves the point and both endpoint formulas, and is natural for arbitrary simplicial maps in one common universe. Lurie HTT, Remark 1.2.2.5, Definition 4.2.1.1 and construction in Proposition 4.2.1.2. [Hub #428](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/428) · [lean-formalizations#269](https://github.com/higher-category-formalization/lean-formalizations/pull/269)
 
 For HA-W4, `prefixPointJoinCylinderSection` is the concrete section of the actual standard-simplex prefix collapse. The actual deformation `prefixCylinderDeformation` runs from collapse followed by the section to the identity by `ι₀_prefixCylinderDeformation` and `ι₁_prefixCylinderDeformation`, fixing the upper face throughout. The construction uses only the ordinal products of standard simplices, all in a common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #434](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/434) · [lean-formalizations#272](https://github.com/higher-category-formalization/lean-formalizations/pull/272)
+
+For HA-W4, the actual standard fat point join comparison has the strict section `pointFatJoinStdSection`. The cylinder homotopy descends through its defining pushout, using preservation by right tensor. The endpoint declarations `ι₀_pointFatJoinStdDeformation` and `ι₁_pointFatJoinStdDeformation` identify comparison followed by section and the identity. The homotopy is constant at every vertex by `pointFatJoinStdDeformation_onVertex`. These are simplicial-set statements in a common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #443](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/443) · [lean-formalizations#276](https://github.com/higher-category-formalization/lean-formalizations/pull/276)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

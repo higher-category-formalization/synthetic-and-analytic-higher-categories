@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 207,
-      "lean_decl_count": 1542,
+      "lean_file_count": 208,
+      "lean_decl_count": 1557,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2263,6 +2263,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean",
+          "decls": [
+            "pointFatJoin_isPushout",
+            "pointFatJoinCylinder_epi_stdSimplex",
+            "pointFatJoinCylinder_condition",
+            "lowerTrackMap",
+            "lower_prefixCylinderDeformation",
+            "pointFatJoinCylinderTensor_isPushout",
+            "pointFatJoinDeformation_arms",
+            "pointFatJoinStdSection",
+            "pointFatJoinStdSection_comp",
+            "pointFatJoinStdDeformation",
+            "pointFatJoinStdDeformation_onCylinder",
+            "pointFatJoinStdDeformation_onPoint",
+            "pointFatJoinStdDeformation_onCylinderEndpoint",
+            "pointFatJoinStdDeformation_onVertex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean",
           "decls": [
             "prefixPointOrdinalIso",
@@ -2862,6 +2881,7 @@
             "isSplitEpi_cylinderToPrefixPointJoin",
             "prefixCylinderDeformationOrdinal",
             "prefixCylinderDeformation",
+            "prefixCylinderDeformation_fst",
             "upper_prefixCylinderDeformation"
           ]
         },
@@ -3108,8 +3128,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 194,
-      "rzk_decl_count": 1848,
+      "rzk_file_count": 195,
+      "rzk_decl_count": 1851,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6123,6 +6143,15 @@
           "decls": [
             "pullback-test-equivalence-identity-data",
             "pullback-square-from-test-equivalence-with-actual-legs"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzo-simultaneous-span-fiber.rzk.md",
+          "title": "Simultaneous zero-fiber tests of a chosen mixed span fiber",
+          "decls": [
+            "simultaneous-zero-fiber-tests",
+            "equiv-hom-mixed-span-fiber-to-simultaneous-tests",
+            "equiv-hom-mixed-span-fiber-first-projection"
           ]
         }
       ],
