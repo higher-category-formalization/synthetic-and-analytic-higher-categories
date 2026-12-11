@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 237,
-      "lean_decl_count": 1751,
+      "lean_file_count": 238,
+      "lean_decl_count": 1754,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2839,6 +2839,14 @@
             "rightMappingSpaceProductIso",
             "rightMappingSpaceProductIso_hom_fst",
             "rightMappingSpaceProductIso_hom_snd"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePullbacks.lean",
+          "decls": [
+            "rightMappingSpaceMapTo",
+            "rightMappingSpaceMapTo_homEquiv",
+            "isPullback_rightMappingSpaceMap"
           ]
         },
         {
