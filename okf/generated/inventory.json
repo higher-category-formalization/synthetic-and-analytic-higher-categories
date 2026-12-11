@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 54,
-      "lean_decl_count": 573,
+      "lean_file_count": 55,
+      "lean_decl_count": 582,
       "rzk_files": [],
       "lean_files": [
         {
@@ -713,6 +713,20 @@
             "simplicialOvercategoryFiberChange",
             "simplicialOvercategoryFiberChange_fst",
             "simplicialOvercategoryFiberChange_snd"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryFiberPushouts.lean",
+          "decls": [
+            "simplicialOvercategoryRestrict",
+            "simplicialOvercategoryHomEquiv_restrict",
+            "simplicialOvercategoryRestrict_projection",
+            "isPullback_simplicialOvercategoryRestrict_of_isPushout",
+            "simplicialOvercategoryFiberRestrict",
+            "simplicialOvercategoryFiberRestrict_fst",
+            "simplicialOvercategoryFiberRestrict_snd",
+            "overcategoryRestrictOver",
+            "isPullback_simplicialOvercategoryFiberRestrict_of_isPushout"
           ]
         },
         {
