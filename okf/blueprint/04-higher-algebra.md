@@ -575,6 +575,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsFiberSquare
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberSquares.lean::IsCofiberSquare
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodynePushouts.lean::categoricalAnodyneExtensions_of_isPushout
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_cylinderExtension_of_anodyne
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_relativeDeformationRetraction_of_anodyne
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -934,6 +936,8 @@ For HA-W4, `isPullback_equivalenceCoreMap_of_fibration` shows that the actual eq
 For HA-W4, `isPullback_pre_of_isPushout` sends a supplied simplicial pushout to the actual pullback of the four internal hom restrictions into an arbitrary fixed simplicial target. The proof uses tensoring the pushout and uncurrying, with both actual projections. `quasicategoryIsofibrations_pre_of_mono` gives the isofibration condition for restriction along a monomorphism into a quasicategory. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/486) · [lean-formalizations#310](https://github.com/higher-category-formalization/lean-formalizations/pull/310)
 
 For HA-W4, `categoricalAnodyneExtensions_of_isPushout` proves that a supplied pushout of a categorical anodyne extension is categorical anodyne, with the corresponding stability instance. For each quasicategory the actual core of the restriction is a pullback, so base change transfers lifting against all monomorphisms and hence bijectivity on ambient homotopy-category isomorphism classes. The simplicial sets and the test quasicategories lie in a common universe. Lurie HTT, §2.2.5 and Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #491](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/491) · [lean-formalizations#315](https://github.com/higher-category-formalization/lean-formalizations/pull/315)
+
+For HA-W4, `exists_cylinderExtension_of_anodyne` extends a given relative cylinder along an ordinary anodyne extension into a Kan target, retaining the actual two prescribed endpoint maps. For an ordinary anodyne inclusion of Kan complexes, `exists_relativeDeformationRetraction_of_anodyne` gives a strict retraction and a homotopy from the retraction composite to the identity, constant on the full source cylinder. Lurie HTT, Definition A.3.1.1(a), Example A.3.1.4 and Proposition 4.2.1.2. [Hub #496](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/496) · [lean-formalizations#318](https://github.com/higher-category-formalization/lean-formalizations/pull/318)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
