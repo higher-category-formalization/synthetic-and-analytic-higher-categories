@@ -1088,8 +1088,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 335,
-      "lean_decl_count": 2614,
+      "lean_file_count": 336,
+      "lean_decl_count": 2622,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1392,7 +1392,9 @@
           "decls": [
             "relativeHorizontalRestriction_rlp_of_isPullback",
             "isReedyFibration_of_isPullback",
+            "horizontalRestriction_rlp_of_relative",
             "horizontalRestriction_rlp_of_isPullback",
+            "isReedyFibrant_of_isReedyFibration",
             "isReedyFibrant_of_isPullback",
             "isSegalSpace_of_isPullback",
             "isCompleteSegalSpaceSpec_of_isPullback"
@@ -1417,6 +1419,17 @@
             "completeSegalSpaceCotensorEval",
             "completeSegalSpaceCotensorComparison_eq",
             "completeSegalSpaceSimplicialCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalTowers.lean",
+          "decls": [
+            "isReedyFibration_towerProjection",
+            "relativeHorizontalRestriction_rlp_towerProjection",
+            "isCompleteSegalSpaceSpec_of_reedyTower",
+            "towerExampleStage",
+            "towerExampleTransition",
+            "towerExample"
           ]
         },
         {
@@ -1920,7 +1933,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryTowers.lean",
           "decls": [
-            "towerProjection_lifting",
+            "towerProjection_hasLiftingProperty",
             "quasicategoryIsofibrations_towerProjection",
             "quasicategory_of_isoFibrationTower",
             "QCat.createsLimitIsofibrationTower",
