@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 68,
-      "lean_decl_count": 753,
+      "lean_file_count": 69,
+      "lean_decl_count": 767,
       "rzk_files": [],
       "lean_files": [
         {
@@ -433,6 +433,7 @@
             "stdJoinAdjunction",
             "slicePresheafComparison",
             "sliceHomEquiv",
+            "sliceHomEquiv_stdSimplex",
             "sliceHomEquiv_naturality",
             "simplicialOvercategoryHomEquiv",
             "simplicialOvercategoryHomEquiv_naturality",
@@ -443,7 +444,8 @@
             "simplicialUndercategoryAtSimplex",
             "joinUnderLeftHomEquiv",
             "simplicialUndercategoryHomEquiv",
-            "simplicialUndercategoryHomEquiv_naturality"
+            "simplicialUndercategoryHomEquiv_naturality",
+            "simplicialUndercategoryHomEquiv_stdSimplex_right"
           ]
         },
         {
@@ -1014,6 +1016,23 @@
             "standardHornBoundaryJoinIso_firstEdge",
             "standardHornBoundaryJoinArrowIso",
             "standardHornBoundaryJoin_innerAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberPushouts.lean",
+          "decls": [
+            "simplicialJoinUnderLeftIsoShared",
+            "simplicialUndercategoryIsoShared",
+            "simplicialUndercategoryIsoShared_app_right",
+            "simplicialUndercategoryIsoShared_projection",
+            "simplicialUndercategoryIsoShared_restrict",
+            "isPullback_simplicialUndercategoryFiberShared",
+            "simplicialUndercategoryFiberIsoShared",
+            "simplicialUndercategoryFiberIsoShared_fst",
+            "simplicialUndercategoryFiberIsoShared_snd",
+            "simplicialUndercategoryFiberRestrictTo",
+            "simplicialUndercategoryFiberIsoShared_restrict",
+            "isPullback_simplicialUndercategoryFiberRestrictTo_of_isPushout"
           ]
         },
         {
