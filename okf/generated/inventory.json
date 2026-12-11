@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 47,
-      "lean_decl_count": 500,
+      "lean_file_count": 48,
+      "lean_decl_count": 524,
       "rzk_files": [],
       "lean_files": [
         {
@@ -315,6 +315,8 @@
             "augmentationFunctor",
             "terminalAugmentation",
             "terminalAugmentation_empty",
+            "terminalAugmentation_obj_of",
+            "terminalAugmentation_mem_range_of",
             "mono_terminalAugmentation_map",
             "augmentedOrdinalSum",
             "pairOppositeFunctor",
@@ -723,6 +725,33 @@
             "isPushout_of_range_sup_inf",
             "simplicialJoin_isPushout",
             "mono_of_isPushout_join"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/StandardHornBoundaryJoin.lean",
+          "decls": [
+            "joinLeftCofaceOrdinalIso",
+            "joinLeftCofaceOrdinalIso_val",
+            "inl_val",
+            "inr_val",
+            "coface_val",
+            "tensorHomOf_delta_id",
+            "tensorHomOf_id_delta",
+            "terminalAugmentation_iSup_range_iff",
+            "simplicialJoin_range_iSup_right",
+            "simplicialJoin_range_iSup_left",
+            "standardHornBoundaryJoinIso",
+            "standardHornBoundaryJoinIndex",
+            "rightOmittedVertex",
+            "rightCofaceNormalized",
+            "range_isoHom_comp",
+            "joinLeftFaceRange",
+            "joinRightFaceRange_succ",
+            "joinRightFaceRange_zero",
+            "joinRightFaceRange",
+            "faces_sup",
+            "standardHornBoundaryJoin_range_sup",
+            "standardHornBoundaryJoin_innerAnodyne"
           ]
         },
         {
