@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 161,
-      "lean_decl_count": 1091,
+      "lean_decl_count": 1096,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1014,7 +1014,11 @@
             "colimitCoconeApex",
             "oppositeConeOfCocone",
             "isLimitCone_oppositeConeOfCocone",
-            "limitConeApex_oppositeConeOfCocone"
+            "limitConeApex_oppositeConeOfCocone",
+            "undercategoryCoconeDiagram",
+            "simplicialJoinInl_undercategoryCoconeDiagram",
+            "simplicialJoinInr_undercategoryCoconeDiagram",
+            "oppositeConeOfCocone_wholeDiagram"
           ]
         },
         {
@@ -1603,6 +1607,7 @@
             "join_map_left_comp",
             "oppositeUnderJoinSimplexIso_inv_naturality",
             "joinExtensionsOpIso",
+            "joinExtensionsOpIso_hom_app_right",
             "oppositeUnderJoinSimplexIso_inv_free",
             "joinExtensionsOpIso_projection",
             "oppositeUnderJoinSimplexIso_inv_diagram_naturality",
@@ -2309,8 +2314,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 168,
-      "rzk_decl_count": 1724,
+      "rzk_file_count": 169,
+      "rzk_decl_count": 1729,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5044,6 +5049,17 @@
             "conjugate-loop-commuting-path",
             "chosen-loop-map-zero-comparison",
             "represented-path-of-chosen-loop-map"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzo-lift-span-pullback.rzk.md",
+          "title": "Lifting a pullback completion of a span",
+          "decls": [
+            "span-cocone-data",
+            "is-pullback-span-cocone",
+            "ap-span-cocone",
+            "is-equiv-ap-span-cocone",
+            "lift-pullback-span-cocone"
           ]
         }
       ],
