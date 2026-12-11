@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 219,
-      "lean_decl_count": 1637,
+      "lean_file_count": 220,
+      "lean_decl_count": 1642,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2570,6 +2570,16 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightEdgeConeFibrations.lean",
           "decls": [
             "fibration_rightMappingSpaceOverEdgeToTarget"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightExactInitialMappingSpaces.lean",
+          "decls": [
+            "pointOvercategoryPullbackVertexFiber_isPullback",
+            "pointOvercategoryPullbackVertexFiberIso",
+            "pointOvercategoryPullbackVertexFiberIso_fst",
+            "pointOvercategoryPullbackVertexFiberIso_snd",
+            "IsKappaRightExact.rlp_monomorphisms_rightMappingSpace_of_isInitial"
           ]
         },
         {
