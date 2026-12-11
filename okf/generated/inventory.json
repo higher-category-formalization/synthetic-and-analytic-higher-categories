@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 238,
-      "lean_decl_count": 1754,
+      "lean_decl_count": 1755,
       "rzk_files": [],
       "lean_files": [
         {
@@ -584,6 +584,7 @@
             "coherentNerve_isReedyFibrant_of_quasicategory",
             "coherentNerve_isReedyFibration_of_quasicategoryIsofibrations",
             "coherentNerve_isReedyTrivialFibration_of_rlp_monomorphisms",
+            "coherentNerve_isReedyTrivialFibration_iff_rlp_monomorphisms",
             "coherentNerve_isSegalSpace_of_quasicategory",
             "rlp_monomorphisms_pre_coherentSource",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms_of_quasicategory",
