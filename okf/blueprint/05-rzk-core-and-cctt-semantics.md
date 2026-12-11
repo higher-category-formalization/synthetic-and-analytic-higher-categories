@@ -34,6 +34,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/TermSubstitution.lean::Expr.substTerm_substCube
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
+  - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_subst
   - external/rzk-lean-core/RzkCore/Bounded.lean::Derivable.no_univ_self
   - external/rzk-lean-core/RzkCore/Instantiation.lean::SchemaInstance.check_iff
   - external/rzk-lean-core/RzkCore/Declarations.lean::checkDeclarations_sound

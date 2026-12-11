@@ -8707,7 +8707,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 24,
-      "lean_decl_count": 344,
+      "lean_decl_count": 355,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8756,7 +8756,8 @@
             "CubeSubst.cons",
             "CubeSubst.single",
             "CubeTerm.subst_id",
-            "CubeTerm.subst_comp"
+            "CubeTerm.subst_comp",
+            "inferCubeType_subst"
           ]
         },
         {
@@ -8877,9 +8878,6 @@
         {
           "path": "external/rzk-lean-core/RzkCore/Scope.lean",
           "decls": [
-            "Tope.checkScope",
-            "inferCubeType_subst",
-            "Tope.checkScope_subst",
             "Expr.checkScope",
             "Expr.checkScope_substCube",
             "TyCtx.checkScope",
@@ -8956,17 +8954,25 @@
           "decls": [
             "Tope",
             "TopeCtx",
+            "Tope.checkScope",
             "TopeEntails",
             "Tope.subst",
             "TopeCtx.subst",
             "Tope.subst_id",
             "Tope.subst_comp",
+            "Tope.checkScope_subst",
             "TopeCtx.subst_id",
             "TopeCtx.subst_comp",
             "TopeEntails.subst",
             "TopeCert",
+            "verifyTopeCertNode",
             "verifyTopeCert",
+            "verifyTopeCertNode_sound",
             "verifyTopeCert_sound",
+            "verifyTopeCert_sorted",
+            "TopeCert.subst",
+            "verifyTopeCertNode_subst",
+            "verifyTopeCert_subst",
             "simplex2LowerBoundaryCert",
             "simplex2LowerBoundary_check",
             "simplex2LowerBoundary_entails",
@@ -8984,7 +8990,12 @@
             "reject_leOne_outOfScope",
             "reject_leZero_reversed",
             "reject_invalid_zeroEqOne",
-            "reject_checkCubeTyping_nonProd"
+            "reject_checkCubeTyping_nonProd",
+            "orderedSquare_check",
+            "orderedSquare_subst_check",
+            "orderedSquareBranches",
+            "transportedEndpoint_check",
+            "pairEndpoint_check"
           ]
         },
         {
