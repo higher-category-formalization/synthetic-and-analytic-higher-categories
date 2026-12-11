@@ -260,6 +260,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzu-mixed-fiber-recovery-isomorphism.rzk.md::isomorphism-from-contravariant-representable-equivalences
   - external/rzk-formalizations/src/categories/99zzzu-mixed-fiber-recovery-isomorphism.rzk.md::mixed-span-fiber-loop-of-pullback-target-isomorphism
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardFatPointJoinEquivalence.lean::categoricalEquivalences_of_vertex_constant_deformation
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardFatPointJoinEquivalence.lean::categoricalEquivalences_pointFatJoinComparison_stdSimplex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantInverseTriangle.lean::exists_leftInverseTriangle_of_vertex_constant_homotopy
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean::firstOuterTwoHornPrismHornCorner_snd
   - external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantFirstOuterHorn.lean::exists_firstOuterTwoHorn_extension_of_vertex_constant
@@ -843,6 +845,8 @@ For HA-W4, `exists_firstOuterTwoHorn_extension_of_mono_surjective_vertices` exte
 For HA-W4, `exists_firstOuterTwoHorn_extension_of_vertex_constant` extends a first outer two-horn that is constant on each whole vertex cylinder to a triangle with the same values on those cylinders. With a simplicial base and a quasicategory target in one universe, the proof starts from the projection on the actual zero skeleton. An initial corner is the identity at the prescribed vertex, computed using `firstOuterTwoHornPrismHornCorner_snd`. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #457](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/457) · [lean-formalizations#287](https://github.com/higher-category-formalization/lean-formalizations/pull/287)
 
 For HA-W4, `exists_leftInverseTriangle_of_vertex_constant_homotopy` constructs the actual triangle with first face the specified vertex-constant homotopy and second face the time-constant edge at its source. The extension preserves all actual vertex cylinders. The statement takes a simplicial base and a quasicategory target in one universe. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #463](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/463) · [lean-formalizations#290](https://github.com/higher-category-formalization/lean-formalizations/pull/290)
+
+For HA-W4, `categoricalEquivalences_of_vertex_constant_deformation` proves the categorical equivalence of a simplicial map with a strict section and a vertex-constant deformation, by producing both inverse relations in the homotopy category of maps into every quasicategory. `categoricalEquivalences_pointFatJoinComparison_stdSimplex` applies this test to the actual fat-to-ordinary point join comparison on every standard simplex. The simplicial sets and test quasicategories are in one universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. Riehl–Verity, Proposition D.4.6 and Corollary D.4.16. [Hub #467](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/467) · [lean-formalizations#293](https://github.com/higher-category-formalization/lean-formalizations/pull/293)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

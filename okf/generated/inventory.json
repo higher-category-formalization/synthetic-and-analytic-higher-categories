@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 222,
-      "lean_decl_count": 1651,
+      "lean_file_count": 223,
+      "lean_decl_count": 1667,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3032,6 +3032,27 @@
             "prefixCylinderDeformation",
             "prefixCylinderDeformation_fst",
             "upper_prefixCylinderDeformation"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardFatPointJoinEquivalence.lean",
+          "decls": [
+            "curryTime",
+            "curryTime_whiskerRight",
+            "face_whiskerRight",
+            "homotopyVertex",
+            "homotopy_",
+            "homotopyEdge",
+            "vertexDegenerate",
+            "epi_snd_stdSimplex_zero",
+            "faceAtOne",
+            "faceAtTwo",
+            "timeTriangle_face",
+            "edge_ofEq_unchanged",
+            "twoSidedInverse_from_vertex_constant",
+            "map_pre_eq_of_vertex_constant_homotopy",
+            "categoricalEquivalences_of_vertex_constant_deformation",
+            "categoricalEquivalences_pointFatJoinComparison_stdSimplex"
           ]
         },
         {
