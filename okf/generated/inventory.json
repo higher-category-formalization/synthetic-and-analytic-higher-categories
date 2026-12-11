@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 59,
-      "lean_decl_count": 626,
+      "lean_file_count": 60,
+      "lean_decl_count": 637,
       "rzk_files": [],
       "lean_files": [
         {
@@ -714,6 +714,7 @@
             "quasicategory_op",
             "isLeftFibration_iff_op_isRightFibration",
             "isLeftFibration_op_of_isRightFibration",
+            "isRightFibration_iff_op_isLeftFibration",
             "doubleOppositeArrowIso",
             "isLeftAnodyne_iff_op_isRightAnodyne"
           ]
@@ -759,6 +760,20 @@
             "simplicialOvercategoryProjection_homEquiv",
             "isRightFibration_simplicialOvercategoryProjection",
             "quasicategory_simplicialOvercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/QuasicategoryKanCriterion.lean",
+          "decls": [
+            "terminalTarget_lift_of_extend",
+            "initialVertex_terminalTarget_lift",
+            "leftFibration_of_all_edges_equivalences",
+            "terminalRightLeft_of_homotopyGroupoid",
+            "kanComplex_iff_quasicategory_and_homotopyGroupoid",
+            "leftHornFilling_iff_kanComplex",
+            "rightHornFilling_iff_kanComplex",
+            "isLeftFibration_terminal_iff_kanComplex",
+            "isRightFibration_terminal_iff_kanComplex"
           ]
         },
         {
@@ -813,6 +828,7 @@
             "restoreTriangle",
             "reverseInverse",
             "restoreInverse",
+            "isIso_homMk_of_opposite_of_homotopyGroupoid",
             "restore_reverseEdge",
             "reverseEdge_map",
             "isIso_homMk_of_isRightFibration",
