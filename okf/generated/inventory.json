@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 81,
-      "lean_decl_count": 903,
+      "lean_decl_count": 878,
       "rzk_files": [],
       "lean_files": [
         {
@@ -400,51 +400,29 @@
             "augmentedJoinIsPointwiseLeftKanExtension",
             "simplicialJoinBifunctor",
             "simplicialJoin",
-            "combinedBlockMap",
             "simplicialJoinFixedRight",
             "simplicialJoinFixedLeft",
-            "terminalAugmentation_preservesConnectedColimits",
-            "augmentedJoinInputFixedRight",
-            "augmentedJoinInputFixedRight_preservesColimits",
             "simplicialJoinFixedRight_preservesConnectedColimits",
-            "augmentedJoinInputFixedLeft",
-            "augmentedJoinInputFixedLeft_preservesColimits",
             "simplicialJoinFixedLeft_preservesConnectedColimits",
-            "leftBlock",
-            "rightBlock",
-            "augmentedRightBlock",
-            "augmentedLeftBlock",
-            "ordinaryJoinUnit",
             "simplicialJoinInl",
             "simplicialJoinInr",
             "simplicialJoinInl_naturality",
             "simplicialJoinInr_naturality",
-            "initial_has_no_simplex",
-            "tensorMap_left_empty",
-            "emptyJoinProjection",
-            "augmentedJoinInr",
             "simplicialJoinLeftUnitIso",
             "simplicialJoinLeftUnitIso_hom",
-            "augmentedLeftBlockSumIso",
-            "emptyRightJoinProjection",
-            "augmentedJoinInl",
             "simplicialJoinRightUnitIso",
             "simplicialJoinRightUnitIso_hom",
-            "representableAtEmpty",
-            "augmentedRepresentable",
-            "pairRepresentable",
-            "joinInputRepresentable",
-            "ordinalTensor",
-            "joinedRepresentable",
-            "augmentedRepresentable_naturality",
-            "joinInputRepresentable_naturality",
-            "joinedRepresentable_naturality",
-            "representableUnit",
-            "joinedRepresentable_unit",
             "simplicialJoinStdIso",
             "simplicialJoinStdIso_naturality",
             "simplicialJoinStdIso_inl",
-            "simplicialJoinStdIso_inr"
+            "simplicialJoinStdIso_inr",
+            "simplicialJoinBifunctor",
+            "simplicialJoin",
+            "leftBlock",
+            "rightBlock",
+            "ordinaryJoinUnit",
+            "simplicialJoinInl",
+            "simplicialJoinInr"
           ]
         },
         {
@@ -480,6 +458,9 @@
             "degreeCofan_isColimit",
             "simplicialJoinDegreeEquiv",
             "simplicialJoinDegreeEquiv_mk",
+            "simplicialJoinCutLeg",
+            "simplicialJoinDegreeEquiv",
+            "simplicialJoinDegreeEquiv_mk",
             "simplicialJoinDegreeEquiv_map"
           ]
         },
@@ -487,7 +468,6 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinMonomorphisms.lean",
           "decls": [
             "simplicialJoin_map_mem_range_iff",
-            "terminalAugmentation_map_injective",
             "simplicialJoin_map_mono"
           ]
         },
@@ -709,7 +689,6 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/JoinedAnodyneExtensions.lean",
           "decls": [
-            "joinedPushout_property_of_shared",
             "innerAnodyneExtensions_of_isPushout_rightAnodyne_join",
             "innerAnodyneExtensions_of_isPushout_join_leftAnodyne",
             "isLeftAnodyne_of_isPushout_leftAnodyne_join"
@@ -992,8 +971,6 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RelativeSliceFibrations.lean",
           "decls": [
             "sharedJoinPushout",
-            "bookJoinPushoutOverShared",
-            "bookJoinPushoutOverSharedArrowIso",
             "hasLiftingProperty_relativeUndercategory_of_shared",
             "isLeftFibration_simplicialUndercategoryRelativeComparison",
             "isLeftFibration_simplicialOvercategoryRelativeComparison",
@@ -1198,9 +1175,7 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberPushouts.lean",
           "decls": [
-            "simplicialJoinUnderLeftIsoShared",
             "simplicialUndercategoryIsoShared",
-            "simplicialUndercategoryIsoShared_app_right",
             "simplicialUndercategoryIsoShared_projection",
             "simplicialUndercategoryIsoShared_restrict",
             "isPullback_simplicialUndercategoryFiberShared",
