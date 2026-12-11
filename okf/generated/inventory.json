@@ -3108,8 +3108,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 193,
-      "rzk_decl_count": 1846,
+      "rzk_file_count": 194,
+      "rzk_decl_count": 1848,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6115,6 +6115,14 @@
           "decls": [
             "path-in-homotopy-pullback-from-leg-paths",
             "restrict-hom-to-pullback-cone-at-identity"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzn-recognize-actual-pullbacks.rzk.md",
+          "title": "Recognizing an actual pullback from the identity test",
+          "decls": [
+            "pullback-test-equivalence-identity-data",
+            "pullback-square-from-test-equivalence-with-actual-legs"
           ]
         }
       ],
