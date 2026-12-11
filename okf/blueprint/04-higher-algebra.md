@@ -133,6 +133,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzh-span-fiber-corners.rzk.md::chosen-span-fiber-corners
   - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-supplied-fiber-inclusion
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::leftFibrations_joinExtensionsRestrict_of_mono
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinedRestrictionLifting.lean::hasLiftingProperty_leftJoinExtensionsRestrict_of_joinExtensionsRestrict
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::leftAnodyneExtensions_simplicialJoinInl_point
@@ -404,6 +406,8 @@ Prepending a point to a standard boundary gives the left horn at index zero unde
 Postcomposition along a left fibration lifts against every monomorphism on the actual undercategory of a vertex. The join–slice adjunction carries boundary tests to the point-joined left horns. Applying the resulting lifting property to the initial inclusion into an arbitrary base shows that the actual apex inclusion is left anodyne. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and §2.1.2, and Cnossen Definition 1.7.1. [lean-formalizations#174](https://github.com/higher-category-formalization/lean-formalizations/pull/174)
 
 For two arbitrary shape maps, a lift of the corresponding undercategory restriction gives a lift of the original overcategory restriction. The free face of the bottom extension fixes the new diagram. The proof moves through both actual join–slice adjunctions and verifies the transported diagonal equations. The only additional input is the stipulated lifting property for every new fixed diagram. Lurie HTT Definition 1.2.8.1 and Propositions 1.2.9.2 and 2.1.2.1, and Cnossen Definition 1.7.1. [lean-formalizations#178](https://github.com/higher-category-formalization/lean-formalizations/pull/178)
+
+In a quasicategory, restricting the undercategory along a monomorphism is a left fibration. The relative comparison is applied over the terminal simplicial set and the terminal undercategories identify its first projection with an isomorphism. The actual transfer of joined lifts then gives the right lifting property against every monomorphism for restriction of overcategories along any left anodyne map. Lurie HTT Definition 2.0.0.3 and Propositions 1.2.9.2 and 2.1.2.1, and Cnossen Definition 1.7.1. [lean-formalizations#184](https://github.com/higher-category-formalization/lean-formalizations/pull/184)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

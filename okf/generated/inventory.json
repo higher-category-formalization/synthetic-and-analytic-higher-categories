@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 149,
-      "lean_decl_count": 1009,
+      "lean_file_count": 150,
+      "lean_decl_count": 1012,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1396,6 +1396,14 @@
             "reverse_initialStandardEdge",
             "opHornIso_at_reversedIndex",
             "exists_lastOuterHornExtension_of_invStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean",
+          "decls": [
+            "isTerminal_joinExtensions_of_terminal",
+            "leftFibrations_joinExtensionsRestrict_of_mono",
+            "rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne"
           ]
         },
         {
