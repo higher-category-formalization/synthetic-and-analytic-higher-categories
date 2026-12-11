@@ -588,8 +588,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 255,
-      "lean_decl_count": 1872,
+      "lean_file_count": 256,
+      "lean_decl_count": 1877,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1274,6 +1274,12 @@
             "cartesianFibrations",
             "isCartesianEdge_of_rightFibrations",
             "cartesianFibrations_of_rightFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianLastOuterHorn.lean",
+          "decls": [
+            "isCartesianEdge_iff_hasLift_lastOuterHorn"
           ]
         },
         {
@@ -2330,10 +2336,14 @@
             "yonedaEquiv_opEdgeMap",
             "reverse_initialStandardEdge",
             "opHornIso_at_reversedIndex",
+            "firstOuterHornInitialEdge_opHornIso_inv_left",
+            "hasLift_of_reindexed_op_iff",
             "initialEdge_invStruct_of_op",
             "exists_lastOuterHornExtension_of_invStruct",
             "hasLift_lastOuterHorn_of_invStruct",
-            "finalEdge_coherentIso_invHomId"
+            "finalEdge_coherentIso_invHomId",
+            "opEdgeMap_injective",
+            "op_firstOuterHorn_iff_hasLift_lastOuterHorn"
           ]
         },
         {
