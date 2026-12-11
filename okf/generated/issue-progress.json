@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-11T19:47:57+00:00",
+  "as_of": "2026-12-11T20:47:05+00:00",
   "lanes": {
     "rzk": {
       "ready": 3,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 95,
-      "week": 104
+      "day": 90,
+      "week": 105
     },
     "lean": {
-      "ready": 7,
-      "claimed": 3,
-      "in-review": 0,
+      "ready": 8,
+      "claimed": 2,
+      "in-review": 1,
       "blocked": 1,
-      "day": 442,
-      "week": 517
+      "day": 421,
+      "week": 527
     },
     "core": {
-      "ready": 2,
-      "claimed": 0,
-      "in-review": 2,
-      "blocked": 34,
-      "day": 21,
-      "week": 22
+      "ready": 1,
+      "claimed": 1,
+      "in-review": 0,
+      "blocked": 31,
+      "day": 26,
+      "week": 27
     },
     "blueprint": {
       "ready": 2,
@@ -69,21 +69,19 @@
       "progress": "No stage checked (0/5)",
       "ready": [
         683,
-        684
+        684,
+        686
       ],
       "claimed": [
-        754
+        680
       ],
       "in-review": [
-        677,
-        679
+        763
       ],
       "blocked": [
         5,
-        680,
         681,
         682,
-        686,
         687,
         688,
         689,
@@ -116,29 +114,22 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 25/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 29/71 child boxes checked",
       "ready": [
-        544,
-        546,
         667,
         683,
-        684
+        684,
+        686
       ],
       "claimed": [
-        664
+        680
       ],
-      "in-review": [
-        677,
-        679
-      ],
+      "in-review": [],
       "blocked": [
         5,
-        554,
         557,
-        680,
         681,
         682,
-        686,
         687,
         688,
         689,
@@ -169,7 +160,9 @@
         715
       ],
       "discrepancies": [
-        678
+        677,
+        678,
+        679
       ]
     },
     "580": {
@@ -190,29 +183,9 @@
       "Counterexample · The present variable denotation cannot realize two cumulative universe typings"
     ],
     [
-      544,
-      7630505489,
-      "Informal proof · Transport recOR branch certificates through local refinement without capturing assumptions"
-    ],
-    [
-      554,
-      7630260230,
-      "Conditional proof · The missing generator square follows from boundary representation"
-    ],
-    [
       557,
       7630044290,
       "Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind"
-    ],
-    [
-      677,
-      7630700967,
-      "Partial result · the pinned dependent Unit eliminator uses judgmental uniqueness"
-    ],
-    [
-      679,
-      7630388546,
-      "Informal proof · Fiber transport is canonical for any chosen pullback and composes under base change"
     ],
     [
       680,

@@ -19,7 +19,11 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
     if pin and pin == CORPUS and CHECK and RECORD and PROFILE:
         check = (
             f"**Passed**. [Rzk v0.11.4]({CHECK}) checked all 33 modules without "
-            f"`--allow-holes` at [this pin]({RECORD})."
+            f"`--allow-holes` at [this pin]({RECORD}). "
+            f"The [recorded optimized postfix comparison]({ORG}/rzk-formalizations/blob/"
+            "586ac54659fff554e5d0f73a46b534e1547ca690/scripts/compare-rzk-checkers.md#default-check-results) "
+            "also passed all 33 modules at this same sHoTT pin. The separate formalizations corpus "
+            "did not finish under the optimized postfix checker within the comparison window."
         )
 
     return [

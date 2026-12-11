@@ -19,9 +19,9 @@ PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
     30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
-    31: "The downstream Bridge package is mounted (#675). Connect checked finality and Yoneda to their CSS targets (#683, #684).",
-    530: "Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
-    580: "The Book pin now includes the Yoneda adjunction compatibility fix (#740) and narrow Kan-cospan API (#742). Reuse them for the strict fiber comparison (#725). Track finality in #13.",
+    31: "The Bridge package is mounted (#675). Arbitrary-source trivial Reedy lifting is checked (#761); native representables remain under review (#763). Connect CSS targets to finality and Yoneda (#683, #684).",
+    530: "Explicit restriction-forgetting paths compose and reindex (#554); implicit coercion coherence remains open (#691). Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
+    580: "The arbitrary-shape reduction to points is mounted (#759). The source full-faithfulness premise for the point case (#725) still needs the coherent model comparison; #764 starts with ordinal thickening and nerve. The ordinary join switch is queued (#766). Track finality in #13.",
 }
 
 
