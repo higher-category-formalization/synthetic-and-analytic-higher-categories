@@ -508,7 +508,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 185,
-      "lean_decl_count": 1267,
+      "lean_decl_count": 1269,
       "rzk_files": [],
       "lean_files": [
         {
@@ -562,6 +562,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveFibrant.lean",
           "decls": [
+            "coherentNerve_isReedyFibrant_of_quasicategory",
+            "coherentNerve_isSegalSpace_of_quasicategory",
             "coherentNerve_isReedyFibrant_of_categoricalFibrant",
             "coherentNerve_isSegalSpace_of_categoricalFibrant",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms"
