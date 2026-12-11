@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-11T20:47:05+00:00",
+  "as_of": "2026-12-11T22:53:27+00:00",
   "lanes": {
     "rzk": {
       "ready": 3,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 90,
+      "day": 74,
       "week": 105
     },
     "lean": {
-      "ready": 8,
-      "claimed": 2,
-      "in-review": 1,
+      "ready": 6,
+      "claimed": 0,
+      "in-review": 5,
       "blocked": 1,
-      "day": 421,
-      "week": 527
+      "day": 385,
+      "week": 551
     },
     "core": {
       "ready": 1,
       "claimed": 1,
       "in-review": 0,
-      "blocked": 31,
-      "day": 26,
-      "week": 27
+      "blocked": 28,
+      "day": 29,
+      "week": 30
     },
     "blueprint": {
-      "ready": 2,
+      "ready": 4,
       "claimed": 0,
       "in-review": 0,
-      "blocked": 1,
+      "blocked": 0,
       "day": 4,
       "week": 8
     },
@@ -68,23 +68,20 @@
     "31": {
       "progress": "No stage checked (0/5)",
       "ready": [
-        683,
-        684,
-        686
+        681,
+        682
       ],
       "claimed": [
-        680
+        687
       ],
       "in-review": [
-        763
+        684,
+        763,
+        792
       ],
       "blocked": [
         5,
-        681,
-        682,
-        687,
         688,
-        689,
         690,
         691,
         692,
@@ -117,22 +114,19 @@
       "progress": "0/6 acceptance criteria checked · 29/71 child boxes checked",
       "ready": [
         667,
-        683,
-        684,
-        686
+        681,
+        682
       ],
       "claimed": [
-        680
+        687
       ],
-      "in-review": [],
+      "in-review": [
+        684
+      ],
       "blocked": [
         5,
         557,
-        681,
-        682,
-        687,
         688,
-        689,
         690,
         691,
         692,
@@ -162,13 +156,18 @@
       "discrepancies": [
         677,
         678,
-        679
+        679,
+        680,
+        683,
+        686,
+        689
       ]
     },
     "580": {
       "progress": "2/6 migration steps checked",
       "ready": [
-        13
+        13,
+        777
       ],
       "claimed": [],
       "in-review": [],
@@ -188,19 +187,9 @@
       "Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind"
     ],
     [
-      680,
-      7630165336,
-      "Counterexample · A forgetting witness cannot determine its target type"
-    ],
-    [
       681,
       7630266932,
       "Conditional proof · One generic lift gives substitution-stable based J for named motives"
-    ],
-    [
-      686,
-      7630392567,
-      "Informal proof · Split comprehension on presented Reedy displays has the required square equations"
     ],
     [
       687,

@@ -19,9 +19,9 @@ PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
     30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
-    31: "The Bridge package is mounted (#675). Arbitrary-source trivial Reedy lifting is checked (#761); native representables remain under review (#763). Connect CSS targets to finality and Yoneda (#683, #684).",
-    530: "Explicit restriction-forgetting paths compose and reindex (#554); implicit coercion coherence remains open (#691). Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
-    580: "The arbitrary-shape reduction to points is mounted (#759). The source full-faithfulness premise for the point case (#725) still needs the coherent model comparison; #764 starts with ordinal thickening and nerve. The ordinary join switch is queued (#766). Track finality in #13.",
+    31: "Both zero row and coherent nerve are cosmological functors (#779, #784). Hom recovery is checked (#788); the local-equivalence step is under review (#792). The ordered CSS finality target is mounted (#683); Yoneda evaluation still needs #684.",
+    530: "Split Reedy comprehension (#686) and invariant conversion certificates (#689) are mounted. Implicit coercion coherence (#691), full source-to-model soundness (#712), replay of both libraries (#714) and checked export (#715) remain open.",
+    580: "Coherent realization and its vertex formula are mounted (#782, #785). The comparison with the Book left mapping space is the remaining source premise (#777, #725). The ordinary join switch is queued (#766). Track finality in #13.",
 }
 
 

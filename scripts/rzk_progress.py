@@ -22,8 +22,11 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
             f"`--allow-holes` at [this pin]({RECORD}). "
             f"The [recorded optimized postfix comparison]({ORG}/rzk-formalizations/blob/"
             "586ac54659fff554e5d0f73a46b534e1547ca690/scripts/compare-rzk-checkers.md#default-check-results) "
-            "also passed all 33 modules at this same sHoTT pin. The separate formalizations corpus "
-            "did not finish under the optimized postfix checker within the comparison window."
+            "also passed all 33 modules at this same sHoTT pin. At the [revised formalizations pin]"
+            f"({ORG}/rzk-formalizations/blob/3ce70761cf42cafd19c9fc621f239170bdc7eea5/"
+            "scripts/compare-rzk-checkers.md#explicit-retraction-law), v0.11.4 passed all 243 modules; "
+            "the optimized postfix run checked only through the revised declaration in module 115. "
+            "Full optimized acceptance of that separate corpus remains unverified."
         )
 
     return [
