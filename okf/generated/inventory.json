@@ -845,8 +845,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 298,
-      "lean_decl_count": 2246,
+      "lean_file_count": 299,
+      "lean_decl_count": 2248,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1907,6 +1907,13 @@
             "isCocartesianEdge_of_invStruct",
             "isCocartesianEdge_const",
             "cocartesianFibrations_of_isTerminal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianKanFiberCriterion.lean",
+          "decls": [
+            "kanFibers_opposite",
+            "leftFibrations_iff_cocartesianFibrations_and_kanFibers"
           ]
         },
         {
