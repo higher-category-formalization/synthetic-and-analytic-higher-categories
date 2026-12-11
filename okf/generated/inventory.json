@@ -1194,8 +1194,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 357,
-      "lean_decl_count": 2781,
+      "lean_file_count": 358,
+      "lean_decl_count": 2796,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1242,6 +1242,26 @@
             "BiDegeneracy.expand",
             "BiDegeneracy.expand_bijective",
             "isBiNondegenerate_iff_of_mono"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/BisimplicialReedyTrivialLifting.lean",
+          "decls": [
+            "iSup_relativeBisimplicialSkeletalStage",
+            "relativeBisimplicialSkeletalDiagram",
+            "relativeBisimplicialSkeletalCocone",
+            "isColimit_relativeBisimplicialSkeletalCocone",
+            "exteriorStdBoundaryInclusion",
+            "relativeBisimplicialCellComplexOfMono",
+            "hasLiftingProperty_of_exteriorStdBoundary",
+            "exteriorBoundaryFromVerticalFace",
+            "exteriorBoundaryFromHorizontalFace",
+            "isPushout_exteriorStdBoundary",
+            "exteriorBoundaryPushoutProduct",
+            "exteriorBoundaryPushoutProductArrowIso",
+            "hasLiftingProperty_exteriorStdBoundary_iff",
+            "mono_exteriorBoundaryPushoutProduct",
+            "isReedyTrivialFibration_iff_rlp_monomorphisms"
           ]
         },
         {
