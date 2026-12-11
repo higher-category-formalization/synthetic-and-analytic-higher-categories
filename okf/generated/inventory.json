@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 245,
-      "lean_decl_count": 1797,
+      "lean_file_count": 246,
+      "lean_decl_count": 1801,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1154,6 +1154,15 @@
             "categoricalFibrations",
             "coherentSource_categoricalAnodyne",
             "categoricalFibrations_le_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalGluing.lean",
+          "decls": [
+            "hoIsoClasses_congr_of_kanHomotopy",
+            "bijective_hoIsoClasses_of_kanHomotopyInverse",
+            "bijective_hoIsoClasses_of_bijective_equivalenceCoreMap",
+            "categoricalEquivalences_of_isPushout_of_mono"
           ]
         },
         {
@@ -3553,8 +3562,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 211,
-      "rzk_decl_count": 1936,
+      "rzk_file_count": 212,
+      "rzk_decl_count": 1940,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6758,6 +6767,16 @@
           "decls": [
             "project-concatenated-path-through-homotopic-function",
             "actual-loop-span-source-path-through-mixed-inclusion"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzz-simultaneous-original-cone-inverse.rzk.md",
+          "title": "Inverting simultaneous fiber decoding through the original cone",
+          "decls": [
+            "simultaneous-fiber-witness-from-classifier-path",
+            "simultaneous-fiber-decode-of-classifier-path",
+            "simultaneous-fiber-over-original-cone",
+            "inverse-simultaneous-fiber-decoder-is-original-cone-recovery"
           ]
         }
       ],
