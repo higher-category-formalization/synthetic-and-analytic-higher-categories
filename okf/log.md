@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
 # Change Log
@@ -614,3 +614,5 @@ updated: "2026-12-11"
 - Identified the Book's right mapping simplicial sets with the explicit simplex model and proved their Kan condition in HTT Proposition 1.2.2.3. [higher-topos-theory#74](https://github.com/higher-category-formalization/higher-topos-theory/pull/74)
 - Proved the long-edge inclusion of a standard triangle is left anodyne and its relative overcategory comparison has all-monomorphism lifting. [lean-formalizations#395](https://github.com/higher-category-formalization/lean-formalizations/pull/395)
 - Proved relative Segal inner-horn and Rezk coherent-source lifting for Reedy fibrations using base change and cancellation. [lean-formalizations#396](https://github.com/higher-category-formalization/lean-formalizations/pull/396)
+
+- Mounted the reviewed structural scope, finite level bounds, and ordinary/cube substitution laws at `rzk-lean-core` `feed2ea`, and recorded the pinned Rzk v0.11.4 source profile in Track 05. [#532](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532) · [#534](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/534) · [#535](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/535) · [#536](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/536)

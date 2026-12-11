@@ -8378,8 +8378,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 11,
-      "lean_decl_count": 82,
+      "lean_file_count": 14,
+      "lean_decl_count": 143,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8418,6 +8418,22 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/Scope.lean",
+          "decls": [
+            "Tope.checkScope",
+            "inferCubeType_subst",
+            "Tope.checkScope_subst",
+            "Expr.checkScope",
+            "Expr.checkScope_substCube",
+            "TyCtx.checkScope",
+            "Context.checkScope",
+            "Context.substCube",
+            "checkTelescope_substCube",
+            "Context.checkScope_substCube",
+            "nestedShapeTerm"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/ShapeSubstitution.lean",
           "decls": [
             "CubeSubst.lift",
@@ -8436,6 +8452,46 @@
             "Expr",
             "TyCtx",
             "Context"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/TermSubstitution.lean",
+          "decls": [
+            "TermRenaming",
+            "TermRenaming.lift",
+            "Expr.renameTerm",
+            "TermSubst",
+            "TermSubst.lift",
+            "TermSubst.reindexCube",
+            "Expr.substTerm",
+            "TermRenaming.lift_comp",
+            "Expr.renameTerm_comp",
+            "Expr.renameTerm_substCube",
+            "TermSubst.lift_precomp",
+            "TermSubst.reindex_precomp",
+            "Expr.substTerm_renameTerm",
+            "TermSubst.lift_mapRename",
+            "TermSubst.reindex_mapRename",
+            "Expr.renameTerm_substTerm",
+            "TermSubst.reindex_lift",
+            "TermSubst.reindex_weaken",
+            "Expr.substTerm_substCube",
+            "TermSubst.lift_id",
+            "TermSubst.reindex_id",
+            "Expr.substTerm_id",
+            "TermSubst.lift_comp",
+            "TermSubst.reindex_comp",
+            "Expr.substTerm_comp",
+            "TermRenaming.lift_scoped",
+            "Expr.checkScope_renameTerm",
+            "TermSubst.Scoped",
+            "TermSubst.Scoped.lift",
+            "TermSubst.Scoped.reindexCube",
+            "Expr.checkScope_substTerm",
+            "boundaryTerm",
+            "boundarySubst",
+            "endpointSubst",
+            "boundaryResult"
           ]
         },
         {
@@ -8483,6 +8539,26 @@
             "LevelConstraint.holds",
             "LevelConstraint.check",
             "LevelConstraint.check_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/UniverseBounds.lean",
+          "decls": [
+            "Level.WellScoped",
+            "Level.checkScope",
+            "Level.checkScope_iff",
+            "LevelConstraint.WellScoped",
+            "LevelConstraint.checkScope",
+            "LevelConstraint.checkScope_iff",
+            "LevelsFit",
+            "checkUniverseBounds",
+            "checkUniverseBounds_iff",
+            "LevelsFit.mono",
+            "LevelsFit.formation",
+            "requiredUniverseHeight",
+            "levelsFit_requiredUniverseHeight",
+            "exampleConstraints",
+            "exampleLevels"
           ]
         },
         {

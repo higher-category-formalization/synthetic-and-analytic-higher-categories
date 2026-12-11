@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
   - tope-certificates
   - transport-bridge
-updated: "2026-12-11"
+updated: "2026-12-12"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
@@ -29,6 +29,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Syntax.lean::Expr
   - external/rzk-lean-core/RzkCore/ShapeSubstitution.lean::CubeSubst.lift
   - external/rzk-lean-core/RzkCore/ShapeSubstitution.lean::Expr.substCube_comp
+  - external/rzk-lean-core/RzkCore/Scope.lean::Context.checkScope_substCube
+  - external/rzk-lean-core/RzkCore/UniverseBounds.lean::checkUniverseBounds_iff
+  - external/rzk-lean-core/RzkCore/TermSubstitution.lean::Expr.substTerm_substCube
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
@@ -48,10 +51,11 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 ## Layered Architecture (`rzk-lean-core`)
 
 1. **`RzkCore` (strictly Mathlib-free — fast build, minimal TCB)**:
-   - **Universe layer**: Predicative object-level universe expressions (`zero`, `succ`, `max`, `var`) and decidable constraint checker, eliminating upstream Rzk's `U : U` paradox and separating object universes from MPL theorem schemas.
+   - **Universe layer**: Predicative universe-level expressions (`zero`, `succ`, `max`, `var`) and a batch checker for level scope, constraint satisfaction at a fixed valuation, and strict bounds on the supplied levels. Universe formation uses the successor level as well. [rzk-lean-core#4](https://github.com/higher-category-formalization/rzk-lean-core/pull/4)
    - **Cube layer ($\Xi$)**: Directed interval `𝕀`, unit cube `1`, cube products, executable typechecking (`checkCubeTyping_sound` / completeness / uniqueness), and well-typed cube substitution (`CubeSubst`, `CubeTyping.subst`).
    - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$, cube-substitution preservation (`TopeEntails.subst`), and executable certificate checker `verifyTopeCert` covering all 16 rules including interval endpoints (`leZero`, `leOne`) with soundness proof `verifyTopeCert_sound` (aligned with Ahrens's tope certificate research).
    - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`). The raw cube action lifts substitutions through shape extents and bodies, and preserves identity and composition. [rzk-lean-core#2](https://github.com/higher-category-formalization/rzk-lean-core/pull/2)
+   - **Structural scope and substitution** check tope formulas over the cube context and telescope annotations over preceding entries. Ordinary substitution avoids capture in both binder classes, preserves raw scope with scoped images, and interchanges with cube substitution by reindexing the images. [rzk-lean-core#3](https://github.com/higher-category-formalization/rzk-lean-core/pull/3) · [rzk-lean-core#5](https://github.com/higher-category-formalization/rzk-lean-core/pull/5)
 
 2. **`Semantics` (Path 2 — CCTT Direct Semantics + Bisimplicial Model)**:
    - **Abstract model**: `SplitComprehensionCat` (`CCTTsplit`, Najmaei–van der Weide–Ahrens–North POPL 2026) extended to `CCTTWithShapes` capturing the fibration tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$, free-standing restriction types, forgetful coercions, and strict reindexing.
@@ -60,6 +64,16 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 
 3. **Transport Bridge (`rzk-lean-core` → `lean-formalizations`)**:
    - Prove definition correspondences (`is-segal` ↔ Segal space, `is-rezk` ↔ Complete Segal space, `is-final`, `is-covariant`, pointwise Kan extensions) so synthetic proofs verified by `RzkCore` yield analytic theorems in CSS and (via Track 00 Joyal–Tierney comparison) in Mathlib Quasicategories.
+
+### Source-to-model boundary
+
+| Boundary | Pinned evidence | Required for source-to-model coverage |
+|---|---|---|
+| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, strict meta-prefix diagnostics, and reproducible safe-mode acceptance and rejection cases. The organizational sHoTT corpus is pinned separately at `76c5b0c`. | Verify the source-to-core translation, concrete schema instances, and the declaration dependency closure. |
+| Bounded core | Structural scope and substitution, finite level batches, and tope certificates. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
+| Model and extensions | CCTT contracts and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
+
+The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266)
 
 ### Covariant Yoneda evaluation in complete Segal spaces
 
