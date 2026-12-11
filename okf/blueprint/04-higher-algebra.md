@@ -203,7 +203,19 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::classify-hom-of-zero-square-precomposition
   - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::classify-hom-of-zero-square-from-identity
   - external/rzk-formalizations/src/categories/99zzzd-fiber-classifier-precomposition.rzk.md::is-fiber-square-from-representable-comparison-at-identity
+  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::segal-associator-left-identity-coherence
+  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::precompose-zero-morphism-at-identity
+  - external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md::classify-hom-of-zero-square-at-identity
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_cylinder_firstHornExtension_fixedSource
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrows
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsInclusion
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsTarget
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_naturality
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::fixedSourceArrowsHomEquiv_target
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::isPullback_fixedSourceArrowsTarget
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean::leftFibrations_fixedSourceArrowsTarget
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::cylinderMappingFiber_kanComplex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToSuffixPointJoin
   - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToPrefixPointJoin
@@ -590,6 +602,8 @@ For HA-W2, `equiv-boundary-test-fiber-to-second-fiber` compares the actual test 
 
 For HA-W2, `classify-hom-of-zero-square-precomposition` gives naturality of the actual specified zero-corner classifier before assuming universality. `classify-hom-of-zero-square-from-identity` computes the full classified pair by precomposing its value at the identity, and `is-fiber-square-from-representable-comparison-at-identity` gives a pullback criterion from a family of test equivalences with this determination property and agreement of the full pair at the identity. The setting is a Segal type with explicit extension extensionality and chosen zero. Cnossen, Definitions 1.3.13 and 4.1.5 and Theorem 4.2.2. Riehl–Shulman, Propositions 5.8 and 5.9. [Hub #415](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/415) · [rzk-formalizations#73](https://github.com/higher-category-formalization/rzk-formalizations/pull/73)
 
+For HA-W2, `classify-hom-of-zero-square-at-identity` identifies exactly the full pair consisting of the specified upper leg and the specified nullhomotopy, before assuming universality. The actual left unit and associator are compared by a degenerate tetrahedron, and the contraction into a chosen zero gives `precompose-zero-morphism-at-identity`. The setting is a Segal type with explicit extension extensionality and a chosen zero. Riehl–Shulman, Propositions 5.8–5.9. HoTT Book, §2.7. Cnossen, Definitions 1.3.13 and 4.1.5. [Hub #418](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/418) · [rzk-formalizations#74](https://github.com/higher-category-formalization/rzk-formalizations/pull/74)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -691,6 +705,8 @@ For HA-W4, `innerFibration_arrowEndpoints` proves that the actual ordered pair o
 For HA-W4, the two actual simplex cylinder collapses are split epimorphisms, with sections given by their distinct maximal ordered simplices. Cancelling them on simplex tests proves `mono_rightMappingSpaceToCylinderFiber` and `mono_leftMappingSpaceToCylinderFiber` for an arbitrary simplicial set. Lurie HTT, Remark 1.2.2.5. [Hub #407](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/407) · [lean-formalizations#252](https://github.com/higher-category-formalization/lean-formalizations/pull/252)
 
 For HA-W4, `cylinderMappingFiber_kanComplex` proves the Kan condition for the actual strict cylinder fiber of a quasicategory. A first outer horn becomes a relative prism whose distinguished edge maps to the identity at the fixed source. The filler retains the actual horn and both endpoint restrictions. Together with the inner horns, this gives the left horn criterion. Lurie HTT, Remark 1.2.2.5 and Proposition 1.2.5.1(2)–(4). [Hub #411](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/411) · [lean-formalizations#256](https://github.com/higher-category-formalization/lean-formalizations/pull/256)
+
+For HA-W4, `fixedSourceArrows` is the actual strict fiber of source evaluation, with actual target evaluation `fixedSourceArrowsTarget`. Its target is a base change of the simultaneous endpoint map. `exists_cylinder_firstHornExtension_fixedSource` lifts the first outer horn while holding the source fixed and giving the prescribed target, so `leftFibrations_fixedSourceArrowsTarget` is the left fibration of this family in a quasicategory. Lurie HTT, Notation 1.2.7.2, Remark 1.2.2.5 and Definition 2.0.0.3. [Hub #416](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/416) · [lean-formalizations#259](https://github.com/higher-category-formalization/lean-formalizations/pull/259)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

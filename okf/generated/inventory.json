@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 199,
-      "lean_decl_count": 1425,
+      "lean_file_count": 200,
+      "lean_decl_count": 1434,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1259,10 +1259,11 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean",
           "decls": [
             "boundaryOne_vertex_eq",
-            "boundaryOneValues",
+            "boundaryOneFamily",
             "boundaryEndpointSimplex",
             "boundaryOne_is_endpoint",
-            "boundaryOneValues_app_endpoint",
+            "boundaryOneFamily_app_endpoint",
+            "exists_cylinder_firstHornExtension_fixedSource",
             "first_horn_cylinderMappingFiber",
             "cylinderMappingFiber_kanComplex"
           ]
@@ -1564,6 +1565,19 @@
             "rlp_monomorphisms_internalHomComparison_iff_sectionSpaceRestriction",
             "rlp_monomorphisms_terminalEndpointComparison_iff_edgeSectionEvaluation",
             "fibration_iff_rlp_monomorphisms_edgeSectionEvaluation_target"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedSourceArrows.lean",
+          "decls": [
+            "fixedSourceArrows",
+            "fixedSourceArrowsInclusion",
+            "fixedSourceArrowsTarget",
+            "fixedSourceArrowsHomEquiv",
+            "fixedSourceArrowsHomEquiv_naturality",
+            "fixedSourceArrowsHomEquiv_target",
+            "isPullback_fixedSourceArrowsTarget",
+            "leftFibrations_fixedSourceArrowsTarget"
           ]
         },
         {
@@ -2941,8 +2955,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 187,
-      "rzk_decl_count": 1823,
+      "rzk_file_count": 188,
+      "rzk_decl_count": 1826,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5889,6 +5903,15 @@
             "equiv-boundary-test-fiber-to-second-fiber",
             "equiv-hom-chosen-loop-to-boundary-test-fiber",
             "equiv-hom-chosen-loop-to-boundary-test-fiber-projection"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzh-zero-square-identity-pair.rzk.md",
+          "title": "The actual fiber classifier at the identity test arrow",
+          "decls": [
+            "segal-associator-left-identity-coherence",
+            "precompose-zero-morphism-at-identity",
+            "classify-hom-of-zero-square-at-identity"
           ]
         }
       ],
