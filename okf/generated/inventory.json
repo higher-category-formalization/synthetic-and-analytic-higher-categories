@@ -3448,8 +3448,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 206,
-      "rzk_decl_count": 1907,
+      "rzk_file_count": 207,
+      "rzk_decl_count": 1912,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6594,6 +6594,17 @@
             "outgoing-cospan",
             "equiv-outgoing-cospan-is-equiv",
             "actual-outgoing-cospan-of-chosen-completion-agrees"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzz-completion-equivalence.rzk.md",
+          "title": "Actual pullback completions under an equivalence of Segal types",
+          "decls": [
+            "equiv-total-homotopies-to-function-fiber",
+            "is-prop-bi-invertibility",
+            "actual-pullback-completion-type",
+            "is-prop-is-pullback-span-cocone",
+            "equiv-actual-pullback-completion-types"
           ]
         }
       ],
