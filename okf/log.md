@@ -532,3 +532,4 @@ updated: "2026-12-11"
 - Transported actual relative overcategory comparisons across ambient isomorphisms and identified cartesian edges with the cocartesian markings of their represented opposites. [lean-formalizations#334](https://github.com/higher-category-formalization/lean-formalizations/pull/334)
 - Characterized cartesian edges by last outer horn lifting with the actual final edge marked and the base simplex prescribed. [lean-formalizations#336](https://github.com/higher-category-formalization/lean-formalizations/pull/336)
 - Integrated the approved public complete Segal space API and the checked constant discrete model. [lean-formalizations#33](https://github.com/higher-category-formalization/lean-formalizations/pull/33)
+- Characterized right fibrations as cartesian fibrations in which every edge is cartesian. [lean-formalizations#337](https://github.com/higher-category-formalization/lean-formalizations/pull/337)

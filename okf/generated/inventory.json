@@ -588,8 +588,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 257,
-      "lean_decl_count": 1882,
+      "lean_file_count": 258,
+      "lean_decl_count": 1883,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3006,6 +3006,12 @@
             "higherBoundaryFill",
             "isInitial_iff_rlp_monomorphisms_rightMappingSpace",
             "IsKappaRightExact.isInitial_image"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationCartesianCriterion.lean",
+          "decls": [
+            "rightFibrations_iff_cartesianFibrations_and_all_edges"
           ]
         },
         {
