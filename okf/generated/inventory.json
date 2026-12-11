@@ -458,8 +458,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 164,
-      "lean_decl_count": 1126,
+      "lean_file_count": 165,
+      "lean_decl_count": 1132,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1579,6 +1579,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean",
+          "decls": [
+            "opPoint_diagram_eq",
+            "oppositePointUndercategoryIso",
+            "oppositePointUndercategoryIso_projection",
+            "leftMappingSpaceOpIso",
+            "leftMappingSpaceOpIso_hom_fst",
+            "leftMappingSpaceOpIso_hom_snd"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OneSidedFactorizations.lean",
           "decls": [
             "hornSubfamilyHasSmallObjectArgument",
@@ -1596,7 +1607,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OppositeCoconeFibers.lean",
           "decls": [
-            "map_const_vertex",
+            "opFunctor_map_const_vertex",
             "isPullback_oppositeVertexFiber",
             "oppositeVertexFiberIso",
             "oppositeVertexFiberIso_hom_fst",
@@ -2410,8 +2421,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 171,
-      "rzk_decl_count": 1763,
+      "rzk_file_count": 172,
+      "rzk_decl_count": 1767,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5200,8 +5211,18 @@
             "prism-square-path-02",
             "prism-start-triangle-path",
             "prism-end-triangle-path",
+            "prism-pasting-path-with-face-paths",
             "prism-pasting-path",
             "prism-square-path-agrees-with-pasting"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzr-zero-naturality-factorization.rzk.md",
+          "title": "Naturality of the canonical zero maps through zero",
+          "decls": [
+            "zero-composition-prism",
+            "zero-naturality-path-from-contractions",
+            "zero-naturality-path-agrees-with-contractions"
           ]
         }
       ],
