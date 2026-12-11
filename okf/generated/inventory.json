@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 215,
-      "lean_decl_count": 1616,
+      "lean_file_count": 216,
+      "lean_decl_count": 1618,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1658,6 +1658,13 @@
             "firstOuterTwoHornPrismHornCorner",
             "firstOuterTwoHornPrismHornCorner_",
             "exists_firstOuterTwoHorn_extension_of_attach"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornRelativeSkeleton.lean",
+          "decls": [
+            "relativeVertexStage_isIso",
+            "exists_firstOuterTwoHorn_extension_of_mono_surjective_vertices"
           ]
         },
         {
@@ -3222,8 +3229,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 197,
-      "rzk_decl_count": 1871,
+      "rzk_file_count": 198,
+      "rzk_decl_count": 1874,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6278,6 +6285,15 @@
             "source-loop-to-simultaneous-boundary-cone",
             "simultaneous-boundary-cone-source-loop-roundtrip",
             "is-equiv-source-loop-to-simultaneous-boundary-cone"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md",
+          "title": "The actual pullback square of the two chosen loop maps",
+          "decls": [
+            "equiv-hom-to-chosen-loop-path-at-test",
+            "actual-loop-span-test-equivalence",
+            "actual-chosen-loop-span-pullback"
           ]
         }
       ],
