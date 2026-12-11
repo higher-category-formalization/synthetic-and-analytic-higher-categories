@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 236,
-      "lean_decl_count": 1748,
+      "lean_file_count": 237,
+      "lean_decl_count": 1751,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1186,6 +1186,14 @@
           "decls": [
             "isCocartesianEdge_of_isPullback",
             "cocartesianFibrations_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianComposition.lean",
+          "decls": [
+            "isCocartesianEdge_comp",
+            "cocartesianFibrations_comp",
+            "cocartesianFibrations_of_isIso"
           ]
         },
         {
