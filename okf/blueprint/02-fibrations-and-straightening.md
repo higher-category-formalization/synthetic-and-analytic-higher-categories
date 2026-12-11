@@ -47,6 +47,7 @@ lean_refs:
   - external/higher-topos-theory/HigherToposTheory/Chapter2/LeftFibrationEquivalences.lean::exists_equivalence_lift_at_target_of_isLeftFibration
   - external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodynePrism.lean::isLeftFibration_iff_initialPrism
   - external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodynePrism.lean::isLeftFibration_iff_initialEndpoint_pushoutProduct
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyExtensionLifting.lean::isLeftFibration_iff_initialEndpointComparison
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftFibrations_iff_op_rightFibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftAnodyneExtensions_iff_op_rightAnodyneExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::rightFibrations
@@ -79,6 +80,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 | Reflection of equivalences (HTT Proposition 2.1.1.5) | — | `isIso_homMk_of_isLeftFibration` | Quasicategories | An edge whose image under a left fibration is invertible in the target homotopy category is invertible in the source homotopy category. |
 | Lifting equivalences to a prescribed target (HTT Proposition 2.1.1.6) | — | `exists_equivalence_lift_at_target_of_isLeftFibration` | Quasicategories | Under a left fibration, a base equivalence ending at the image of a chosen vertex lifts to an equivalence ending at that vertex, with equality to the base edge after source transport. |
 | Initial-endpoint prisms (HTT Proposition 2.1.2.6) | — | `isLeftFibration_iff_initialPrism`, `isLeftFibration_iff_initialEndpoint_pushoutProduct` | Simplicial sets | Left horn inclusions, initial-endpoint prisms, and pushout-products of all monomorphisms with the initial endpoint have the same right lifting tests for arbitrary maps. |
+| Homotopy extension lifting (HTT Corollary 2.1.2.10) | — | `isLeftFibration_iff_initialEndpointComparison` | Simplicial sets | A map is a left fibration exactly when its initial-endpoint pullback-hom comparison has the right lifting property against every boundary inclusion. |
 | Left–right duality (HTT Remark 2.0.0.7) | — | **Proved**: `leftFibrations_iff_op_rightFibrations`, `leftAnodyneExtensions_iff_op_rightAnodyneExtensions` | `SSet` | Simplicial opposition reverses the horn index and exchanges the corresponding fibration and anodyne classes for arbitrary maps. |
 | One-sided factorizations (HTT Remark 2.0.0.6) | — | `hasFunctorialFactorization_leftAnodyne_leftFibration`, `hasFunctorialFactorization_rightAnodyne_rightFibration` | `SSet` | The small-object argument gives both functorial factorizations of arbitrary simplicial maps. |
 | Kan and one-sided fibrations (HTT Definition 2.0.0.3) | — | `kanFibrations_eq_left_inf_right` | `SSet` | The Kan class is the intersection of the left and right classes. Both one-sided anodyne classes lie in the ordinary anodyne class. |

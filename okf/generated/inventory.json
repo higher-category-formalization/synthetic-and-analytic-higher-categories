@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 31,
-      "lean_decl_count": 280,
+      "lean_file_count": 32,
+      "lean_decl_count": 284,
       "rzk_files": [],
       "lean_files": [
         {
@@ -311,6 +311,15 @@
           "decls": [
             "cofiberedInGroupoids_grothendieck_forget",
             "isLeftFibration_nerveMap_grothendieck_forget"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyExtensionLifting.lean",
+          "decls": [
+            "initialEndpointComparison",
+            "initialEndpointComparison_fst",
+            "initialEndpointComparison_snd",
+            "isLeftFibration_iff_initialEndpointComparison"
           ]
         },
         {
