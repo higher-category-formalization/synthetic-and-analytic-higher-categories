@@ -8813,8 +8813,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 31,
-      "lean_decl_count": 525,
+      "lean_file_count": 33,
+      "lean_decl_count": 552,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9013,6 +9013,13 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/DependentSigma.lean",
+          "decls": [
+            "Derivable.sigmaSndBetaRhs",
+            "Derivable.sigmaPairSndBeta"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/Instantiation.lean",
           "decls": [
             "SchemaKind",
@@ -9059,6 +9066,7 @@
             "Context.withCubeGuard",
             "Context.withTerm",
             "TermSubst.single",
+            "TermSubst.single_scoped",
             "Derivable",
             "CheckedContext",
             "Derivable.univForm",
@@ -9112,6 +9120,7 @@
             "Derivable.checkedContext",
             "Derivable.guardScope",
             "ShapeContextMap.mapType",
+            "ShapeContextMap.mapExprScope",
             "Expr.substCube_inst",
             "Tope.subst_inst",
             "Expr.substTerm_single_substCube",
@@ -9470,6 +9479,34 @@
             "identityBody",
             "codeApplication",
             "codeApplicationTyped"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/dependent-sigma/Examples.lean",
+          "decls": [
+            "limits",
+            "U₀",
+            "emptyContext",
+            "afterP",
+            "afterQ",
+            "context",
+            "sumType",
+            "pairTerm",
+            "one",
+            "zero",
+            "maxBound",
+            "emptyChecked",
+            "pChecked",
+            "qChecked",
+            "contextChecked",
+            "baseForm",
+            "familyForm",
+            "sumForm",
+            "qType",
+            "qTerm",
+            "pairTyping",
+            "sndBeta",
+            "varLookup"
           ]
         },
         {
