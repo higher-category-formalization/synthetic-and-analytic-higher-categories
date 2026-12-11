@@ -1047,8 +1047,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 330,
-      "lean_decl_count": 2599,
+      "lean_file_count": 331,
+      "lean_decl_count": 2602,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4775,6 +4775,14 @@
             "smoothMaps_of_isIso",
             "smoothMaps_comp",
             "smoothMaps_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothMapsOpposite.lean",
+          "decls": [
+            "opSlicePullbackIso",
+            "opSlicePullbackArrowIso",
+            "smoothMaps_op_iff_preserves_leftAnodyne"
           ]
         },
         {
