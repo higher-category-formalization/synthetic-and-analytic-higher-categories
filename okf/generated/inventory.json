@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 241,
-      "lean_decl_count": 1763,
+      "lean_file_count": 242,
+      "lean_decl_count": 1767,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2662,6 +2662,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PullbackRelativeDeformation.lean",
+          "decls": [
+            "anodyneExtensions_terminalVertexStdSimplexOne",
+            "whiskerLeft_terminalVertex",
+            "exists_pullback_relativeDeformationRetraction",
+            "anodyneExtensions_pullback_snd_of_relativeDeformation"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/QuasicategoryReplacement.lean",
           "decls": [
             "innerFactorization",
@@ -3500,7 +3509,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 210,
-      "rzk_decl_count": 1928,
+      "rzk_decl_count": 1934,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6552,6 +6561,7 @@
             "simultaneous-loop-second-coordinate",
             "equiv-simultaneous-boundary-path-to-coordinates",
             "equiv-simultaneous-loop-boundary-cones-to-loops",
+            "simultaneous-boundary-cone-decoder-is-source-projection",
             "simultaneous-source-loop-coordinate-data",
             "source-loop-to-simultaneous-boundary-cone",
             "simultaneous-boundary-cone-source-loop-roundtrip",
@@ -6563,7 +6573,12 @@
           "title": "The actual pullback square of the two chosen loop maps",
           "decls": [
             "equiv-hom-to-chosen-loop-path-at-test",
+            "equiv-actual-loop-span-test-to-simultaneous-boundary-cones",
             "actual-loop-span-test-equivalence",
+            "equiv-actual-loop-span-test-cones-to-source-loop",
+            "actual-loop-span-test-cone-source-path-computation",
+            "actual-loop-span-test-equivalence-source-loop",
+            "eq-actual-loop-span-test-cones-of-eq-source-loop",
             "actual-chosen-loop-span-pullback"
           ]
         },
