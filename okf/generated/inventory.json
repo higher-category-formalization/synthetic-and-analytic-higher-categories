@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 58,
-      "lean_decl_count": 617,
+      "lean_file_count": 59,
+      "lean_decl_count": 626,
       "rzk_files": [],
       "lean_files": [
         {
@@ -533,6 +533,17 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean",
+          "decls": [
+            "firstOuterHornJoinPushout",
+            "firstOuterHornArrowIso",
+            "firstOuterHornInitialEdge",
+            "firstOuterHornInitialEdge_ι",
+            "sourceHorn_hasLift_of_equivalence",
+            "exists_firstOuterHornExtension_of_equivalence"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/GrothendieckGroupoids.lean",
           "decls": [
             "cofiberedInGroupoids_grothendieck_forget",
@@ -633,7 +644,8 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveSourceLifts.lean",
           "decls": [
-            "sourceHornIso",
+            "sourceHornInclusionIso",
+            "sourceHornInclusionIso_hom_left_ι",
             "exists_edge_lift_of_sourceHorn",
             "nervePoint",
             "nerveArrow",
@@ -861,6 +873,8 @@
             "joinRightFaceRange",
             "faces_sup",
             "standardHornBoundaryJoin_range_sup",
+            "standardHornBoundaryJoinIso_firstEdge",
+            "standardHornBoundaryJoinArrowIso",
             "standardHornBoundaryJoin_innerAnodyne"
           ]
         },

@@ -113,6 +113,8 @@ lean_refs:
   - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange
   - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange_fst
   - external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryChange.lean::simplicialOvercategoryFiberChange_snd
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean::firstOuterHornInitialEdge_ι
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean::exists_firstOuterHornExtension_of_equivalence
   - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialOvercategoryAtSimplex
   - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialJoinUnderLeft_preservesColimitsOfShape
   - external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean::simplicialUndercategory
@@ -277,6 +279,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
 |---|---|---|---|---|
 | Fundamental groupoid (HTT Remark 1.2.3.4) | — | `homotopyCategoryIsoFundamentalGroupoid` | Simplicial sets | For a Kan complex the canonical comparison from its homotopy category to its simplicial fundamental groupoid is an isomorphism of categories that preserves vertices and generating edges in both directions. |
+| Book first outer horn with equivalent initial edge (HTT Proposition 1.2.4.3, forward implication) | — | **Proved**: `firstOuterHornInitialEdge_ι`, `exists_firstOuterHornExtension_of_equivalence` | Book `SSet` | In a quasicategory, every first outer horn of dimension at least two extends if the marked edge from 0 to 1 is invertible in the actual homotopy category. The joined pushout includes the boundary of a vertex. The converse remains planned. |
 | Kan complexes as ∞-groupoids (HTT Proposition 1.2.5.1) | — | **Proved**: `kanComplex_iff_quasicategory_and_isGroupoid`, `leftFibrations_terminal_iff_kanComplex`, `rightFibrations_terminal_iff_kanComplex` | `SSet` | For an arbitrary simplicial set, Kan fibrancy is equivalent to each one-sided horn filling condition and to being a quasicategory with groupoid homotopy category. |
 | Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
 | Space of final vertices (HTT Prop. 1.2.12.9) | — | **Proved**: `finalVertices_eq_bot_or_contractibleKan` | Quasicategory / `SSet` | The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3. |
