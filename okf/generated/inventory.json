@@ -1298,7 +1298,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 391,
-      "lean_decl_count": 3236,
+      "lean_decl_count": 3238,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5494,7 +5494,9 @@
             "mixedEdge_desc",
             "bridgeTransform",
             "desc_bridgeTransform",
-            "collageFunctorEquiv"
+            "collageFunctorEquiv",
+            "identityCollageMap_comp_desc",
+            "existsUnique_endpointPushout"
           ]
         },
         {
