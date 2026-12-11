@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 63,
-      "lean_decl_count": 690,
+      "lean_file_count": 64,
+      "lean_decl_count": 698,
       "rzk_files": [],
       "lean_files": [
         {
@@ -851,6 +851,19 @@
             "isTerminal_simplicialOvercategory_of_terminal",
             "isRightFibration_simplicialOvercategoryRestrict",
             "isRightFibration_simplicialOvercategoryFiberRestrict"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RelativeSliceFibrations.lean",
+          "decls": [
+            "sharedJoinPushout",
+            "bookJoinPushoutOverShared",
+            "bookJoinPushoutOverSharedArrowIso",
+            "hasLiftingProperty_relativeUndercategory_of_shared",
+            "isLeftFibration_simplicialUndercategoryRelativeComparison",
+            "isLeftFibration_simplicialOvercategoryRelativeComparison",
+            "trivialKanFibrations_simplicialUndercategoryRelativeComparison_of_rightAnodyne",
+            "trivialKanFibrations_simplicialUndercategoryRelativeComparison_of_anodyne"
           ]
         },
         {
