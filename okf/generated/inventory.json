@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 193,
-      "lean_decl_count": 1345,
+      "lean_file_count": 194,
+      "lean_decl_count": 1361,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1192,6 +1192,27 @@
             "coneFiberRestrictTo_fst",
             "coneFiberRestrictTo_snd",
             "isPullback_coneFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean",
+          "decls": [
+            "endpointPair",
+            "endpointInclusion",
+            "discreteEndpoint",
+            "discreteEndpoint_naturality",
+            "discreteEndpoint_hom_ext",
+            "assembleDiscreteEndpoints",
+            "discreteEndpoint_assemble_false",
+            "discreteEndpoint_assemble_true",
+            "discreteEvaluation",
+            "discreteEndpoint_uncurry",
+            "discreteEvaluationsIso",
+            "discreteEndpoint_whisker_endpointInclusion",
+            "discreteEvaluation_pre_endpointInclusion",
+            "arrowEndpoints_eq_pre",
+            "innerFibration_arrowEndpoints",
+            "cylinderMappingFiber_quasicategory"
           ]
         },
         {
@@ -2831,8 +2852,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 185,
-      "rzk_decl_count": 1810,
+      "rzk_file_count": 186,
+      "rzk_decl_count": 1813,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5754,6 +5775,15 @@
             "append-loop-before-basepoint-change",
             "precompose-pointed-fiber-boundary",
             "represented-chosen-loop-boundary-at-test"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md",
+          "title": "The actual loop map followed by the fiber boundary",
+          "decls": [
+            "conjugate-reflexive-loop",
+            "equiv-hom-fiber-classifies-zero",
+            "chosen-loop-map-followed-by-boundary-is-zero"
           ]
         }
       ],
