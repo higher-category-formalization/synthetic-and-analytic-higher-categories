@@ -1323,7 +1323,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 389,
-      "lean_decl_count": 3183,
+      "lean_decl_count": 3188,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5456,7 +5456,12 @@
             "composition_assoc_at",
             "map_composition_at",
             "mixedEdge",
-            "mixedEdge_precomp"
+            "mixedEdge_precomp",
+            "sourceInclusion",
+            "targetInclusion",
+            "identityCollageMap",
+            "targetInclusion_comp_identityCollageMap",
+            "mixedEdge_identityCollageMap"
           ]
         },
         {
