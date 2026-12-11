@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 75,
-      "lean_decl_count": 819,
+      "lean_file_count": 76,
+      "lean_decl_count": 828,
       "rzk_files": [],
       "lean_files": [
         {
@@ -415,6 +415,20 @@
             "simplicialJoin_map_mem_range_iff",
             "terminalAugmentation_map_injective",
             "simplicialJoin_map_mono"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialNerve.lean",
+          "decls": [
+            "SmallSimplicialCategory",
+            "cosimplicialThickening",
+            "simplicialThickening_isInitial_of_lt",
+            "thickeningEndpointPath",
+            "thickeningFunctor_endpointVertex",
+            "simplicialNerveHomSimplexEquiv",
+            "simplicialNerveHomSimplexEquiv_naturality",
+            "simplicialNerveFunctor",
+            "simplicialNerveFunctorIso"
           ]
         },
         {
