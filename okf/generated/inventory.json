@@ -622,8 +622,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 264,
-      "lean_decl_count": 1929,
+      "lean_file_count": 265,
+      "lean_decl_count": 1936,
       "rzk_files": [],
       "lean_files": [
         {
@@ -909,6 +909,18 @@
             "horn.hom_to_const_eq",
             "horn.constHomEquiv",
             "fibration_of_const"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelComparison.lean",
+          "decls": [
+            "coherentNerveOnQCat",
+            "rowZeroOnCompleteSegalSpaces",
+            "coherentNerveOnQCat_map_hom",
+            "rowZeroOnCompleteSegalSpaces_map_hom",
+            "coherentNerveOnQCatCompRowZeroIso",
+            "coherentNerveOnQCatCompRowZeroIso_hom_app_hom",
+            "rowZeroOnCompleteSegalSpaces_essSurj"
           ]
         },
         {
