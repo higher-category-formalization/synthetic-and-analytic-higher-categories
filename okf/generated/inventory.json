@@ -8847,8 +8847,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 36,
-      "lean_decl_count": 639,
+      "lean_file_count": 38,
+      "lean_decl_count": 673,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9098,6 +9098,7 @@
             "UniverseType.lift",
             "CheckedTelescope",
             "Context.withCubeGuard",
+            "Context.withFace",
             "Context.withTerm",
             "TermSubst.single",
             "TermSubst.single_scoped",
@@ -9106,6 +9107,14 @@
             "Derivable.univForm",
             "Derivable.liftType",
             "CertifyingChecker"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Restriction.lean",
+          "decls": [
+            "Derivable.restrictSelf",
+            "Derivable.restrictForgetApply",
+            "Derivable.restrictBoundaryRhs"
           ]
         },
         {
@@ -9149,10 +9158,12 @@
             "CheckedTelescope.substCube",
             "ShapeContextMap",
             "ShapeContextMap.withTerm",
+            "ShapeContextMap.withFace",
             "ShapeContextMap.mapEntails",
             "ShapeContextMap.withGuard",
             "Derivable.checkedContext",
             "Derivable.guardScope",
+            "CheckedContext.faceScope",
             "ShapeContextMap.mapType",
             "ShapeContextMap.mapExprScope",
             "Expr.substCube_inst",
@@ -9165,6 +9176,7 @@
             "ShapeContextMap.refinement",
             "Judgment.withContext",
             "Derivable.refineTopes",
+            "Derivable.assumeFace",
             "ShapeContextMap.instantiate",
             "Derivable.shapeBetaRhs",
             "limits",
@@ -9626,6 +9638,38 @@
             "pairTyping",
             "sndBeta",
             "varLookup"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/restriction/Examples.lean",
+          "decls": [
+            "limits",
+            "U₀",
+            "γ",
+            "afterA",
+            "aftera",
+            "face",
+            "R",
+            "context",
+            "Rfull",
+            "forgotten",
+            "zero",
+            "one",
+            "γChecked",
+            "AChecked",
+            "aChecked",
+            "ABefore",
+            "aBefore",
+            "Rform",
+            "contextChecked",
+            "AForm",
+            "aTyped",
+            "restrictedVar",
+            "guardedSection",
+            "guardedTyping",
+            "active",
+            "atZero",
+            "noEntailment"
           ]
         },
         {
