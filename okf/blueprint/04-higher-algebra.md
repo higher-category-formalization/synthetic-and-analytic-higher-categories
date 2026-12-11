@@ -133,6 +133,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzh-span-fiber-corners.rzk.md::chosen-span-fiber-corners
   - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-supplied-fiber-inclusion
   - external/rzk-formalizations/src/categories/99zzi-span-loop-corners.rzk.md::chosen-span-loop-corners
+  - external/rzk-formalizations/src/categories/99zzj-span-apex-loop.rzk.md::chosen-span-apex-loop-corner
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApexRestriction
@@ -361,6 +362,8 @@ For a specified span, choose both fibers and the fiber of the composite of the f
 The loop comparison also accepts an actual supplied fiber square. It uses the chosen fiber of the composite from zero and the supplied square, then transports the map, nullhomotopy, and representable pullback property together to the chosen loop and canonical zero leg. The earlier chosen-fiber comparison is the specialization. Cnossen Definitions 4.1.5 and 4.1.6, Exercise 1.7.17 and Theorem 4.2.2. [rzk-formalizations#46](https://github.com/higher-category-formalization/rzk-formalizations/pull/46)
 
 The chosen loop objects of the two targets of a span give fibers of the two actual legs from its chosen mixed fiber. The middle pullback uses the same comparison leg as the supplied fiber sequence at one loop corner. Both induced nullhomotopies and actual representable pullback properties are retained. This assumes a chosen zero object and chosen fibers in a Segal type with explicit extension extensionality. Cnossen Definitions 4.1.5 and 4.1.6 and Theorem 4.2.2. [rzk-formalizations#47](https://github.com/higher-category-formalization/rzk-formalizations/pull/47)
+
+Pasting the left loop corner of a span with its mixed-fiber pullback gives the actual composite from the chosen loop of the first target through the mixed fiber into the first fiber as a fiber of its inclusion into the span apex. The same composite and the chosen loop square at the span apex then recover the comparison from the loop of the apex as a representable fiber. The construction uses a chosen zero object and chosen fibers in a Segal type with explicit extension extensionality. Cnossen Definitions 4.1.5 and 4.1.6, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#48](https://github.com/higher-category-formalization/rzk-formalizations/pull/48)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 

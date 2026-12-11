@@ -2209,8 +2209,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 163,
-      "rzk_decl_count": 1709,
+      "rzk_file_count": 164,
+      "rzk_decl_count": 1710,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4899,6 +4899,13 @@
           "title": "The two chosen loop corners of a span",
           "decls": [
             "chosen-span-loop-corners"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzj-span-apex-loop.rzk.md",
+          "title": "The left loop corners of the span construction",
+          "decls": [
+            "chosen-span-apex-loop-corner"
           ]
         }
       ],
