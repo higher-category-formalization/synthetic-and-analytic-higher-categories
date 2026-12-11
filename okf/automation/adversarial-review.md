@@ -8,7 +8,7 @@ tags:
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
@@ -54,7 +54,7 @@ The reviewer must systematically attempt all five attacks on every exported theo
 
 ### Attack 5 — External Prior-Art & License Audit
 - If the PR adapts ideas or code from any external repository in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
-  - Confirm license compatibility (Apache-2.0 for Lean repos, MIT for `rzk-formalizations`, upstream attribution intact for `rzk-shott`).
+  - Confirm compatibility against the actual license grants at the pinned revisions and the [per-repository policy](../org/licensing-and-citation.md). For a dual license, verify which option was chosen and which portions it covers. Check third-party terms and attributions separately.
   - Confirm attribution/citation is recorded in file docstrings and PR description.
   - Confirm no unverified axioms or `sorry` were inherited from the external source.
 
