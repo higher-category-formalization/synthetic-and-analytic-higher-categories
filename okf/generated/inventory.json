@@ -976,8 +976,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 318,
-      "lean_decl_count": 2520,
+      "lean_file_count": 319,
+      "lean_decl_count": 2522,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4783,6 +4783,13 @@
             "vertexZero_cofaces",
             "vertexTwo_cofaces",
             "exists_diagonalEdgeSection_of_leftFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleLongEdgeAnodyne.lean",
+          "decls": [
+            "leftAnodyneExtensions_longEdgeTwoSimplex",
+            "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_longEdge"
           ]
         },
         {

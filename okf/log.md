@@ -612,3 +612,4 @@ updated: "2026-12-11"
 - Extended the relative Reedy boundary lifting test to every horizontal monomorphism for an arbitrary simplicial lifting class. [lean-formalizations#393](https://github.com/higher-category-formalization/lean-formalizations/pull/393)
 - Verified that the shared join adjunction and slice restrictions compile at the foundation and HTT Book pins. [lean-formalizations#394](https://github.com/higher-category-formalization/lean-formalizations/pull/394)
 - Identified the Book's right mapping simplicial sets with the explicit simplex model and proved their Kan condition in HTT Proposition 1.2.2.3. [higher-topos-theory#74](https://github.com/higher-category-formalization/higher-topos-theory/pull/74)
+- Proved the long-edge inclusion of a standard triangle is left anodyne and its relative overcategory comparison has all-monomorphism lifting. [lean-formalizations#395](https://github.com/higher-category-formalization/lean-formalizations/pull/395)
