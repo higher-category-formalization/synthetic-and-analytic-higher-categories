@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 201,
-      "lean_decl_count": 1438,
+      "lean_file_count": 202,
+      "lean_decl_count": 1451,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1807,6 +1807,24 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanHomotopyInverse.lean",
+          "decls": [
+            "degeneracyOne",
+            "degeneracyZero",
+            "first_vertex_of_terminalEdge",
+            "exists_edge_in_fiber_of_parallel_image_edges",
+            "whiskerLeft_",
+            "whiskerLeft_",
+            "uncurry_point",
+            "curry_fst",
+            "functionSpaceDiagramPoint_post",
+            "exists_fiberwiseHomotopy_of_section_of_fibration",
+            "rlp_monomorphisms_of_fibration_of_fiberwiseHomotopy",
+            "anodyneExtensions_initialCylinder",
+            "rlp_monomorphisms_of_fibration_of_homotopyInverse"
           ]
         },
         {
