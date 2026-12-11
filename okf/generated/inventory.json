@@ -1222,8 +1222,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 359,
-      "lean_decl_count": 2803,
+      "lean_file_count": 361,
+      "lean_decl_count": 2810,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1668,6 +1668,14 @@
             "relativeHorizontalRestriction_rlp_monomorphisms_of_absolute",
             "relativeHorizontalRestriction_innerHorn_rlp_monomorphisms",
             "relativeHorizontalRestriction_coherentSource_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalRepresentables.lean",
+          "decls": [
+            "hasLiftingProperty_completeSegalSpace_eCoyoneda_of_llp",
+            "quasicategoryIsofibrations_map_completeSegalSpace_eCoyoneda",
+            "quasicategory_completeSegalSpace_eHom"
           ]
         },
         {
@@ -5275,6 +5283,15 @@
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonGluing.lean",
+          "decls": [
+            "simplicialPullbackComparisonNatTrans",
+            "simplicialPullbackComparisonNatTrans_app_fst",
+            "simplicialPullbackComparisonNatTrans_app_snd",
+            "categoricalEquivalences_simplicialPullbackComparison_of_isPushout"
           ]
         },
         {
