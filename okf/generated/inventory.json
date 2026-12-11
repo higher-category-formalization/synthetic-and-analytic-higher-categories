@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 190,
-      "lean_decl_count": 1330,
+      "lean_decl_count": 1331,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2687,6 +2687,7 @@
             "coherentEndpoints_mono",
             "isIsomorphic_of_same_image",
             "exists_section_of_rlp_mono",
+            "exists_coherentHomotopy_over_of_rlp_monomorphisms",
             "exists_coherentSection_of_rlp_monomorphisms",
             "bijective_hoIsoClasses_of_rlp_monomorphisms"
           ]
