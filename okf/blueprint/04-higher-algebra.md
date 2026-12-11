@@ -623,6 +623,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointedCoproductComparison.lean::categoricalEquivalences_underPointCoproductMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitMonoLifting.lean::rlp_monomorphisms_colimitMap_of_filtered
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryEquivalence.lean::categoricalEquivalences_pointUndercategoryToFixedSourceArrows
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberEquivalence.lean::hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -1018,6 +1019,8 @@ For HA-W4, `categoricalEquivalences_pointFatJoinComparison_of_isPushout` proves 
 For HA-W4, `categoricalEquivalences_pointFatJoinComparison` proves the actual map from the fat join with a prefixed point to the ordinary join is a categorical equivalence for every simplicial set in the supported universe. The proof uses simultaneous boundary attachments via coproducts under the point, Mathlib’s skeletal cell decomposition, and categorical equivalence of the actual sequential colimit map. It includes the empty simplicial set and requires neither a fibrancy nor a finiteness hypothesis. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2, specialized to the prefixed point. [Hub #559](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/559) · [lean-formalizations#338](https://github.com/higher-category-formalization/lean-formalizations/pull/338)
 
 For HA-W4, `categoricalEquivalences_pointUndercategoryToFixedSourceArrows` proves the vertex case of Lurie HTT Proposition 4.2.1.5. For every quasicategory and vertex, the ordinary undercategory maps by a categorical equivalence to the actual fixed-source cylinder model. The proof identifies the actual comparison on every test object and transfers coherent cylinders with their prescribed endpoints. The map respects the existing projection to the varying target. Lurie HTT, Definition 4.2.1.1 and Propositions 4.2.1.2 and 4.2.1.5. [Hub #566](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/566) · [lean-formalizations#344](https://github.com/higher-category-formalization/lean-formalizations/pull/344)
+
+For HA-W4, `hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber` proves the left comparison in HTT Corollary 4.2.1.8 for any quasicategory and any two vertices. The actual prefix collapse induces a simplicial homotopy inverse between the left mapping space and the strict cylinder fiber, both Kan complexes. The proof passes from the categorical equivalence over the target to its actual vertex fibers via cores and base change of Kan fibrations. Lurie HTT §1.2.2, Proposition 3.3.1.5 and Corollaries 4.2.1.7–8. [Hub #572](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/572) · [lean-formalizations#349](https://github.com/higher-category-formalization/lean-formalizations/pull/349). The right comparison is tracked in [Hub #578](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/578).
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

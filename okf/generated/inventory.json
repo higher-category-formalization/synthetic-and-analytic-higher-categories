@@ -672,8 +672,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 272,
-      "lean_decl_count": 1981,
+      "lean_file_count": 273,
+      "lean_decl_count": 1996,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2452,6 +2452,26 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanFiberEquivalence.lean",
+          "decls": [
+            "fibration_pullback_fst",
+            "fibration_pullback_snd",
+            "directMap",
+            "changeBase",
+            "directMap_isPullback",
+            "changeBase_isPullback",
+            "classOf_isIso_simplicial",
+            "changeBase_equivalence_of_anodyne",
+            "directMap_equivalence_of_fibration_test",
+            "directMap_equivalence",
+            "isofibration_of_leftFibration",
+            "coreIsoOfKan",
+            "strictFiber_kanComplex",
+            "core_fiber_comparison_homotopyEquivalence",
+            "hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber"
           ]
         },
         {
