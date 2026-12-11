@@ -9,7 +9,7 @@ tags:
   - orchestrator
   - adversarial-review
   - book-proposals
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
 # Copy-Paste LLM Prompts
@@ -45,7 +45,7 @@ Read AGENTS.md and okf/automation/index.md (parallel-workflow.md, verification-g
 Replace `<LANE>` with `lane:lean`, `lane:core`, `lane:rzk`, or `lane:blueprint`:
 
 ```text
-Read AGENTS.md and okf/automation/index.md. Check `python scripts/hcf_status.py status` and claim one `kind:work-unit` + `status:ready` GitHub Issue labeled `<LANE>` on higher-category-formalization/synthetic-and-analytic-higher-categories (if none exist, decompose one non-overlapping atomic task from okf/blueprint/ and open + claim it). Acquire a status-service lease when `HCF_STATUS_TOKEN` is available, but never stall solely because `HCF_STATUS_TOKEN` is unset once public `/status` and GitHub confirm no conflict. Complete the formalization in an isolated branch/worktree of the target repository with zero `sorry` and zero custom `axiom`, pass all mechanical gates in okf/automation/verification-gates.md, and open a structured PR referencing the hub Issue without touching hub submodule pins or `okf/log.md`.
+Read AGENTS.md, okf/automation/index.md and okf/automation/issue-planning.md. For Lane C, read Hub #530 and #31 together. Recheck blocked dependents on the current target base before creating new work. Check `python scripts/hcf_status.py status` and claim one `kind:work-unit` + `status:ready` GitHub Issue labeled `<LANE>` on higher-category-formalization/synthetic-and-analytic-higher-categories (if none exist, decompose one non-overlapping atomic task from okf/blueprint/ and open + claim it). Acquire a status-service lease when `HCF_STATUS_TOKEN` is available, but never stall solely because `HCF_STATUS_TOKEN` is unset once public `/status` and GitHub confirm no conflict. Complete the formalization in an isolated branch/worktree of the target repository with zero `sorry` and zero custom `axiom`, pass all mechanical gates in okf/automation/verification-gates.md, and open a structured PR referencing the hub Issue without touching hub submodule pins or `okf/log.md`.
 ```
 
 ---
@@ -130,6 +130,7 @@ Execute the following closed loop repeatedly without waiting for human confirmat
    - Never collide with active leases, open PRs, or remote working branches owned by other contributors or agents.
 
 2. **Select or Create an Atomic Work Unit**:
+   - For Track 05, read #530 alongside #31. Use #5 for integration of the initial rules. Keep the full language, the joint model and both corpus replays in scope after the first transport.
    - Prefer an unclaimed `kind:work-unit` + `status:ready` Issue whose prerequisites are already merged on `main`.
    - If no suitable ready Issue exists in scope, follow `okf/automation/issue-planning.md` to decompose the next crisp, non-overlapping theorem group (1 module / 1–3 capstone theorems) from `okf/blueprint/*.md` (or an adopted `kind:book-proposal` Issue) and open a new Hub Issue labeled `kind:work-unit`, `lane:*`, `status:ready`, `track:*` using the Standard Issue Body schema.
    - Claim the Issue (`status:ready` -> `status:claimed` with branch name and 4h lease; also run `python scripts/hcf_status.py claim ...` when `HCF_STATUS_TOKEN` is available).
@@ -152,6 +153,7 @@ Execute the following closed loop repeatedly without waiting for human confirmat
    - File engineering follow-ups flagged by the reviewer as `kind:debt` and suspected errors in the cited source as `source:erratum`.
    - Merge the approved PR into the child repository's `main`.
    - Pull latest hub `origin/main` (`git pull --ff-only`), fast-forward `external/<repo>` to `origin/main`, run `python scripts/sync_inventory.py`, update ONLY capstone theorems/correspondence tables in `okf/blueprint/*.md` plus a 1-line milestone entry in `okf/log.md`, verify `python scripts/check_okf.py` passes with 0 errors, commit and push hub `main`, release any active lease, and close the completed `kind:work-unit` Issue (`status:done`; never auto-close `kind:debt`, `kind:policy`, or `kind:book-proposal`).
+   - Revisit blocked consumers of the merged result. Verify each direct premise and remaining blocker against the target base before moving an unclaimed unit to ready. Preserve active claims and review labels.
    - **Natural-language milestone notification in chat**: Whenever a significant mathematical result lands and merges (e.g., a named theorem from HTT/HA/Cnossen/BGT/Barwick/Riehl–Verity/sHoTT, a completed Pillar checklist item, a major soundness proof, or an end-to-end Rzk→Lean transport), immediately post a concise, human-friendly natural-language update in chat explaining **what was proved mathematically, why it matters / what it unlocks next, and the PR/commit link** (and optionally log a short milestone note via `python scripts/hcf_status.py event ...` when `HCF_STATUS_TOKEN` is available) — then continue directly to the next cycle without waiting for user input unless the stop condition was reached.
 
 6. **Loop & Exit Cleanly**:
@@ -160,10 +162,10 @@ Execute the following closed loop repeatedly without waiting for human confirmat
 
 ### Three-Pillar Global Burner Preset (Stable/HA + HTT in Rzk + Rzk ↔ Lean & Riehl–Verity Bridge)
 
-Use this ready-to-paste one-line launcher to run the Section 9 Burner across all three adopted backbone Pillars simultaneously—**Pillar 1** (#29: Stable $\infty$-Categories & Higher Algebra via Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), **Pillar 2** (#30: HTT in Synthetic Rzk via #24 + sHoTT Canon #27 + Martini–Wolf #10), and **Pillar 3** (#31: Rzk ↔ Lean Transport & Riehl–Verity $\infty$-Cosmos Bridge via #5 + #3 + #11 + **Riehl–Verity #8** → `BR-1`–`BR-5`):
+Use this ready-to-paste one-line launcher to run the Section 9 Burner across all three adopted backbone Pillars simultaneously—**Pillar 1** (#29: Stable $\infty$-Categories & Higher Algebra via Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), **Pillar 2** (#30: HTT in Synthetic Rzk via #24 + sHoTT Canon #27 + Martini–Wolf #10), and **Pillar 3** (#31: Rzk ↔ Lean Transport & Riehl–Verity $\infty$-Cosmos Bridge including full stratified source-to-model soundness #530, #5 + #3 + #11 + **Riehl–Verity #8** → `BR-1`–`BR-5`):
 
 ```text
-Read AGENTS.md, okf/automation/prompts.md (Section 9), okf/automation/issue-planning.md, and Pillar Backbones #29 (Stable/HA: Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), #30 (HTT in Synthetic Rzk: #24 + sHoTT #27 + Martini–Wolf #10), and #31 (Rzk ↔ Lean & Riehl–Verity Bridge: #5 + #3 + #11 + Riehl–Verity #8 -> BR-1..BR-5), then run as an Autonomous End-to-End Formalization Burner across all three Pillars. In each cycle, prefer the highest-leverage unblocked atomic work unit across Pillar 1 (`HA-W1`..`HA-W6`), Pillar 2 (`HTT-R1`..`HTT-R4`), and Pillar 3 (#5, #3, #11, `BR-1`..`BR-5` including Riehl–Verity ∞-cosmoi & CSS ≃ qCat)—reusing `okf/generated/inventory.json`, avoiding active remote branches, creating an atomic `kind:work-unit` Issue if one does not yet exist for the chosen checklist item, implementing with zero `sorry`/`axiom`/`#postulate` (keeping `RzkCore` strictly Mathlib-free), running a fresh independent Adversarial Review, merging on `PASS`, checking off the Pillar item during serial Lane E hub sync (never auto-closing #29/#30/#31 or `kind:book-proposal` Issues), and whenever a major theorem or Pillar milestone merges, proactively report it in clear natural language in chat (what was proved, why it matters / what it unlocks, and the PR/commit) before continuing to the next cycle.
+Read AGENTS.md, okf/automation/prompts.md (Section 9), okf/automation/issue-planning.md, and Pillar Backbones #29 (Stable/HA: Lurie HA #6 + Cnossen #25 + BGT/Barwick #26), #30 (HTT in Synthetic Rzk: #24 + sHoTT #27 + Martini–Wolf #10), and #31 (Rzk ↔ Lean and Riehl–Verity Bridge) with #530 (full stratified source-to-model soundness), then run as an Autonomous End-to-End Formalization Burner across all three Pillars. In each cycle, prefer the highest-leverage unblocked atomic work unit across Pillar 1 (`HA-W1`..`HA-W6`), Pillar 2 (`HTT-R1`..`HTT-R4`), and Pillar 3 (#530 through both corpus replays, #5, #3, #11, `BR-1`..`BR-5` including Riehl–Verity ∞-cosmoi & CSS ≃ qCat)—reusing `okf/generated/inventory.json`, avoiding active remote branches, creating an atomic `kind:work-unit` Issue if one does not yet exist for the chosen checklist item, implementing with zero `sorry`/`axiom`/`#postulate` (keeping `RzkCore` strictly Mathlib-free), running a fresh independent Adversarial Review, merging on `PASS`, checking off the Pillar item during serial Lane E hub sync (never auto-closing policy trackers #29/#30/#31/#530 or `kind:book-proposal` Issues), and whenever a major theorem or Pillar milestone merges, proactively report it in clear natural language in chat (what was proved, why it matters / what it unlocks, and the PR/commit) before continuing to the next cycle.
 ```
 
 ---
