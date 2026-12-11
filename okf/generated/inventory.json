@@ -3380,8 +3380,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 202,
-      "rzk_decl_count": 1882,
+      "rzk_file_count": 203,
+      "rzk_decl_count": 1885,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6477,6 +6477,15 @@
             "postcompose-zero-morphism-by-initial-contraction",
             "postcompose-zero-morphism-path-naturality",
             "postcompose-zero-morphism-composite"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzw-pullback-cone-at-zero.rzk.md",
+          "title": "The actual pullback cone at the zero arrow",
+          "decls": [
+            "concat-zig-zag-with-right-leg",
+            "compare-cone-path-along-zero-absorptions",
+            "restrict-hom-to-pullback-cone-at-zero"
           ]
         }
       ],
