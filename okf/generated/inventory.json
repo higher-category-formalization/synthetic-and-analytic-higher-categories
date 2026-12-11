@@ -3335,8 +3335,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 201,
-      "rzk_decl_count": 1879,
+      "rzk_file_count": 202,
+      "rzk_decl_count": 1882,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6423,6 +6423,15 @@
           "decls": [
             "isomorphism-from-contravariant-representable-equivalences",
             "mixed-span-fiber-loop-of-pullback-target-isomorphism"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzv-postcompose-zero-coherence.rzk.md",
+          "title": "Coherence of actual postcomposition absorption",
+          "decls": [
+            "postcompose-zero-morphism-by-initial-contraction",
+            "postcompose-zero-morphism-path-naturality",
+            "postcompose-zero-morphism-composite"
           ]
         }
       ],
