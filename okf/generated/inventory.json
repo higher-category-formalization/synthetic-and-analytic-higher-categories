@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 383,
-      "lean_decl_count": 3079,
+      "lean_file_count": 384,
+      "lean_decl_count": 3081,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3126,6 +3126,13 @@
             "covariantMappingSimplexZeroIso_inv_app",
             "covariantMappingSimplexVertexFiberIso",
             "covariantMappingSimplexVertexFiberIso_inv_fst"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexFirstTransition.lean",
+          "decls": [
+            "exists_firstTransition_factor",
+            "exists_mono_firstTransition_covariantMappingSimplex"
           ]
         },
         {
