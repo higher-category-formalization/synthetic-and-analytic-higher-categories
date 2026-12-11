@@ -9,7 +9,7 @@ tags:
   - license
   - citation
   - palomar
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Project Founders, Licensing & Citation
@@ -36,9 +36,16 @@ Because this Organization spans OKF documentation, Rzk libraries, and Lean 4 / M
 |---|---|---|
 | `synthetic-and-analytic-higher-categories` *(this OKF hub)* | **MIT** (`LICENSE`) | Permissive license for OKF blueprints, policies, and Python tooling; matches `rzk-formalizations`. |
 | `rzk-formalizations` | **MIT** | Preserves existing MIT license from transferred `Yonoha/rzk-synthetic-category-theory` (Public). |
-| `lean-formalizations` *(and future `lean-htt`, `lean-ha`)* | **Apache-2.0** *(recommended)* | Matches **Mathlib4** (`Apache-2.0`) so proved theorems can be upstreamed to Mathlib4 without relicensing, and is directly compatible with **Palomar**. |
+| `lean-formalizations` | `MIT OR Apache-2.0` for original contributions | Each recipient chooses either license for the original portions. Check the [scope notice](https://github.com/higher-category-formalization/lean-formalizations/pull/348) at the revision used. Third-party portions retain their upstream terms. |
+| Future `lean-htt` and `lean-ha` repositories | Apache-2.0 recommended | Check the license each repository adopts before reuse. |
 | `rzk-lean-core` | **Apache-2.0** *(recommended)* | Matches Lean 4 / Mathlib4 ecosystem and Palomar verification conventions. |
 | `rzk-shott` | **Upstream notice required** | Derived from [`rzk-lang/sHoTT`](https://github.com/rzk-lang/sHoTT) (originating from [`emilyriehl/yoneda`](https://github.com/emilyriehl/yoneda); contributors listed in `src/CONTRIBUTORS.md`). As of 2026-12-10, upstream `rzk-lang/sHoTT` has **no `LICENSE` file** (`license: null`). Do **not** retroactively relicense upstream files; keep upstream contributor attribution intact and clarify licensing with upstream before redistributing publicly under a new license. |
+
+### Reusing lean-formalizations in a book
+
+Verify the top-level `LICENSE`, `LICENSE-MIT`, `LICENSE-APACHE` and relevant source notices at the commit you intend to use. If the selected revision predates the grant, locate an authorized revision that covers the material or obtain explicit permission. The policy table alone does not grant rights.
+
+For example, a book can choose Apache-2.0 for the project's original material. When a module also contains adapted portions from Mathlib, atoms-formal or SerrePositivity, preserve the applicable notices and upstream terms for those portions. Record the source commit and the license choice in the reuse review.
 
 ## Third-Party & Upstream Attributions
 
@@ -51,4 +58,4 @@ Because this Organization spans OKF documentation, Rzk libraries, and Lean 4 / M
 
 1. **Citing this Hub / Blueprint**: Use the root [`CITATION.cff`](../../CITATION.cff) (GitHub "Cite this repository" widget) or the BibTeX entry `akasaka_hirayama_2026_synthetic_analytic_higher_categories` in [`REFERENCES.bib`](../../REFERENCES.bib), always recording the **full 40-character commit SHA**.
 2. **Citing a specific formalized theorem**: Cite **both** the specific submodule repository + commit SHA / declaration permalink **and** the original mathematical source paper (Lurie HTT/HA, Riehl–Shulman, Buchholtz–Weinberger, Gratzer–Weinberger–Buchholtz, Cisinski–Cnossen–Walde, Najmaei–van der Weide–Ahrens–North, Weinberger, etc., collected in `REFERENCES.bib`).
-3. **Palomar submissions**: Populate `formalization.yaml` in the target Lean repository with accurate authorship, SPDX license (`Apache-2.0`), AI-assistance disclosures, and provenance links back to the corresponding OKF Blueprint topic.
+3. For Palomar submissions, record the authorship, applicable SPDX license expression or selected option, AI assistance and provenance in `formalization.yaml`. Identify any third-party terms separately and link the relevant OKF Blueprint topic.

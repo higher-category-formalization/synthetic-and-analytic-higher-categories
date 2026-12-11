@@ -68,4 +68,4 @@ Read AGENTS.md and okf/automation/prompts.md (Section 9), then run as an Autonom
 ## Citation & Licensing
 
 - **Citation**: Use [`CITATION.cff`](CITATION.cff) (or [`REFERENCES.bib`](REFERENCES.bib)) and include the exact commit SHA together with the relevant submodule and underlying mathematical sources.
-- **License**: This OKF Knowledge Hub repository is licensed under the [MIT License](LICENSE). Each mounted repository under `external/` retains its own license (Lean 4 Org repositories recommend **Apache-2.0** for Mathlib4/Palomar compatibility; see [`okf/org/licensing-and-citation.md`](okf/org/licensing-and-citation.md) for the full per-repository license matrix and upstream `rzk-lang/sHoTT` attribution notice).
+- This Hub uses the [MIT License](LICENSE). Each project under `external/` has its own terms. See the [per-repository license matrix](okf/org/licensing-and-citation.md) and check the license and source notices at the revision you use.

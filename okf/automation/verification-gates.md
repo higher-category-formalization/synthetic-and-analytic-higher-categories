@@ -8,7 +8,7 @@ tags:
   - verification
   - ci
   - palomar
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Mechanical Verification Gates
@@ -66,7 +66,7 @@ python scripts/check_okf.py
 
 Before porting or adapting code from any external repository listed in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
 
-1. **License check**: Compatible with destination repo (`Apache-2.0` for Lean Org repos, `MIT` for `rzk-formalizations`).
+1. Check the [per-repository policy](../org/licensing-and-citation.md) and actual licenses at the source and destination revisions. For `MIT OR Apache-2.0` material, record the option selected. Check compatibility and preserve the required notices for all third-party portions separately.
 2. **Toolchain & dependency compatibility**: Builds cleanly on our pinned `lean-toolchain` without pulling conflicting forks.
 3. **Clean-room soundness check**: Zero `sorry`, zero custom `axiom`, and verified `#print axioms` on every ported theorem.
 4. **Attribution**: Cite the upstream repository URL, commit SHA, and author in the module docstring and PR body.
