@@ -1019,8 +1019,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 325,
-      "lean_decl_count": 2581,
+      "lean_file_count": 326,
+      "lean_decl_count": 2586,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1299,6 +1299,16 @@
             "conjugateEquiv_leftComparison",
             "comparisonAt_eq_leftAdjointUniq",
             "coherentNerveRealizationExternalStandardSimplexFunctorsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalConicalPullbacks.lean",
+          "decls": [
+            "eHomWhiskerLeft_eq_rowZero_map",
+            "completeSegalSpace_eCoyonedaIso",
+            "completeSegalSpace_preservesLimit_eCoyoneda",
+            "createsPullbackOfReedyFibration",
+            "hasConicalPullbackOfReedyFibration"
           ]
         },
         {
