@@ -2964,8 +2964,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 188,
-      "rzk_decl_count": 1826,
+      "rzk_file_count": 189,
+      "rzk_decl_count": 1830,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5921,6 +5921,16 @@
             "segal-associator-left-identity-coherence",
             "precompose-zero-morphism-at-identity",
             "classify-hom-of-zero-square-at-identity"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzi-chosen-loop-boundary-generator.rzk.md",
+          "title": "The square selected by the actual boundary test equivalence",
+          "decls": [
+            "chosen-loop-boundary-identity-data",
+            "chosen-loop-boundary-square-from-identity-determined-tests",
+            "chosen-loop-boundary-tests-are-identity-determined",
+            "chosen-loop-boundary-fiber-square"
           ]
         }
       ],
