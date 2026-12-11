@@ -588,18 +588,18 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 256,
-      "lean_decl_count": 1877,
+      "lean_file_count": 257,
+      "lean_decl_count": 1882,
       "rzk_files": [],
       "lean_files": [
         {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean",
           "decls": [
-            "SimplexObj",
-            "SimplexHom",
             "BisimplicialSet",
             "IsSegalSpaceSpec",
-            "IsCompleteSegalSpaceSpec"
+            "IsRezkComplete",
+            "IsCompleteSegalSpaceSpec",
+            "CompleteSegalSpace"
           ]
         },
         {
@@ -855,6 +855,16 @@
             "conjugateEquiv_leftComparison",
             "comparisonAt_eq_leftAdjointUniq",
             "coherentNerveRealizationExternalStandardSimplexFunctorsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/DiscreteExample.lean",
+          "decls": [
+            "constantDiscrete",
+            "constantWeightIso",
+            "isIso_restriction_of_const_maps",
+            "coherentIso_hom_to_const",
+            "isCompleteSegalSpaceSpec_constantDiscrete"
           ]
         },
         {
