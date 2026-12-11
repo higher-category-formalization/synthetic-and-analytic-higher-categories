@@ -312,6 +312,11 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::chosen-loop-span-test-identity-marks
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-chosen-loop-span-pullback-classifier-comparison
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-chosen-loop-span-pullback-classifier-source-loop
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::lift-marked-cone-path-from-coherent-leg-projections
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::coherent-leg-projections-from-lifted-marked-cone-path
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::eq-loop-span-square-paths-from-marked-source-loops
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-pullback-completions-from-carried-cocone
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-completions-from-normalized-looped-square-path
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
@@ -604,6 +609,10 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_changeRight
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono_left
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinFunctor
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinFunctor_preservesConnectedColimits
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::isPushout_pointFatJoinMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinComparisonUnderNatTrans
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -836,6 +845,10 @@ For HA-W2, `inverse-simultaneous-fiber-decoder-is-original-cone-recovery` comput
 
 For HA-W2, `test-equivalence-agrees-with-actual-pullback-classifier` identifies the entire canonical restriction of the recognized square with the equivalence family at every test arrow, using the prescribed identity markings. `actual-chosen-loop-span-pullback-classifier-source-loop` then computes the source decoder on the actual chosen loop-span classifier, including at the identity. The Segal calculations use function and extension extensionality and chosen zero and fibers in the looped specialization. Cnossen, Definitions 1.3.13 and 4.1.5 and Theorem 4.2.2. Riehl–Shulman, §9. [Hub #515](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/515) · [rzk-formalizations#100](https://github.com/higher-category-formalization/rzk-formalizations/pull/100)
 
+For HA-W2, `lift-marked-cone-path-from-coherent-leg-projections` certifies a lift of a specified cone path to both markings, and `coherent-leg-projections-from-lifted-marked-cone-path` proves necessity of the two marking equations. For the actual loop span, `eq-loop-span-square-paths-from-marked-source-loops` reflects an equality of decoded source loops to an equality of supplied square paths given those two equations. Cnossen, Definition 1.3.13 and Theorem 4.2.2. HoTT Book, §§2.7 and 4.7. [Hub #516](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/516) · [rzk-formalizations#101](https://github.com/higher-category-formalization/rzk-formalizations/pull/101)
+
+For HA-W2, `eq-actual-completions-from-normalized-looped-square-path` compares the full chosen and supplied completions of the original span under the explicit premise that the normalized supplied square path equals the chosen loop-span square path. It transports both entire looped cocones and reflects the resulting equality through the actual completion equivalence. It assumes a pointed Rezk Segal type with chosen fibers, equivalence of the actual loop function, and function and extension extensionality. Cnossen, Definitions 1.3.13 and 4.1.6 and Theorem 4.2.2. [Hub #519](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/519) · [rzk-formalizations#102](https://github.com/higher-category-formalization/rzk-formalizations/pull/102)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -983,6 +996,8 @@ For HA-W4, `categoricalEquivalences_of_isPushout_of_mono` proves that cobase cha
 For HA-W4, `mono_pointFatJoinMap_of_mono` shows that the actual fat point join map of a simplicial monomorphism is monic. The partial inverse in each degree keeps the interval coordinate, recovers the unique base simplex in the image and sends its complement to the cone point. It descends through the actual evaluated pushout and retracts the specified map. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #509](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/509) · [lean-formalizations#327](https://github.com/higher-category-formalization/lean-formalizations/pull/327)
 
 For HA-W4, `categoricalEquivalences_pushout_map_of_mono_left` proves that a pointwise categorical equivalence of spans induces a categorical equivalence on their actual pushout map when both left attaching maps are monic. It treats arbitrary right attaching maps by boundary factorization and tracks the original canonical map on both inclusions. The companion statements handle a change of one branch along the opposite monomorphism and the monomorphism case before factoring the right maps. Lurie HTT, Theorem 2.2.5.1, Proposition 4.2.1.2 and Proposition A.2.4.4. [Hub #514](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/514) · [lean-formalizations#329](https://github.com/higher-category-formalization/lean-formalizations/pull/329)
+
+For HA-W4, `pointFatJoinFunctor_preservesConnectedColimits` proves that the actual fat point join preserves connected colimits after forgetting its distinguished point. `isPushout_pointFatJoinMap` retains all four specified maps of any supplied pushout. `pointFatJoinComparisonUnderNatTrans` keeps the common distinguished point in the natural comparison. The connected diagram universes are independent of the simplicial universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #518](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/518) · [lean-formalizations#330](https://github.com/higher-category-formalization/lean-formalizations/pull/330)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

@@ -560,8 +560,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 250,
-      "lean_decl_count": 1835,
+      "lean_file_count": 251,
+      "lean_decl_count": 1839,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2644,6 +2644,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean",
+          "decls": [
+            "pointFatJoinFunctor",
+            "pointFatJoinFunctor_preservesConnectedColimits",
+            "isPushout_pointFatJoinMap",
+            "pointFatJoinComparisonUnderNatTrans"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinDeformation.lean",
           "decls": [
             "pointFatJoin_isPushout",
@@ -3651,8 +3660,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 212,
-      "rzk_decl_count": 1944,
+      "rzk_file_count": 214,
+      "rzk_decl_count": 1951,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6870,6 +6879,25 @@
             "simultaneous-fiber-decode-of-classifier-path",
             "simultaneous-fiber-over-original-cone",
             "inverse-simultaneous-fiber-decoder-is-original-cone-recovery"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md",
+          "title": "Comparing actual square paths through marked source loops",
+          "decls": [
+            "cone-leg-markings",
+            "cone-marking-coherences",
+            "lift-marked-cone-path-from-coherent-leg-projections",
+            "coherent-leg-projections-from-lifted-marked-cone-path",
+            "eq-loop-span-square-paths-from-marked-source-loops"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md",
+          "title": "Reflecting the normalized square path to the original pullback completion",
+          "decls": [
+            "eq-actual-pullback-completions-from-carried-cocone",
+            "eq-actual-completions-from-normalized-looped-square-path"
           ]
         }
       ],
