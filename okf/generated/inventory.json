@@ -9396,8 +9396,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 56,
-      "lean_decl_count": 1119,
+      "lean_file_count": 59,
+      "lean_decl_count": 1156,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9424,6 +9424,46 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalDisplays.lean",
+          "decls": [
+            "OrdinalFiber",
+            "ordinalFiberEquiv",
+            "conjugateDiagram",
+            "conjugateDiagramIso",
+            "ordinalTotalEquiv",
+            "ordinalColumn",
+            "ordinalColumnIso",
+            "ordinalTotal",
+            "ordinalTotalIso",
+            "ordinalProjection",
+            "ordinalTotalPoint",
+            "ordinalTotalIso_apply",
+            "ordinalFiber_pullback",
+            "ordinalProjection_apply",
+            "SmallReedyDisplay.ordinalPresentation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyClassifiers.lean",
+          "decls": [
+            "constantSpaceFunctor",
+            "pointContext",
+            "pointContextIsTerminal",
+            "zeroDegree",
+            "weightedIdentity",
+            "reedyIdentity",
+            "identityDisplay",
+            "namedIdentity",
+            "namedIdentity_injective",
+            "pointSubsingleton",
+            "pointMap_injective",
+            "PointSection",
+            "pointSectionFiber",
+            "pointSectionFiber_injective",
+            "noExactRawClassifier"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
@@ -9476,6 +9516,18 @@
             "squareSpace",
             "degreeZero",
             "fibers"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/ReedyClassifiers.lean",
+          "decls": [
+            "small",
+            "namedFalse",
+            "namedTrue",
+            "constantBool",
+            "projection",
+            "ordinalFalse",
+            "ordinalTrue"
           ]
         },
         {
