@@ -131,6 +131,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::chosen-fibers-of-composite-pullback
   - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-fiber-inclusion
   - external/rzk-formalizations/src/categories/99zzh-span-fiber-corners.rzk.md::chosen-span-fiber-corners
+  - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-supplied-fiber-inclusion
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinedRestrictionLifting.lean::hasLiftingProperty_leftJoinExtensionsRestrict_of_joinExtensionsRestrict
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
@@ -347,6 +348,8 @@ The actual chosen fibers of a composite and its second arrow form a representabl
 For a chosen fiber inclusion, the actual chosen loop of the target is a fiber of that inclusion. The construction transports the selected map, nullhomotopy and representable pullback property together along the initial-arrow comparison and the terminal-arrow comparison. It assumes a Segal type with explicit extension extensionality, a chosen zero object and chosen fibers. Cnossen Definitions 4.1.5 and 4.1.6 and Theorem 4.2.2. [rzk-formalizations#44](https://github.com/higher-category-formalization/rzk-formalizations/pull/44)
 
 For a specified span, choose both fibers and the fiber of the composite of the first fiber inclusion with the second span arrow. One comparison from that composite fiber to the second fiber exhibits the representable pullback over the span apex and gives a fiber of the composite along the other side. The second proof transposes and pastes the actual paths and transports its nullhomotopy and universal property to the selected zero leg. The assumptions are a chosen zero object and chosen fibers in a Segal type with explicit extension extensionality. Cnossen Definition 4.1.5, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#45](https://github.com/higher-category-formalization/rzk-formalizations/pull/45)
+
+The loop comparison also accepts an actual supplied fiber square. It uses the chosen fiber of the composite from zero and the supplied square, then transports the map, nullhomotopy, and representable pullback property together to the chosen loop and canonical zero leg. The earlier chosen-fiber comparison is the specialization. Cnossen Definitions 4.1.5 and 4.1.6, Exercise 1.7.17 and Theorem 4.2.2. [rzk-formalizations#46](https://github.com/higher-category-formalization/rzk-formalizations/pull/46)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
