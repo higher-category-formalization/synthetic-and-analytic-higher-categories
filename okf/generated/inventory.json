@@ -2880,7 +2880,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 186,
-      "rzk_decl_count": 1813,
+      "rzk_decl_count": 1817,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5170,6 +5170,9 @@
             "restrict-hom-to-pullback-cone",
             "has-pullback-hom-mapping-property",
             "is-fiber-square-with-zero-object",
+            "fiber-square-cone-contraction",
+            "classify-hom-of-zero-square",
+            "iff-fiber-square-and-classifier-equiv",
             "equiv-hom-fiber-is-fiber-square"
           ]
         },
@@ -5783,6 +5786,7 @@
           "title": "The actual representable fiber classifier by absorption",
           "decls": [
             "transport-fiber-over-target-computation",
+            "classify-hom-of-zero-square-by-absorption",
             "equiv-hom-fiber-computation-by-absorption"
           ]
         },

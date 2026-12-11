@@ -193,7 +193,15 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::conjugate-reflexive-loop
   - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::equiv-hom-fiber-classifies-zero
   - external/rzk-formalizations/src/categories/99zzzf-actual-loop-boundary-null.rzk.md::chosen-loop-map-followed-by-boundary-is-zero
+  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::fiber-square-cone-contraction
+  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::classify-hom-of-zero-square
+  - external/rzk-formalizations/src/categories/99v-fiber-squares.rzk.md::iff-fiber-square-and-classifier-equiv
+  - external/rzk-formalizations/src/categories/99zzzc-fiber-classifier-computation.rzk.md::classify-hom-of-zero-square-by-absorption
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToSuffixPointJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean::isSplitEpi_cylinderToPrefixPointJoin
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::mono_rightMappingSpaceToCylinderFiber
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::mono_leftMappingSpaceToCylinderFiber
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean::innerFibration_arrowEndpoints
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean::cylinderMappingFiber_quasicategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceCylinderComparison.lean::leftMappingSpaceHomEquiv
@@ -569,6 +577,8 @@ For HA-W2, `represented-chosen-loop-boundary-at-test` computes the full represen
 
 For HA-W2, `equiv-hom-fiber-classifies-zero` identifies the actual zero arrow with the canonical basepoint pair of an actual representable fiber. `chosen-loop-map-followed-by-boundary-is-zero` uses the exact second-fiber witness to prove that the actual chosen loop map followed by the realized boundary is a zero arrow. This gives the specified nullhomotopy in a Segal type with explicit extension extensionality, a chosen zero, chosen fibers and a supplied fiber square. Cnossen, Definitions 1.3.13, 4.1.5 and 4.1.6 and Theorem 4.2.2. [Hub #403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/403) · [rzk-formalizations#70](https://github.com/higher-category-formalization/rzk-formalizations/pull/70)
 
+For HA-W2, `classify-hom-of-zero-square` is defined for a specified nullhomotopy before assuming the zero-corner square is a pullback. `iff-fiber-square-and-classifier-equiv` tests the pullback property by asking that this actual comparison be an equivalence at every object. `classify-hom-of-zero-square-by-absorption` computes its path coordinate by associativity, whiskering and zero absorption. The type is Segal with explicit extension extensionality and a chosen zero. Lurie HA, Definitions 1.1.1.4 and 1.1.1.6. Cnossen, Definitions 1.3.13 and 4.1.5. [Hub #406](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/406) · [rzk-formalizations#71](https://github.com/higher-category-formalization/rzk-formalizations/pull/71)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -666,6 +676,8 @@ For HA-W4, `cylinderToSuffixPointJoin` and `cylinderToPrefixPointJoin` send the 
 For HA-W4, `rightMappingSpaceToCylinderFiber` and `leftMappingSpaceToCylinderFiber` are actual maps into the same strict cylinder fiber. Their computation lemmas identify each map on standard-simplex tests with precomposition of the actual join map by the corresponding point-join collapse. `leftMappingSpaceHomEquiv` gives the natural left join correspondence on arbitrary test shapes. The construction works in any common universe of simplicial sets. Lurie HTT, §1.2.2, Remark 1.2.2.5, Definition 1.2.8.1 and Notation 1.2.7.2. Cnossen, Lemma 4.1.7. [Hub #395](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/395) · [lean-formalizations#244](https://github.com/higher-category-formalization/lean-formalizations/pull/244)
 
 For HA-W4, `innerFibration_arrowEndpoints` proves that the actual ordered pair of endpoint evaluations from the arrow simplicial set is an inner fibration. The factorization is restriction along the monomorphism of the two vertices followed by the product isomorphism. Then `cylinderMappingFiber_quasicategory` applies base change to the strict fiber at the specified pair. The ambient assumption is a quasicategory in one common simplicial universe. Lurie HTT, Notation 1.2.7.2, Proposition 1.2.7.3(1), and Corollary 2.3.2.5. [Hub #400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/400) · [lean-formalizations#248](https://github.com/higher-category-formalization/lean-formalizations/pull/248)
+
+For HA-W4, the two actual simplex cylinder collapses are split epimorphisms, with sections given by their distinct maximal ordered simplices. Cancelling them on simplex tests proves `mono_rightMappingSpaceToCylinderFiber` and `mono_leftMappingSpaceToCylinderFiber` for an arbitrary simplicial set. Lurie HTT, Remark 1.2.2.5. [Hub #407](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/407) · [lean-formalizations#252](https://github.com/higher-category-formalization/lean-formalizations/pull/252)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
