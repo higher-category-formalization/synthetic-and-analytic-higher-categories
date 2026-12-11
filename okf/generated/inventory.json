@@ -9783,8 +9783,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 62,
-      "lean_decl_count": 1252,
+      "lean_file_count": 64,
+      "lean_decl_count": 1304,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10350,6 +10350,36 @@
             "atOuter",
             "outerGuard",
             "endpointTyping"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/SourceCorrespondence.lean",
+          "decls": [
+            "Surface",
+            "Claim",
+            "Entry",
+            "Environment",
+            "Environment.limits",
+            "Environment.key",
+            "Environment.lookup",
+            "Environment.Valid",
+            "Reference",
+            "Environment.reference",
+            "lookup_sound",
+            "Reads",
+            "Reads.unique",
+            "Result",
+            "asType",
+            "synth",
+            "Elaboration",
+            "elaborate",
+            "Submission",
+            "Elaboration.submission",
+            "binds",
+            "Corresponds",
+            "binds_sound",
+            "verify",
+            "verify_sound"
           ]
         },
         {
@@ -11323,6 +11353,38 @@
           "decls": [
             "limits",
             "context"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source-correspondence/Replay.lean",
+          "decls": [
+            "exLimits",
+            "exOne",
+            "exCtx",
+            "exNames",
+            "exGoal",
+            "baseCtx",
+            "fTy",
+            "sampleContext",
+            "aliasId",
+            "aliasRow",
+            "typeRow",
+            "env",
+            "ok",
+            "root",
+            "src",
+            "sub",
+            "checked",
+            "checker",
+            "replay",
+            "applicationCorresponds",
+            "plain",
+            "small",
+            "smallOK",
+            "decl",
+            "submitted",
+            "cert",
+            "run"
           ]
         },
         {
