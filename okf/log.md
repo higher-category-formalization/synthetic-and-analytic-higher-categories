@@ -747,3 +747,4 @@ updated: "2026-12-12"
 - Check pinned source manifests and resolved Rzk declaration sites. [rzk-lean-core#38](https://github.com/higher-category-formalization/rzk-lean-core/pull/38)
 - Identified the native zero-row hom map with restriction along the actual vertically discrete counit and characterized its local equivalences into coherent nerve targets by the realized counit. [lean-formalizations#467](https://github.com/higher-category-formalization/lean-formalizations/pull/467)
 - Proved the strict enriched collage endpoint pushout and checked its IsPushout specialization in the HTT Book category. [lean-formalizations#468](https://github.com/higher-category-formalization/lean-formalizations/pull/468)
+- Prove coherence of guarded universe coercions across distinct paths. [rzk-lean-core#39](https://github.com/higher-category-formalization/rzk-lean-core/pull/39)

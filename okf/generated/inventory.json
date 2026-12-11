@@ -9777,8 +9777,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 70,
-      "lean_decl_count": 1521,
+      "lean_file_count": 72,
+      "lean_decl_count": 1574,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10870,7 +10870,32 @@
             "modelExample",
             "contextReady",
             "newestSection",
-            "olderSection"
+            "olderSection",
+            "Base",
+            "point",
+            "atPoint",
+            "constantCode",
+            "onFace",
+            "low",
+            "varying",
+            "zeroFamily",
+            "high",
+            "liftFirst",
+            "forgetFirst",
+            "twoRoutes",
+            "faceOnly",
+            "shrink",
+            "forgettingIsDirectional",
+            "distinctBoundary",
+            "headerId",
+            "rootId",
+            "header",
+            "env",
+            "claim",
+            "submitted",
+            "valid",
+            "interpreted",
+            "fromParsedClaim"
           ]
         },
         {
@@ -10925,6 +10950,39 @@
             "pointwiseLE",
             "threshold_total",
             "horizontalInterval"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/ImplicitCoercions.lean",
+          "decls": [
+            "Object",
+            "Family",
+            "Family.ext",
+            "Step",
+            "Step.map",
+            "Path",
+            "map",
+            "le",
+            "includeGuard",
+            "normal",
+            "coherent",
+            "Object.pull",
+            "Family.get_congr",
+            "Family.pull",
+            "Step.pull",
+            "Path.pull",
+            "Path.natural",
+            "Object.free",
+            "forget",
+            "Object.raise",
+            "raise",
+            "freeRaise",
+            "square",
+            "narrow",
+            "SameBoundary",
+            "Family.ext_id",
+            "Denotes",
+            "source_coherent"
           ]
         },
         {
@@ -11417,6 +11475,10 @@
             "family",
             "transport"
           ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/implicit-coercions/Audit.lean",
+          "decls": []
         },
         {
           "path": "external/rzk-lean-core/tests/recor/Examples.lean",
