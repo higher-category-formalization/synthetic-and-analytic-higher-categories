@@ -498,8 +498,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 183,
-      "lean_decl_count": 1251,
+      "lean_file_count": 184,
+      "lean_decl_count": 1256,
       "rzk_files": [],
       "lean_files": [
         {
@@ -830,6 +830,16 @@
             "verticallyDiscreteRealizationAdjunction",
             "verticallyDiscreteRealizationIso",
             "verticallyDiscreteRealizationIso_hom_mate"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentBoundaryLeibnizLifting.lean",
+          "decls": [
+            "nonempty_invStruct_coherentIso_app",
+            "boundaryConstEdge_app",
+            "leftFibrations_coherentBoundaryPullback",
+            "hasLiftingProperty_coherentSource_leibnizCotensor_positive_boundary",
+            "quasicategoryIsofibrations_leibnizCotensor"
           ]
         },
         {
