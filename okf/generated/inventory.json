@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 39,
-      "lean_decl_count": 351,
+      "lean_file_count": 40,
+      "lean_decl_count": 363,
       "rzk_files": [],
       "lean_files": [
         {
@@ -249,6 +249,23 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCones.lean",
+          "decls": [
+            "simplicialLeftConeFunctor",
+            "simplicialRightConeFunctor",
+            "simplicialLeftCone",
+            "simplicialRightCone",
+            "simplicialLeftConeDiagram",
+            "simplicialRightConeDiagram",
+            "simplicialLeftConePoint",
+            "simplicialRightConePoint",
+            "simplicialLeftConeVertex",
+            "simplicialRightConeVertex",
+            "simplicialLeftConeVertex_map",
+            "simplicialRightConeVertex_map"
           ]
         },
         {
