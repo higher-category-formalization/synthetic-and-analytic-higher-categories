@@ -1242,8 +1242,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 374,
-      "lean_decl_count": 2994,
+      "lean_file_count": 375,
+      "lean_decl_count": 3003,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2258,6 +2258,20 @@
           "decls": [
             "sHomFunctorIso",
             "preservesLimit_sHomFunctor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryInfinityCosmos.lean",
+          "decls": [
+            "nativeSSetWhiskerRight_pre",
+            "quasicategory_restrict",
+            "quasicategory_postcompose",
+            "qCatIsofibration_ihom_map",
+            "quasicategorySimplicialCotensor_map_isIsofibration",
+            "quasicategorySimplicialCotensor_hasConicalLeibnizPullback",
+            "quasicategorySimplicialCotensor_leibniz_isIsofibration",
+            "quasicategoryInfinityCosmos",
+            "quasicategoryInfinityCosmos_isofibrations_iff"
           ]
         },
         {
