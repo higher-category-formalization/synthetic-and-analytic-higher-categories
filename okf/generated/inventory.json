@@ -803,8 +803,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 296,
-      "lean_decl_count": 2242,
+      "lean_file_count": 297,
+      "lean_decl_count": 2244,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1680,6 +1680,13 @@
             "exists_edgeInOvercategory_of_fixedBaseTriangle",
             "lastOuterHornFinalEdge_zero_eq",
             "cartesianFibrations_factors_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianKanFiberCriterion.lean",
+          "decls": [
+            "rightFibrations_of_cartesianFibrations_of_kanFibers",
+            "rightFibrations_iff_cartesianFibrations_and_kanFibers"
           ]
         },
         {
