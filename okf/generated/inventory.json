@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 56,
-      "lean_decl_count": 589,
+      "lean_decl_count": 599,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14,6 +14,7 @@
           "decls": [
             "augmentedOrdinalSize",
             "ordinalOfSize",
+            "size_ordinalOfSize",
             "augmentedOrdinalSize_injective",
             "emptyOrderHom",
             "augmentedOrdinalMapEquiv",
@@ -251,7 +252,7 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/NerveOuterHorns.lean",
           "decls": [
-            "nerve_mk",
+            "nerve_mk₁_injective",
             "nerveCospanHorn",
             "factor_of_nerveCospanHorn_filler",
             "nerve_outerTwoHornFilling_iff_triangle",
@@ -494,13 +495,14 @@
             "cgPointIsTerminal",
             "cgTensor_eq",
             "cgTensorUnit_eq",
-            "TopologicalCategory.",
+            "TopologicalCategory",
             "twoObjects"
           ]
         },
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/UniqueHornComparison.lean",
           "decls": [
+            "HasUniqueInnerHornFillers",
             "postcompose_horn_bijective",
             "postcompose_simplex_bijective_of_horn",
             "postcompose_simplex_bijective_iff",
@@ -549,13 +551,18 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodynePrism.lean",
           "decls": [
+            "initialEndpoint",
+            "initialPrism",
             "mem_initialEndpoint",
+            "prismWalk",
             "prismWalk_apply",
             "prismWalk_index",
             "prismWalk_injective",
             "mem_range_prismWalk",
+            "prismSimplex",
             "prismSimplex_app",
             "mem_range_prismSimplex",
+            "prismStage",
             "range_le_prismStage",
             "prismStage_step",
             "prismStage_start",
@@ -616,6 +623,8 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveLeftFibrations.lean",
           "decls": [
+            "IsLeftFibration",
+            "CofiberedInGroupoids",
             "isIso_truncation_two_horn",
             "nerveMap_hasLiftingProperty_horn_of_three_lt",
             "cofiberedInGroupoids_iff_isLeftFibration_nerveMap"
@@ -659,6 +668,7 @@
             "hornOfEdges_second",
             "horn_exists",
             "nerveMap_lifting_leftTwoHorn_iff",
+            "nerveArrowFactorizationMap",
             "nerveMap_lifting_leftTwoHorn_iff_surjective",
             "tetrahedronEquiv",
             "tetrahedron",
@@ -669,7 +679,7 @@
             "tetrahedron_map",
             "tetrahedron_ext",
             "leftThreeFace",
-            "leftThreeFace_",
+            "leftThreeFace_ι",
             "leftThreeFaces",
             "leftThreeFaces_compatible",
             "leftThreeHorn",
@@ -884,7 +894,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 308,
-      "lean_decl_count": 2434,
+      "lean_decl_count": 2470,
       "rzk_files": [],
       "lean_files": [
         {
@@ -901,14 +911,16 @@
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentEnrichedFunctors.lean",
           "decls": [
             "RowZeroEnrichedSimplicialSpace",
-            "rowZero_",
-            "rowZero_",
+            "rowZero_ε",
+            "rowZero_μ",
             "realization_preserves_id",
             "realization_preserves_comp",
             "nerve_preserves_id",
             "nerve_preserves_comp",
             "rowZeroUnitHomEquiv",
             "rowZeroUnitHomEquiv_apply",
+            "coherentRealizationEnrichedFunctor",
+            "coherentNerveEnrichedFunctor",
             "coherentRealizationEnrichedFunctor_map_vertex",
             "coherentNerveEnrichedFunctor_map_vertex"
           ]
@@ -1296,15 +1308,15 @@
             "groupoidNerve_map_mono",
             "ordinalGroupoidFace_range",
             "ordinalGroupoidFaceIndexIso",
-            "ordinalGroupoidFaceIndexIso_hom_",
+            "ordinalGroupoidFaceIndexIso_hom_ι",
             "stdFaceIso",
-            "stdFaceIso_hom_",
+            "stdFaceIso_hom_ι",
             "realizationIsoOfOrderIso",
-            "realizationIsoOfOrderIso_hom_",
+            "realizationIsoOfOrderIso_hom_ι",
             "ordinalGroupoidFace_empty",
             "realizationEmptyFaceIso",
             "ordinalGroupoidRealizationFaceIso",
-            "ordinalGroupoidRealizationFaceIso_hom_",
+            "ordinalGroupoidRealizationFaceIso_hom_ι",
             "ordinalGroupoidFace_mono",
             "ordinalGroupoidRealizationFaceIso_naturality"
           ]
@@ -1316,14 +1328,14 @@
             "realizeFaceCoverHom",
             "realizeFaceCoverInv",
             "faceCoverRealizationIso",
-            "faceCoverRealizationIso_hom_",
+            "faceCoverRealizationIso_hom_ι",
             "HornIndex",
             "faceVertices",
             "ordinalGroupoidFace_inter",
             "standardHornCover",
             "groupoidHornCover",
             "ordinalGroupoidRealizationHornIso",
-            "ordinalGroupoidRealizationHornIso_hom_",
+            "ordinalGroupoidRealizationHornIso_hom_ι",
             "ordinalGroupoidRealizationHornArrowIso",
             "ordinalGroupoidRealization_horn_categoricalAnodyne",
             "ordinalGroupoidSingular_fibration",
@@ -1333,7 +1345,7 @@
             "standardBoundaryCover",
             "groupoidBoundaryCover",
             "ordinalGroupoidRealizationBoundaryIso",
-            "ordinalGroupoidRealizationBoundaryIso_hom_",
+            "ordinalGroupoidRealizationBoundaryIso_hom_ι",
             "ordinalGroupoidRealization_boundary_mono",
             "ordinalGroupoidSingular_rlp_monomorphisms"
           ]
@@ -1427,6 +1439,7 @@
             "verticallyDiscrete",
             "rowZero",
             "verticalConstAdj",
+            "verticallyDiscreteAdjRowZero",
             "verticallyDiscreteAdjRowZero_counit_app",
             "verticallyDiscreteAdjRowZero_unit_isIso",
             "rowZero_rlp_monomorphisms_of_isReedyTrivialFibration"
@@ -1636,6 +1649,14 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedOrdinalVertices.lean",
           "decls": [
+            "vertexCount",
+            "ofVertexCount",
+            "vertexCount_ofVertexCount",
+            "ofVertexCount_vertexCount",
+            "homOrderHomEquiv",
+            "homOrderHomEquiv_id",
+            "homOrderHomEquiv_comp",
+            "vertexCount_tensor",
             "homOrderHomEquiv_inl_val",
             "homOrderHomEquiv_inr_val",
             "tensorVertexEquiv",
@@ -1785,6 +1806,8 @@
             "postcomp_app_right",
             "map_right",
             "exists_edgeInOvercategory_of_fixedBaseTriangle",
+            "δ₀_comp_σ₀",
+            "δ₁_comp_σ₀",
             "cartesianFibrations_factors_edge"
           ]
         },
@@ -1833,15 +1856,24 @@
             "retained_face_visits_zero_one",
             "q_inner",
             "isCartesianEdge_of_target_three",
+            "σ",
+            "σ_eval",
+            "σ_in_X",
+            "σX",
             "e01",
             "e12",
             "e02",
             "e12_marked",
             "e02_marked",
+            "τ",
+            "τ_eval",
+            "τ_in_Y",
+            "τ_not_in_X",
+            "τY",
             "long02",
             "long02_in_X",
             "longX",
-            "e01_X_eq_",
+            "e01_X_eq_τ₀",
             "ends_at_two",
             "e01_not_marked",
             "exists_innerFibration_cartesian_triangle_cancellation_counterexample"
@@ -2050,6 +2082,7 @@
             "alternatingSimplex",
             "alternatingSimplex_vertices",
             "alternatingSimplex_nonDegenerate",
+            "δ_zero_alternatingSimplex",
             "nonDegenerateEquivBool"
           ]
         },
@@ -2186,6 +2219,8 @@
           "decls": [
             "leftCylinderEndpoint",
             "leftCylinderEndpoint_natural",
+            "ι₀_braiding_eq_leftCylinderEndpoint",
+            "ι₁_braiding_eq_leftCylinderEndpoint",
             "arrowEndpoint",
             "curry_arrowEndpoint",
             "arrowEndpoints",
@@ -2314,7 +2349,7 @@
             "equivalenceCore",
             "equivalenceCore_range",
             "equivalenceCoreMap",
-            "equivalenceCoreMap_",
+            "equivalenceCoreMap_ι",
             "equivalenceCoreFunctor",
             "equivalenceCoreInclusion"
           ]
@@ -2332,12 +2367,12 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreInnerFibration.lean",
           "decls": [
-            "edge_invStruct_iff_isIso",
+            "edge_invStruct_iff_isIso₂",
             "Edge.CompStruct.invStruct_twoOutOfThree",
             "edge_mem_equivalenceCore_iff",
             "twoSimplex_mem_equivalenceCore",
             "mem_equivalenceCore_of_horn",
-            "innerFibration_equivalenceCore_",
+            "innerFibration_equivalenceCore_ι",
             "quasicategory_equivalenceCore",
             "edge_invStruct_equivalenceCore"
           ]
@@ -2456,7 +2491,7 @@
           "decls": [
             "initialBoundaryZero",
             "boundaryToLastHorn",
-            "boundaryToLastHorn_comp_",
+            "boundaryToLastHorn_comp_ι",
             "IsKappaFiltered.extend_boundaryToLastHorn"
           ]
         },
@@ -2555,10 +2590,10 @@
             "IsFinal.map_iso",
             "map_const_zero_self",
             "IsFinal.exists_hom",
-            "homEquivIhomObj",
+            "homEquivIhomObj₀",
             "constFunctorVertex",
             "IsFinal.exists_extension_of_mono",
-            "mono_whiskerLeft_boundary_",
+            "mono_whiskerLeft_boundary_ι",
             "isFinal_constFunctor",
             "isFinal_constFunctor_quasicategory",
             "isFinal_stdSimplexOne_one",
@@ -2597,7 +2632,7 @@
           "decls": [
             "firstOuterJoinIso",
             "hornOneZeroIso",
-            "hornOneZeroIso_hom_",
+            "hornOneZeroIso_hom_ι",
             "range_isoHom_comp",
             "firstOuterJoinIso_range_left",
             "isIso_simplicialJoinInl_boundaryZero",
@@ -2608,14 +2643,14 @@
             "firstOuterJoin_range_sup",
             "joinedOuterOneHornToFirstOuterHorn",
             "joinedBoundaryToFirstOuterHorn",
-            "joinedOuterOneHornToFirstOuterHorn_",
-            "joinedBoundaryToFirstOuterHorn_",
+            "joinedOuterOneHornToFirstOuterHorn_ι",
+            "joinedBoundaryToFirstOuterHorn_ι",
             "firstOuterJoin_isPushout",
             "firstOuterJoin_edge_equation",
             "joined_boundary_diagram",
             "extend_join_boundary_on_inverse_edge",
             "firstOuterHornInitialEdge",
-            "firstOuterHornInitialEdge_",
+            "firstOuterHornInitialEdge_ι",
             "firstOuterHornToJoin",
             "firstOuterHornToJoin_left",
             "firstOuterHornToJoin_right",
@@ -2649,7 +2684,7 @@
           "decls": [
             "firstOuterTwoHornPrismHornCorner",
             "firstOuterTwoHornPrismHornCorner_snd",
-            "firstOuterTwoHornPrismHornCorner_",
+            "firstOuterTwoHornPrismHornCorner_ι",
             "exists_firstOuterTwoHorn_extension_of_attach"
           ]
         },
@@ -2665,7 +2700,7 @@
           "decls": [
             "tensorLeftSigmaCocone",
             "tensorLeftSigmaDesc",
-            "tensorLeftSigmaDesc_",
+            "tensorLeftSigmaDesc_ι",
             "tensorLeftSigma_hom_ext",
             "exists_firstOuterTwoHorn_extension_of_attach_family"
           ]
@@ -2767,8 +2802,8 @@
             "IsPointed",
             "boundaryFirstVertex",
             "opBoundaryIso",
-            "opBoundaryIso_inv_",
-            "opBoundaryIso_hom_",
+            "opBoundaryIso_inv_ι",
+            "opBoundaryIso_hom_ι",
             "opBoundary_last",
             "opFullyFaithful",
             "isInitial_iff_boundary",
@@ -2779,7 +2814,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InitialPrismFiberLift.lean",
           "decls": [
             "lowerEndpoint",
-            "lowerEndpoint_",
+            "lowerEndpoint_ι",
             "whiskerLeft_lowerEndpoint",
             "standardCylinderInitialPrism",
             "exists_initialPrismLift_of_rightFibrations",
@@ -2795,7 +2830,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneRestriction.lean",
           "decls": [
-            "innerAnodyneExtensions.rlp_pullbackObjObj",
+            "innerAnodyneExtensions.rlp_pullbackObjObjπ",
             "innerAnodyneExtensions.rlp_pre"
           ]
         },
@@ -2887,6 +2922,7 @@
             "tensorHom_components",
             "joinIndexToCut_index",
             "joinIndexToCut_eq",
+            "joinCutFunctor",
             "joinCutFunctor_final",
             "exampleIndex",
             "imageExampleLeft",
@@ -3000,10 +3036,13 @@
           "decls": [
             "degeneracyOne",
             "degeneracyZero",
+            "δ₂_degeneracyOne",
+            "δ₁_degeneracyOne",
+            "δ₀_degeneracyOne",
             "first_vertex_of_terminalEdge",
             "exists_edge_in_fiber_of_parallel_image_edges",
-            "whiskerLeft_",
-            "whiskerLeft_",
+            "whiskerLeft_δ_source",
+            "whiskerLeft_δ_target",
             "uncurry_point",
             "curry_fst",
             "functionSpaceDiagramPoint_post",
@@ -3613,6 +3652,8 @@
             "pointFatJoinStdDeformation",
             "pointFatJoinStdDeformation_onCylinder",
             "pointFatJoinStdDeformation_onPoint",
+            "ι₀_pointFatJoinStdDeformation",
+            "ι₁_pointFatJoinStdDeformation",
             "pointFatJoinStdDeformation_onCylinderEndpoint",
             "pointFatJoinStdDeformation_onVertex"
           ]
@@ -3780,7 +3821,7 @@
             "prefixPointJoinedBoundaryMap_range_succ",
             "prefixPointJoinedBoundaryMap_range",
             "prefixPointJoinBoundaryIso",
-            "prefixPointJoinBoundaryIso_hom_"
+            "prefixPointJoinBoundaryIso_hom_ι"
           ]
         },
         {
@@ -3799,8 +3840,8 @@
             "joinedHornMap_sup_base",
             "prefixPointJoinHornToHorn",
             "prefixPointJoinBaseToHorn",
-            "prefixPointJoinHornToHorn_",
-            "prefixPointJoinBaseToHorn_",
+            "prefixPointJoinHornToHorn_ι",
+            "prefixPointJoinBaseToHorn_ι",
             "prefixPointJoinHorn_isPushout"
           ]
         },
@@ -3908,7 +3949,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneCylinderEndpoint.lean",
           "decls": [
             "terminalHornIso",
-            "terminalHornIso_hom_",
+            "terminalHornIso_hom_ι",
             "rightAnodyneExtensions_terminalCylinderEndpoint",
             "exists_cylinderLift_of_rightFibrations",
             "exists_boundaryCylinderLift_of_rightFibrations"
@@ -3952,8 +3993,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationEdgeInverses.lean",
           "decls": [
-            "exists_backwardEdge_of_lift_markedHorn",
-            "rightHorn",
+            "exists_backwardEdge_of_lift_markedHorn₂₂",
+            "rightHorn₂₂_lift_leftInverse",
             "rightFibrations_reflect_edgeInvStruct",
             "rightFibrations_lift_invEdge",
             "rightFibrations_hasLift_hornOneZero_of_edgeInvStruct"
@@ -3971,7 +4012,7 @@
             "rightHorn_retract_terminalPrism",
             "terminalFace_eq_lastHorn",
             "terminalFaceVertexIso",
-            "terminalFaceVertexIso_hom_",
+            "terminalFaceVertexIso_hom_ι",
             "rightFibrations_iff_terminalEndpointComparison"
           ]
         },
@@ -3988,7 +4029,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceEdgeInverses.lean",
           "decls": [
-            "exists_leftInverse_of_rightHorn",
+            "exists_leftInverse_of_rightHorn₂₂",
             "rightMappingSpace_edgeHasInverse",
             "rightMappingSpaceEdgeInvStruct"
           ]
@@ -4029,7 +4070,7 @@
             "leftJoinExtensionsRestrict_comp",
             "isIso_leftJoinExtensionsRestrict",
             "firstVertexHornIso",
-            "firstVertexHornIso_hom_",
+            "firstVertexHornIso_hom_ι",
             "rlp_leftJoinExtensionsRestrict_firstVertex",
             "rightMappingSpaceOverEdge",
             "restrictOverVertexMap",
@@ -4086,8 +4127,8 @@
             "const_app_eq_self_of_mem",
             "pointedCylinderBoundary",
             "pointedCylinderBoundaryMap",
-            "range_",
-            "range_",
+            "range_ι₀_le_pointedCylinderBoundary",
+            "range_ι₁_le_pointedCylinderBoundary",
             "pointedContraction_of_boundary_extension",
             "exists_pointedContraction_of_terminal_rlp",
             "IsFinal.exists_pointedContraction",
@@ -4205,6 +4246,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDegeneracies.lean",
           "decls": [
+            "IsDegenerate",
             "IsDegenerate.reindex",
             "isDegenerate_iff_mem_degenerate",
             "not_isDegenerate_at_empty",
@@ -4351,8 +4393,10 @@
             "augmentedJoinDayMap",
             "augmentedJoinAssociator",
             "augmentedJoinAssociator_naturality",
+            "augmentedJoinInl",
             "augmentedJoinInl_naturality_left",
             "augmentedJoinInl_comp_associator",
+            "augmentedJoinInr",
             "augmentedJoinInr_naturality_right",
             "augmentedJoinMapInr_comp_associator",
             "augmentedJoinMapInl_comp_associator",
@@ -4428,6 +4472,8 @@
             "prefixCylinderDeformationOrdinal",
             "prefixCylinderDeformation",
             "prefixCylinderDeformation_fst",
+            "ι₀_prefixCylinderDeformation",
+            "ι₁_prefixCylinderDeformation",
             "upper_prefixCylinderDeformation"
           ]
         },
@@ -4438,7 +4484,7 @@
             "curryTime_whiskerRight",
             "face_whiskerRight",
             "homotopyVertex",
-            "homotopy_",
+            "homotopy_δ",
             "homotopyEdge",
             "vertexDegenerate",
             "epi_snd_stdSimplex_zero",
@@ -4476,13 +4522,13 @@
             "joinedBoundaryMap_image",
             "joinedBoundaryMap_range",
             "suffixPointJoinBoundaryIso",
-            "suffixPointJoinBoundaryIso_hom_",
+            "suffixPointJoinBoundaryIso_hom_ι",
             "joinedBoundaryMap_sup_base",
             "joinedBoundaryMap_inf_base",
             "suffixPointJoinBoundaryToBoundary",
             "suffixPointJoinBaseToBoundary",
-            "suffixPointJoinBoundaryToBoundary_",
-            "suffixPointJoinBaseToBoundary_",
+            "suffixPointJoinBoundaryToBoundary_ι",
+            "suffixPointJoinBaseToBoundary_ι",
             "suffixPointJoinBoundary_isPushout"
           ]
         },
@@ -4505,8 +4551,8 @@
             "joinedHornMap_inf_base",
             "suffixPointJoinHornToHorn",
             "suffixPointJoinBaseToHorn",
-            "suffixPointJoinHornToHorn_",
-            "suffixPointJoinBaseToHorn_",
+            "suffixPointJoinHornToHorn_ι",
+            "suffixPointJoinBaseToHorn_ι",
             "suffixPointJoinHorn_isPushout"
           ]
         },
@@ -4520,7 +4566,7 @@
             "exists_leftMappingSpaceOverEdge_vertex_of_triangle",
             "fibration_leftMappingSpaceOverEdgeToSource",
             "lastVertexHornIso",
-            "lastVertexHornIso_hom_",
+            "lastVertexHornIso_hom_ι",
             "rightAnodyneExtensions_lastVertex",
             "edgeDiagram_target",
             "leftMappingSpaceOverEdgeToTarget",
@@ -4606,9 +4652,9 @@
             "firstOneHorn_eq_lowerFace",
             "swappedPrism",
             "prismSwap",
-            "prismSwap_",
+            "prismSwap_ι",
             "cornerMap",
-            "cornerMap_swap_",
+            "cornerMap_swap_ι",
             "stdQuasicategory",
             "hasLift_positiveBoundary_of_trivial_initialFiber",
             "rlp_monomorphisms_of_rightFibrations_of_trivial_vertexFibers",
