@@ -91,7 +91,7 @@ Use [the live queue](https://github.com/higher-category-formalization/synthetic-
 | Bounded core | Structural scope and substitution, finite level batches, tope certificates, and checked initial universe and variable rules. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
 | Model and extensions | CCTT contracts, sections with split substitution, and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
 
-The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
+The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. The corpus scan reports source-level dependency witnesses and flags missing elaboration and conversion evidence. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Corpus dependency report](https://github.com/higher-category-formalization/rzk-lean-core/tree/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
 ### Covariant Yoneda evaluation in complete Segal spaces
 
