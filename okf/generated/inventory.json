@@ -3409,8 +3409,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 204,
-      "rzk_decl_count": 1898,
+      "rzk_file_count": 205,
+      "rzk_decl_count": 1902,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6534,6 +6534,16 @@
             "recovered-loop-of-zero-test",
             "recovered-loop-of-first-mixed-span-boundary-test",
             "recovered-loop-of-second-mixed-span-boundary-test"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md",
+          "title": "The recovered isomorphism preserves the actual looped span legs",
+          "decls": [
+            "reverse-conjugate-of-reversed-loop",
+            "oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism",
+            "oriented-loop-recovery-agrees-with-leg-at-identity",
+            "oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism-on-legs"
           ]
         }
       ],
