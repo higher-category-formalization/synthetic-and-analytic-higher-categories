@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 384,
-      "lean_decl_count": 3086,
+      "lean_file_count": 385,
+      "lean_decl_count": 3091,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1559,6 +1559,16 @@
             "nerveRowObjIso",
             "coherentNerveCompRowZeroIso",
             "coherentNerveCompRowZeroIso_hom_app_apply"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveRowZeroEnrichedRecovery.lean",
+          "decls": [
+            "coherentNerveCompRowZeroIso_prodComparison",
+            "coherentNerveSimplicialHomMap_comp_rowZero",
+            "isIso_coherentNerveSimplicialHomMap_comp_rowZero",
+            "coherentNerveRowZero_native_hom_recovery",
+            "isIso_coherentNerveRowZero_native_hom"
           ]
         },
         {
