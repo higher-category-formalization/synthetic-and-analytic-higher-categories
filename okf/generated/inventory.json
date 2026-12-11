@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 81,
-      "lean_decl_count": 902,
+      "lean_decl_count": 903,
       "rzk_files": [],
       "lean_files": [
         {
@@ -362,7 +362,8 @@
             "assemblyDegreeIso",
             "degreewiseCategoryOfFixedObjectsIso",
             "degreewiseCategoryOfFixedObjectsIso_hom_obj",
-            "degreewiseCategoryOfFixedObjectsIso_hom_map"
+            "degreewiseCategoryOfFixedObjectsIso_hom_map",
+            "exists_degreewiseCategoriesIso_iff_constantObjects"
           ]
         },
         {
