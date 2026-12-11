@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 246,
-      "lean_decl_count": 1801,
+      "lean_file_count": 247,
+      "lean_decl_count": 1815,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1130,6 +1130,25 @@
             "IsKappaSmall.subcomplex",
             "IsKappaSmall.vertices",
             "IsKappaSmall.vertexRange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianEdges.lean",
+          "decls": [
+            "reindexedOvercategoryIso",
+            "reindexedOvercategoryIso_postcomp",
+            "leftJoinExtensionsRestrict_reassoc",
+            "leftJoinExtensions_shape_restrict_congr",
+            "leftJoinExtensionsRestrict_reassoc_transport",
+            "reindexedOvercategoryIso_restrict",
+            "reindexedOvercategoryIso_assoc",
+            "leftJoinExtensionsRelativeComparisonIsoOfReindex",
+            "leftJoinExtensionsRelativeComparisonIsoOfReindex_hom_right_fst",
+            "leftJoinExtensionsRelativeComparisonIsoOfReindex_hom_right_snd",
+            "op_initialEndpoint_hom_eq_terminalEndpoint",
+            "opEdgeMap",
+            "IsCartesianEdge",
+            "isCocartesianEdge_iff_isCartesianEdge_op"
           ]
         },
         {
