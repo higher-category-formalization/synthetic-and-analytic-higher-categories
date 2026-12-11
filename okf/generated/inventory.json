@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 156,
-      "lean_decl_count": 1054,
+      "lean_decl_count": 1056,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1407,7 +1407,9 @@
             "IsKappaRightExact",
             "IsRightExact",
             "IsKappaRightExact.comp",
-            "isKappaRightExact_of_isIso"
+            "isKappaRightExact_of_isIso",
+            "isKappaFiltered_pointOvercategory",
+            "IsKappaRightExact.pointOvercategoryPullback"
           ]
         },
         {

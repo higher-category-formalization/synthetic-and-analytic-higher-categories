@@ -59,6 +59,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaRightExact_of_isIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointOvercategoryFinal.lean::isFinal_pointOvercategoryIdentity
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaFiltered_pointOvercategory
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact.pointOvercategoryPullback
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::Idem
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::walkingIdempotentCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IdempotentSimplexAppend.lean::appendIdempotentBlock_map_cross
@@ -101,6 +103,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Filteredness of small-diagram undercategories (HTT Lem. 5.3.1.21) | The base diagram is $\kappa$-small in a $\kappa$-filtered quasicategory. | The actual simplicial undercategory is a quasicategory and its $\kappa$-small diagrams admit right-cone extensions. It is $\kappa$-filtered at the same cardinal. |
 | **HTT-2** | Filteredness from a final object (HTT Remark 5.3.1.17) | A quasicategory has a specified final vertex and $\kappa$ is regular. | Every diagram extends over its actual right cone with the specified apex. The quasicategory is $\kappa$-filtered at every regular cardinal. |
 | **HTT-2** | $\kappa$-right exact functors (HTT Def. 5.3.2.1 and Prop. 5.3.2.4) | Functors between quasicategories and a regular $\kappa$. | The predicate tests the actual pullback along each right fibration with $\kappa$-filtered domain. It is closed under composition and holds for simplicial isomorphisms. |
+| **HTT-2** | Point-overcategory test for right exactness (HTT Prop. 5.3.2.5, forward implication) | The functor is $\kappa$-right exact. | At each target vertex the point overcategory is $\kappa$-filtered and projects by a right fibration, so the actual pullback is $\kappa$-filtered. |
 | **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), common-apex pullbacks for the canonical projection along both composites (`99x`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
