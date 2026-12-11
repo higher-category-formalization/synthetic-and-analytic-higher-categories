@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-11T22:53:27+00:00",
+  "as_of": "2026-12-11T23:46:11+00:00",
   "lanes": {
     "rzk": {
+      "ready": 2,
+      "claimed": 0,
+      "in-review": 0,
+      "blocked": 0,
+      "day": 71,
+      "week": 106
+    },
+    "lean": {
+      "ready": 5,
+      "claimed": 1,
+      "in-review": 3,
+      "blocked": 1,
+      "day": 378,
+      "week": 563
+    },
+    "core": {
+      "ready": 0,
+      "claimed": 2,
+      "in-review": 1,
+      "blocked": 25,
+      "day": 32,
+      "week": 33
+    },
+    "blueprint": {
       "ready": 3,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 74,
-      "week": 105
-    },
-    "lean": {
-      "ready": 6,
-      "claimed": 0,
-      "in-review": 5,
-      "blocked": 1,
-      "day": 385,
-      "week": 551
-    },
-    "core": {
-      "ready": 1,
-      "claimed": 1,
-      "in-review": 0,
-      "blocked": 28,
-      "day": 29,
-      "week": 30
-    },
-    "blueprint": {
-      "ready": 4,
-      "claimed": 0,
-      "in-review": 0,
-      "blocked": 0,
-      "day": 4,
-      "week": 8
+      "day": 5,
+      "week": 9
     },
     "integrator": {
       "ready": 0,
@@ -57,8 +57,7 @@
     "30": {
       "progress": "No stage checked (0/4)",
       "ready": [
-        733,
-        734
+        733
       ],
       "claimed": [],
       "in-review": [],
@@ -67,30 +66,26 @@
     },
     "31": {
       "progress": "No stage checked (0/5)",
-      "ready": [
-        681,
-        682
-      ],
+      "ready": [],
       "claimed": [
-        687
+        691,
+        803
       ],
       "in-review": [
-        684,
+        698,
         763,
-        792
+        800
       ],
       "blocked": [
         5,
         688,
         690,
-        691,
         692,
         693,
         694,
         695,
         696,
         697,
-        698,
         699,
         700,
         701,
@@ -111,31 +106,27 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 29/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 30/71 child boxes checked",
       "ready": [
-        667,
-        681,
-        682
+        667
       ],
       "claimed": [
-        687
+        691,
+        803
       ],
       "in-review": [
-        684
+        698
       ],
       "blocked": [
         5,
-        557,
         688,
         690,
-        691,
         692,
         693,
         694,
         695,
         696,
         697,
-        698,
         699,
         700,
         701,
@@ -158,8 +149,12 @@
         678,
         679,
         680,
+        681,
+        682,
         683,
+        684,
         686,
+        687,
         689
       ]
     },
@@ -180,21 +175,6 @@
       5,
       7630157278,
       "Counterexample · The present variable denotation cannot realize two cumulative universe typings"
-    ],
-    [
-      557,
-      7630044290,
-      "Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind"
-    ],
-    [
-      681,
-      7630266932,
-      "Conditional proof · One generic lift gives substitution-stable based J for named motives"
-    ],
-    [
-      687,
-      7630001182,
-      "Informal proof · Moving horizontal guards admit shape products and pullback-stable branch gluing"
     ],
     [
       688,

@@ -18,10 +18,10 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
-    30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
-    31: "Both zero row and coherent nerve are cosmological functors (#779, #784). Hom recovery is checked (#788); the local-equivalence step is under review (#792). The ordered CSS finality target is mounted (#683); Yoneda evaluation still needs #684.",
-    530: "Split Reedy comprehension (#686) and invariant conversion certificates (#689) are mounted. Implicit coercion coherence (#691), full source-to-model soundness (#712), replay of both libraries (#714) and checked export (#715) remain open.",
-    580: "Coherent realization and its vertex formula are mounted (#782, #785). The comparison with the Book left mapping space is the remaining source premise (#777, #725). The ordinary join switch is queued (#766). Track finality in #13.",
+    30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 needs compatible descent maps (#733).",
+    31: "Both cosmological functors, hom recovery, and the coherent-nerve local-equivalence criterion are mounted (#779, #784, #788, #792). The counit is an isomorphism at poset nerves (#795); the general comparison remains open. The CSS finality and Yoneda evaluation targets are mounted (#683, #684); the Rzk comparisons remain in #707 and #706.",
+    530: "Split Reedy comprehension, invariant conversion, dependent validity and the bounded source binding are mounted (#686, #689, #681, #557). Manifest replay (#698), implicit coercions (#691) and faithful section lookup (#803) remain separate from full source-to-model soundness (#712) and corpus replay (#714).",
+    580: "Coherent realization and its vertex formula are mounted (#782, #785). The comparison with the Book left mapping space remains the source premise (#777, #725). The ordinary join switch is now mounted (#766); the queue snapshot can lag serial integration. Track finality in #13.",
 }
 
 
