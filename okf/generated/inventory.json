@@ -1174,8 +1174,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 355,
-      "lean_decl_count": 2740,
+      "lean_file_count": 356,
+      "lean_decl_count": 2776,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1222,6 +1222,47 @@
             "BiDegeneracy.expand",
             "BiDegeneracy.expand_bijective",
             "isBiNondegenerate_iff_of_mono"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/BisimplicialSkeletalAttachments.lean",
+          "decls": [
+            "bisimplicialSkeletalStage",
+            "bisimplicialSkeletalStage_mono",
+            "relativeBisimplicialSkeletalStage",
+            "relativeBisimplicialSkeletalStage_mono",
+            "relativeBisimplicialSkeletalStage_zero",
+            "uncurry_map_eq_biSimplexRestrict",
+            "biSimplexRestrict_mem_iff_of_epi",
+            "relativeBisimplicialSkeletalStageSuccEquiv",
+            "relativeBisimplicialSkeletalStage_characteristic_mem_of_boundary",
+            "relativeBisimplicialSkeletalStageSuccEquiv_apply_val",
+            "RelativeBisimplicialCell",
+            "exteriorStdPresheaf",
+            "bisimplicialPresheafSum",
+            "bisimplicialPresheafSumDesc",
+            "relativeBisimplicialCellSum",
+            "relativeBisimplicialCellSumMap",
+            "relativeBisimplicialCellCofan",
+            "relativeBisimplicialCellCofan_isColimit",
+            "relativeBisimplicialCellSumMap_mem_next",
+            "relativeBisimplicialCellSumToNext",
+            "epi_of_stdSimplex_notMem_boundary",
+            "relativeBisimplicialCellBoundary",
+            "relativeBisimplicialCellBoundary_iff",
+            "exteriorStdBoundary",
+            "relativeBisimplicialCellBoundaryCofan",
+            "relativeBisimplicialCellBoundaryCofan_isColimit",
+            "relativeBisimplicialCellAttach",
+            "stdSimplex_notMem_boundary_of_epi",
+            "RelativeCellDegeneracy",
+            "RelativeCellInterior",
+            "relativeCellDegeneracyToInterior",
+            "relativeCellInteriorToDegeneracy",
+            "relativeCellDegeneracyEquiv",
+            "relativeCellDegeneracyToInterior_app",
+            "isPushout_relativeBisimplicialSkeletalStage",
+            "relativeBisimplicialCellBoundary_zero"
           ]
         },
         {
