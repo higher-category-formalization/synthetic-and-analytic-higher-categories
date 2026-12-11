@@ -1321,8 +1321,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 385,
-      "lean_decl_count": 3091,
+      "lean_file_count": 386,
+      "lean_decl_count": 3095,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1522,6 +1522,15 @@
             "kanComplex_ordinalGroupoidSingular_of_quasicategory",
             "coherentNerve_weightedLimit_kanComplex",
             "coherentNerve_level_kanComplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveLocalEquivalenceCriterion.lean",
+          "decls": [
+            "coherentNerveNative_hom_categoricalEquivalence_iff_preCounit",
+            "coherentNerveCounit_categoricalEquivalence_iff_native_homs",
+            "coherentNerveNative_hom_categoricalEquivalence_iff_zeroRow",
+            "pointCoherentNerveCounit_categoricalEquivalence"
           ]
         },
         {
