@@ -730,8 +730,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 278,
-      "lean_decl_count": 2053,
+      "lean_file_count": 279,
+      "lean_decl_count": 2059,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2876,6 +2876,7 @@
           "decls": [
             "opPoint_diagram_eq",
             "oppositePointUndercategoryIso",
+            "oppositePointUndercategoryIso_app_right",
             "oppositePointUndercategoryIso_projection",
             "leftMappingSpaceOpIso",
             "leftMappingSpaceOpIso_hom_fst",
@@ -3153,6 +3154,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointOvercategoryFinal.lean",
           "decls": [
             "pointOvercategoryIdentity",
+            "pointOvercategoryIdentity_right",
             "leftJoinExtensionsProjection_app_identity",
             "lastOuterHornFinalEdge_eq_join",
             "isFinal_pointOvercategoryIdentity"
@@ -3194,6 +3196,15 @@
             "compare_coherent_cylinders",
             "approximate_fat_test",
             "categoricalEquivalences_pointUndercategoryToFixedSourceArrows"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryInitial.lean",
+          "decls": [
+            "pointUndercategoryIdentity",
+            "joinExtensionsProjection_app_identity",
+            "oppositePointUndercategoryIso_app_identity",
+            "isInitial_pointUndercategoryIdentity"
           ]
         },
         {
