@@ -3393,8 +3393,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 203,
-      "rzk_decl_count": 1885,
+      "rzk_file_count": 204,
+      "rzk_decl_count": 1898,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6498,7 +6498,26 @@
           "decls": [
             "concat-zig-zag-with-right-leg",
             "compare-cone-path-along-zero-absorptions",
+            "restrict-hom-to-pullback-cone-at-zero-commutes",
             "restrict-hom-to-pullback-cone-at-zero"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzx-simultaneous-base-path.rzk.md",
+          "title": "The two boundary paths of the recovered pullback loop",
+          "decls": [
+            "change-cone-path-endpoints",
+            "change-cone-path-endpoints-composite",
+            "simultaneous-fiber-to-base-path-computation",
+            "normalized-cone-path-from-absorption-square",
+            "loop-of-zig-zag-after-changing-endpoints",
+            "normalized-cone-loop-after-leg-loops",
+            "recovered-loop-of-simultaneous-test",
+            "recovered-loop-of-simultaneous-test-agrees",
+            "recovered-loop-of-zero-leg-loops",
+            "recovered-loop-of-zero-test",
+            "recovered-loop-of-first-mixed-span-boundary-test",
+            "recovered-loop-of-second-mixed-span-boundary-test"
           ]
         }
       ],
