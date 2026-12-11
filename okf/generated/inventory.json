@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 239,
-      "lean_decl_count": 1756,
+      "lean_file_count": 240,
+      "lean_decl_count": 1759,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2854,6 +2854,14 @@
             "rightMappingSpaceMapTo",
             "rightMappingSpaceMapTo_homEquiv",
             "isPullback_rightMappingSpaceMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceStdSimplex.lean",
+          "decls": [
+            "subsingleton_rightMappingSpace_stdSimplex",
+            "nonempty_rightMappingSpace_stdSimplex_vertices_iff",
+            "isTerminal_rightMappingSpace_stdSimplex"
           ]
         },
         {
