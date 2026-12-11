@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 240,
-      "lean_decl_count": 1759,
+      "lean_file_count": 241,
+      "lean_decl_count": 1763,
       "rzk_files": [],
       "lean_files": [
         {
@@ -739,6 +739,13 @@
             "coherentNerveMappingSpaceIso_hom_eq_mate",
             "coherentNerveMappingSpaceIso_hom_app_uncurry",
             "coherentNerveMappingSpaceIso_natural_source"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentRealizationSimplicialAction.lean",
+          "decls": [
+            "coherentRealizationSimplicialHomMap",
+            "coherentRealizationSimplicialHomMap_parameter"
           ]
         },
         {
@@ -1376,6 +1383,8 @@
             "boundaryEndpointSimplex",
             "boundaryOne_is_endpoint",
             "boundaryOneFamily_app_endpoint",
+            "exists_cylinderExtension_of_anodyne",
+            "exists_relativeDeformationRetraction_of_anodyne",
             "exists_cylinder_firstHornExtension_fixedSource",
             "first_horn_cylinderMappingFiber",
             "cylinderMappingFiber_kanComplex"
