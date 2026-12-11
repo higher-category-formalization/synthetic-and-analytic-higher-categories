@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 67,
-      "lean_decl_count": 739,
+      "lean_file_count": 68,
+      "lean_decl_count": 753,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1017,6 +1017,24 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFibers.lean",
+          "decls": [
+            "simplicialUndercategoryFiber",
+            "simplicialUndercategoryFiberChange",
+            "simplicialUndercategoryFiberChange_fst",
+            "simplicialUndercategoryFiberChange_snd",
+            "kanComplex_simplicialUndercategoryFiber",
+            "simplicialUndercategoryFiberRestrict",
+            "isPullback_simplicialUndercategoryFiberRestrict",
+            "fibration_simplicialUndercategoryFiberRestrict",
+            "trivialKanFibrations_simplicialUndercategoryFiberRestrict",
+            "collapseToFinalOrdinal",
+            "collapseToFinalVertex",
+            "isRightAnodyne_const_stdSimplex_last",
+            "trivialKanFibrations_simplicialUndercategoryFiberRestrict_finalVertex"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryLeftFibration.lean",
           "decls": [
             "simplicialUndercategoryProjection",
@@ -1028,6 +1046,7 @@
             "isIso_terminalRelativeUndercategoryFst",
             "isLeftFibration_simplicialUndercategoryProjection",
             "quasicategory_simplicialUndercategory",
+            "isLeftFibration_simplicialUndercategoryRestrict",
             "trivialKanFibrations_simplicialUndercategoryRestrict"
           ]
         },
