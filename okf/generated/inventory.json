@@ -3490,8 +3490,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 209,
-      "rzk_decl_count": 1921,
+      "rzk_file_count": 210,
+      "rzk_decl_count": 1928,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6496,6 +6496,7 @@
           "title": "The actual pullback cone at the identity",
           "decls": [
             "path-in-homotopy-pullback-from-leg-paths",
+            "restrict-hom-to-pullback-cone-at-identity-commutes",
             "restrict-hom-to-pullback-cone-at-identity"
           ]
         },
@@ -6668,6 +6669,18 @@
           "decls": [
             "span-cocone-with-prescribed-transported-legs",
             "normalized-supplied-looped-pullback-cocone"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzz-marked-cocone-recognition.rzk.md",
+          "title": "Recovering the specified square path at the marked identity",
+          "decls": [
+            "marked-pullback-identity-cone",
+            "square-path-of-marked-pullback-identity-cone",
+            "pullback-test-equivalence-square-path-is-marked-identity-path",
+            "actual-marked-pullback-identity-cone",
+            "square-path-of-actual-marked-pullback-identity-cone",
+            "eq-square-path-of-eq-actual-marked-pullback-identity-cones"
           ]
         }
       ],
