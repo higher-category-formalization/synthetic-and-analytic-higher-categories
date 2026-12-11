@@ -600,3 +600,4 @@ updated: "2026-12-11"
 - Proved that vertex-surjective base change reflects all-monomorphism lifting of a right fibration. [lean-formalizations#386](https://github.com/higher-category-formalization/lean-formalizations/pull/386)
 - Proved right lifting for relative Book overcategories over arbitrary inner fibrations, with same-ambient and strict vertex restriction as right fibrations. [higher-topos-theory#68](https://github.com/higher-category-formalization/higher-topos-theory/pull/68)
 - Identified the fixed-diagram relative overcategory restriction as the actual base change of the relative comparison. [lean-formalizations#387](https://github.com/higher-category-formalization/lean-formalizations/pull/387)
+- Proved that the actual enriched zero-row functor preserves simplicial cotensors, including the evaluation and canonical universal comparison. [lean-formalizations#388](https://github.com/higher-category-formalization/lean-formalizations/pull/388)
