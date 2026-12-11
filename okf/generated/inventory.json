@@ -533,7 +533,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveKanLevels.lean",
           "decls": [
-            "kanComplex_ordinalGroupoidSingular_of_kanComplex",
+            "ordinalGroupoidSingular_fibration_of_quasicategoryIsofibrations",
             "kanComplex_ordinalGroupoidSingular_of_quasicategory",
             "coherentNerve_weightedLimit_kanComplex",
             "coherentNerve_level_kanComplex"
