@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 202,
-      "lean_decl_count": 1451,
+      "lean_decl_count": 1453,
       "rzk_files": [],
       "lean_files": [
         {
@@ -674,7 +674,9 @@
             "projectionAllPresheaves_natural_weight",
             "coherentNerveRealizationProjectionIso",
             "coherentNerveRealizationProjectionIso_natural_weight",
-            "coherentNerveCotensorIso"
+            "coherentNerveCotensorIso",
+            "realizationTensorLeftIso",
+            "coherentNerveMappingSpaceIso"
           ]
         },
         {
