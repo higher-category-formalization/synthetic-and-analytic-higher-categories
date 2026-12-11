@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 225,
-      "lean_decl_count": 1679,
+      "lean_file_count": 226,
+      "lean_decl_count": 1690,
       "rzk_files": [],
       "lean_files": [
         {
@@ -650,6 +650,22 @@
           "decls": [
             "coherentNerve_horizontalHornRestriction_rlp_monomorphisms",
             "coherentNerve_isSegalSpace_iff_isReedyFibrant"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialAction.lean",
+          "decls": [
+            "coherentNerveSimplicialHomMap",
+            "nerveWeight",
+            "nerveParameterInput",
+            "nerveParameterInput_fst",
+            "nerveParameterInput_snd",
+            "coherentNerveSimplicialHomMap_parameter",
+            "uncurry_lift_comp",
+            "nerveParameterInput_pair",
+            "rowZero_homEquiv_lift",
+            "coherentNerveSimplicialHomMap_comp",
+            "coherentNerveSimplicialHomMap_curry'"
           ]
         },
         {
