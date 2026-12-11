@@ -386,8 +386,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 128,
-      "lean_decl_count": 874,
+      "lean_file_count": 129,
+      "lean_decl_count": 878,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1357,6 +1357,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRightFibration.lean",
+          "decls": [
+            "rightFibrations_leftJoinExtensionsProjection",
+            "quasicategory_leftJoinExtensions"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean",
           "decls": [
             "prefixPointOrdinalIso",
@@ -1468,12 +1475,14 @@
             "suffixPointJoin_lastVertex",
             "suffixPointJoinBoundary_lastVertex",
             "suffixPointJoinBoundary_firstVertex",
+            "extendSuffixPointBoundary",
             "rightMappingSpace_boundaryFilling",
             "rightMappingSpace_boundaryFilling_of_isFinal",
             "rightMappingSpace_boundaryFilling_of_isInitial",
             "rightMappingSpace_terminal_rlp",
             "rightMappingSpace_terminal_rlp_of_isFinal",
-            "rightMappingSpace_terminal_rlp_of_isInitial"
+            "rightMappingSpace_terminal_rlp_of_isInitial",
+            "rlp_leftJoinExtensionsProjection_of_isFinal"
           ]
         },
         {
