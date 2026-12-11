@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 57,
-      "lean_decl_count": 604,
+      "lean_file_count": 58,
+      "lean_decl_count": 617,
       "rzk_files": [],
       "lean_files": [
         {
@@ -699,6 +699,7 @@
             "IsRightAnodyne",
             "oppositeHornInclusionIso",
             "lifts_oppositeHorn_iff",
+            "quasicategory_op",
             "isLeftFibration_iff_op_isRightFibration",
             "isLeftFibration_op_of_isRightFibration",
             "doubleOppositeArrowIso",
@@ -787,6 +788,23 @@
             "relativeUndercategory_lift_of_join",
             "join_lift_of_relativeUndercategory",
             "hasLiftingProperty_join_iff_relativeUndercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightFibrationEquivalences.lean",
+          "decls": [
+            "reverseEdge",
+            "restoreEdge",
+            "reverseEdge_id",
+            "restoreEdge_id",
+            "reverseTriangle",
+            "restoreTriangle",
+            "reverseInverse",
+            "restoreInverse",
+            "restore_reverseEdge",
+            "reverseEdge_map",
+            "isIso_homMk_of_isRightFibration",
+            "exists_equivalence_lift_at_source_of_isRightFibration"
           ]
         },
         {
