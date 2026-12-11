@@ -1088,8 +1088,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 334,
-      "lean_decl_count": 2612,
+      "lean_file_count": 335,
+      "lean_decl_count": 2614,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4849,6 +4849,13 @@
             "opSlicePullbackIso",
             "opSlicePullbackArrowIso",
             "smoothMaps_op_iff_preserves_leftAnodyne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothMapsRightHornCriterion.lean",
+          "decls": [
+            "rightFibrations_star_map",
+            "smoothMaps_iff_rightHornPullbacks"
           ]
         },
         {
