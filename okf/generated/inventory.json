@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 50,
-      "lean_decl_count": 533,
+      "lean_file_count": 51,
+      "lean_decl_count": 534,
       "rzk_files": [],
       "lean_files": [
         {
@@ -720,6 +720,12 @@
             "relativeUndercategory_lift_of_join",
             "join_lift_of_relativeUndercategory",
             "hasLiftingProperty_join_iff_relativeUndercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightHornJoinMonomorphism.lean",
+          "decls": [
+            "innerAnodyneExtensions_of_isPushout_rightHorn_join"
           ]
         },
         {
