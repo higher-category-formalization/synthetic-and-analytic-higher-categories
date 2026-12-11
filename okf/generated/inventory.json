@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 247,
-      "lean_decl_count": 1815,
+      "lean_decl_count": 1822,
       "rzk_files": [],
       "lean_files": [
         {
@@ -747,7 +747,14 @@
             "coherentRealizationSimplicialHomMap",
             "coherentRealizationSimplicialHomMap_parameter",
             "coherentRealizationSimplicialHomMap_comp_counit",
-            "coherentNerveMappingSpaceIso_inv_app_eq_unit"
+            "coherentNerveMappingSpaceIso_inv_app_eq_unit",
+            "realizationHomTensorIso",
+            "realizationHomTensorIso_hom_fst",
+            "realizationHomTensorIso_hom_snd",
+            "realizationHomTensorIso_inv_pair",
+            "coherentRealizationSimplicialHomMap_parameter_iso",
+            "coherentRealizationSimplicialHomMap_comp",
+            "coherentRealizationSimplicialHomMap_curry'"
           ]
         },
         {
