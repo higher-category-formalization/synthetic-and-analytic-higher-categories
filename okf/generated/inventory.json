@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 247,
-      "lean_decl_count": 1822,
+      "lean_file_count": 248,
+      "lean_decl_count": 1823,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2606,6 +2606,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinMono.lean",
+          "decls": [
+            "mono_pointFatJoinMap_of_mono"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointJoinFaceIndices.lean",
           "decls": [
             "prefixPointOrdinalIso",
@@ -3589,7 +3595,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 212,
-      "rzk_decl_count": 1940,
+      "rzk_decl_count": 1944,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6603,6 +6609,7 @@
           "title": "Recognizing an actual pullback from the identity test",
           "decls": [
             "pullback-test-equivalence-identity-data",
+            "test-equivalence-agrees-with-actual-pullback-classifier",
             "pullback-square-from-test-equivalence-with-actual-legs"
           ]
         },
@@ -6659,7 +6666,10 @@
             "actual-loop-span-test-cone-source-path-computation",
             "actual-loop-span-test-equivalence-source-loop",
             "eq-actual-loop-span-test-cones-of-eq-source-loop",
-            "actual-chosen-loop-span-pullback"
+            "chosen-loop-span-test-identity-marks",
+            "actual-chosen-loop-span-pullback",
+            "actual-chosen-loop-span-pullback-classifier-comparison",
+            "actual-chosen-loop-span-pullback-classifier-source-loop"
           ]
         },
         {
