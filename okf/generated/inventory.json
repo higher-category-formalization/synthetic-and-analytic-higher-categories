@@ -789,8 +789,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 285,
-      "lean_decl_count": 2114,
+      "lean_file_count": 287,
+      "lean_decl_count": 2128,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1101,6 +1101,19 @@
             "horizontalCotensorWeightEquiv_weight",
             "horizontalWeightedLimitCotensorIso",
             "horizontalWeightedLimitCotensorIso_restriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/HorizontalRestrictionTranspose.lean",
+          "decls": [
+            "transposeSimplicialSpace",
+            "transposeHorizontalWeightedMap",
+            "horizontalWeightedMapTranspose",
+            "horizontalWeightedMapTranspose_app_apply",
+            "horizontalWeightedMapTranspose_restrict",
+            "horizontalWeightedMapTranspose_precomp",
+            "transposeHorizontalRestriction_hasLiftingProperty",
+            "horizontalRestriction_hasLiftingProperty_iff_transpose"
           ]
         },
         {
@@ -2538,7 +2551,18 @@
             "iteratedOvercategoryIso",
             "leftJoinExtensions_homEquiv_transport",
             "overConeUnderEquiv_projection",
-            "iteratedOvercategoryIso_hom_comp_restrict"
+            "iteratedOvercategoryIso_hom_comp_restrict",
+            "overcategoryConeDiagram_postcomp",
+            "overConeUnderEquiv_postcomp",
+            "overConeHomEquiv_postcomp",
+            "iteratedOvercategoryIso_hom_postcomp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategoryRelative.lean",
+          "decls": [
+            "iteratedRelativeProjectionIso",
+            "isCartesianEdge_iff_rlp_iteratedRelativeProjection"
           ]
         },
         {
