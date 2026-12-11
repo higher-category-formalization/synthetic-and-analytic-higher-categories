@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 42,
-      "lean_decl_count": 398,
+      "lean_file_count": 43,
+      "lean_decl_count": 424,
       "rzk_files": [],
       "lean_files": [
         {
@@ -308,9 +308,13 @@
             "joinInputRepresentable",
             "ordinalTensor",
             "joinedRepresentable",
+            "augmentedRepresentable_naturality",
+            "joinInputRepresentable_naturality",
+            "joinedRepresentable_naturality",
             "representableUnit",
             "joinedRepresentable_unit",
             "simplicialJoinStdIso",
+            "simplicialJoinStdIso_naturality",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
           ]
@@ -321,6 +325,7 @@
             "simplicialJoinUnderRight",
             "simplicialJoinUnderRight_preservesColimitsOfShape",
             "simplicialOvercategory",
+            "simplicialOvercategoryAtSimplex",
             "simplicialJoinUnderRightHomEquiv",
             "simplicialOvercategorySimplexEquiv",
             "simplicialOvercategorySimplexEquiv_naturality",
@@ -366,6 +371,32 @@
             "singularFaceEquiv_agrees",
             "singularSet_kanComplex",
             "singularSet_quasicategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean",
+          "decls": [
+            "splitLast",
+            "appendLast",
+            "splitLast_appendLast",
+            "appendLast_splitLast",
+            "endingArrowsEquiv",
+            "sliceFromTerminating",
+            "terminatingSliceEquiv",
+            "joinPointMap_castSucc",
+            "joinPointMap_last",
+            "nervePoint",
+            "joinedArrowsEquiv",
+            "joinedArrowsEquiv_restriction",
+            "nerveSliceSimplexEquiv",
+            "joinPointMap",
+            "simplexFunctor",
+            "joinedArrowsEquiv_naturality",
+            "appendLast_naturality",
+            "sliceFromTerminating_naturality",
+            "nerveSliceSimplexEquiv_naturality",
+            "nerveOvercategoryIso",
+            "nerveOvercategoryIso_hom_app_forget"
           ]
         },
         {
