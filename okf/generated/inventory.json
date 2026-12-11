@@ -749,8 +749,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 282,
-      "lean_decl_count": 2068,
+      "lean_file_count": 283,
+      "lean_decl_count": 2094,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1432,6 +1432,29 @@
             "tensorVertexEquiv_naturality",
             "homOrderHomEquiv_tensor_surjective_iff",
             "epi_tensorHomOf"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/BasedKanMappingLoops.lean",
+          "decls": [
+            "sourceEndpoint_eq_pre",
+            "rlp_monomorphisms_sourceEndpoint",
+            "rlp_monomorphisms_fixedSourceArrows_terminal",
+            "kanFibration_pullback_fst",
+            "kanFibration_pullback_snd",
+            "isoOfHomotopyInverse",
+            "isoOfSimplicialIso",
+            "kanComplex_terminal",
+            "homotopyInverse_of_terminal_comparison",
+            "homotopyInverse_of_terminal_point",
+            "exists_map_to_fixedSourceArrows",
+            "pullback_fibration_of_fixedSourceTarget",
+            "repeated_fibration_basedLoopIso",
+            "homotopyInverse_of_categoricalEquivalences_between_Kan",
+            "loopCospan_based_iso",
+            "suspensionSpan_based_iso",
+            "exists_homotopyInverse_of_iso",
+            "exists_suspension_loop_basedMappingSpaceEquivalences"
           ]
         },
         {
@@ -2580,6 +2603,7 @@
             "changeBase_equivalence_of_anodyne",
             "directMap_equivalence_of_fibration_test",
             "directMap_equivalence",
+            "hasSimplicialHomotopyInverse_pullbackMap_of_kanFibrations",
             "isofibration_of_leftFibration",
             "coreIsoOfKan",
             "strictFiber_kanComplex",
@@ -2822,6 +2846,7 @@
           "decls": [
             "leftMappingSpaceHomEquiv",
             "leftMappingSpaceHomEquiv_naturality",
+            "leftMappingSpaceHomEquiv_standard_val",
             "comparisonOfSimplexMaps",
             "comp_comparisonOfSimplexMaps",
             "rightCylinderSimplex",
@@ -2834,6 +2859,7 @@
             "leftMappingSpaceToCylinderFiber",
             "rightMappingSpaceToCylinderFiber_computation",
             "leftMappingSpaceToCylinderFiber_computation",
+            "left_right_cylinderComparison_vertex_eq",
             "mono_rightMappingSpaceToCylinderFiber",
             "mono_leftMappingSpaceToCylinderFiber",
             "pointUndercategoryJoinMap",
@@ -3577,6 +3603,7 @@
             "pointJoinEdge_delta",
             "pointJoinEdge_opposite",
             "rightMappingSpaceOverEdgeTriangle",
+            "exists_rightMappingSpaceOverEdge_vertex_of_triangle",
             "rightMappingSpacePostcompose_triangle"
           ]
         },
@@ -3628,6 +3655,7 @@
             "rightMappingSpaceHomEquiv",
             "rightMappingSpaceHomEquiv_naturality",
             "rightMappingSpaceVertexEquiv",
+            "rightMappingSpaceHomEquiv_vertex_val",
             "rightMappingSpaceMap",
             "rightMappingSpaceMap_homEquiv",
             "rightMappingSpaceMap_id",
@@ -3931,6 +3959,8 @@
             "cylinderToJoinBlocks_postcomp",
             "cylinderToSuffixPointJoin",
             "cylinderToPrefixPointJoin",
+            "cylinderToSuffixPointJoin_zero_comp_std",
+            "cylinderToPrefixPointJoin_zero_comp_std",
             "cylinderToSuffixPointJoin_endpoints",
             "cylinderToPrefixPointJoin_endpoints",
             "cylinderToSuffixPointJoin_naturality",
@@ -4039,6 +4069,7 @@
             "edgeDiagram_source",
             "isPullback_coconeFiberRestrictTo",
             "leftMappingSpaceOverEdgeToSource",
+            "exists_leftMappingSpaceOverEdge_vertex_of_triangle",
             "fibration_leftMappingSpaceOverEdgeToSource",
             "lastVertexHornIso",
             "lastVertexHornIso_hom_",
