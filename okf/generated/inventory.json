@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 187,
-      "lean_decl_count": 1285,
+      "lean_file_count": 188,
+      "lean_decl_count": 1302,
       "rzk_files": [],
       "lean_files": [
         {
@@ -570,8 +570,12 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveFibrant.lean",
           "decls": [
+            "quasicategory_terminal",
             "coherentNerve_isReedyFibrant_of_quasicategory",
             "coherentNerve_isSegalSpace_of_quasicategory",
+            "rlp_monomorphisms_pre_coherentSource",
+            "coherentNerve_coherentSourceRestriction_rlp_monomorphisms_of_quasicategory",
+            "coherentNerve_completeSegal_conditions_of_quasicategory",
             "coherentNerve_isReedyFibrant_of_categoricalFibrant",
             "coherentNerve_isSegalSpace_of_categoricalFibrant",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms"
@@ -2521,6 +2525,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardCylinderPointJoin.lean",
+          "decls": [
+            "cylinderOrdinalBlocks",
+            "cylinderToOrdinalBlocks",
+            "cylinderToJoinBlocks",
+            "leftCylinderEndpoint_zero_cylinderToJoinBlocks",
+            "leftCylinderEndpoint_one_cylinderToJoinBlocks",
+            "cylinderToJoinBlocks_precomp",
+            "cylinderToJoinBlocks_postcomp",
+            "cylinderToSuffixPointJoin",
+            "cylinderToPrefixPointJoin",
+            "cylinderToSuffixPointJoin_endpoints",
+            "cylinderToPrefixPointJoin_endpoints",
+            "cylinderToSuffixPointJoin_naturality",
+            "cylinderToPrefixPointJoin_naturality"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardSimplexCylinderCollapse.lean",
           "decls": [
             "collapseOrdinalProduct",
@@ -2741,8 +2763,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 182,
-      "rzk_decl_count": 1802,
+      "rzk_file_count": 183,
+      "rzk_decl_count": 1804,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5638,6 +5660,14 @@
             "first-equiv-hom-fiber-is-postcomposition",
             "realize-pointed-boundary-in-fiber",
             "realize-chosen-loop-boundary-in-fiber"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzc-fiber-classifier-computation.rzk.md",
+          "title": "The actual representable fiber classifier by absorption",
+          "decls": [
+            "transport-fiber-over-target-computation",
+            "equiv-hom-fiber-computation-by-absorption"
           ]
         }
       ],
