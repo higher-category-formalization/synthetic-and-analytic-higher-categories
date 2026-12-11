@@ -1056,8 +1056,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 333,
-      "lean_decl_count": 2611,
+      "lean_file_count": 334,
+      "lean_decl_count": 2612,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4574,6 +4574,12 @@
             "hasCardinalLT_simplicialElements_arrows",
             "isCardinalPresentable_of_isKappaSmall",
             "exists_factor_of_isKappaSmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialDependentProduct.lean",
+          "decls": [
+            "simplicialSlicePullback_isLeftAdjoint"
           ]
         },
         {
