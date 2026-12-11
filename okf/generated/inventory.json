@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 205,
-      "lean_decl_count": 1525,
+      "lean_file_count": 206,
+      "lean_decl_count": 1529,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2944,6 +2944,15 @@
             "suspensionSpan_zero_corner",
             "IsStableQuasicategory.exists_loopSquare",
             "IsStableQuasicategory.exists_suspensionSquare"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleSectionFamilies.lean",
+          "decls": [
+            "sectionSpaceHomEquiv_comp_parameter",
+            "sectionSpaceHomEquiv_comp_restriction",
+            "leftAnodyneExtensions_whiskerRight",
+            "exists_triangleFamily_of_leftFibrations"
           ]
         },
         {
