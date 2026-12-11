@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 44,
-      "lean_decl_count": 478,
+      "lean_file_count": 45,
+      "lean_decl_count": 491,
       "rzk_files": [],
       "lean_files": [
         {
@@ -367,6 +367,24 @@
             "simplicialJoinStdIso_naturality",
             "simplicialJoinStdIso_inl",
             "simplicialJoinStdIso_inr"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDegreewise.lean",
+          "decls": [
+            "AugmentedJoinIndex",
+            "augmentedJoinCutIndex",
+            "cutArrowEquiv",
+            "augmentedJoinCutIndex_final",
+            "ordinaryOrdinal",
+            "simplicialJoinCutTerms",
+            "joinDegreeExtension",
+            "simplicialJoinCutLeg",
+            "degreeCofan",
+            "degreeCofan_isColimit",
+            "simplicialJoinDegreeEquiv",
+            "simplicialJoinDegreeEquiv_mk",
+            "simplicialJoinDegreeEquiv_map"
           ]
         },
         {
