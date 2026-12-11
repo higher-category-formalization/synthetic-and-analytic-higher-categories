@@ -1,0 +1,255 @@
+{
+  "as_of": "2026-12-11T18:12:31+00:00",
+  "lanes": {
+    "rzk": {
+      "ready": 4,
+      "claimed": 0,
+      "in-review": 0,
+      "blocked": 0,
+      "day": 102,
+      "week": 104
+    },
+    "lean": {
+      "ready": 7,
+      "claimed": 2,
+      "in-review": 1,
+      "blocked": 1,
+      "day": 471,
+      "week": 500
+    },
+    "core": {
+      "ready": 1,
+      "claimed": 1,
+      "in-review": 2,
+      "blocked": 42,
+      "day": 14,
+      "week": 14
+    },
+    "blueprint": {
+      "ready": 2,
+      "claimed": 0,
+      "in-review": 0,
+      "blocked": 1,
+      "day": 7,
+      "week": 8
+    },
+    "integrator": {
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 2,
+      "blocked": 0,
+      "day": 0,
+      "week": 0
+    }
+  },
+  "projects": {
+    "29": {
+      "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
+      "ready": [
+        549,
+        634
+      ],
+      "claimed": [],
+      "in-review": [],
+      "blocked": [],
+      "discrepancies": []
+    },
+    "30": {
+      "progress": "No stage checked (0/4)",
+      "ready": [
+        733,
+        734
+      ],
+      "claimed": [],
+      "in-review": [],
+      "blocked": [],
+      "discrepancies": []
+    },
+    "31": {
+      "progress": "No stage checked (0/5)",
+      "ready": [
+        683,
+        684
+      ],
+      "claimed": [
+        736
+      ],
+      "in-review": [
+        675
+      ],
+      "blocked": [
+        679,
+        686,
+        690,
+        696,
+        697,
+        699,
+        703,
+        706,
+        707
+      ],
+      "discrepancies": []
+    },
+    "530": {
+      "progress": "0/6 acceptance criteria checked · 17/71 child boxes checked",
+      "ready": [
+        539,
+        664,
+        667,
+        683,
+        684
+      ],
+      "claimed": [
+        540
+      ],
+      "in-review": [
+        668,
+        675,
+        676
+      ],
+      "blocked": [
+        5,
+        544,
+        545,
+        546,
+        550,
+        551,
+        554,
+        557,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        714,
+        715
+      ],
+      "discrepancies": []
+    },
+    "580": {
+      "progress": "2/6 migration steps checked",
+      "ready": [
+        13
+      ],
+      "claimed": [],
+      "in-review": [],
+      "blocked": [],
+      "discrepancies": []
+    }
+  },
+  "astra": [
+    [
+      5,
+      7630157278,
+      "Counterexample · The present variable denotation cannot realize two cumulative universe typings"
+    ],
+    [
+      551,
+      7629649622,
+      "Informal proof · Represent the specified boundary by a subfamily stable under every substitution"
+    ],
+    [
+      557,
+      7630044290,
+      "Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind"
+    ],
+    [
+      678,
+      7629641223,
+      "Informal proof · A sharp finite test for directed tope inclusions"
+    ],
+    [
+      680,
+      7630165336,
+      "Counterexample · A forgetting witness cannot determine its target type"
+    ],
+    [
+      687,
+      7630001182,
+      "Informal proof · Moving horizontal guards admit shape products and pullback-stable branch gluing"
+    ],
+    [
+      690,
+      7629822957,
+      "Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations"
+    ],
+    [
+      691,
+      7629781028,
+      "Conditional proof · Distinct lift and forget paths agree on boundary-constrained codes"
+    ],
+    [
+      692,
+      7630172266,
+      "Informal proof · The guarded shape display realizes point and dependent elimination"
+    ],
+    [
+      695,
+      7629945989,
+      "Informal proof · A two-sort model for mixed lattice terms with a sharp finite test"
+    ],
+    [
+      696,
+      7629775717,
+      "Informal proof · The free-standing restriction over a horizontal face is a small Reedy display"
+    ],
+    [
+      700,
+      7629829270,
+      "Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice"
+    ],
+    [
+      702,
+      7630007055,
+      "Counterexample · A sharp endpoint cover can fail on the generic edge even when both endpoint conversions compute"
+    ],
+    [
+      706,
+      7630085100,
+      "Conditional proof · A pointed comparison identifies Yoneda evaluation in every simplicial degree"
+    ],
+    [
+      707,
+      7630089798,
+      "Conditional proof · Vertexwise finality supplies a coherent source witness and the correct functor hom"
+    ],
+    [
+      709,
+      7629960837,
+      "Conditional proof · Why the simplicial model alone cannot supply a nondegenerate externally tiny interval"
+    ],
+    [
+      711,
+      7630039167,
+      "Conditional proof · Realizing the assumptions reported at one root suffices for its checked dependency history"
+    ]
+  ]
+}
