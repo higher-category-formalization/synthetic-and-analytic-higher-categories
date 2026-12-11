@@ -1194,8 +1194,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 356,
-      "lean_decl_count": 2776,
+      "lean_file_count": 357,
+      "lean_decl_count": 2781,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2830,6 +2830,16 @@
             "mono_whiskerLeft_map",
             "zeroIso_inv_diagramMap",
             "categoricalEquivalences_covariantMappingSimplexDiagramMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexComparisonRestriction.lean",
+          "decls": [
+            "covariantMappingSimplexComparisonRestriction",
+            "covariantMappingSimplexComparisonRestriction_fst",
+            "covariantMappingSimplexComparisonRestriction_snd",
+            "covariantMappingSimplexComparisonRestriction_carriesMarked",
+            "IsCovariantMappingSimplexQuasiEquivalence.restriction_cocartesian"
           ]
         },
         {
