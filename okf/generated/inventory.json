@@ -2246,8 +2246,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 164,
-      "rzk_decl_count": 1710,
+      "rzk_file_count": 165,
+      "rzk_decl_count": 1711,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4943,6 +4943,13 @@
           "title": "The left loop corners of the span construction",
           "decls": [
             "chosen-span-apex-loop-corner"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzk-span-loop-pullback.rzk.md",
+          "title": "A representable pullback on the chosen loops of a span",
+          "decls": [
+            "chosen-span-loop-pullback"
           ]
         }
       ],
