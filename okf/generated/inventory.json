@@ -622,8 +622,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 265,
-      "lean_decl_count": 1936,
+      "lean_file_count": 266,
+      "lean_decl_count": 1939,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1311,6 +1311,14 @@
             "opEdgeMap",
             "IsCartesianEdge",
             "isCocartesianEdge_iff_isCartesianEdge_op"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianFibrationAmbientChange.lean",
+          "decls": [
+            "cartesianFibrations_of_ambient_iso",
+            "cartesianFibrations_iff_ambient_iso",
+            "cartesianFibrations_iff_op_cocartesianFibrations"
           ]
         },
         {
