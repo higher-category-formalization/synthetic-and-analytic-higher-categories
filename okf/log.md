@@ -742,3 +742,4 @@ updated: "2026-12-12"
 - Bind parsed dependent applications to their checked judgments. [rzk-lean-core#36](https://github.com/higher-category-formalization/rzk-lean-core/pull/36)
 - Constructed the enriched collage descent functor and verified its restrictions and bridge images. [lean-formalizations#465](https://github.com/higher-category-formalization/lean-formalizations/pull/465)
 - Record local validity of dependent type rules under split substitution. [rzk-lean-core#37](https://github.com/higher-category-formalization/rzk-lean-core/pull/37)
+- Classified enriched functors out of a simplicial collage by their restrictions and bridge transformation. [lean-formalizations#466](https://github.com/higher-category-formalization/lean-formalizations/pull/466)

@@ -1323,7 +1323,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 390,
-      "lean_decl_count": 3229,
+      "lean_decl_count": 3232,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5507,7 +5507,10 @@
             "desc",
             "sourceInclusion_comp_desc",
             "targetInclusion_comp_desc",
-            "mixedEdge_desc"
+            "mixedEdge_desc",
+            "bridgeTransform",
+            "desc_bridgeTransform",
+            "collageFunctorEquiv"
           ]
         },
         {
