@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 229,
-      "lean_decl_count": 1717,
+      "lean_decl_count": 1724,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1180,6 +1180,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianFibrations.lean",
           "decls": [
             "IsCocartesianEdge",
+            "isCocartesianEdge_iff_hasLift_firstOuterHorn",
             "cocartesianFibrations",
             "isCocartesianEdge_of_leftFibrations",
             "cocartesianFibrations_of_leftFibrations",
@@ -1690,7 +1691,11 @@
             "firstOuterHornToJoin",
             "firstOuterHornToJoin_left",
             "firstOuterHornToJoin_right",
+            "firstOuterEndpointToHorn",
+            "firstOuterEndpoint_isPushout",
+            "firstOuterEndpointToHorn_comp_firstOuterHornToJoin",
             "hasLiftingProperty_firstOuterHorn_of_relativeComparisons",
+            "rlp_monomorphisms_relativeEndpointComparison_iff_hasLift_firstOuterHorn",
             "hasLiftingProperty_leftOneHorn_iff_initialEndpoint",
             "firstOuterJoin_inverseEdge",
             "exists_firstOuterHornExtension_of_invStruct",
@@ -3315,8 +3320,10 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLifting.lean",
           "decls": [
             "joinExtensionsAssocIso_homEquiv",
+            "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout_of_hasLift",
             "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout_of_hasLiftingProperty",
             "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout",
+            "hasLift_of_joinExtensionsRelativeComparison",
             "hasLiftingProperty_of_joinExtensionsRelativeComparison"
           ]
         },
