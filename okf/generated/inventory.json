@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 161,
-      "lean_decl_count": 1084,
+      "lean_decl_count": 1087,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2051,10 +2051,13 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinSubcomplexPushout.lean",
           "decls": [
             "augmented_id_mem_range",
+            "simplicialJoin_range_inf",
             "simplicialJoin_range_subcomplex_inf",
             "subcomplex_image_inf_of_mono",
+            "simplicialJoin_isPushout_comp_iso",
             "simplicialJoin_subcomplex_isPushout_comp_iso",
-            "simplicialJoin_subcomplex_isPushout"
+            "simplicialJoin_subcomplex_isPushout",
+            "mono_of_isPushout_join"
           ]
         },
         {
