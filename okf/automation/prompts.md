@@ -185,3 +185,19 @@ Use the English columns Project, Recent work and Contributors. Give each row a s
 
 Replace only the content between <!-- member-activity:start --> and <!-- member-activity:end -->. Display an “Updated” timestamp in JST using the window end time, followed by the table. Drop rows that no longer qualify. If the complete window has no qualifying members, show “No recent project activity to display.” in place of the table. If collection fails or the window is incomplete, preserve the previous table and timestamp and retry next hour.
 ```
+
+---
+
+## 11. Dot refresh for formalization progress
+
+Use this prompt to refresh the [formalization dashboard](../generated/progress.md) and its summary in the hub README.
+
+```text
+Refresh the formalization dashboard from a current hub main checkout with the submodules at its recorded pins. Read AGENTS.md, Blueprint tracks 00–05, and the selected milestone list in scripts/sync_progress.py.
+
+Review milestone status changes against the Blueprint and declarations integrated at the hub pins. Use linked Issues and PRs to trace the evidence. Mark a milestone Complete when its stated deliverable is formalized. Use Partial for verified pieces, Specified for a documented target, and Open for a remaining deliverable. Keep the selected scope stable unless the Blueprint changes. Count shared deliverables once across the roadmap.
+
+Run python scripts/sync_progress.py. The README shows one organization-wide bar for selected Blueprint milestones. The linked dashboard shows project milestones and a separate Lean HTT table for the full book, chapters 1–7, and Appendix A. The HTT ledger counts proved and reused entries as covered.
+
+Check that the README bar matches the dashboard and the Project Activity block is untouched. Run python scripts/check_okf.py and inspect the diff. If evidence or a pinned ledger is unavailable, preserve the last verified status or snapshot and report the gap. Summarize changed milestones with links to their evidence.
+```

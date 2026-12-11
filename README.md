@@ -25,6 +25,14 @@ This repository intentionally holds **no Lean or Rzk proof code directly**. All 
 | Hub integration and automation | Refined issue triage and activity reporting, and made [indexing of Unicode Lean declarations consistent](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/632). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
+## Formalization Progress
+
+<!-- formalization-progress:start -->
+**Organization roadmap** `█████████▋░░░░░░░░░░` **48.1%** (13 / 27) of selected Blueprint milestones
+
+[Project milestones and Lean HTT chapter coverage](okf/generated/progress.md)
+<!-- formalization-progress:end -->
+
 ## Repository Layout
 
 ```text
