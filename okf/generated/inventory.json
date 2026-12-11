@@ -739,8 +739,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 279,
-      "lean_decl_count": 2059,
+      "lean_file_count": 280,
+      "lean_decl_count": 2060,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1069,6 +1069,12 @@
             "coherentNerveOnQCatEnrichedFunctor",
             "coherentNerveOnQCatEnrichedFunctor_map",
             "coherentNerveOnQCatEnrichedFunctor_map_vertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelProducts.lean",
+          "decls": [
+            "coherentNerveOnQCatCompRowZeroIso_prodComparison"
           ]
         },
         {
