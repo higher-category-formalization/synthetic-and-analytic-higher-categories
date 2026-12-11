@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 199,
-      "lean_decl_count": 1417,
+      "lean_decl_count": 1425,
       "rzk_files": [],
       "lean_files": [
         {
@@ -663,9 +663,17 @@
             "compareOnProductRepresentables",
             "projectionSource",
             "projectionTarget",
+            "projectionSourceMap",
+            "projectionTargetMap",
+            "realizeExternalRepresentables_app",
+            "compareOnProductRepresentables_natural_weight",
             "compareOnRepresentables",
             "projectionAllPresheaves",
+            "projectionAllPresheaves_hom_app_uliftYoneda",
+            "transportNaturality",
+            "projectionAllPresheaves_natural_weight",
             "coherentNerveRealizationProjectionIso",
+            "coherentNerveRealizationProjectionIso_natural_weight",
             "coherentNerveCotensorIso"
           ]
         },
