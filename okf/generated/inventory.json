@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 66,
-      "lean_decl_count": 712,
+      "lean_file_count": 67,
+      "lean_decl_count": 739,
       "rzk_files": [],
       "lean_files": [
         {
@@ -929,6 +929,38 @@
             "rightMappingSpaceStdSimplexEquiv",
             "rightMappingSpaceStdSimplexEquiv_naturality",
             "rightMappingSpace_kanComplex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SectionHomotopies.lean",
+          "decls": [
+            "whiskerLeft_initialEndpoint",
+            "isLeftAnodyne_of_section_fixedHomotopy",
+            "M",
+            "base",
+            "zeroEnd",
+            "star₁",
+            "Q",
+            "X",
+            "Y",
+            "S",
+            "p",
+            "s",
+            "q",
+            "g",
+            "cofibered",
+            "q_left",
+            "chosenSquare",
+            "s_notLeftAnodyne",
+            "I",
+            "contractAt",
+            "intervalFunctor",
+            "nerveProduct",
+            "cylinderHomotopy",
+            "cylinderHomotopy_zero",
+            "eqToHom_as_one",
+            "cylinderHomotopy_one",
+            "exists_fiberwiseHomotopy_section_not_leftAnodyne"
           ]
         },
         {
