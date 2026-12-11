@@ -498,8 +498,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 184,
-      "lean_decl_count": 1256,
+      "lean_file_count": 185,
+      "lean_decl_count": 1267,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1744,6 +1744,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LoopCospanConeFibers.lean",
+          "decls": [
+            "edgeDiagram_target",
+            "loopCospanConeFiber",
+            "loopCospanConeFiberToFirst",
+            "loopCospanConeFiberToSecond",
+            "isPullback_loopCospanConeFiber",
+            "fibration_loopCospanConeFiberToFirst",
+            "fibration_loopCospanConeFiberToSecond",
+            "rightMappingSpaceOverEdge_kanComplex",
+            "loopCospanConeFiber_kanComplex",
+            "exists_loopConeRepresentableKanPullback"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceDuality.lean",
           "decls": [
             "opPoint_diagram_eq",
@@ -2157,6 +2172,7 @@
             "isPullback_restrictOverVertex",
             "rightMappingSpaceOverEdgeToSource",
             "rightMappingSpaceOverEdgeToTarget",
+            "rightMappingSpaceOverEdgeToTarget_eq_coneFiberRestrictTo",
             "rlp_rightMappingSpaceOverEdgeToSource",
             "rightFibrations_rightMappingSpaceOverEdgeToTarget",
             "rightMappingSpaceOverEdge_terminal_rlp_of_isFinal",
@@ -2680,8 +2696,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 180,
-      "rzk_decl_count": 1794,
+      "rzk_file_count": 181,
+      "rzk_decl_count": 1798,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5557,6 +5573,16 @@
             "whiskered-post-then-pre-absorption",
             "compare-whiskered-absorption-routes",
             "zero-absorption-interchange"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzza-loop-action-at-test.rzk.md",
+          "title": "Represented loop maps at arbitrary test objects",
+          "decls": [
+            "compose-conjugated-ap-loops",
+            "conjugated-ap-loops-agree-for-homotopy",
+            "concatenate-reverse-whiskered-path",
+            "represented-path-of-chosen-loop-map-at-test"
           ]
         }
       ],
