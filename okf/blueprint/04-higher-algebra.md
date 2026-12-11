@@ -130,7 +130,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::transpose-representable-pullback-square
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::chosen-fibers-of-composite-pullback
   - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-fiber-inclusion
+  - external/rzk-formalizations/src/categories/99zzh-span-fiber-corners.rzk.md::chosen-span-fiber-corners
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinedRestrictionLifting.lean::hasLiftingProperty_leftJoinExtensionsRestrict_of_joinExtensionsRestrict
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::leftAnodyneExtensions_simplicialJoinInl_point
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinBoundaryIso
@@ -344,6 +346,8 @@ The actual chosen fibers of a composite and its second arrow form a representabl
 
 For a chosen fiber inclusion, the actual chosen loop of the target is a fiber of that inclusion. The construction transports the selected map, nullhomotopy and representable pullback property together along the initial-arrow comparison and the terminal-arrow comparison. It assumes a Segal type with explicit extension extensionality, a chosen zero object and chosen fibers. Cnossen Definitions 4.1.5 and 4.1.6 and Theorem 4.2.2. [rzk-formalizations#44](https://github.com/higher-category-formalization/rzk-formalizations/pull/44)
 
+For a specified span, choose both fibers and the fiber of the composite of the first fiber inclusion with the second span arrow. One comparison from that composite fiber to the second fiber exhibits the representable pullback over the span apex and gives a fiber of the composite along the other side. The second proof transposes and pastes the actual paths and transports its nullhomotopy and universal property to the selected zero leg. The assumptions are a chosen zero object and chosen fibers in a Segal type with explicit extension extensionality. Cnossen Definition 4.1.5, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#45](https://github.com/higher-category-formalization/rzk-formalizations/pull/45)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -395,6 +399,8 @@ Extensions of a chosen limit cone restrict to the original overcategory with the
 Prepending a point to a standard boundary gives the left horn at index zero under the actual prefix-point comparison with the standard simplex. The result covers the empty boundary case. The theorem `prefixPointJoinBoundaryIso_hom_ι` identifies the actual inclusions. These are the generating shapes for lifting at the apex of a cone. Lurie HTT Definition 1.2.8.1 and §2.1.2, with Cnossen Definition 1.7.1 for the limit comparison. [lean-formalizations#171](https://github.com/higher-category-formalization/lean-formalizations/pull/171)
 
 Postcomposition along a left fibration lifts against every monomorphism on the actual undercategory of a vertex. The join–slice adjunction carries boundary tests to the point-joined left horns. Applying the resulting lifting property to the initial inclusion into an arbitrary base shows that the actual apex inclusion is left anodyne. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and §2.1.2, and Cnossen Definition 1.7.1. [lean-formalizations#174](https://github.com/higher-category-formalization/lean-formalizations/pull/174)
+
+For two arbitrary shape maps, a lift of the corresponding undercategory restriction gives a lift of the original overcategory restriction. The free face of the bottom extension fixes the new diagram. The proof moves through both actual join–slice adjunctions and verifies the transported diagonal equations. The only additional input is the stipulated lifting property for every new fixed diagram. Lurie HTT Definition 1.2.8.1 and Propositions 1.2.9.2 and 2.1.2.1, and Cnossen Definition 1.7.1. [lean-formalizations#178](https://github.com/higher-category-formalization/lean-formalizations/pull/178)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
