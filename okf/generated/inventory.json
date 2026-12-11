@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 382,
-      "lean_decl_count": 3072,
+      "lean_file_count": 383,
+      "lean_decl_count": 3079,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3154,6 +3154,18 @@
             "covariantMappingSimplexProductRestriction_snd",
             "isPushout_covariantMappingSimplex_of_face_zero_le_range",
             "isPushout_covariantMappingSimplex_firstCoface"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexInitialCylinder.lean",
+          "decls": [
+            "tailCoface",
+            "initialVertex",
+            "initialTransition",
+            "covariantMappingSimplexTailAttachment_eq_initialTransition",
+            "covariantMappingSimplexInitialCylinderMap",
+            "isPushout_covariantMappingSimplexInitialEdgeCylinder",
+            "covariantMappingSimplexInitialCylinderMap_comparison"
           ]
         },
         {
