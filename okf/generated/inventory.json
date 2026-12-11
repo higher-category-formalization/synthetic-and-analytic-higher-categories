@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 196,
-      "lean_decl_count": 1398,
+      "lean_file_count": 197,
+      "lean_decl_count": 1411,
       "rzk_files": [],
       "lean_files": [
         {
@@ -572,6 +572,7 @@
           "decls": [
             "quasicategory_terminal",
             "coherentNerve_isReedyFibrant_of_quasicategory",
+            "coherentNerve_isReedyFibration_of_quasicategoryIsofibrations",
             "coherentNerve_isSegalSpace_of_quasicategory",
             "rlp_monomorphisms_pre_coherentSource",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms_of_quasicategory",
@@ -815,6 +816,7 @@
             "matchingMap_natural",
             "relativeMatchingObject",
             "relativeMatchingMap",
+            "IsReedyFibration",
             "IsReedyFibrant",
             "initialBoundaryZero",
             "matchingObjectZeroTerminal",
@@ -2286,6 +2288,22 @@
             "rightFibrations_reflect_edgeInvStruct",
             "rightFibrations_lift_invEdge",
             "rightFibrations_hasLift_hornOneZero_of_edgeInvStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightHornTerminalPrism.lean",
+          "decls": [
+            "clampOrdinalProduct",
+            "rightHornPrismClamp",
+            "rightHornPrismClamp_lower",
+            "rightHornPrismClamp_app_apply",
+            "terminalFace",
+            "range_rightHornPrismClamp",
+            "rightHorn_retract_terminalPrism",
+            "terminalFace_eq_lastHorn",
+            "terminalFaceVertexIso",
+            "terminalFaceVertexIso_hom_",
+            "rightFibrations_iff_terminalEndpointComparison"
           ]
         },
         {
