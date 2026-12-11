@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 217,
-      "lean_decl_count": 1629,
+      "lean_file_count": 218,
+      "lean_decl_count": 1633,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1672,6 +1672,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean",
           "decls": [
             "firstOuterTwoHornPrismHornCorner",
+            "firstOuterTwoHornPrismHornCorner_snd",
             "firstOuterTwoHornPrismHornCorner_",
             "exists_firstOuterTwoHorn_extension_of_attach"
           ]
@@ -3207,6 +3208,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantFirstOuterHorn.lean",
+          "decls": [
+            "exists_vertex_of_skeleton_one",
+            "vertex_const_range_le_skeleton_one",
+            "exists_firstOuterTwoHorn_extension_of_vertex_constant"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean",
           "decls": [
             "WalkingIdempotentEnd",
@@ -3245,8 +3254,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 198,
-      "rzk_decl_count": 1874,
+      "rzk_file_count": 199,
+      "rzk_decl_count": 1875,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6310,6 +6319,13 @@
             "equiv-hom-to-chosen-loop-path-at-test",
             "actual-loop-span-test-equivalence",
             "actual-chosen-loop-span-pullback"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzs-span-completion-from-loop-equivalence.rzk.md",
+          "title": "Pullback completions of spans from a chosen loop equivalence",
+          "decls": [
+            "chosen-span-pullback-completion-from-loop-equivalence"
           ]
         }
       ],
