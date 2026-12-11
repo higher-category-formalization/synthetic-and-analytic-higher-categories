@@ -128,6 +128,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::paste-left-data-agrees-with-cone-comparison
   - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::recover-left-representable-pullback
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinBoundaryIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction_projection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::rlp_limitConeRestriction
@@ -381,6 +382,8 @@ The actual overcategory projection at a final vertex lifts against all simplicia
 For an arbitrary diagram of simplicial sets and a chosen cone vertex, the iterated overcategory is simplicially isomorphic to extensions of the whole cone. Its projection to the original overcategory is restriction along the diagram inclusion into the join after the proved diagram equality. The construction uses the actual join associator and assumes only a common universe. Lurie HTT Proposition 1.2.9.2 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#166](https://github.com/higher-category-formalization/lean-formalizations/pull/166)
 
 Extensions of a chosen limit cone restrict to the original overcategory with the right lifting property against all simplicial monomorphisms. The restriction preserves the ambient source projection. Its base change to any specified source vertex has the same lifting property on the strict simplicial fibers. The maps require only the cone data, while the lifting theorems use its finality in the overcategory. Lurie HTT Proposition 1.2.9.2, Proposition 1.2.12.4 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#169](https://github.com/higher-category-formalization/lean-formalizations/pull/169)
+
+Prepending a point to a standard boundary gives the left horn at index zero under the actual prefix-point comparison with the standard simplex. The result covers the empty boundary case. The theorem `prefixPointJoinBoundaryIso_hom_ι` identifies the actual inclusions. These are the generating shapes for lifting at the apex of a cone. Lurie HTT Definition 1.2.8.1 and §2.1.2, with Cnossen Definition 1.7.1 for the limit comparison. [lean-formalizations#171](https://github.com/higher-category-formalization/lean-formalizations/pull/171)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

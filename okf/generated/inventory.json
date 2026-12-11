@@ -407,7 +407,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 139,
-      "lean_decl_count": 963,
+      "lean_decl_count": 971,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1535,7 +1535,15 @@
             "prefixPointJoinStdIso_map_delta",
             "shiftedFaces_sup_base",
             "prefixPointJoinHorn_image",
-            "prefixPointJoinHorn_sup_base"
+            "prefixPointJoinHorn_sup_base",
+            "prefixPointJoinedBoundaryMap",
+            "range_precompose_iso",
+            "prefixPointJoinStdIso_vertex",
+            "prefixPointJoinedBoundaryMap_range_zero",
+            "prefixPointJoinedBoundaryMap_range_succ",
+            "prefixPointJoinedBoundaryMap_range",
+            "prefixPointJoinBoundaryIso",
+            "prefixPointJoinBoundaryIso_hom_"
           ]
         },
         {
