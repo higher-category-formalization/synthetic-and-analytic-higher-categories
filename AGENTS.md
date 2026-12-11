@@ -18,6 +18,7 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
 - Respect explicit project priorities. When choosing among eligible tasks, consider which results will become possible across repositories and how much code contributors will have to maintain. Shared abstractions, compatibility fixes and consolidation can unlock several milestones at once.
 - When the same obstacle repeatedly prevents reuse, prioritize fixing its cause over adding another workaround. Use the [issue planning procedure](okf/automation/issue-planning.md) to identify the affected work and route the fix to the owning lane. Other lanes can continue with independent work that will remain useful after the fix.
 - When revisiting a milestone, ask what can now be proved, which prerequisites have been discharged and where duplication is growing. Use counts of declarations, ledger entries and merged PRs as supporting evidence.
+- Keep the first working example and the full scope of each project visible together. After integration, recheck direct dependents and any uncovered rules or source sections against the parent tracker. For Rzk, follow [full source-to-model soundness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) alongside [the first transports](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31).
 
 ## 2. Hard Invariants
 
