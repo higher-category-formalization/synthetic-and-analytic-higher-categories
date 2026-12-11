@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 143,
-      "lean_decl_count": 990,
+      "lean_file_count": 144,
+      "lean_decl_count": 992,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1110,6 +1110,13 @@
             "isFinal_stdSimplexOne_one",
             "not_isFinal_stdSimplexOne_zero",
             "isFinal_constFunctor_stdSimplexOne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertexFilteredness.lean",
+          "decls": [
+            "exists_rightCone_of_isFinal",
+            "isKappaFiltered_of_isFinal"
           ]
         },
         {

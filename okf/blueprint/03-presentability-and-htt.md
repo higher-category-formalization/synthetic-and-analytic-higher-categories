@@ -52,6 +52,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean::IsKappaFiltered.extend_in_joinExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean::IsKappaFiltered.joinExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredUndercategories.lean::IsKappaFiltered.joinExtensions_point
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertexFilteredness.lean::exists_rightCone_of_isFinal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertexFilteredness.lean::isKappaFiltered_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::Idem
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::walkingIdempotentCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IdempotentSimplexAppend.lean::appendIdempotentBlock_map_cross
@@ -92,6 +94,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Join smallness (HTT Lem. 5.3.1.21) | The size counts nondegenerate simplices in all degrees and is strictly less than an infinite $\kappa$. | A nondegenerate join simplex is determined by two blocks, each empty or carrying a nondegenerate simplex. The resulting injection proves `IsKappaSmall.join`. |
 | **HTT-2** | Join reassociation and slice inclusions (HTT Lem. 5.3.1.21) | The two bracketings use the actual joins. | The associator carries the left pair inclusion to the join of the identity of the first factor and the inclusion of the middle factor. |
 | **HTT-2** | Filteredness of small-diagram undercategories (HTT Lem. 5.3.1.21) | The base diagram is $\kappa$-small in a $\kappa$-filtered quasicategory. | The actual simplicial undercategory is a quasicategory and its $\kappa$-small diagrams admit right-cone extensions. It is $\kappa$-filtered at the same cardinal. |
+| **HTT-2** | Filteredness from a final object (HTT Remark 5.3.1.17) | A quasicategory has a specified final vertex and $\kappa$ is regular. | Every diagram extends over its actual right cone with the specified apex. The quasicategory is $\kappa$-filtered at every regular cardinal. |
 | **HTT-3** | $\infty$-Topoi, Giraud axioms, descent, flattening, reflective colimits, Artin gluing & marked localization | Deeply seeded in `rzk-formalizations`: `descend-classified-cocartesian-family` (`34`), `localization-total-type-at-lifted-marks` (`38`), `grothendieck-localization-of-descent-total` (`46`), `is-equiv-flattening-comparison` (`66`), `is-equiv-flattening-sequential-colimit-comparison` (`82`), `grothendieck-localization-of-descent-total-from-representable-rezk-target-tests` (`96`), `is-equiv-gap-of-canonical-pushout-descent-left` (`99e`), common-apex pullbacks for the canonical projection along both composites (`99x`), `is-rezk-artin-gluing` (`99f`), `artin-gluing-into-arrows-preserves-colimits` (`99i`), `realised-reflective-sequential-colimit-has-reflection-property` (`99m`) | Left-exact localizations of $\mathcal{P}(\mathcal{C})$ + Čech descent |
 
 ## Dependencies
