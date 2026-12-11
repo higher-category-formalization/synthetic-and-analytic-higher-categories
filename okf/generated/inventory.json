@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 161,
-      "lean_decl_count": 1090,
+      "lean_decl_count": 1091,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2256,7 +2256,8 @@
           "decls": [
             "rlp_monomorphisms_joinExtensionsRelativeComparison_of_pushout_lifting",
             "rlp_monomorphisms_joinExtensionsRelativeComparison_of_rightAnodyne",
-            "rlp_monomorphisms_joinExtensionsRelativeComparison_of_anodyne"
+            "rlp_monomorphisms_joinExtensionsRelativeComparison_of_anodyne",
+            "rlp_monomorphisms_joinExtensionsRelativeComparison_of_rlp_monomorphisms"
           ]
         },
         {
