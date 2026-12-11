@@ -608,3 +608,4 @@ updated: "2026-12-11"
 - Proved two cancellation laws for all-monomorphism lifting used in Cartesian triangle cancellation. [lean-formalizations#391](https://github.com/higher-category-formalization/lean-formalizations/pull/391)
 - Transposed actual relative weighted lifting tests, including both pullback legs and both lift equations. [lean-formalizations#392](https://github.com/higher-category-formalization/lean-formalizations/pull/392)
 - Proved the four-way Kan criterion of HTT 1.2.5.1 in the Book, including both actual one-sided horn tests in all positive dimensions. [higher-topos-theory#72](https://github.com/higher-category-formalization/higher-topos-theory/pull/72)
+- Proved that left and right fibrations over Kan complexes are Kan fibrations in the Book, covering HTT Lemma 2.1.3.3 and its dual. [higher-topos-theory#73](https://github.com/higher-category-formalization/higher-topos-theory/pull/73)

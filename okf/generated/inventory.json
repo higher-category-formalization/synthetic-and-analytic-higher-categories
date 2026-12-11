@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 60,
-      "lean_decl_count": 637,
+      "lean_file_count": 61,
+      "lean_decl_count": 644,
       "rzk_files": [],
       "lean_files": [
         {
@@ -717,6 +717,18 @@
             "isRightFibration_iff_op_isLeftFibration",
             "doubleOppositeArrowIso",
             "isLeftAnodyne_iff_op_isRightAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OneSidedFibrationsKanBase.lean",
+          "decls": [
+            "boundaryZeroIsInitial",
+            "boundaryOneDesc",
+            "exists_vertex_lift_of_trivial_composite",
+            "exponentRestriction_trivial",
+            "hasLiftingProperty_anodyne_of_kanComplexes",
+            "fibration_of_isLeftFibration_of_kanComplex",
+            "fibration_of_isRightFibration_of_kanComplex"
           ]
         },
         {
