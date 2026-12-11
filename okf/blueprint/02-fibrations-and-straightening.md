@@ -41,6 +41,7 @@ rzk_refs:
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::leftFibrations
   - external/higher-topos-theory/HigherToposTheory/Chapter2/NerveLeftFibrations.lean::cofiberedInGroupoids_iff_isLeftFibration_nerveMap
+  - external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyGroupoids.lean::exists_edge_lift_of_leftTwoHorn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftFibrations_iff_op_rightFibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftAnodyneExtensions_iff_op_rightAnodyneExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftRightFibrations.lean::rightFibrations
