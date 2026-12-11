@@ -1316,7 +1316,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 384,
-      "lean_decl_count": 3081,
+      "lean_decl_count": 3086,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5597,11 +5597,13 @@
             "eComp_ι",
             "ι",
             "exists_extMap",
-            "extMap",
-            "ι_extMap",
             "eId_extMap",
             "eComp_extMap",
+            "extension",
+            "extension_ι",
             "exists_extension",
+            "map_eq_of_eq",
+            "exists_extension_over",
             "range_functor_δ_map_le_hornHom",
             "δ",
             "δ_obj",
@@ -5724,7 +5726,11 @@
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerve/Quasicategory.lean",
-          "decls": []
+          "decls": [
+            "exists_hornThickening_desc",
+            "map",
+            "innerFibration_map"
+          ]
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonColimits.lean",
