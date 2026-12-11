@@ -9007,8 +9007,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 46,
-      "lean_decl_count": 786,
+      "lean_file_count": 48,
+      "lean_decl_count": 822,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9212,6 +9212,8 @@
             "Judgment.substTerm",
             "Expr.renameTerm_as_subst",
             "Expr.substTerm_lift_rename",
+            "Expr.pathBinder_substTerm",
+            "Expr.forPath_afterTerm",
             "Expr.substTerm_single_after",
             "Expr.substCube_single_after_term",
             "CheckedContext.annotationScope",
@@ -9236,6 +9238,10 @@
             "substitutionAction",
             "Derivable.substTerm",
             "CheckedTermSubst.single",
+            "Derivable.idPathBinder",
+            "CheckedTermSubst.compose",
+            "Expr.pathBinder_single",
+            "CheckedTermSubst.forPath",
             "Derivable.piBetaRhs",
             "Derivable.conversionScopeAux",
             "Derivable.conversionScope"
@@ -9246,6 +9252,12 @@
           "decls": [
             "Derivable.sigmaSndBetaRhs",
             "Derivable.sigmaPairSndBeta"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Identity.lean",
+          "decls": [
+            "Derivable.idMotiveInstance"
           ]
         },
         {
@@ -9296,6 +9308,9 @@
             "Context.withFace",
             "Context.withTerm",
             "TermSubst.single",
+            "Expr.pathBinder",
+            "Context.withPath",
+            "TermSubst.forPath",
             "TermSubst.single_scoped",
             "Derivable",
             "CheckedContext",
@@ -9353,6 +9368,8 @@
             "CheckedTelescope.substCube",
             "ShapeContextMap",
             "ShapeContextMap.withTerm",
+            "Expr.pathBinder_substCube",
+            "ShapeContextMap.withPath",
             "ShapeContextMap.withFace",
             "ShapeContextMap.mapEntails",
             "ShapeContextMap.withGuard",
@@ -9363,6 +9380,7 @@
             "ShapeContextMap.mapExprScope",
             "Expr.substCube_inst",
             "Tope.subst_inst",
+            "Expr.forPath_substCube",
             "Expr.substTerm_single_substCube",
             "Judgment.reindexCube",
             "Derivable.reindexCube",
@@ -9878,6 +9896,34 @@
             "pairTyping",
             "sndBeta",
             "varLookup"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/identity/Examples.lean",
+          "decls": [
+            "limits",
+            "emptyContext",
+            "U₀",
+            "aftera",
+            "aftery",
+            "afterd",
+            "Γ",
+            "zero",
+            "one",
+            "emptyChecked",
+            "aChecked",
+            "yChecked",
+            "dChecked",
+            "checked",
+            "domain",
+            "anchor",
+            "endpoint",
+            "path",
+            "startValue",
+            "pathBinder",
+            "motiveContext",
+            "family",
+            "transport"
           ]
         },
         {
