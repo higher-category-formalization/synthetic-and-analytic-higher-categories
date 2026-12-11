@@ -1019,8 +1019,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 327,
-      "lean_decl_count": 2590,
+      "lean_file_count": 328,
+      "lean_decl_count": 2593,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1657,6 +1657,14 @@
             "rowZeroSimplicialHomMap_comp",
             "rowZeroOnCompleteSegalSpacesEnrichedFunctor",
             "rowZeroOnCompleteSegalSpacesEnrichedFunctor_map_vertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroIsofibrations.lean",
+          "decls": [
+            "rowZero_hasLiftingProperty_of_relativeHorizontalRestriction",
+            "rowZero_quasicategoryIsofibrations_of_isReedyFibration",
+            "rowZeroOnCompleteSegalSpaces_map_quasicategoryIsofibrations"
           ]
         },
         {
