@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 190,
-      "lean_decl_count": 1331,
+      "lean_file_count": 191,
+      "lean_decl_count": 1335,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1328,6 +1328,15 @@
             "boundaryToLastHorn",
             "boundaryToLastHorn_comp_",
             "IsKappaFiltered.extend_boundaryToLastHorn"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredCategoricalEquivalence.lean",
+          "decls": [
+            "exists_coherentIso_of_isomorphic_vertices",
+            "exists_extension_of_functionSpaceIsoClass_eq",
+            "mono_rightConeInclusion",
+            "isKappaFiltered_iff_of_categoricalEquivalence"
           ]
         },
         {

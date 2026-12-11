@@ -43,6 +43,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered.of_retract
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::IsKappaFiltered.of_le
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean::isKappaFiltered_iff_of_iso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredCategoricalEquivalence.lean::isKappaFiltered_iff_of_categoricalEquivalence
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredCategoricalEquivalence.lean::exists_extension_of_functionSpaceIsoClass_eq
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredVertexCones.lean::IsKappaFiltered.exists_commonTarget
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::isKappaSmall_const_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/DiscreteDiagrams.lean::constHomEquiv
@@ -102,6 +104,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Degenerate blocks in joins (HTT Def. 1.2.8.1 and Lem. 5.3.1.21) | Ordinary block degeneracy is Mathlib simplicial-set degeneracy. | A degeneration in either factor of a cut makes the corresponding simplex of the actual join degenerate. The other block can be empty. |
 | **HTT-2** | Join smallness (HTT Lem. 5.3.1.21) | The size counts nondegenerate simplices in all degrees and is strictly less than an infinite $\kappa$. | A nondegenerate join simplex is determined by two blocks, each empty or carrying a nondegenerate simplex. The resulting injection proves `IsKappaSmall.join`. |
 | **HTT-2** | Join reassociation and slice inclusions (HTT Lem. 5.3.1.21) | The two bracketings use the actual joins. | The associator carries the left pair inclusion to the join of the identity of the first factor and the inclusion of the middle factor. |
+| **HTT-2** | Categorical invariance of filteredness (HTT Remark 5.3.1.11) | A categorical equivalence of quasicategories, with the cardinal and simplicial sizes in independent universes. | It preserves and reflects $\kappa$-filteredness. Lifting a coherent isomorphism along restriction adjusts the cone to agree exactly on the original diagram. |
 | **HTT-2** | Filteredness of small-diagram undercategories (HTT Lem. 5.3.1.21) | The base diagram is $\kappa$-small in a $\kappa$-filtered quasicategory. | The actual simplicial undercategory is a quasicategory and its $\kappa$-small diagrams admit right-cone extensions. It is $\kappa$-filtered at the same cardinal. |
 | **HTT-2** | Boundary diagrams in filtered quasicategories (HTT Lemma 5.3.1.14, forward implication) | The target is `κ`-filtered. | Every standard boundary diagram extends over the actual last outer horn of the next simplex with equality on its base boundary. This includes the empty boundary. |
 | **HTT-2** | Filteredness from a final object (HTT Remark 5.3.1.17) | A quasicategory has a specified final vertex and $\kappa$ is regular. | Every diagram extends over its actual right cone with the specified apex. The quasicategory is $\kappa$-filtered at every regular cardinal. |
