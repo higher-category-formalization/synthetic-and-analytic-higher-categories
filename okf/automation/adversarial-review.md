@@ -84,7 +84,7 @@ The adversarial reviewer posts a structured comment on the PR/Issue containing:
 
 | Verdict | Labels Applied | Next Action | Human Needed? |
 |---|---|---|---|
-| **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: **agent-autonomous merge** into child `main` → **Lane E (Integrator)** → close Issue (`status:done`). File any non-blocking follow-ups as `kind:debt`. | **No** |
+| **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: **agent-autonomous merge** into child `main` → **Lane E (Integrator)** → close Issue (`status:done`). Label engineering follow-ups `kind:debt` and suspected errors in the cited source `source:erratum`. | **No** |
 | **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds). | **No** |
 | **`ESCALATE_TO_HUMAN`** | `review:needs-human` | Pause merge and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
 

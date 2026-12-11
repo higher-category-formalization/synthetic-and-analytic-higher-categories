@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -42,6 +42,7 @@ All claimable tasks live as **GitHub Issues** in `higher-category-formalization/
   - `kind:debt` — Non-blocking engineering, refactor, or API-equivalence debt (never blocks other lanes; closed when resolved or by human decision).
   - `kind:policy` — Architecture / repository-boundary / formalization-direction decisions.
   - `kind:book-proposal` — Candidate books, papers, or features (with starter prompt) for contributors/orchestrators to pick up.
+- **Source errors**: Use `source:erratum` for a suspected or confirmed error in a cited mathematical statement, proof, or transcription. Cite the affected edition and passage so readers can distinguish the original from a transcription. A standalone report takes this label and its track. Keep `kind:work-unit` on a claimable investigation or counterexample. Reserve `kind:debt` for engineering follow-ups.
 - **Lane**: `lane:rzk`, `lane:lean`, `lane:core`, `lane:blueprint`, `lane:integrator`
 - **Status**: `status:ready`, `status:claimed`, `status:in-review`, `status:blocked`, `status:done`
 - **Review**: `review:adversarial-pending`, `review:adversarial-passed`, `review:changes-requested`, `review:needs-human`
