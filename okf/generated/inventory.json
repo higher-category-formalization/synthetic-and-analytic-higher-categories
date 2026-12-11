@@ -485,7 +485,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 178,
-      "lean_decl_count": 1212,
+      "lean_decl_count": 1217,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2468,7 +2468,12 @@
             "suspensionSpanCoconeFiber",
             "suspensionSpanCoconeFiberToFirst",
             "suspensionSpanCoconeFiberToSecond",
-            "isPullback_suspensionSpanCoconeFiber"
+            "isPullback_suspensionSpanCoconeFiber",
+            "fibration_suspensionSpanCoconeFiberToFirst",
+            "fibration_suspensionSpanCoconeFiberToSecond",
+            "leftMappingSpaceOverEdge_kanComplex",
+            "suspensionSpanCoconeFiber_kanComplex",
+            "exists_suspensionCoconeRepresentableKanPullback"
           ]
         },
         {
@@ -2592,8 +2597,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 177,
-      "rzk_decl_count": 1783,
+      "rzk_file_count": 178,
+      "rzk_decl_count": 1786,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5440,6 +5445,15 @@
           "decls": [
             "represented-path-loop-arrow-basepoint-is-reverse-absorption",
             "represented-path-in-loop-square-via-precomposition-absorption"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzx-composite-precomposition-absorption.rzk.md",
+          "title": "Precomposition absorption for a composite",
+          "decls": [
+            "zero-factorization-at-canonical-initial-leg",
+            "whisker-zero-factorization-at-canonical-initial-leg",
+            "precompose-zero-morphism-composite"
           ]
         }
       ],
