@@ -871,8 +871,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 305,
-      "lean_decl_count": 2376,
+      "lean_file_count": 306,
+      "lean_decl_count": 2406,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1798,6 +1798,41 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianLastOuterHorn.lean",
           "decls": [
             "isCartesianEdge_iff_hasLift_lastOuterHorn"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianTriangleCounterexample.lean",
+          "decls": [
+            "triangleVertices",
+            "addedTriangleVertices",
+            "extraEdgeVertices",
+            "X",
+            "Y",
+            "hXY",
+            "q",
+            "mem_domain_iff",
+            "mem_base_iff",
+            "mem_domain_of_uses_three",
+            "not_mem_domain_of_visits_zero_one",
+            "visits_zero_one_of_not_mem_domain",
+            "ambient_mem",
+            "lifts_of_ambient_mem",
+            "face_mem_of_square",
+            "retained_face_visits_zero_one",
+            "q_inner",
+            "isCartesianEdge_of_target_three",
+            "e01",
+            "e12",
+            "e02",
+            "e12_marked",
+            "e02_marked",
+            "long02",
+            "long02_in_X",
+            "longX",
+            "e01_X_eq_",
+            "ends_at_two",
+            "e01_not_marked",
+            "exists_innerFibration_cartesian_triangle_cancellation_counterexample"
           ]
         },
         {
