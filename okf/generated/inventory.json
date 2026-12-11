@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 231,
-      "lean_decl_count": 1731,
+      "lean_file_count": 232,
+      "lean_decl_count": 1734,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1185,6 +1185,14 @@
             "isCocartesianEdge_of_leftFibrations",
             "cocartesianFibrations_of_leftFibrations",
             "leftFibrations_iff_cocartesianFibrations_and_all_edges"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianInverseEdges.lean",
+          "decls": [
+            "isCocartesianEdge_of_invStruct",
+            "isCocartesianEdge_const",
+            "cocartesianFibrations_of_isTerminal"
           ]
         },
         {
