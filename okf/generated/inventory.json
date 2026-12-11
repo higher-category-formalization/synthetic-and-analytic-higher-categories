@@ -845,8 +845,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 300,
-      "lean_decl_count": 2250,
+      "lean_file_count": 301,
+      "lean_decl_count": 2258,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3783,6 +3783,19 @@
             "limitConeApexRestrictionAtVertex",
             "rlp_limitConeApexRestrictionAtVertex",
             "exists_limitConeRepresentableComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableYonedaMapping.lean",
+          "decls": [
+            "representableRightMapSpace",
+            "representableRightMapEvaluation",
+            "rlp_monomorphisms_representableRightMapEvaluation",
+            "isIso_representableRightMapEvaluation_classOf",
+            "representableLeftMapSpace",
+            "representableLeftMapEvaluation",
+            "rlp_monomorphisms_representableLeftMapEvaluation",
+            "isIso_representableLeftMapEvaluation_classOf"
           ]
         },
         {
