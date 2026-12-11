@@ -778,8 +778,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 283,
-      "lean_decl_count": 2094,
+      "lean_file_count": 284,
+      "lean_decl_count": 2103,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1076,6 +1076,20 @@
             "horn.hom_to_const_eq",
             "horn.constHomEquiv",
             "fibration_of_const"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/HorizontalCotensorWeights.lean",
+          "decls": [
+            "horizontalExternalProductAssoc",
+            "verticalSimplexAdjunction_homEquiv_map",
+            "horizontalCotensorWeightEquiv",
+            "horizontalExternalProductAssoc_hom_vertical",
+            "horizontalExternalProductAssoc_hom_weight",
+            "horizontalCotensorWeightEquiv_vertical",
+            "horizontalCotensorWeightEquiv_weight",
+            "horizontalWeightedLimitCotensorIso",
+            "horizontalWeightedLimitCotensorIso_restriction"
           ]
         },
         {
