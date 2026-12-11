@@ -450,7 +450,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 164,
-      "lean_decl_count": 1123,
+      "lean_decl_count": 1126,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1506,7 +1506,10 @@
             "yonedaEquiv_opEdgeMap",
             "reverse_initialStandardEdge",
             "opHornIso_at_reversedIndex",
-            "exists_lastOuterHornExtension_of_invStruct"
+            "initialEdge_invStruct_of_op",
+            "exists_lastOuterHornExtension_of_invStruct",
+            "hasLift_lastOuterHorn_of_invStruct",
+            "finalEdge_coherentIso_invHomId"
           ]
         },
         {
