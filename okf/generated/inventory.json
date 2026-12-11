@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 198,
-      "lean_decl_count": 1414,
+      "lean_file_count": 199,
+      "lean_decl_count": 1417,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1548,6 +1548,14 @@
             "firstOuterHornPrismCorner_eq",
             "hasLift_firstOuterHorn_of_edge",
             "hasLift_firstOuterHornPrism_of_invStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedEdgeKanCriterion.lean",
+          "decls": [
+            "rlp_monomorphisms_internalHomComparison_iff_sectionSpaceRestriction",
+            "rlp_monomorphisms_terminalEndpointComparison_iff_edgeSectionEvaluation",
+            "fibration_iff_rlp_monomorphisms_edgeSectionEvaluation_target"
           ]
         },
         {
