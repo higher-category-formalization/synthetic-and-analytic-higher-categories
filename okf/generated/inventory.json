@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 197,
-      "lean_decl_count": 1411,
+      "lean_file_count": 198,
+      "lean_decl_count": 1414,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1427,6 +1427,14 @@
             "exists_upperBound_of_isKappaFiltered_nerve",
             "isKappaFiltered_nerve_of_upperBounds",
             "isKappaFiltered_nerve_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredQuasicategoryColimits.lean",
+          "decls": [
+            "exists_factor_of_finite",
+            "quasicategory_of_filtered_isColimit",
+            "isFiltered_of_filtered_isColimit"
           ]
         },
         {
