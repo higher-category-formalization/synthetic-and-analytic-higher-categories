@@ -114,6 +114,8 @@ The profile records the pinned grammar, flags, trust boundaries, and rule-by-rul
 
 The matched optimized Rzk comparison recorded a stall at module 115 after the invariant-conversion fix. The explicit diagonal-chart retraction proof allowed that checker to finish all 243 formalizations modules. An experimental build sharing invariant comparisons passed the original 243 formalizations modules and 33 organizational sHoTT modules, with output identical to v0.11.4 and the expected decisions on the pinned variance and modal controls. CI uses the published v0.11.4 binary. [Comparison](https://github.com/higher-category-formalization/rzk-formalizations/pull/105) · [Retraction proof](https://github.com/higher-category-formalization/rzk-formalizations/pull/106) · [Candidate build and results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/760#issuecomment-7636701638)
 
+The pinned source crosswalk records which Core rules and model witnesses exist for each release feature. Matched fixture runs isolate the invariant conversion fix and the modal eliminator and coverage changes. The two modal cases still need Core replay. The organizational fork and the vendored sHoTT keep separate pins and assumption ledgers. [Source crosswalk and reproduction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/682#issuecomment-7638456687)
+
 ### Covariant Yoneda evaluation in complete Segal spaces
 
 | Synthetic declaration | Analytic target | Model and hypotheses |
