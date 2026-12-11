@@ -2813,8 +2813,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 184,
-      "rzk_decl_count": 1807,
+      "rzk_file_count": 185,
+      "rzk_decl_count": 1810,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5727,6 +5727,15 @@
             "path-in-homotopy-fiber-from-source-path",
             "precompose-representable-fiber-data",
             "equiv-hom-fiber-precomposition"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzze-boundary-at-test.rzk.md",
+          "title": "Precomposition of the pointed boundary",
+          "decls": [
+            "append-loop-before-basepoint-change",
+            "precompose-pointed-fiber-boundary",
+            "represented-chosen-loop-boundary-at-test"
           ]
         }
       ],
