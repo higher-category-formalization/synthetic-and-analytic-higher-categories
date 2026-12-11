@@ -712,8 +712,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 274,
-      "lean_decl_count": 2002,
+      "lean_file_count": 275,
+      "lean_decl_count": 2010,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1827,6 +1827,7 @@
             "pointSectionSpaceIso",
             "pointSectionSpaceIso_hom_fst",
             "pointSectionSpaceIso_hom_snd",
+            "pointSectionEvaluation",
             "edgeSectionEvaluation",
             "initialVertexHornIso",
             "leftAnodyneExtensions_initialEndpoint",
@@ -1835,6 +1836,7 @@
             "kanComplex_standardPoint",
             "fibration_edgeSectionEvaluation_target",
             "rightAnodyneExtensions_terminalEndpoint",
+            "rlp_monomorphisms_pointSectionEvaluation_of_rightAnodyne",
             "rlp_monomorphisms_edgeSectionEvaluation_target_of_rightFibrations",
             "fibration_edgeSectionEvaluation_source_of_rightFibrations",
             "coherentEndpoint_comp_whiskerRight",
@@ -1846,6 +1848,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransport.lean",
           "decls": [
             "comp_pointCotensorNatIso_hom_app",
+            "pointSectionEvaluation_fst_eq_family",
             "edgeSectionEvaluation_fst_eq_family",
             "exists_section_edgeSectionEvaluation_source",
             "exists_edgeTransport_coherentHomotopy_of_sections"
@@ -3077,6 +3080,16 @@
             "leftJoinExtensionsProjection_app_identity",
             "lastOuterHornFinalEdge_eq_join",
             "isFinal_pointOvercategoryIdentity"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointOvercategoryYoneda.lean",
+          "decls": [
+            "pointOvercategoryIdentity_comp_projection",
+            "pointOvercategorySectionEvaluation",
+            "rlp_monomorphisms_pointOvercategorySectionEvaluation",
+            "pullback_fst_after_point_cast",
+            "pointOvercategorySectionEvaluation_fst_eq_family"
           ]
         },
         {
