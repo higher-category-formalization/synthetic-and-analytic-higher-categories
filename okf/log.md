@@ -737,3 +737,4 @@ updated: "2026-12-12"
 - Reconciled the pinned source profile with the invariant and modal fixes, matching the same fixture bytes across release, intermediate and postfix checkers. [#682](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/682#issuecomment-7638456687)
 - Constructed the enriched collage endpoint square and identified the image of the distinguished mixed edge. [lean-formalizations#462](https://github.com/higher-category-formalization/lean-formalizations/pull/462)
 - Constructed functorial Kan replacement and proved that its homotopy functor preserves finite products and transports simplicial enrichment. [lean-formalizations#463](https://github.com/higher-category-formalization/lean-formalizations/pull/463)
+- Proved naturality of the enriched collage bridge on full simplicial homs. [lean-formalizations#464](https://github.com/higher-category-formalization/lean-formalizations/pull/464)
