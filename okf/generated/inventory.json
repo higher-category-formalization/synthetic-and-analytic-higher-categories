@@ -2017,8 +2017,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 157,
-      "rzk_decl_count": 1679,
+      "rzk_file_count": 158,
+      "rzk_decl_count": 1695,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4641,6 +4641,28 @@
             "segal-pentagon-short-path",
             "segal-pentagon-long-path",
             "segal-associator-pentagon"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md",
+          "title": "Horizontal pasting of representable pullback squares",
+          "decls": [
+            "paste-two-path-squares",
+            "rotate-left-pentagon-paths",
+            "rotate-right-pentagon-paths",
+            "naturality-of-homotopy-with-specified-path-actions",
+            "equal-quintuple-paths-from-commuting-squares",
+            "ap-quintuple-concat",
+            "reassociate-triple-with-tail",
+            "reassociate-pasted-restriction-path",
+            "reassociate-outer-restriction-path",
+            "horizontal-pasting-square-path",
+            "horizontal-pasting-left-restriction",
+            "horizontal-pasting-composite-restriction",
+            "horizontal-pasting-outer-restriction",
+            "horizontal-pasting-restriction-path",
+            "horizontal-pasting-restrictions-with-leg-paths",
+            "iff-left-outer-representable-pullbacks"
           ]
         }
       ],
