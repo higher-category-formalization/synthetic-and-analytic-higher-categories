@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 30,
-      "lean_decl_count": 242,
+      "lean_decl_count": 243,
       "rzk_files": [],
       "lean_files": [
         {
@@ -318,7 +318,8 @@
           "decls": [
             "isIso_homMk_iff_nonempty_invStruct",
             "exists_left_inverse_with_invertible_image",
-            "isIso_homMk_of_isLeftFibration"
+            "isIso_homMk_of_isLeftFibration",
+            "exists_equivalence_lift_at_target_of_isLeftFibration"
           ]
         },
         {
