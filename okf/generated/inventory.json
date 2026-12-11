@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 79,
-      "lean_decl_count": 867,
+      "lean_file_count": 80,
+      "lean_decl_count": 888,
       "rzk_files": [],
       "lean_files": [
         {
@@ -48,6 +48,32 @@
             "factor_right_vertex",
             "cutLength_eq_of_factor",
             "augmentedOrdinalCutFactorization"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealization.lean",
+          "decls": [
+            "codiscreteSmall",
+            "objectsCodiscreteAdj",
+            "catObjectsPreservesColimits",
+            "degreewiseColimit",
+            "evalObjects",
+            "objectDiagramIso",
+            "objectCocone",
+            "objectCoconeIsColimit",
+            "colimitObjectIso",
+            "colimitObjectIso_hom_ι",
+            "colimitObjectIso_naturality",
+            "colimitFixedObjects",
+            "assembledColimit",
+            "colimitComparison",
+            "simplicialCategoryColimitCocone",
+            "degreewiseCoconeIsColimit",
+            "simplicialCategoryColimitCoconeIsColimit",
+            "coherentRealization",
+            "restrictedNerveIso",
+            "coherentRealizationAdjunction",
+            "coherentRealizationStdSimplexIso"
           ]
         },
         {
