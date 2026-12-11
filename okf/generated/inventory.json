@@ -1940,8 +1940,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 155,
-      "rzk_decl_count": 1665,
+      "rzk_file_count": 156,
+      "rzk_decl_count": 1671,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4538,6 +4538,18 @@
             "Δ⁴",
             "four-simplices-on-spine",
             "four-simplex-on-spine-is-segal"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzb-segal-associator-spine-comparisons.rzk.md",
+          "title": "Associators with specified spine comparisons",
+          "decls": [
+            "compare-composite-with-triangle",
+            "zig-zag-with-comparison-prefixes",
+            "tetrahedron-long-edge",
+            "compare-left-bracketing-to-tetrahedron",
+            "compare-right-bracketing-to-tetrahedron",
+            "associator-via-tetrahedron-with-spine-comparisons"
           ]
         }
       ],
