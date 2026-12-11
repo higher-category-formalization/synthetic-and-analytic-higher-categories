@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 156,
-      "lean_decl_count": 1056,
+      "lean_file_count": 157,
+      "lean_decl_count": 1060,
       "rzk_files": [],
       "lean_files": [
         {
@@ -465,6 +465,15 @@
             "coherentNerve_isReedyFibrant_of_categoricalFibrant",
             "coherentNerve_isSegalSpace_of_categoricalFibrant",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveKanLevels.lean",
+          "decls": [
+            "kanComplex_ordinalGroupoidSingular_of_kanComplex",
+            "kanComplex_ordinalGroupoidSingular_of_quasicategory",
+            "coherentNerve_weightedLimit_kanComplex",
+            "coherentNerve_level_kanComplex"
           ]
         },
         {
