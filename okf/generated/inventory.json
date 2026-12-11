@@ -471,7 +471,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 172,
-      "lean_decl_count": 1165,
+      "lean_decl_count": 1169,
       "rzk_files": [],
       "lean_files": [
         {
@@ -843,6 +843,10 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizIsofibrations.lean",
           "decls": [
+            "hasLiftingProperty_leibnizCotensor_comm",
+            "stdSimplexZeroTensorIso",
+            "hasLiftingProperty_coherentSource_leibnizCotensor_boundaryZero",
+            "quasicategoryIsofibrations_leibnizCotensor_of_positive_boundary",
             "quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration",
             "rlp_monomorphisms_leibnizCotensor_coherentSource_of_categoricalFibration"
           ]
