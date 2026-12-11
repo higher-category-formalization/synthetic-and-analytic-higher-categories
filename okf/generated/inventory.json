@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 235,
-      "lean_decl_count": 1742,
+      "lean_decl_count": 1746,
       "rzk_files": [],
       "lean_files": [
         {
@@ -660,12 +660,16 @@
             "nerveParameterInput",
             "nerveParameterInput_fst",
             "nerveParameterInput_snd",
+            "nerveParameterInput_counit",
             "coherentNerveSimplicialHomMap_parameter",
             "uncurry_lift_comp",
             "nerveParameterInput_pair",
             "rowZero_homEquiv_lift",
             "coherentNerveSimplicialHomMap_comp",
-            "coherentNerveSimplicialHomMap_curry'"
+            "coherentNerveSimplicialHomMap_curry'",
+            "coherentNerveSimplicialHomMap_comp_mappingSpaceIso",
+            "coherentNerveSimplicialHomRetraction",
+            "coherentNerveSimplicialHomMap_comp_retraction"
           ]
         },
         {
