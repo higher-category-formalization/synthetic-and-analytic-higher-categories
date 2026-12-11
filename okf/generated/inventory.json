@@ -9037,8 +9037,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 48,
-      "lean_decl_count": 822,
+      "lean_file_count": 49,
+      "lean_decl_count": 874,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9607,6 +9607,40 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Semantics/CoercionCoherence.lean",
+          "decls": [
+            "DisplayHom",
+            "ext",
+            "id",
+            "comp",
+            "id_comp",
+            "comp_id",
+            "comp_assoc",
+            "forget",
+            "pullback",
+            "pullback_id",
+            "pullback_comp",
+            "reindexedForget",
+            "pullback_forget",
+            "ForgettingPath",
+            "ForgettingChain",
+            "append",
+            "append_nil",
+            "append_assoc",
+            "denote",
+            "denote_append",
+            "denoteReindexed",
+            "denote_pullback",
+            "denote",
+            "chain",
+            "denote_eq_chain",
+            "coherent",
+            "denote_pullback",
+            "RealizedForgetting",
+            "RealizedForgetting.path"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Semantics/Comprehension.lean",
           "decls": [
             "ArrowOver",
@@ -10038,7 +10072,30 @@
             "edge",
             "zeroVertex",
             "zeroMap",
-            "terminalLaws"
+            "terminalLaws",
+            "outerBoundary",
+            "innerBoundary",
+            "removeOuter",
+            "removeInner",
+            "chain",
+            "withIdentity",
+            "edgeInBoth",
+            "limits",
+            "cubeCtx",
+            "afterA",
+            "ctx",
+            "A",
+            "a",
+            "zeroGuard",
+            "outer",
+            "inner",
+            "afterAChecked",
+            "ctxChecked",
+            "typeForm",
+            "valueTyped",
+            "outerForm",
+            "innerForm",
+            "realized"
           ]
         },
         {
