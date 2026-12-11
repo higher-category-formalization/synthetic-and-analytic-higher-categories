@@ -38,6 +38,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Bounded.lean::Derivable.no_univ_self
   - external/rzk-lean-core/RzkCore/Instantiation.lean::SchemaInstance.check_iff
   - external/rzk-lean-core/RzkCore/Declarations.lean::checkDeclarations_sound
+  - external/rzk-lean-core/RzkCore/Certificate.lean::boundedCertifyingChecker
+  - external/rzk-lean-core/RzkCore/Certificate.lean::boundedDeclarationVerifier
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -81,7 +83,7 @@ Use [the live queue](https://github.com/higher-category-formalization/synthetic-
    - **Target concrete model** — Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
 3. **Transport Bridge**
-   - The [planned downstream Lake package](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/675) in `rzk-lean-core/Bridge` imports the core and a compatible pinned `lean-formalizations`. Lane B supplies reusable CSS APIs in the analytic foundation. Lane C assembles the concrete semantics and transport proofs downstream. Neither foundation imports the bridge.
+   - The downstream Lake package in `rzk-lean-core/Bridge` imports the core and a compatible pinned `lean-formalizations`. Its smoke checks exercise the simplicial functor laws, Reedy pullback theorem, and split comprehension interface. Lane B supplies reusable CSS APIs in the analytic foundation. Lane C assembles the concrete semantics and transport proofs downstream. [Bridge package](https://github.com/higher-category-formalization/rzk-lean-core/tree/3f873470525d9dd7a3ca81a918da12b8fc26ff21/Bridge)
    - Prove definition correspondences (`is-segal` ↔ Segal space, `is-rezk` ↔ Complete Segal space, `is-final`, `is-covariant`, pointwise Kan extensions) so synthetic proofs verified by `RzkCore` yield analytic theorems in CSS and (via Track 00 Joyal–Tierney comparison) in Mathlib Quasicategories.
 
 ### Source-to-model boundary
@@ -109,7 +111,7 @@ The comparison must identify the interpreted context extension for $C$ with $E\t
 | Direct unresolved dependency | Owner and evidence |
 |---|---|
 | Reedy fibrant bisimplicial sets, Segal maps and completeness | Lane B, [#3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3). The public `CompleteSegalSpace` uses Reedy fibrancy, the horizontal inner-horn restrictions, and Rezk completeness via the coherent isomorphism. The subsequent analytic API is the Reedy left-fibration predicate with initial-vertex comparisons, followed by the representable and evaluation map. [Lean PR #33](https://github.com/higher-category-formalization/lean-formalizations/pull/33) |
-| Derivation and sound interpretation of the evaluation term | Lane C, [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) then the checker and model work in [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). The first typing target is application in the dependent function type of `evid`, with `id-hom` inhabiting the endpoint-restricted shape function. The bounded fragment checks universe formation and variable typing. Validity arises from interpreted types, sections and equalities. Dependent application, shape application, certified checking and the fundamental soundness theorem are open. |
+| Derivation and sound interpretation of the evaluation term | Lane C, [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) then the checker and model work in [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). The first typing target is application in the dependent function type of `evid`, with `id-hom` inhabiting the endpoint-restricted shape function. The bounded checker replays universe formation and variable typing with explicit declaration dependencies. Validity arises from interpreted types, sections and equalities. Dependent and shape application, their certified replay, and the fundamental soundness theorem are open. |
 | Interpretation of the inverse and its homotopies | Lane C must cover `yon` (covariant transport), `evid-yon` (identity transport), and `yon-evid` (automatic covariant naturality and the Segal left-unit law, followed by two applications of function extensionality). This uses identity types and the Segal and covariant extension-type data. Lane A supplies the checked source and its proof dependencies. [Rzk proof](https://github.com/higher-category-formalization/rzk-shott/blob/8c509958c68246af44bc82c2a6d132c4612bc57a/src/simplicial-hott/09-yoneda.rzk.md) |
 | Identification of evaluation in the concrete model | Lanes B and C must establish the comparison square for the same interpreted judgment, after the definitions and interpreted terms above are available. |
 

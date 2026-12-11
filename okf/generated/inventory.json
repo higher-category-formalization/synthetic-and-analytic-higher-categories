@@ -8746,10 +8746,18 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 24,
-      "lean_decl_count": 355,
+      "lean_file_count": 28,
+      "lean_decl_count": 416,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
+          "decls": []
+        },
         {
           "path": "external/rzk-lean-core/RzkCore/Bounded.lean",
           "decls": [
@@ -8770,6 +8778,42 @@
             "dependentContext",
             "dependentChecked",
             "invalidContext"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Certificate.lean",
+          "decls": [
+            "CertificateReference",
+            "CertificateReference.use",
+            "BoundedCertificate",
+            "checkLevel",
+            "checkLevel_sound",
+            "universeType?",
+            "universeType?_sound",
+            "checkUniverseType",
+            "checkUniverseType_sound",
+            "checkTelescope",
+            "checkTelescope_sound",
+            "checkContext",
+            "checkContext_sound",
+            "noDependencies",
+            "DeclarationDependencies.append",
+            "ReplaySupport",
+            "ReplaySupport.left",
+            "CheckedReplay",
+            "CheckedReplay.closed",
+            "matchesLimits",
+            "replayReference",
+            "replay",
+            "ClosedReplay",
+            "replayClosed",
+            "boundedCertifyingChecker",
+            "BoundedDeclarationCertificate",
+            "replaySchemaReferences",
+            "BoundedDeclarationValid",
+            "CheckedBoundedDeclaration",
+            "replayDeclaration",
+            "boundedDeclarationVerifier"
           ]
         },
         {
@@ -9201,6 +9245,41 @@
         {
           "path": "external/rzk-lean-core/Semantics.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/certificates/Bounded.lean",
+          "decls": [
+            "empty",
+            "limits",
+            "dep",
+            "varGoal",
+            "varCert",
+            "goal",
+            "form",
+            "declaration",
+            "submit",
+            "first",
+            "later",
+            "useFirst",
+            "useLater",
+            "viaFirst",
+            "ordered",
+            "valued",
+            "premisedGoal",
+            "assumption",
+            "assumes",
+            "withNamed",
+            "badPremise",
+            "application",
+            "applicationZero",
+            "applicationOne",
+            "useApplicationZero",
+            "useApplicationOne",
+            "namedApplied",
+            "applications",
+            "rebound",
+            "useRebound"
+          ]
         },
         {
           "path": "external/rzk-lean-core/tests/soundness/cases/RejectSelfMembership.lean",
