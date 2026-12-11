@@ -8955,8 +8955,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 44,
-      "lean_decl_count": 753,
+      "lean_file_count": 46,
+      "lean_decl_count": 786,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9436,6 +9436,12 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/TopeElimination.lean",
+          "decls": [
+            "Derivable.recOrOfCert"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/UnitAndBottom.lean",
           "decls": [
             "Derivable.recBotOfCert"
@@ -9823,6 +9829,40 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/recor/Examples.lean",
+          "decls": [
+            "limits",
+            "U₀",
+            "left",
+            "right",
+            "cover",
+            "interval",
+            "afterA",
+            "aftera",
+            "Γ",
+            "choice",
+            "zero",
+            "one",
+            "intervalChecked",
+            "AChecked",
+            "aChecked",
+            "checked",
+            "AForm",
+            "aTyped",
+            "bTyped",
+            "emptyOverlap",
+            "typed",
+            "betaLeft",
+            "atZero",
+            "emptyPoint",
+            "onePoint",
+            "rightHeld",
+            "coverHeld",
+            "noLeft",
+            "edge"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/restriction/Examples.lean",
           "decls": [
             "limits",
@@ -9851,6 +9891,9 @@
             "guardedTyping",
             "active",
             "atZero",
+            "emptyPoint",
+            "onePoint",
+            "holdsAtOne",
             "noEntailment"
           ]
         },
