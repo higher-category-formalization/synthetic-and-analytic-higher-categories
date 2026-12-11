@@ -1056,8 +1056,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 331,
-      "lean_decl_count": 2602,
+      "lean_file_count": 332,
+      "lean_decl_count": 2604,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4160,6 +4160,13 @@
             "prefixPointJoinHornToHorn_ι",
             "prefixPointJoinBaseToHorn_ι",
             "prefixPointJoinHorn_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PresheafSlicePullback.lean",
+          "decls": [
+            "presheafSlicePullbackIso",
+            "presheafSlicePullback_isLeftAdjoint"
           ]
         },
         {
