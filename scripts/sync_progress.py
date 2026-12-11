@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
 """Render the hub's formalization dashboard from selected capstones and the HTT ledger."""
 
+import argparse
 import csv
+import json
 import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
+
+import issue_progress
+from rzk_progress import rzk_evidence
 
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOK = ROOT / "external" / "higher-topos-theory"
 LEDGER = "docs/ledger.csv"
 OUT = ROOT / "okf" / "generated" / "progress.md"
+SNAPSHOT = OUT.with_name("issue-progress.json")
 README = ROOT / "README.md"
 README_START = "<!-- formalization-progress:start -->"
 README_END = "<!-- formalization-progress:end -->"
@@ -165,10 +171,23 @@ def git_book(*args):
     return subprocess.check_output(["git", "-C", str(BOOK), *args], encoding="utf-8")
 
 
-def book_coverage():
+def hub_pins():
+    tree = subprocess.check_output(
+        ["git", "-C", str(ROOT), "ls-tree", "HEAD", "external/"], encoding="utf-8")
+    pins = {}
+    for entry in tree.splitlines():
+        mode, _, sha, path = entry.split(maxsplit=3)
+        if mode == "160000":
+            pins[Path(path).name] = sha
+    return pins
+
+
+def book_coverage(pin):
     if not (BOOK / ".git").exists():
         raise SystemExit("Initialize external/higher-topos-theory before generating progress.")
     revision = git_book("rev-parse", "HEAD").strip()
+    if revision != pin:
+        raise SystemExit("HTT checkout differs from Hub HEAD. Update the submodule before generating progress.")
     rows = csv.DictReader(git_book("show", f"{revision}:{LEDGER}").splitlines(keepends=True))
     chapters = defaultdict(Counter)
     for row in rows:
@@ -179,7 +198,15 @@ def book_coverage():
 
 
 def main():
-    revision, chapters = book_coverage()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--refresh-issues", action="store_true",
+                        help="Refresh Hub work queues via gh api before rendering")
+    args = parser.parse_args()
+    pins = hub_pins()
+    revision, chapters = book_coverage(pins.get("higher-topos-theory"))
+    # Finish collecting and validating before touching the last verified output.
+    snapshot = (issue_progress.collect() if args.refresh_issues else
+                json.loads(SNAPSHOT.read_text(encoding="utf-8")))
     milestones = [row for project in PROJECTS.values() for row in project]
     roadmap = progress(sum(status == "Complete" for _, _, status in milestones), len(milestones))
     readme = README.read_bytes()
@@ -193,7 +220,9 @@ def main():
         "",
         f"**Organization roadmap** {roadmap} of selected Blueprint milestones",
         "",
-        "[Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md)",
+        "[Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md)"
+        " · [Work queues and research](okf/generated/progress.md#work-queues)"
+        " · [Rzk evidence and example](okf/generated/progress.md#rzk-verification-evidence)",
         "",
     ]
     book_total = sum(chapters.values(), Counter())
@@ -205,21 +234,25 @@ def main():
         "---",
         "type: progress-dashboard",
         "title: Formalization Progress",
-        "description: Organization-wide Blueprint milestones, book roadmaps, and Lean coverage of the HTT source ledger.",
+        "description: Selected milestones, book coverage, project queues, proof advice and Rzk verification evidence.",
         "---",
         "",
         "# Formalization Progress",
+        "",
+        "[HTT ledger](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · "
+        "[Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · "
+        "[Book roadmaps](#book-and-source-roadmaps)",
         "",
         "## Organization roadmap",
         "",
         roadmap,
         "",
-        "This first edition counts the selected milestone rows below across"
+        "This score counts selected deliverables across"
         " [Blueprint tracks 00–05](../blueprint/index.md). Each row counts once."
         " Complete means its stated deliverable is formalized."
         " Partial means prerequisites or some of the deliverable are formalized."
         " Specified means a target has been documented. Open means the deliverable remains open."
-        " The Lean HTT book's ledger coverage appears separately below.",
+        " The percentages describe these rows only. Whole-book coverage and verification evidence appear separately.",
         "",
         "| Project | Selected milestones completed |",
         "| --- | --- |",
@@ -247,6 +280,9 @@ def main():
             f"| {label} | {progress(done, sum(counts.values()))} | {counts['proved']:,} | {counts['reused']:,} |"
         )
 
+    lines.append("")
+    lines += issue_progress.render(snapshot)
+    lines += rzk_evidence(pins)
     lines += book_roadmaps()
     lines += [
         "",
@@ -261,7 +297,10 @@ def main():
         for track, milestone, status in entries:
             lines.append(f"| {milestone} | {status} | [{track:02}](../blueprint/{TRACKS[track]}.md) |")
         lines.append("")
-    lines += ["Regenerate from the hub root with `python scripts/sync_progress.py`.", ""]
+    lines += ["Regenerate offline with `python scripts/sync_progress.py`. "
+              "Use `--refresh-issues` with authenticated GitHub CLI to replace the dated queue snapshot.", ""]
+    if args.refresh_issues:
+        SNAPSHOT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT.write_text("\n".join(lines), encoding="utf-8")
     README.write_bytes(before + newline.join(line.encode("utf-8") for line in summary) + after)
 

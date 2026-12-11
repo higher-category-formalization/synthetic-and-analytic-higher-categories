@@ -1,16 +1,18 @@
 ---
 type: progress-dashboard
 title: Formalization Progress
-description: Organization-wide Blueprint milestones, book roadmaps, and Lean coverage of the HTT source ledger.
+description: Selected milestones, book coverage, project queues, proof advice and Rzk verification evidence.
 ---
 
 # Formalization Progress
+
+[HTT ledger](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
 
 ## Organization roadmap
 
 `█████████▋░░░░░░░░░░` **48.1%** (13 / 27)
 
-This first edition counts the selected milestone rows below across [Blueprint tracks 00–05](../blueprint/index.md). Each row counts once. Complete means its stated deliverable is formalized. Partial means prerequisites or some of the deliverable are formalized. Specified means a target has been documented. Open means the deliverable remains open. The Lean HTT book's ledger coverage appears separately below.
+This score counts selected deliverables across [Blueprint tracks 00–05](../blueprint/index.md). Each row counts once. Complete means its stated deliverable is formalized. Partial means prerequisites or some of the deliverable are formalized. Specified means a target has been documented. Open means the deliverable remains open. The percentages describe these rows only. Whole-book coverage and verification evidence appear separately.
 
 | Project | Selected milestones completed |
 | --- | --- |
@@ -26,7 +28,7 @@ This first edition counts the selected milestone rows below across [Blueprint tr
 
 ## Higher Topos Theory in Lean
 
-Source: [HTT ledger at `a291ba8`](https://github.com/higher-category-formalization/higher-topos-theory/blob/a291ba869c125e3dca38c53d4801101774ba57c6/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
+Source: [HTT ledger at `b1b1681`](https://github.com/higher-category-formalization/higher-topos-theory/blob/b1b168143e46cac39a696f21f2067ebc9817ac5a/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
 
 | Scope | Coverage | Proved | Reused |
 | --- | --- | ---: | ---: |
@@ -39,6 +41,70 @@ Source: [HTT ledger at `a291ba8`](https://github.com/higher-category-formalizati
 | Chapter 6 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 297) | 0 | 0 |
 | Chapter 7 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 203) | 0 | 0 |
 | Appendix A | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 226) | 0 | 0 |
+
+## Work queues
+
+Hub snapshot **2026-12-12 03:15 JST**. Each work unit counts once in its lane. The last two columns count completed issues with `status:done` in rolling windows. Lane E also integrates changes without opening a work unit. Ready labels include released work on paused projects.
+
+| Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 4 | 0 | 0 | 0 | 102 | 104 |
+| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 7 | 2 | 1 | 1 | 471 | 501 |
+| [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 1 | 1 | 0 | 42 | 16 | 16 |
+| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 2 | 0 | 0 | 1 | 7 | 8 |
+| [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 0 | 0 | 2 | 0 | 0 | 0 |
+
+### Long-term projects
+
+Parent checkboxes describe different goals. They do not affect the roadmap score. Linked work may serve multiple projects. Check current handoffs before claiming a unit. The [snapshot](issue-progress.json) includes all matched issue numbers.
+
+| Tracker | Parent checklist | Linked work units | Mathematical focus |
+| --- | --- | --- | --- |
+| [Higher Algebra #29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) | HA-W1, HA-W3, HA-W5 checked (3/6) | [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) · Released [#549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549), [#634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634) | Compare the restored looped square ([#549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549)) and right mapping spaces ([#634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634)). W5 covers K-theory specifications. |
+| [Synthetic HTT #30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | No stage checked (0/4) | Ready [#733](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/733), [#734](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/734) | R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps ([#69](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/69), [#170](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/170)). |
+| [First transports #31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) | No stage checked (0/5) | Claimed [#736](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/736) · Ready [#683](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/683), [#684](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/684) · Blocked [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5), [#677](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/677), [#678](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/678) (+33) | Connect checked finality and Yoneda to their CSS targets ([#683](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/683), [#684](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/684)). |
+| [Full Rzk verification #530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) | 0/6 acceptance criteria checked · 19/71 child boxes checked | Claimed [#540](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/540) · In review [#668](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/668) · Ready [#539](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/539), [#664](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/664), [#667](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/667) (+2) · Blocked [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5), [#544](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/544), [#545](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/545) (+40) | Prove source-to-model soundness ([#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712)), replay both libraries ([#714](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714)) and export checked results ([#715](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/715)). |
+| [HTT library reuse #580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) | 2/6 migration steps checked | Ready [#13](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/13) | Use the pinned dependency ([#652](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/652)) and join comparison ([#655](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/655)) for new consumers. Track finality in [#13](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/13). |
+
+### Informal mathematical research
+
+Astra notes on open Lane C work units are proof advice. They confer no review verdict or formal credit.
+
+- [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5#issuecomment-7630157278) · Counterexample · The present variable denotation cannot realize two cumulative universe typings
+- [#551](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/551#issuecomment-7629649622) · Informal proof · Represent the specified boundary by a subfamily stable under every substitution
+- [#554](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/554#issuecomment-7630260230) · Conditional proof · The missing generator square follows from boundary representation
+- [#557](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/557#issuecomment-7630044290) · Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind
+- [#678](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/678#issuecomment-7629641223) · Informal proof · A sharp finite test for directed tope inclusions
+- [#680](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/680#issuecomment-7630165336) · Counterexample · A forgetting witness cannot determine its target type
+- [#681](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/681#issuecomment-7630266932) · Conditional proof · One generic lift gives substitution-stable based J for named motives
+- [#687](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/687#issuecomment-7630001182) · Informal proof · Moving horizontal guards admit shape products and pullback-stable branch gluing
+- [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690#issuecomment-7629822957) · Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations
+- [#691](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/691#issuecomment-7629781028) · Conditional proof · Distinct lift and forget paths agree on boundary-constrained codes
+- [#692](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/692#issuecomment-7630172266) · Informal proof · The guarded shape display realizes point and dependent elimination
+- [#695](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/695#issuecomment-7629945989) · Informal proof · A two-sort model for mixed lattice terms with a sharp finite test
+- [#696](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/696#issuecomment-7629775717) · Informal proof · The free-standing restriction over a horizontal face is a small Reedy display
+- [#700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/700#issuecomment-7629829270) · Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice
+- [#702](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/702#issuecomment-7630007055) · Counterexample · A sharp endpoint cover can fail on the generic edge even when both endpoint conversions compute
+- [#704](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/704#issuecomment-7630255475) · Partial result · Indexed vectors and nonrecursive path signatures in Reedy displays
+- [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706#issuecomment-7630085100) · Conditional proof · A pointed comparison identifies Yoneda evaluation in every simplicial degree
+- [#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707#issuecomment-7630089798) · Conditional proof · Vertexwise finality supplies a coherent source witness and the correct functor hom
+- [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709#issuecomment-7629960837) · Conditional proof · Why the simplicial model alone cannot supply a nondegenerate externally tiny interval
+- [#711](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/711#issuecomment-7630039167) · Conditional proof · Realizing the assumptions reported at one root suffices for its checked dependency history
+
+## Rzk verification evidence
+
+The roadmap percentage counts **Complete** deliverables among selected milestones. Each row below needs its own evidence. **Unknown** means evidence is missing or stale, **outside fragment** means a rule is unsupported, and **conditional** identifies a result that depends on stated assumptions.
+
+**Directed univalence.** The example is [`S-is-rezk-II`](https://github.com/higher-category-formalization/rzk-shott/blob/76c5b0cbd3e708e7d65eddeaaaee31a09c0332ae/src/triangulated/05-diruniv.rzk.md#L2596) in the organizational `rzk-shott` fork at `76c5b0c`. It uses [`FunExt`, `WeakFunExt` and `ExtExt`](https://github.com/higher-category-formalization/rzk-shott/blob/76c5b0cbd3e708e7d65eddeaaaee31a09c0332ae/src/triangulated/05-diruniv.rzk.md#L8-L10). The corpus also postulates [`rar`](https://github.com/higher-category-formalization/rzk-shott/blob/76c5b0cbd3e708e7d65eddeaaaee31a09c0332ae/src/triangulated/01-tiny.rzk.md#L43). The full dependency and assumption audit remains open in [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709).
+
+| Stage | Evidence for this declaration |
+| --- | --- |
+| Upstream typecheck | **Passed**. [Rzk v0.11.4](https://github.com/higher-category-formalization/rzk-shott/actions/runs/48761740828/job/149903147210) checked all 33 modules without `--allow-holes` at [this pin](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/542#issuecomment-7622617696). |
+| Optional RSTT diagnostic | **Unknown**. No linked declaration result for [`--rstt-safe=error`](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266). |
+| Source-linked stratified Lean replay | **Unknown**. The [universe test for `S`](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530#issuecomment-7629312479) covers level constraints. Full declaration replay needs [separate evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714). |
+| Named model and hypotheses | **Unknown**. The [modal rule comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/667) and [interpretation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709) still need witnesses for the modalities, tiny interval and reachable assumptions. |
+| End to end | **Unknown**. Link the [source-to-model theorem](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712) to [the checked corpus instance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714) at the same judgment. |
+
 
 ## Book and source roadmaps
 
@@ -182,4 +248,4 @@ These rows cover the current roadmap across synthetic Rzk, analytic Lean, Higher
 | Verifier for full universe-stratified Rzk | Partial | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
 | Direct CCTT restriction semantics and concrete bisimplicial soundness | Specified | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
 
-Regenerate from the hub root with `python scripts/sync_progress.py`.
+Regenerate offline with `python scripts/sync_progress.py`. Use `--refresh-issues` with authenticated GitHub CLI to replace the dated queue snapshot.

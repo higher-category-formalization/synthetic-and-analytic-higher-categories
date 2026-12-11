@@ -1,0 +1,212 @@
+"""Collect public Hub work units and render a separate, dated operational view."""
+
+import json
+import re
+import subprocess
+from datetime import datetime, timedelta, timezone
+
+HUB = "higher-category-formalization/synthetic-and-analytic-higher-categories"
+URL = f"https://github.com/{HUB}/issues"
+LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
+         "blueprint": "D · Blueprint", "integrator": "E · Integration"}
+STATES = ("ready", "claimed", "in-review", "blocked")
+TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
+            530: "Full Rzk verification", 580: "HTT library reuse"}
+
+# Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
+# A release can restore status:ready while the parent project stays paused.
+PAUSES = {29: 7624932011}
+FOCUS = {
+    29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
+    30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
+    31: "Connect checked finality and Yoneda to their CSS targets (#683, #684).",
+    530: "Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
+    580: "Use the pinned dependency (#652) and join comparison (#655) for new consumers. Track finality in #13.",
+}
+
+
+def pages(path, get):
+    """A failed page must abort collection before anything is published."""
+    separator = "&" if "?" in path else "?"
+    number = 1
+    while True:
+        items = get(f"{path}{separator}per_page=100&page={number}")
+        if not isinstance(items, list):
+            raise ValueError(f"Expected a GitHub list for {path}")
+        yield from items
+        if len(items) < 100:
+            return
+        number += 1
+
+
+def github(path):
+    return json.loads(subprocess.check_output(["gh", "api", f"repos/{HUB}/{path}"]))
+
+
+def labels(item):
+    return {label["name"] for label in item["labels"]}
+
+
+def member(project, item, children):
+    # Use explicit children and work-package names across track:03-htt and
+    # track:03-presentability. A single unit can serve more than one tracker.
+    if item["number"] in children:
+        return True
+    title = item["title"]
+    if project == 29 and ("track:04-ha" in labels(item) or "HA-W" in title):
+        return True
+    if project == 30 and "HTT-R" in title:
+        return True
+    if project == 31 and ("BR-" in title or item["number"] == 5):
+        return True
+    if project == 580 and (item["number"] == 13 or "HTT integration" in title):
+        return True
+    # Read declared parents only. Later mentions of readers or examples do not
+    # assign a task to every tracker they name.
+    prefix = re.search(r"^Part of (#\d+(?: (?:·|and|under) #\d+)*)", item["body"] or "", re.M)
+    return bool(prefix and str(project) in re.findall(r"#(\d+)", prefix[1]))
+
+
+def stage_summary(number, body):
+    """Count only named top-level checkboxes. Nested checklists can be much larger."""
+    pattern = {29: r"HA-W\d+", 30: r"HTT-R\d+", 31: r"BR-\d+"}
+    if number in pattern:
+        matches = re.findall(r"^- \[([xX ])\] \*\*(" + pattern[number] + r")\*\*", body, re.M)
+        done = [name for mark, name in matches if mark != " "]
+        if matches:
+            return (", ".join(done) if done else "No stage") + f" checked ({len(done)}/{len(matches)})"
+    if number == 530:
+        marks = re.findall(r"^- \[([xX ])\] \*\*", body.partition("## Linked work")[0], re.M)
+        noun = "acceptance criteria"
+    elif number == 580:
+        marks = re.findall(r"^\d+\. \[([xX ])\] ", body, re.M)
+        noun = "migration steps"
+    else:
+        marks = []
+    if not marks:
+        raise ValueError(f"Review the changed checklist format on #{number}")
+    return f"{len(marks) - marks.count(' ')}/{len(marks)} {noun} checked"
+
+
+def collect(get=github, now=None):
+    end = (now or datetime.now(timezone.utc)).replace(microsecond=0)
+    week = end - timedelta(days=7)
+    since = week.strftime("%Y-%m-%dT%H:%M:%SZ")
+    closed = pages(f"issues?state=closed&labels=kind%3Awork-unit&since={since}&sort=created&direction=asc", get)
+    opened = pages("issues?state=open&sort=created&direction=asc", get)
+    # The later open scan wins for a reopened issue. Never count pull requests.
+    issues = {i["number"]: i for batch in (closed, opened) for i in batch if "pull_request" not in i}
+    parents = {}
+    children = {}
+    for n in TRACKERS:
+        if n not in issues:
+            raise ValueError(f"Missing tracker #{n} in Hub data")
+        parent = issues[n]
+        if parent["state"] != "open" or "kind:policy" not in labels(parent):
+            raise ValueError(f"Review the tracker configuration for #{n}")
+        body = parent["body"]
+        parents[str(n)] = {"progress": stage_summary(n, body), **{s: [] for s in STATES}}
+        checklist = re.findall(r"^[ \t]*- \[([ xX])\] #(\d+)\b", body, re.M)
+        children[n] = {int(i) for _, i in checklist}
+        checked = {int(i) for mark, i in checklist if mark != " "}
+        if n == 530 and children[n]:
+            parents[str(n)]["progress"] += f" · {len(checked)}/{len(children[n])} child boxes checked"
+        stale = [i for i in sorted(children[n]) if i in issues and
+                 ((i in checked and issues[i]["state"] == "open") or
+                  (i not in checked and issues[i]["state"] == "closed" and
+                   issues[i]["state_reason"] == "completed" and "status:done" in labels(issues[i])))]
+        parents[str(n)]["discrepancies"] = stale
+
+    lanes = {key: dict.fromkeys((*STATES, "day", "week"), 0) for key in LANES}
+    notes = []
+    for num, item in sorted(issues.items()):
+        tags = labels(item)
+        if "kind:work-unit" not in tags:
+            continue
+        owners = [key for key in LANES if f"lane:{key}" in tags]
+        if len(owners) != 1:
+            raise ValueError(f"Expected one owning lane for #{num}")
+        lane = owners[0]
+        if item["state"] == "closed":
+            if item["state_reason"] != "completed" or "status:done" not in tags:
+                continue
+            when = datetime.fromisoformat(item["closed_at"].replace("Z", "+00:00"))
+            if week < when <= end:
+                lanes[lane]["week"] += 1
+                lanes[lane]["day"] += int(when > end - timedelta(days=1))
+            continue
+        status = [s for s in STATES if f"status:{s}" in tags]
+        if len(status) != 1:
+            raise ValueError(f"Review workflow state for #{num}")
+        state = status[0]
+        lanes[lane][state] += 1
+        for n, group in parents.items():
+            if member(int(n), item, children[int(n)]):
+                group[state].append(num)
+
+        if lane == "core" and item["comments"]:
+            for comment in pages(f"issues/{num}/comments", get):
+                if f"<!-- astra-lane-c-note:{num} -->" in (comment["body"] or ""):
+                    # Render third-party headings as plain text, never as links or HTML.
+                    heading = re.search(r"^### Astra · (.+)$", comment["body"], re.M)
+                    title = heading[1].strip() if heading else "Informal advice"
+                    title = title.replace(";", ".")
+                    title = re.sub(r"[^\w ·,.!?()’'–+⁻¹≥≤∞=→↔∏ΣΠ-]", " ", title)
+                    notes.append([num, int(comment["id"]), " ".join(title.split())[:180]])
+
+    return {"as_of": end.isoformat(), "lanes": lanes, "projects": parents, "astra": notes}
+
+
+def link(n):
+    return f"[#{n}]({URL}/{n})"
+
+
+def linked(text):
+    return re.sub(r"#(\d+)", lambda match: link(match[1]), text)
+
+
+def render(data):
+    stamp = datetime.fromisoformat(data["as_of"]).astimezone(timezone(timedelta(hours=9)))
+    lines = [
+        "## Work queues", "",
+        f"Hub snapshot **{stamp:%Y-%m-%d %H:%M JST}**. Each work unit counts once in its lane. "
+        "The last two columns count completed issues with `status:done` in rolling windows. "
+        "Lane E also integrates changes without opening a work unit. "
+        "Ready labels include released work on paused projects.", "",
+        "| Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for key, name in LANES.items():
+        row = data["lanes"][key]
+        values = " | ".join(str(row[k]) for k in (*STATES, "day", "week"))
+        lines.append(f"| [{name}]({URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit) | {values} |")
+    lines += ["", "### Long-term projects", "",
+              "Parent checkboxes describe different goals. They do not affect the roadmap score. "
+              "Linked work may serve multiple projects. Check current handoffs before claiming a unit. The [snapshot](issue-progress.json) includes all matched issue numbers.", "",
+              "| Tracker | Parent checklist | Linked work units | Mathematical focus |",
+              "| --- | --- | --- | --- |"]
+    for n, name in TRACKERS.items():
+        group = data["projects"][str(n)]
+        work = []
+        if group["discrepancies"]:
+            work.append("Check parent " + ", ".join(map(link, group["discrepancies"])))
+        if n in PAUSES:
+            work.append(f"[**Paused**]({URL}/{n}#issuecomment-{PAUSES[n]})")
+        for s in ("claimed", "in-review", "ready", "blocked"):
+            nums = group[s]
+            if nums:
+                label = "Released" if s == "ready" and n in PAUSES else s.replace("-", " ").capitalize()
+                links = ", ".join(link(i) for i in nums[:3])
+                if len(nums) > 3:
+                    links += f" (+{len(nums)-3})"
+                work.append(f"{label} {links}")
+        if not any(group[s] for s in STATES[:3]) and n not in PAUSES:
+            work.insert(0, "**No ready or active unit found**")
+        lines.append(f"| [{name} #{n}]({URL}/{n}) | {group['progress']} | {' · '.join(work)} | {linked(FOCUS[n])} |")
+    lines += ["", "### Informal mathematical research", "",
+              "Astra notes on open Lane C work units are proof advice. They confer no review verdict or formal credit.", ""]
+    for n, comment, title in data["astra"]:
+        lines.append(f"- [#{n}]({URL}/{n}#issuecomment-{comment}) · {title}")
+    if not data["astra"]:
+        lines.append("No marked Astra notes found on those issues at the snapshot time.")
+    return lines + [""]

@@ -60,7 +60,13 @@ For a new book or paper, state its endpoint, source, staged prerequisites, targe
 
 ## Maintaining the queue
 
-After integration, revisit direct dependents before opening another Issue. Check the target branch, actual statements, tests and remaining blockers. Promote a blocked unit to ready only when its prerequisites hold. Preserve claims and reviews. If a result needs several PRs, keep one integration theorem and link the smaller proof obligations.
+On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), #31 (first transports), #530 (full Rzk verification) and #580 (HTT library reuse). Read the latest tracker and work-unit handoffs. Respect explicit pauses until resumed, even if a released unit is labeled `status:ready`.
+
+- For each unfinished milestone in scope, identify the next checkable statement and its consumers. Follow linked Issues and PRs across historical label variants. Reuse one unit for a shared prerequisite.
+- When an active milestone has no matching work, issue the first independent result whose prerequisites are available. If blocked, record the missing premise and follow it upstream. Avoid splitting work to meet a queue quota.
+- Reconcile parent checklists with actual merged declarations at the Hub pins. Report stale entries with evidence. Keep source corrections, informal Astra advice and formal proofs distinct. Issue counts measure activity only.
+
+After integration, revisit direct dependents before opening another Issue. Check the target branch, actual statements, tests and remaining blockers. Promote a blocked unit to ready only when its prerequisites hold and its work is active. Preserve claims and reviews. If a result needs several PRs, keep one integration theorem and link the smaller proof obligations.
 
 For Track 05, follow [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) through full rule coverage alongside [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Each affected verifier or model proof must account for the relevant audit results. Record which rule rejects each negative example and which nearby positive case still works. An unsupported feature stays open. After the first transports, continue through checked elaboration, joint model validity and replay of both source trees.
 

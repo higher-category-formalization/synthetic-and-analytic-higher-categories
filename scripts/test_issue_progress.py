@@ -1,0 +1,113 @@
+"""Tests for the issue snapshot and offline dashboard. No network required."""
+
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+
+import issue_progress as queue
+import sync_progress as report
+
+END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
+
+
+def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
+    state = "open" if hours is None else "closed"
+    labels = ["kind:work-unit", "lane:" + lane, "status:ready" if state == "open" else "status:done"]
+    return dict(number=n, state=state, title=name, comments=0, body="",
+                closed_at=(END - timedelta(hours=hours or 0)).isoformat(), state_reason="completed",
+                labels=[{"name": t} for t in labels + list(tags)])
+
+
+def read(opened=(), closed=(), comments=()):
+    trackers = {29: "- [x] **HA-W1**", 30: "- [ ] **HTT-R3**\n  - [ ] #69",
+                31: "- [ ] **BR-1**", 530: "- [ ] **General**\n## Linked work\n- [ ] #69",
+                580: "1. [ ] **Port**"}
+    parents = [dict(number=n, state="open", labels=[dict(name="kind:policy")], body=b)
+               for n, b in trackers.items()]
+
+    def fetch(path):
+        if "/comments?" in path:
+            return list(comments)
+        return list(closed) if "state=closed" in path else parents + list(opened)
+    return queue.collect(fetch, END)
+
+
+class QueueTest(unittest.TestCase):
+    def test_reopened_shared_units_aliases_and_pauses(self):
+        a = unit(69, tags=("track:03-htt", "track:03-presentability"))
+        b = unit(170, tags=("track:03-presentability",))
+        ha = unit(549, name="HA-W2")
+        snap = read([a, b, ha, dict(a, number=222, pull_request={})], [unit(69, hours=1)])
+        self.assertEqual(snap["lanes"]["rzk"]["ready"], 3)
+        self.assertEqual(snap["lanes"]["rzk"]["day"], 0)
+        self.assertEqual(snap["projects"]["30"]["ready"], [69, 170])
+        self.assertEqual(snap["projects"]["530"]["ready"], [69])
+        page = "\n".join(queue.render(snap))
+        self.assertIn("Paused", page)
+        self.assertIn("Released [#549]", page)
+        self.assertIn("No ready or active unit", page)
+
+    def test_declared_parents_and_references_to_readers(self):
+        both = dict(unit(689, "core", "Conversion"), body="Part of #530 · #31 · [Track 05](url)")
+        one = dict(unit(668, "integrator", "Display"), body="Part of #530 · [Track 05](url). Readers of #29, #30 and #31.")
+        indirect = dict(unit(539, "core", "Rules"), body="Part of #5 under #530.")
+        snap = read([both, one, indirect])
+        self.assertEqual(snap["projects"]["31"]["ready"], [689])
+        self.assertEqual(snap["projects"]["530"]["ready"], [539, 668, 689])
+        self.assertEqual(snap["lanes"]["core"]["ready"], 2)
+        self.assertEqual(snap["projects"]["30"]["ready"], [])
+
+    def test_boundaries_and_stale_parent(self):
+        snap = read(closed=[unit(69, hours=0), unit(12, hours=24), unit(11, hours=168),
+                            dict(unit(10, hours=1), state_reason="not_planned"), unit(9, hours=-1)])
+        row = snap["lanes"]["rzk"]
+        self.assertEqual((row["day"], row["week"]), (1, 2))
+        self.assertEqual(snap["projects"]["30"]["discrepancies"], [69])
+
+    def test_advice_is_informal_and_scoped(self):
+        item = dict(unit(69, "core", name="Rule"), comments=3)
+        notes = [dict(id=1, body="<!-- astra-lane-c-note:70 -->"), dict(id=2, body="Just a comment"),
+                 dict(id=3, body="<!-- astra-lane-c-note:69 -->\n### Astra · Counterexample · <b>[x](url)")]
+        snap = read([item], comments=notes)
+        self.assertEqual(len(snap["astra"]), 1)
+        self.assertEqual(snap["astra"][0][:2], [69, 3])
+        self.assertNotIn("<b>", snap["astra"][0][2])
+        self.assertIn("Counterexample", snap["astra"][0][2])
+        self.assertEqual(snap["lanes"]["core"]["week"], 0)
+
+    def test_paging_and_incomplete_data(self):
+        data = list(queue.pages("issues?state=open", lambda p: [1]*100 if p.endswith("=1") else [2]))
+        self.assertEqual(len(data), 101)
+        with self.assertRaises(ValueError):
+            queue.collect(lambda p: [], END)
+        with self.assertRaises(ValueError):
+            queue.stage_summary(30, "changed format")
+
+    def test_refresh_failure_and_repeatable_offline_generation(self):
+        with TemporaryDirectory() as root:
+            root = Path(root)
+            cache, out, readme = (root / f for f in ("snapshot", "report", "readme"))
+            cache.write_text(json.dumps(read()))
+            marker = b"<!-- member-activity:start -->\r\nkeep\r\n<!-- member-activity:end -->"
+            readme.write_bytes(marker + b"\r\n" + report.README_START.encode()
+                               + b"\r\n" + report.README_END.encode() + b"\r\ntrailing\r\n")
+            with patch.multiple(report, SNAPSHOT=cache, OUT=out, README=readme):
+                with patch("sys.argv", ["sync_progress.py"]):
+                    report.main()
+                    expected = [p.read_bytes() for p in (cache, out, readme)]
+                    report.main()
+                    self.assertEqual(expected, [p.read_bytes() for p in (cache, out, readme)])
+                    self.assertTrue(readme.read_bytes().startswith(marker))
+                    self.assertTrue(readme.read_bytes().endswith(b"trailing\r\n"))
+                with patch("sys.argv", ["sync_progress.py", "--refresh-issues"]), \
+                        patch.object(queue, "collect", side_effect=ValueError("missing page")):
+                    with self.assertRaises(ValueError):
+                        report.main()
+                self.assertEqual(expected, [p.read_bytes() for p in (cache, out, readme)])
+
+    def test_book_must_match_pin(self):
+        with self.assertRaisesRegex(SystemExit, "differs"):
+            report.book_coverage("0" * 40)
