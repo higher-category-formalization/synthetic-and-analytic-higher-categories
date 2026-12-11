@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 191,
-      "lean_decl_count": 1335,
+      "lean_decl_count": 1337,
       "rzk_files": [],
       "lean_files": [
         {
@@ -608,6 +608,7 @@
             "weightedSimplexEquiv_apply",
             "coherentNerveWeightedLimitIso",
             "coherentNerveWeightedLimitIso_natural_weight",
+            "coherentNerveWeightedLimitIso_natural_target",
             "coherentNerveLevelIso",
             "coherentNerveMatchingIso_square",
             "coherentNerveMatchingArrowIso",
@@ -801,6 +802,7 @@
           "decls": [
             "horizontalColumn",
             "horizontalWeightedLimit",
+            "horizontalWeightedLimitMap",
             "horizontalRestriction",
             "horizontalWeightedLimitStdSimplex",
             "matchingObject",
