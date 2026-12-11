@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 194,
-      "lean_decl_count": 1369,
+      "lean_decl_count": 1388,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1261,7 +1261,14 @@
             "leftAnodyneExtensions_initialEndpoint",
             "rlp_monomorphisms_edgeSectionEvaluation_source",
             "leftFibrations_edgeSectionEvaluation_target",
-            "fibration_edgeSectionEvaluation_target"
+            "kanComplex_standardPoint",
+            "fibration_edgeSectionEvaluation_target",
+            "rightAnodyneExtensions_terminalEndpoint",
+            "rlp_monomorphisms_edgeSectionEvaluation_target_of_rightFibrations",
+            "fibration_edgeSectionEvaluation_source_of_rightFibrations",
+            "coherentEndpoint_comp_whiskerRight",
+            "exists_coherentTransportInverse_of_trivial_projections",
+            "exists_edgeTransport_coherentInverse_of_fibration"
           ]
         },
         {
@@ -1888,7 +1895,9 @@
             "rightMappingSpaceToCylinderFiber",
             "leftMappingSpaceToCylinderFiber",
             "rightMappingSpaceToCylinderFiber_computation",
-            "leftMappingSpaceToCylinderFiber_computation"
+            "leftMappingSpaceToCylinderFiber_computation",
+            "mono_rightMappingSpaceToCylinderFiber",
+            "mono_leftMappingSpaceToCylinderFiber"
           ]
         },
         {
@@ -2635,7 +2644,17 @@
             "cylinderToSuffixPointJoin_endpoints",
             "cylinderToPrefixPointJoin_endpoints",
             "cylinderToSuffixPointJoin_naturality",
-            "cylinderToPrefixPointJoin_naturality"
+            "cylinderToPrefixPointJoin_naturality",
+            "suffixSectionFirst",
+            "suffixSectionSecond",
+            "prefixSectionFirst",
+            "prefixSectionSecond",
+            "cylinderOrdinalSection",
+            "cylinderOrdinalSection_comp",
+            "cylinderOrdinalBlocks_apply_zero",
+            "cylinderOrdinalBlocks_apply_nonzero",
+            "isSplitEpi_cylinderToSuffixPointJoin",
+            "isSplitEpi_cylinderToPrefixPointJoin"
           ]
         },
         {
