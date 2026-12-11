@@ -3476,8 +3476,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 208,
-      "rzk_decl_count": 1919,
+      "rzk_file_count": 209,
+      "rzk_decl_count": 1921,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6646,6 +6646,14 @@
             "transport-span-cocone-along-target-path",
             "transport-span-cocone-along-rezk-isomorphism",
             "is-pullback-postcompose-span-cocone-along-rezk-isomorphism"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzz-normalized-loop-cocone.rzk.md",
+          "title": "A supplied looped pullback square on the chosen mixed-fiber boundary",
+          "decls": [
+            "span-cocone-with-prescribed-transported-legs",
+            "normalized-supplied-looped-pullback-cocone"
           ]
         }
       ],
