@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 80,
-      "lean_decl_count": 888,
+      "lean_decl_count": 901,
       "rzk_files": [],
       "lean_files": [
         {
@@ -73,7 +73,20 @@
             "coherentRealization",
             "restrictedNerveIso",
             "coherentRealizationAdjunction",
-            "coherentRealizationStdSimplexIso"
+            "coherentRealizationStdSimplexIso",
+            "std",
+            "vertices",
+            "realizedObjects",
+            "degreewiseEvalObjectsIso",
+            "simplicialCategoryObjects_preservesColimits",
+            "preservesColimitsOfSize_zeroHom",
+            "stdVerticesEquiv",
+            "stdVerticesIso",
+            "realizedStandardObjectsIso",
+            "realizedObjectsIsLeftKanExtension",
+            "verticesIsLeftKanExtension",
+            "coherentRealizationObjectsIso",
+            "coherentRealizationObjectsIso_stdSimplex"
           ]
         },
         {
