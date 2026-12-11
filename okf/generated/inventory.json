@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 192,
-      "lean_decl_count": 1341,
+      "lean_file_count": 193,
+      "lean_decl_count": 1345,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1369,6 +1369,15 @@
             "exists_upperBound_of_isKappaFiltered_nerve",
             "isKappaFiltered_nerve_of_upperBounds",
             "isKappaFiltered_nerve_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredSimplicialSets.lean",
+          "decls": [
+            "IsKappaFilteredSimplicialSet",
+            "isKappaFiltered_replacement_iff_of_categoricalEquivalence",
+            "isKappaFilteredSimplicialSet_iff_quasicategoryReplacement",
+            "isKappaFilteredSimplicialSet_iff_of_categoricalEquivalence"
           ]
         },
         {
