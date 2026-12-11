@@ -1153,8 +1153,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 343,
-      "lean_decl_count": 2658,
+      "lean_file_count": 344,
+      "lean_decl_count": 2662,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1780,6 +1780,15 @@
             "relativeHorizontalRestriction_hasLiftingProperty_iff_externalPushoutProduct",
             "reedyGeneratingTrivialCofibrations",
             "isReedyFibration_iff_reedyGeneratingTrivialCofibrations_rlp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ReedyTerminalMaps.lean",
+          "decls": [
+            "isReedyFibration_of_isIso",
+            "isReedyFibration_comp",
+            "isReedyFibration_iff_isReedyFibrant_of_isTerminal",
+            "completeSegalSpace_isReedyFibration_terminal_from"
           ]
         },
         {
