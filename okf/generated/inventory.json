@@ -1174,8 +1174,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 352,
-      "lean_decl_count": 2715,
+      "lean_file_count": 354,
+      "lean_decl_count": 2734,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2809,6 +2809,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexMarking.lean",
+          "decls": [
+            "markedSimplex",
+            "covariantMappingSimplexMarkedEdges",
+            "covariantMappingSimplexMarkedEdges_yonedaEquiv_symm",
+            "covariantMappingSimplexMarkedEdges_of_degenerate",
+            "covariantMappingSimplexMap_mem_markedEdges_iff",
+            "covariantMappingSimplexDiagramMap_mem_markedEdges"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexSmooth.lean",
           "decls": [
             "rightAnodyneExtensions_covariantMappingSimplex_horn",
@@ -3694,6 +3705,24 @@
             "hasSimplicialHomotopyInverse_of_rlp_monomorphisms",
             "fibration_pullback_fst_of_fibration",
             "hasSimplicialHomotopyInverse_pullback_snd_of_fibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanTowerHomotopyEquivalence.lean",
+          "decls": [
+            "towerArrow",
+            "towerRelativeComparison",
+            "hasLiftingProperty_limitMap_of_towerRelativeComparisons",
+            "rlp_of_anodyne_comp",
+            "fibration_of_rlp_mono",
+            "TrivialKan",
+            "rlp_of_comp_rlp",
+            "Stage",
+            "Step",
+            "replacementStep",
+            "replacementStart",
+            "hasInverse_comp_of_sections",
+            "hasSimplicialHomotopyInverse_limMap_of_kanTowers"
           ]
         },
         {
