@@ -1276,8 +1276,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 377,
-      "lean_decl_count": 3019,
+      "lean_file_count": 379,
+      "lean_decl_count": 3029,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2119,6 +2119,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroCosmologicalFunctor.lean",
+          "decls": [
+            "rowZeroNativeEnrichedFunctor",
+            "rowZeroEnrichedUnderlying_map",
+            "rowZeroEnrichedUnderlyingIso",
+            "rowZeroNativeEnrichedFunctor_preservesCotensor",
+            "rowZeroCosmologicalFunctor"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroCotensor.lean",
           "decls": [
             "rowZeroVerticallyDiscreteCotensorIso",
@@ -2234,6 +2244,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalFunctor.lean",
+          "decls": [
+            "underlyingFunctor",
+            "CosmologicalFunctor",
+            "mapCotensor",
+            "isLimit_representable_mapCone"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/Cotensor.lean",
           "decls": [
             "cotensorComparison",
@@ -2290,6 +2309,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryEnrichedLimits.lean",
           "decls": [
+            "SSet.eComp_eq_monoidalClosed_comp",
             "sHomFunctorIso",
             "preservesLimit_sHomFunctor"
           ]
