@@ -1162,8 +1162,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 349,
-      "lean_decl_count": 2686,
+      "lean_file_count": 351,
+      "lean_decl_count": 2697,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1174,6 +1174,19 @@
             "IsRezkComplete",
             "IsCompleteSegalSpaceSpec",
             "CompleteSegalSpace"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/BisimplicialDegeneracies.lean",
+          "decls": [
+            "BiSimplex",
+            "IsBiNondegenerate",
+            "exists_biNondegenerate",
+            "BiDegeneracy",
+            "BiDegeneracy.horizontalNondegenerate",
+            "BiDegeneracy.expand",
+            "BiDegeneracy.expand_bijective",
+            "isBiNondegenerate_iff_of_mono"
           ]
         },
         {
@@ -2713,6 +2726,14 @@
           "decls": [
             "covariantMappingSimplexMap",
             "isPullback_covariantMappingSimplexMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexCategoricalEquivalence.lean",
+          "decls": [
+            "mono_whiskerLeft_map",
+            "zeroIso_inv_diagramMap",
+            "categoricalEquivalences_covariantMappingSimplexDiagramMap"
           ]
         },
         {
