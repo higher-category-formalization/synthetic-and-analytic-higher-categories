@@ -2062,8 +2062,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 158,
-      "rzk_decl_count": 1695,
+      "rzk_file_count": 159,
+      "rzk_decl_count": 1703,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4708,6 +4708,20 @@
             "horizontal-pasting-restriction-path",
             "horizontal-pasting-restrictions-with-leg-paths",
             "iff-left-outer-representable-pullbacks"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md",
+          "title": "Recovering the left representable pullback square",
+          "decls": [
+            "left-pasting-data-over-leg",
+            "outer-pasting-data-over-leg",
+            "map-left-pasting-data-over-leg",
+            "is-equiv-map-left-pasting-data-over-leg",
+            "paste-left-data-over-leg",
+            "paste-left-data-agrees-with-cone-comparison",
+            "is-outer-representable-pullback-data",
+            "recover-left-representable-pullback"
           ]
         }
       ],

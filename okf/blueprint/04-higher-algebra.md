@@ -124,6 +124,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-restriction-path
   - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::horizontal-pasting-restrictions-with-leg-paths
   - external/rzk-formalizations/src/categories/99zzd-representable-pullback-pasting.rzk.md::iff-left-outer-representable-pullbacks
+  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::is-equiv-map-left-pasting-data-over-leg
+  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::paste-left-data-agrees-with-cone-comparison
+  - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::recover-left-representable-pullback
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction_projection
@@ -328,6 +331,8 @@ Specified paths from three original arrows to the spine of an actual tetrahedron
 The actual chosen Segal associator satisfies the pentagon for four specified composable arrows. The two routes, including the two whiskered associators, telescope through the actual long edge of one four-simplex. The proof uses its five actual tetrahedral faces, the Segal structure and explicit extension extensionality. Riehl–Shulman Proposition 5.9, and Cnossen Exercise 1.7.17 and Theorem 4.2.2 for pasting. [rzk-formalizations#40](https://github.com/higher-category-formalization/rzk-formalizations/pull/40)
 
 Horizontal pasting of representable pullback squares compares the actual restrictions. The outer commutativity path uses both supplied paths. The restriction homotopy projects to the chosen associator on the upper leg and reflexivity on the shared lower leg. If the right square satisfies the representable pullback property, the left and outer ones satisfy it together. The comparison takes a Segal type with explicit extension extensionality and uses the chosen Segal pentagon. Cnossen Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#41](https://github.com/higher-category-formalization/rzk-formalizations/pull/41)
+
+For a Segal type with explicit extension extensionality, the actual horizontal cone comparison is an equivalence on the fiber over the fixed left leg when the right square is a representable pullback. Its inverse recovers the left representable pullback from specified right and outer ones. Pasting returns the original outer arrow and path as a dependent pair. Cnossen Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#42](https://github.com/higher-category-formalization/rzk-formalizations/pull/42)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
