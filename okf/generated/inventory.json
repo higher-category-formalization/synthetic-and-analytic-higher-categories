@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 161,
-      "lean_decl_count": 1087,
+      "lean_decl_count": 1090,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1604,7 +1604,10 @@
             "oppositeUnderJoinSimplexIso_inv_naturality",
             "joinExtensionsOpIso",
             "oppositeUnderJoinSimplexIso_inv_free",
-            "joinExtensionsOpIso_projection"
+            "joinExtensionsOpIso_projection",
+            "oppositeUnderJoinSimplexIso_inv_diagram_naturality",
+            "joinExtensionsOpIso_restrict",
+            "rlp_monomorphisms_joinExtensionsRestrict_of_op"
           ]
         },
         {
@@ -2305,8 +2308,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 167,
-      "rzk_decl_count": 1719,
+      "rzk_file_count": 168,
+      "rzk_decl_count": 1724,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5029,6 +5032,17 @@
             "represented-path-in-loop-square-computation",
             "is-equiv-represented-path-in-loop-square",
             "eq-of-represented-paths-in-loop-square"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzn-represented-path-loop-map.rzk.md",
+          "title": "The represented path of the actual loop map",
+          "decls": [
+            "conjugate-loop-along-path",
+            "conjugate-loop-along-concatenation",
+            "conjugate-loop-commuting-path",
+            "chosen-loop-map-zero-comparison",
+            "represented-path-of-chosen-loop-map"
           ]
         }
       ],
