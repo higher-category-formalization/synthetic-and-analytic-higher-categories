@@ -1302,8 +1302,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 381,
-      "lean_decl_count": 3068,
+      "lean_file_count": 382,
+      "lean_decl_count": 3072,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1456,6 +1456,15 @@
             "simplicialWeightsYonedaAdjunction",
             "coherentNerveAdjunction",
             "coherentNerveRealizationRepresentableIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveCosmologicalFunctor.lean",
+          "decls": [
+            "coherentNerveNativeEnrichedFunctor",
+            "coherentNerveEnrichedUnderlying_map",
+            "coherentNerveEnrichedUnderlyingIso",
+            "coherentNerveCosmologicalFunctor"
           ]
         },
         {
