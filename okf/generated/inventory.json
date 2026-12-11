@@ -9766,8 +9766,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 67,
-      "lean_decl_count": 1476,
+      "lean_file_count": 70,
+      "lean_decl_count": 1521,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10361,6 +10361,35 @@
             "binds",
             "Corresponds",
             "binds_sound",
+            "verify",
+            "verify_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/SourceFiles.lean",
+          "decls": [
+            "FileKey",
+            "Manifest",
+            "Event",
+            "File",
+            "Input",
+            "importsOK",
+            "importsOK_prefix",
+            "Site",
+            "Directive",
+            "Row",
+            "Scope",
+            "findName",
+            "step",
+            "scanFile",
+            "resolve",
+            "lookup",
+            "Request",
+            "accepts",
+            "Bound",
+            "accepts_sound",
+            "readTree",
+            "project",
             "verify",
             "verify_sound"
           ]
@@ -11558,6 +11587,31 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/source-files/Replay.lean",
+          "decls": [
+            "a",
+            "b",
+            "manifest",
+            "cmd",
+            "x",
+            "option",
+            "identity",
+            "first",
+            "second",
+            "input",
+            "shadowed",
+            "target",
+            "row",
+            "req",
+            "ctx",
+            "env",
+            "ok",
+            "sub",
+            "cert",
+            "fromFiles"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/unit-bottom/Examples.lean",
           "decls": [
             "limits",
@@ -11575,6 +11629,12 @@
             "contradictionChecked",
             "abortInFamily",
             "substituteZero"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tools/source-files/Driver.lean",
+          "decls": [
+            "main"
           ]
         }
       ]

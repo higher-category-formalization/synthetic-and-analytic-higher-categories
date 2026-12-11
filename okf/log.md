@@ -744,3 +744,4 @@ updated: "2026-12-12"
 - Record local validity of dependent type rules under split substitution. [rzk-lean-core#37](https://github.com/higher-category-formalization/rzk-lean-core/pull/37)
 - Classified enriched functors out of a simplicial collage by their restrictions and bridge transformation. [lean-formalizations#466](https://github.com/higher-category-formalization/lean-formalizations/pull/466)
 - Switched the Book’s ordinary simplicial join to the shared implementation, preserving both inclusions, all ordered cuts and the original Kan extension comparison. [higher-topos-theory#99](https://github.com/higher-category-formalization/higher-topos-theory/pull/99)
+- Check pinned source manifests and resolved Rzk declaration sites. [rzk-lean-core#38](https://github.com/higher-category-formalization/rzk-lean-core/pull/38)
