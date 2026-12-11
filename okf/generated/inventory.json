@@ -6502,8 +6502,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 216,
-      "rzk_decl_count": 1963,
+      "rzk_file_count": 217,
+      "rzk_decl_count": 1967,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -8822,6 +8822,16 @@
             "is-suspension-square",
             "is-loop-square",
             "is-transposing-adj-suspension-loop"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99xa-diagonal-cofinality.rzk.md",
+          "title": "Diagonal cofinality for a fixed indexing type",
+          "decls": [
+            "is-final-diagonal-iff-weakly-contractible-cocones",
+            "is-final-diagonal-has-final-object",
+            "is-weakly-contractible-cocone-has-final-object",
+            "is-colimit-iff-restrict-slice-diagonal-cocone-is-colimit"
           ]
         },
         {

@@ -738,3 +738,4 @@ updated: "2026-12-12"
 - Constructed the enriched collage endpoint square and identified the image of the distinguished mixed edge. [lean-formalizations#462](https://github.com/higher-category-formalization/lean-formalizations/pull/462)
 - Constructed functorial Kan replacement and proved that its homotopy functor preserves finite products and transports simplicial enrichment. [lean-formalizations#463](https://github.com/higher-category-formalization/lean-formalizations/pull/463)
 - Proved naturality of the enriched collage bridge on full simplicial homs. [lean-formalizations#464](https://github.com/higher-category-formalization/lean-formalizations/pull/464)
+- Proved fixed-shape diagonal cofinality by weak contractibility of cocone types, its final-object case, and preservation and reflection of colimit cocones after restriction to a slice diagonal. [rzk-formalizations#107](https://github.com/higher-category-formalization/rzk-formalizations/pull/107)
