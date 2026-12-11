@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 220,
-      "lean_decl_count": 1642,
+      "lean_file_count": 221,
+      "lean_decl_count": 1644,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3235,6 +3235,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/VertexConstantInverseTriangle.lean",
+          "decls": [
+            "source_face_whiskerRight",
+            "exists_leftInverseTriangle_of_vertex_constant_homotopy"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean",
           "decls": [
             "WalkingIdempotentEnd",
@@ -3273,8 +3280,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 199,
-      "rzk_decl_count": 1875,
+      "rzk_file_count": 201,
+      "rzk_decl_count": 1879,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6345,6 +6352,22 @@
           "title": "Pullback completions of spans from a chosen loop equivalence",
           "decls": [
             "chosen-span-pullback-completion-from-loop-equivalence"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzt-mixed-fiber-recovery.rzk.md",
+          "title": "Test loops recovered from a supplied pullback completion",
+          "decls": [
+            "equiv-simultaneous-fiber-of-pullback-to-base-path",
+            "equiv-hom-mixed-span-fiber-to-loop-tests-of-pullback"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzu-mixed-fiber-recovery-isomorphism.rzk.md",
+          "title": "The chosen mixed fiber represents the loop of the fourth vertex",
+          "decls": [
+            "isomorphism-from-contravariant-representable-equivalences",
+            "mixed-span-fiber-loop-of-pullback-target-isomorphism"
           ]
         }
       ],
