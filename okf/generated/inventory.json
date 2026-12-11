@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 214,
-      "lean_decl_count": 1610,
+      "lean_file_count": 215,
+      "lean_decl_count": 1616,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1526,6 +1526,17 @@
             "isFiltered_of_filtered_isColimit",
             "isKappaFiltered_of_cardinalFiltered_isColimit",
             "isKappaFilteredSimplicialSet_of_cardinalFiltered_isColimit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredRightFibrationInitialFiber.lean",
+          "decls": [
+            "lastHorn_eq_iSup",
+            "lastHorn_sup_missingFace",
+            "lastHornToBoundary",
+            "lastHornBoundary_isPushout",
+            "lastFace_firstVertex",
+            "rlp_monomorphisms_initialFiber_of_isKappaFiltered"
           ]
         },
         {
