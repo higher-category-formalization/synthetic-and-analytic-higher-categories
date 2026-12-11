@@ -797,8 +797,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 288,
-      "lean_decl_count": 2161,
+      "lean_file_count": 289,
+      "lean_decl_count": 2168,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3178,6 +3178,18 @@
             "oppositeUnderJoinSimplexIso_inv_diagram_naturality",
             "joinExtensionsOpIso_restrict",
             "rlp_monomorphisms_joinExtensionsRestrict_of_op"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeAnodyne.lean",
+          "decls": [
+            "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_of_leftAnodyne",
+            "rlp_monomorphisms_iff_of_split_baseChange",
+            "rlp_monomorphisms_of_trivial_first",
+            "restrictTo_comp_retraction",
+            "pullback_transport_fst",
+            "pullback_transport_snd",
+            "rlp_monomorphisms_leftJoinExtensionsRelativeProjection_iff_of_retract"
           ]
         },
         {
