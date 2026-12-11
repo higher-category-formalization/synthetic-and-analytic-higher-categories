@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 140,
-      "lean_decl_count": 982,
+      "lean_file_count": 141,
+      "lean_decl_count": 984,
       "rzk_files": [],
       "lean_files": [
         {
@@ -977,6 +977,13 @@
             "fiberCofiberSquareShapeIso",
             "fiberCofiberSquareShapeIso_first_triangle",
             "fiberCofiberSquareShapeIso_second_triangle"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean",
+          "decls": [
+            "rlp_joinExtensionsPostcomp_point_of_leftFibration",
+            "leftAnodyneExtensions_simplicialJoinInl_point"
           ]
         },
         {

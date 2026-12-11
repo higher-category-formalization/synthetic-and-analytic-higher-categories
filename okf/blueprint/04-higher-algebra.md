@@ -130,6 +130,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::transpose-representable-pullback-square
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::chosen-fibers-of-composite-pullback
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::leftAnodyneExtensions_simplicialJoinInl_point
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PrefixPointJoinHorn.lean::prefixPointJoinBoundaryIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LimitConeRestriction.lean::limitConeRestriction_projection
@@ -388,6 +390,8 @@ For an arbitrary diagram of simplicial sets and a chosen cone vertex, the iterat
 Extensions of a chosen limit cone restrict to the original overcategory with the right lifting property against all simplicial monomorphisms. The restriction preserves the ambient source projection. Its base change to any specified source vertex has the same lifting property on the strict simplicial fibers. The maps require only the cone data, while the lifting theorems use its finality in the overcategory. Lurie HTT Proposition 1.2.9.2, Proposition 1.2.12.4 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#169](https://github.com/higher-category-formalization/lean-formalizations/pull/169)
 
 Prepending a point to a standard boundary gives the left horn at index zero under the actual prefix-point comparison with the standard simplex. The result covers the empty boundary case. The theorem `prefixPointJoinBoundaryIso_hom_ι` identifies the actual inclusions. These are the generating shapes for lifting at the apex of a cone. Lurie HTT Definition 1.2.8.1 and §2.1.2, with Cnossen Definition 1.7.1 for the limit comparison. [lean-formalizations#171](https://github.com/higher-category-formalization/lean-formalizations/pull/171)
+
+Postcomposition along a left fibration lifts against every monomorphism on the actual undercategory of a vertex. The join–slice adjunction carries boundary tests to the point-joined left horns. Applying the resulting lifting property to the initial inclusion into an arbitrary base shows that the actual apex inclusion is left anodyne. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and §2.1.2, and Cnossen Definition 1.7.1. [lean-formalizations#174](https://github.com/higher-category-formalization/lean-formalizations/pull/174)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
