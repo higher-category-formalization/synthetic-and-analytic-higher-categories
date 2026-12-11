@@ -1154,7 +1154,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 349,
-      "lean_decl_count": 2683,
+      "lean_decl_count": 2686,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1799,7 +1799,10 @@
             "verticallyDiscretePushoutProductIso",
             "exteriorPushoutProductAssocIso",
             "isReedyFibration_verticallyDiscreteLeibnizCotensor",
-            "isReedyFibration_ihom_verticallyDiscrete_map"
+            "isReedyFibration_ihom_verticallyDiscrete_map",
+            "quasicategoryIsofibrations_relativeTransposeHorizontalRestriction",
+            "quasicategory_relativeTransposeHorizontalRestrictionTarget",
+            "isReedyTrivialFibration_verticallyDiscreteLeibnizCotensor_of_llp"
           ]
         },
         {
