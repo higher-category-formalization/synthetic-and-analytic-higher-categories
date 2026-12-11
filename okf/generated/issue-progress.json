@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-11T18:19:38+00:00",
+  "as_of": "2026-12-11T18:48:51+00:00",
   "lanes": {
     "rzk": {
-      "ready": 4,
-      "claimed": 0,
+      "ready": 3,
+      "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 102,
+      "day": 100,
       "week": 104
     },
     "lean": {
       "ready": 7,
-      "claimed": 2,
-      "in-review": 1,
+      "claimed": 1,
+      "in-review": 2,
       "blocked": 1,
-      "day": 470,
-      "week": 501
+      "day": 463,
+      "week": 506
     },
     "core": {
       "ready": 0,
       "claimed": 1,
-      "in-review": 1,
-      "blocked": 42,
-      "day": 16,
-      "week": 16
+      "in-review": 0,
+      "blocked": 41,
+      "day": 18,
+      "week": 18
     },
     "blueprint": {
       "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 1,
-      "day": 7,
+      "day": 6,
       "week": 8
     },
     "integrator": {
@@ -71,10 +71,10 @@
         683,
         684
       ],
-      "claimed": [
-        736
+      "claimed": [],
+      "in-review": [
+        743
       ],
-      "in-review": [],
       "blocked": [
         5,
         677,
@@ -116,23 +116,20 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 20/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 22/71 child boxes checked",
       "ready": [
-        664,
         667,
         683,
         684
       ],
       "claimed": [
-        539
+        545,
+        664
       ],
-      "in-review": [
-        540
-      ],
+      "in-review": [],
       "blocked": [
         5,
         544,
-        545,
         546,
         550,
         551,
@@ -182,7 +179,9 @@
         13
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        740
+      ],
       "blocked": [],
       "discrepancies": []
     }
@@ -192,6 +191,16 @@
       5,
       7630157278,
       "Counterexample · The present variable denotation cannot realize two cumulative universe typings"
+    ],
+    [
+      544,
+      7630505489,
+      "Informal proof · Transport recOR branch certificates through local refinement without capturing assumptions"
+    ],
+    [
+      545,
+      7630696676,
+      "Conditional proof · the second projection needs two different substitution laws"
     ],
     [
       551,
@@ -207,6 +216,11 @@
       557,
       7630044290,
       "Counterexample · Exact replay of an earlier judgment does not authenticate its source-level parameter kind"
+    ],
+    [
+      677,
+      7630700967,
+      "Partial result · the pinned dependent Unit eliminator uses judgmental uniqueness"
     ],
     [
       678,
@@ -237,6 +251,11 @@
       687,
       7630001182,
       "Informal proof · Moving horizontal guards admit shape products and pullback-stable branch gluing"
+    ],
+    [
+      688,
+      7630403515,
+      "Informal proof · Inserting recursive hypotheses requires a projection of each constructor prefix"
     ],
     [
       690,
@@ -279,9 +298,19 @@
       "Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice"
     ],
     [
+      701,
+      7630447677,
+      "Informal proof · Reordering complete branches preserves a dependent match, but reordering their arguments does not"
+    ],
+    [
       702,
       7630007055,
       "Counterexample · A sharp endpoint cover can fail on the generic edge even when both endpoint conversions compute"
+    ],
+    [
+      703,
+      7630452425,
+      "Conditional proof · A Reedy left fibration supplies coherent covariance and transport witnesses"
     ],
     [
       704,
@@ -304,9 +333,19 @@
       "Conditional proof · Why the simplicial model alone cannot supply a nondegenerate externally tiny interval"
     ],
     [
+      710,
+      7630457021,
+      "Partial result · Comparing the mixed and simplicial models on the shared shape fragment"
+    ],
+    [
       711,
       7630039167,
       "Conditional proof · Realizing the assumptions reported at one root suffices for its checked dependency history"
+    ],
+    [
+      715,
+      7630653028,
+      "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ]
 }

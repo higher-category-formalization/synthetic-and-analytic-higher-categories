@@ -19,9 +19,9 @@ PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
     30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
-    31: "Connect checked finality and Yoneda to their CSS targets (#683, #684).",
+    31: "The downstream Bridge package is mounted (#675). Connect checked finality and Yoneda to their CSS targets (#683, #684).",
     530: "Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
-    580: "Use the pinned dependency (#652) and join comparison (#655) for new consumers. Track finality in #13.",
+    580: "Reuse the narrow Book imports verified in #739. Broader mapping-space cylinder imports still hit the adjunction compatibility gap (#599). Track finality in #13.",
 }
 
 

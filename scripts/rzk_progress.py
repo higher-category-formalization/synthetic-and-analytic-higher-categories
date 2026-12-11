@@ -34,6 +34,8 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
         f"in the organizational `rzk-shott` fork at `{CORPUS[:7]}`. "
         f"It uses [`FunExt`, `WeakFunExt` and `ExtExt`]({source}/05-diruniv.rzk.md#L8-L10). "
         f"The corpus also postulates [`rar`]({source}/01-tiny.rzk.md#L43). "
+        f"The [pinned source dependency scan]({ORG}/rzk-lean-core/blob/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies/README.md) "
+        "traces a possible path from this declaration to `rar`; it does not establish elaborated or conversion dependencies. "
         f"The full dependency and assumption audit remains open in [#709]({ISSUES}/709).",
         "",
         "| Stage | Evidence for this declaration |",
