@@ -617,6 +617,11 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::isPushout_pointFatJoinMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinComparisonUnderNatTrans
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAttachment.lean::categoricalEquivalences_pointFatJoinComparison_of_isPushout
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/GeneralFatPointJoinEquivalence.lean::categoricalEquivalences_pointFatJoinComparison
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceSequential.lean::categoricalEquivalences_colimMap_of_sequence
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceCoproducts.lean::categoricalEquivalences_sigmaMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointedCoproductComparison.lean::categoricalEquivalences_underPointCoproductMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitMonoLifting.lean::rlp_monomorphisms_colimitMap_of_filtered
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -1008,6 +1013,8 @@ For HA-W4, `categoricalEquivalences_pushout_map_of_mono_left` proves that a poin
 For HA-W4, `pointFatJoinFunctor_preservesConnectedColimits` proves that the actual fat point join preserves connected colimits after forgetting its distinguished point. `isPushout_pointFatJoinMap` retains all four specified maps of any supplied pushout. `pointFatJoinComparisonUnderNatTrans` keeps the common distinguished point in the natural comparison. The connected diagram universes are independent of the simplicial universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #518](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/518) · [lean-formalizations#330](https://github.com/higher-category-formalization/lean-formalizations/pull/330)
 
 For HA-W4, `categoricalEquivalences_pointFatJoinComparison_of_isPushout` proves that the fat point join comparison on the fourth object of a supplied pushout is a categorical equivalence when its designated attaching map is monic and the other three comparisons are categorical equivalences. The proof preserves the specified pushout maps. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #521](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/521) · [lean-formalizations#333](https://github.com/higher-category-formalization/lean-formalizations/pull/333)
+
+For HA-W4, `categoricalEquivalences_pointFatJoinComparison` proves the actual map from the fat join with a prefixed point to the ordinary join is a categorical equivalence for every simplicial set in the supported universe. The proof uses simultaneous boundary attachments via coproducts under the point, Mathlib’s skeletal cell decomposition, and categorical equivalence of the actual sequential colimit map. It includes the empty simplicial set and requires neither a fibrancy nor a finiteness hypothesis. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2, specialized to the prefixed point. [Hub #559](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/559) · [lean-formalizations#338](https://github.com/higher-category-formalization/lean-formalizations/pull/338)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

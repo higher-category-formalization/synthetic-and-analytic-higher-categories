@@ -622,8 +622,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 258,
-      "lean_decl_count": 1883,
+      "lean_file_count": 264,
+      "lean_decl_count": 1929,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1333,6 +1333,49 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodyneSequential.lean",
+          "decls": [
+            "kanRestrictionTests",
+            "transposeCylinder",
+            "transposeCylinder_twice",
+            "transposeCylinder_restrict",
+            "transposeCylinder_pre",
+            "hasLiftingProperty_pre_swap",
+            "hasLiftingProperty_pre_of_categoricalAnodyne",
+            "core_rlp_of_kan_tests",
+            "categoricalAnodyneExtensions_eq_kanTests",
+            "stepHom",
+            "relativeStage",
+            "sequential_relative_hasLiftingProperty",
+            "categoricalEquivalences_colimMap_of_categoricalAnodyneStages"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceCoproducts.lean",
+          "decls": [
+            "functionSpaceIsoClass_eq_of_coherentCylinder",
+            "functionSpaceIsoClass_eq_of_sigma_restriction",
+            "categoricalEquivalences_sigmaMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceSequential.lean",
+          "decls": [
+            "nextHom",
+            "BoundaryFactor",
+            "boundaryFactor",
+            "nextMap",
+            "nextFactor",
+            "stages",
+            "stageMap",
+            "stageDiagram",
+            "stageInclusion",
+            "stageProjection",
+            "seqRlp",
+            "categoricalEquivalences_colimMap_of_sequence"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalences.lean",
           "decls": [
             "categoricalEquivalences",
@@ -1836,6 +1879,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitMonoLifting.lean",
+          "decls": [
+            "hasLiftingProperty_colimitMap_of_finite",
+            "rlp_monomorphisms_colimitMap_of_filtered"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredDiagrams.lean",
           "decls": [
             "IsKappaFiltered",
@@ -2050,6 +2100,18 @@
             "functionSpaceVertexEquiv",
             "functionSpaceVertexEquiv_pre",
             "functionSpaceVertexEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/GeneralFatPointJoinEquivalence.lean",
+          "decls": [
+            "ordinaryPointJoinUnder",
+            "comparison_sigma",
+            "comparison_of_iso",
+            "comparison_initial",
+            "skeletonInclusion",
+            "comparison_skeleton",
+            "categoricalEquivalences_pointFatJoinComparison"
           ]
         },
         {
@@ -2839,6 +2901,20 @@
           "decls": [
             "leftFibrations_joinExtensionsProjection_point",
             "quasicategory_joinExtensions_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedCoproductComparison.lean",
+          "decls": [
+            "underPointBases",
+            "underPointInclusions",
+            "underPointFold",
+            "underPointCofan",
+            "underPointCofanIsColimit",
+            "underPointCoproductMap",
+            "underPointCofan_inj_coproductMap",
+            "mono_from_point",
+            "categoricalEquivalences_underPointCoproductMap"
           ]
         },
         {
