@@ -8,7 +8,7 @@ LEAN_DECL_RE = re.compile(PREFIX + r"(?:def|theorem|lemma|structure|inductive|ab
 LEAN_AXIOM_RE = re.compile(PREFIX + r"axiom\s+" + IDENT, re.M)
 
 # Consume quotes before looking for comment delimiters inside them.
-TOKEN = re.compile(r"""--[^\n]*|/-|\br(?P<hash>#*)"|"(?:\\.|[^"\\])*"|(?<![\w'])'(?:\\.|[^\\'\n])'""", re.S)
+TOKEN = re.compile(r"""«[^»\n]*»|--[^\n]*|/-|\br(?P<hash>#*)"|"(?:\\.|[^"\\])*"|(?<![\w'])'(?:\\.|[^\\'\n])'""", re.S)
 COMMENT_DELIMITER = re.compile(r"/-|-/")
 
 def lean_code(text: str) -> str:
@@ -18,6 +18,10 @@ def lean_code(text: str) -> str:
     while match := TOKEN.search(text, pos):
         parts.append(text[pos:match.start()])
         end = match.end()
+        if match.group().startswith("«"):
+            parts.append(match.group())
+            pos = end
+            continue
         if match.group() == "/-":
             depth = 1
             for delimiter in COMMENT_DELIMITER.finditer(text, end):
