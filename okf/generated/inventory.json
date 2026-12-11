@@ -712,8 +712,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 273,
-      "lean_decl_count": 1996,
+      "lean_file_count": 274,
+      "lean_decl_count": 2002,
       "rzk_files": [],
       "lean_files": [
         {
@@ -874,6 +874,17 @@
             "coherentNerveSimplicialHomMap_comp_mappingSpaceIso",
             "coherentNerveSimplicialHomRetraction",
             "coherentNerveSimplicialHomMap_comp_retraction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialCotensor.lean",
+          "decls": [
+            "sSet_sHomComp_eq_comp",
+            "isIso_cartesianCotensorComparison",
+            "evaluation_comp_mappingSpaceIso",
+            "coherentNerveOnQCatCotensorEval",
+            "coherentNerveOnQCatCotensorComparison_commutes",
+            "coherentNerveOnQCatSimplicialCotensor"
           ]
         },
         {
