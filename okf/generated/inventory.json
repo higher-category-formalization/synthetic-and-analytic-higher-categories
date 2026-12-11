@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 175,
-      "lean_decl_count": 1185,
+      "lean_file_count": 176,
+      "lean_decl_count": 1190,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1542,6 +1542,16 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KappaLeftExact.lean",
+          "decls": [
+            "IsKappaCofiltered",
+            "IsKappaLeftExact",
+            "IsLeftExact",
+            "quasicategory_of_op",
+            "isKappaLeftExact_iff_op_rightExact"
           ]
         },
         {
