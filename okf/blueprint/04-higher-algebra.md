@@ -600,6 +600,10 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalGluing.lean::bijective_hoIsoClasses_of_kanHomotopyInverse
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalGluing.lean::categoricalEquivalences_of_isPushout_of_mono
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinMono.lean::mono_pointFatJoinMap_of_mono
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_changeLeft
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_changeRight
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean::categoricalEquivalences_pushout_map_of_mono_left
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -977,6 +981,8 @@ For HA-W4, `hasSimplicialHomotopyInverse_pullback_snd_of_fibration` carries a su
 For HA-W4, `categoricalEquivalences_of_isPushout_of_mono` proves that cobase change of an arbitrary categorical equivalence along a simplicial monomorphism is a categorical equivalence. In each quasicategory test it uses the actual pullback on equivalence cores, the Kan fibration from monomorphism restriction, and base change of the given homotopy inverse. The four simplicial sets are arbitrary in a common universe. Lurie HTT, Theorem 2.2.5.1, Proposition 4.2.1.2, Proposition A.2.4.4, and Remark A.2.4.5. Riehl–Verity, Proposition D.5.2(ii). [Hub #507](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/507) · [lean-formalizations#325](https://github.com/higher-category-formalization/lean-formalizations/pull/325)
 
 For HA-W4, `mono_pointFatJoinMap_of_mono` shows that the actual fat point join map of a simplicial monomorphism is monic. The partial inverse in each degree keeps the interval coordinate, recovers the unique base simplex in the image and sends its complement to the cone point. It descends through the actual evaluated pushout and retracts the specified map. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #509](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/509) · [lean-formalizations#327](https://github.com/higher-category-formalization/lean-formalizations/pull/327)
+
+For HA-W4, `categoricalEquivalences_pushout_map_of_mono_left` proves that a pointwise categorical equivalence of spans induces a categorical equivalence on their actual pushout map when both left attaching maps are monic. It treats arbitrary right attaching maps by boundary factorization and tracks the original canonical map on both inclusions. The companion statements handle a change of one branch along the opposite monomorphism and the monomorphism case before factoring the right maps. Lurie HTT, Theorem 2.2.5.1, Proposition 4.2.1.2 and Proposition A.2.4.4. [Hub #514](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/514) · [lean-formalizations#329](https://github.com/higher-category-formalization/lean-formalizations/pull/329)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
