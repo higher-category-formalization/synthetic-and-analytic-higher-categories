@@ -893,8 +893,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 308,
-      "lean_decl_count": 2470,
+      "lean_file_count": 310,
+      "lean_decl_count": 2481,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1450,6 +1450,20 @@
           "decls": [
             "rowZeroVerticallyDiscreteCotensorIso",
             "rowZeroVerticallyDiscreteCotensorIso_uncurry"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroEnrichedFunctor.lean",
+          "decls": [
+            "rowZero_tensorator",
+            "rowZeroSimplicialHomMap",
+            "uncurry_rowZeroSimplicialHomMap",
+            "uncurry_rowZero_map",
+            "rowZeroSimplicialHomMap_curry'",
+            "uncurry_tensorHom_comp",
+            "rowZeroSimplicialHomMap_comp",
+            "rowZeroOnCompleteSegalSpacesEnrichedFunctor",
+            "rowZeroOnCompleteSegalSpacesEnrichedFunctor_map_vertex"
           ]
         },
         {
@@ -2457,6 +2471,7 @@
             "fiberwiseBasedLoopsProjection",
             "fiberwiseBasedLoopsPath",
             "leftFibrations_fiberwiseBasedLoopsProjection",
+            "rightFibrations_fiberwiseBasedLoopsProjection",
             "loopComparison_condition_iff",
             "fiberwiseBasedLoopsHomEquiv",
             "fiberSectionPoint",
@@ -4674,6 +4689,12 @@
             "twistedArrowSource_app",
             "twistedArrowTarget_app",
             "twistedArrow_endpoints"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowBasedLoops.lean",
+          "decls": [
+            "exists_twistedArrowZeroBasedLoops"
           ]
         },
         {
