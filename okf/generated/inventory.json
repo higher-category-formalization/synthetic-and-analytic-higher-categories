@@ -1006,8 +1006,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 324,
-      "lean_decl_count": 2577,
+      "lean_file_count": 325,
+      "lean_decl_count": 2581,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2277,6 +2277,15 @@
           "decls": [
             "kanFibers_opposite",
             "leftFibrations_iff_cocartesianFibrations_and_kanFibers"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CocartesianTriangleCancellation.lean",
+          "decls": [
+            "oppositeTriangle",
+            "oppositeTriangle_edge",
+            "cocartesian_face_iff",
+            "isCocartesianEdge_last_iff_long_of_isCocartesianEdge_first"
           ]
         },
         {
