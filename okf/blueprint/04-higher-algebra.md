@@ -276,6 +276,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::oriented-loop-recovery-agrees-with-leg-at-identity
   - external/rzk-formalizations/src/categories/99zzzy-oriented-loop-recovery.rzk.md::oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism-on-legs
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_equivalenceCore_inclusion
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_of_rlp_equivalenceCoreMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::exists_coherentCylinder_of_functionSpaceIsoClass_eq
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::homotopy_equivalenceCoreMap_of_coherentCylinder
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreCategoricalEquivalence.lean::hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences
@@ -888,6 +890,8 @@ For HA-W4, `categoricalEquivalences_of_vertex_constant_deformation` proves the c
 For HA-W4, `pointFatJoinUnderAdjunction` presents the actual fat point join under its point as left adjoint to the strict source fiber of the arrow simplicial set. Its hom equivalence computes the entire cylinder, with naturality in the simplicial set being joined and the pointed target. `pointFatJoinUnderLeft_preservesColimits` gives colimit preservation under the point for arbitrary diagram universes. The underlying simplicial sets use one common universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #470](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/470) · [lean-formalizations#298](https://github.com/higher-category-formalization/lean-formalizations/pull/298)
 
 For HA-W4, `hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquivalences` constructs a single actual simplicial inverse up to homotopy on both sides for the induced map of equivalence cores of a categorical equivalence of quasicategories. The entire coherent cylinders factor through the core inclusions with their specified endpoint maps. `rlp_monomorphisms_equivalenceCoreMap_of_categoricalEquivalences` shows that the core map of an isofibration with quasicategory target and categorical equivalence lifts all monomorphisms. Riehl–Verity, Corollary 1.1.16 and Definitions 1.1.17 and 1.1.23. [Hub #474](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/474) · [lean-formalizations#300](https://github.com/higher-category-formalization/lean-formalizations/pull/300)
+
+For HA-W4, `bijective_hoIsoClasses_equivalenceCore_inclusion` identifies the actual equivalence core isomorphism classes with the ambient quasicategory isomorphism classes. The two lifts are the original point and coherent interval with both specified endpoints. `bijective_hoIsoClasses_of_rlp_equivalenceCoreMap` transfers monomorphism lifting on the actual core map to a bijection on ambient isomorphism classes. Riehl–Verity, Corollary 1.1.16 and the maximal Kan subcomplex discussion in §1.1. [Hub #479](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/479) · [lean-formalizations#304](https://github.com/higher-category-formalization/lean-formalizations/pull/304)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 230,
-      "lean_decl_count": 1728,
+      "lean_file_count": 231,
+      "lean_decl_count": 1731,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1471,6 +1471,14 @@
             "innerFibration_equivalenceCore_",
             "quasicategory_equivalenceCore",
             "edge_invStruct_equivalenceCore"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean",
+          "decls": [
+            "kanComplex_coherentInterval",
+            "bijective_hoIsoClasses_equivalenceCore_inclusion",
+            "bijective_hoIsoClasses_of_rlp_equivalenceCoreMap"
           ]
         },
         {
