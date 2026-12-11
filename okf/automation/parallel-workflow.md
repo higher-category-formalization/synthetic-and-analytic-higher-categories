@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -60,7 +60,7 @@ Every `status:ready` issue must specify:
 - **Mathematical Source / Counterpart**: exact Lurie HTT/HA/Kerodon reference and/or Rzk/Lean counterpart declaration (`path::decl`).
 - **Expected Statement & Hypotheses**: precise mathematical statement and permitted assumptions.
 - **Prerequisites**: issue numbers or existing declarations that must already be on `main`.
-- **Definition of Done**: required mechanical gates + adversarial review pass.
+- **Definition of Done**: required mechanical gates + adversarial review pass. For Lane C, link [agent review §4](adversarial-review.md) and name any trusted contract affected.
 
 ### Live Status & Atomic Lease Service (`hcf-status-service`)
 - **Live endpoint**: `https://hcf-status-service.evenstar.workers.dev` (source: `higher-category-formalization/hcf-status-service`; GitHub & OKF remain the permanent Source of Truth).
@@ -90,14 +90,15 @@ Every `status:ready` issue must specify:
 5. **Open Structured PR & Trigger Adversarial Review**: Open a PR in the child repository using the hub handoff block (`.github/PULL_REQUEST_TEMPLATE.md` format), link the hub issue (`Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`), and transition the issue to `status:in-review` + `review:adversarial-pending`.
 6. **Respond to Adversarial Review**:
    - Launch a **fresh, independent reviewer agent** following [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md).
-   - If verdict is `CHANGES_REQUESTED`, fix the statement/definitions/proof and re-run mechanical gates + re-review (max 3 rounds before escalating to `review:needs-human`).
-   - If verdict is `PASS`, label `review:adversarial-passed`; for `kind:work-unit` issues, merge into child `main`, queue **Lane E (Integrator)**, and close the Issue autonomously (`status:done`). If non-blocking API/engineering debt remains (e.g., an equivalence with an alternate definition or a stricter temporary hypothesis), file a separate `kind:debt` issue instead of blocking merge.
+   - For Lane C, apply §4 of that protocol. Obtain a second independent agent review for soundness-critical changes. Use the combined verdict on the current head. Lane E checks the required reports before integration.
+   - On `CHANGES_REQUESTED`, fix the findings and rerun checks and reviews. After three unsuccessful rounds Lane C calls a fresh agent to resolve the dispute or split out the blocker. Other lanes follow §5.
+   - If verdict is `PASS`, label `review:adversarial-passed`; for `kind:work-unit` issues, merge into child `main`, queue **Lane E (Integrator)**, and after integration close the Issue autonomously (`status:done`). If non-blocking API/engineering debt remains (e.g., an equivalence with an alternate definition or a stricter temporary hypothesis), file a separate `kind:debt` issue instead of blocking merge.
 
 ---
 
 ## 4. Integrator Lifecycle (Lane E — Serial)
 
-1. Pull latest `main` in each updated child submodule under `external/` (always starting from latest hub `origin/main`).
+1. For Lane C, verify the [required reports](adversarial-review.md) against the merged PR head. Pull latest `main` in each updated child submodule under `external/` (always starting from latest hub `origin/main`).
 2. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
 3. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
 4. Run `python scripts/check_okf.py` and verify **0 errors**.

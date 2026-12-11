@@ -8,7 +8,7 @@ tags:
   - parallel-workflow
   - adversarial-review
   - index
-updated: "2026-12-10"
+updated: "2026-12-12"
 ---
 
 # Parallel LLM Automation Playbook
@@ -19,7 +19,7 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 
 1. **GitHub Issues as the shared task queue** on `higher-category-formalization/synthetic-and-analytic-higher-categories` (no Git-file contention for claiming tasks).
 2. **4 parallel production lanes + 1 serial Integrator lane** so parallel workers never collide on hub submodule pointers or `okf/log.md`.
-3. **Adversarial Statement-Fidelity Reviewer Agent** so theorem statements, hypotheses, and definitions are rigorously attacked automatically—limiting human review to foundational API decisions, unresolved disputes, and Palomar sign-off.
+3. **Independent adversarial review** of statements, hypotheses and definitions. Agents handle all Lane C repository decisions under [§4 of the review protocol](adversarial-review.md). Other lanes and public Palomar submission follow §5.
 
 ## Documents
 
