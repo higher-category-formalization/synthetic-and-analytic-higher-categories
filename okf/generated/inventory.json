@@ -749,8 +749,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 281,
-      "lean_decl_count": 2065,
+      "lean_file_count": 282,
+      "lean_decl_count": 2068,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1950,7 +1950,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransportNaturality.lean",
           "decls": [
-            "vertexFiberMap_rebase",
             "sectionSpacePostcompose_edgeSourceEvaluation",
             "sectionSpacePostcompose_edgeTargetEvaluation",
             "rlp_monomorphisms_edgeSourceEvaluation",
@@ -3250,6 +3249,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointYonedaNaturality.lean",
+          "decls": [
+            "sectionSpacePostcompose_pointOvercategorySectionEvaluation",
+            "sectionSpacePostcompose_pointUndercategorySectionEvaluation"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointedCoproductComparison.lean",
           "decls": [
             "underPointBases",
@@ -3634,8 +3640,10 @@
             "vertexFiberMap",
             "vertexFiberMap_id",
             "vertexFiberMap_comp",
+            "vertexFiberMap_rebase",
             "sectionSpacePostcompose",
             "sectionSpaceHomEquiv_comp_postcompose",
+            "sectionSpacePostcompose_pointSectionEvaluation",
             "sectionSpacePostcompose_edgeSectionEvaluation"
           ]
         },
