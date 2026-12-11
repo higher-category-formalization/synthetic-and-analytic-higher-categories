@@ -1153,8 +1153,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 345,
-      "lean_decl_count": 2667,
+      "lean_file_count": 346,
+      "lean_decl_count": 2673,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2705,14 +2705,25 @@
           ]
         },
         {
-          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexSmooth.lean",
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexGluing.lean",
           "decls": [
             "initialFiberMap",
             "initialFiberMap_isIso",
-            "productToMappingSimplex",
-            "productToMappingSimplex_projection",
-            "firstVertex_zero_of_outside_rightHorn",
+            "covariantMappingSimplexInitialProductMap",
+            "covariantMappingSimplexInitialProductMap_app",
+            "covariantMappingSimplexInitialProductMap_projection",
+            "firstVertex_zero_of_outside_range",
             "isPullback_tensor_snd",
+            "covariantMappingSimplexProductRestriction",
+            "covariantMappingSimplexProductRestriction_fst",
+            "covariantMappingSimplexProductRestriction_snd",
+            "isPushout_covariantMappingSimplex_of_face_zero_le_range",
+            "isPushout_covariantMappingSimplex_firstCoface"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexSmooth.lean",
+          "decls": [
             "rightAnodyneExtensions_covariantMappingSimplex_horn",
             "smoothMaps_covariantMappingSimplexProjection"
           ]
