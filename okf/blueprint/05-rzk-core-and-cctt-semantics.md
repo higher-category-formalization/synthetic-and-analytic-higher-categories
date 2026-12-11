@@ -34,9 +34,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/TermSubstitution.lean::Expr.substTerm_substCube
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
+  - external/rzk-lean-core/RzkCore/Bounded.lean::Derivable.no_univ_self
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
+  - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
   - external/rzk-lean-core/Semantics/Soundness.lean::ModelInterpretation
   - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel
   - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet
@@ -56,9 +58,11 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
    - **Tope layer ($\Phi$)**: Declarative tope entailment $\Xi \mid \Phi \vdash \psi$, cube-substitution preservation (`TopeEntails.subst`), and executable certificate checker `verifyTopeCert` covering all 16 rules including interval endpoints (`leZero`, `leOne`) with soundness proof `verifyTopeCert_sound` (aligned with Ahrens's tope certificate research).
    - **Core syntax & judgments**: 3-layer contexts $\Xi \mid \Phi \mid \Gamma$, $\Pi/\Sigma/\mathrm{Id}$, `shapePi`, Rzk's free-standing restrictions $A[\phi \mapsto a]$, explicit coercion witnesses for Path 2, optional `♭`/`ᵒᵖ` modality hooks, and `CertifyingChecker` contract (`verify j c = true → Derivable j`). The raw cube action lifts substitutions through shape extents and bodies, and preserves identity and composition. [rzk-lean-core#2](https://github.com/higher-category-formalization/rzk-lean-core/pull/2)
    - **Structural scope and substitution** check tope formulas over the cube context and telescope annotations over preceding entries. Ordinary substitution avoids capture in both binder classes, preserves raw scope with scoped images, and interchanges with cube substitution by reindexing the images. [rzk-lean-core#3](https://github.com/higher-category-formalization/rzk-lean-core/pull/3) · [rzk-lean-core#5](https://github.com/higher-category-formalization/rzk-lean-core/pull/5)
+   - **Initial bounded kernel** checks telescope annotations over their prefixes. Ordinary variables use weakened annotations, and universe formation and cumulativity check the classifier against the fixed valuation and height. The checker and soundness contracts share these bounds. [rzk-lean-core#6](https://github.com/higher-category-formalization/rzk-lean-core/pull/6)
 
 2. **`Semantics` (Path 2 — CCTT Direct Semantics + Bisimplicial Model)**:
    - **Abstract model**: `SplitComprehensionCat` (`CCTTsplit`, Najmaei–van der Weide–Ahrens–North POPL 2026) extended to `CCTTWithShapes` capturing the fibration tower $A \twoheadrightarrow \Gamma \twoheadrightarrow \Phi \hookrightarrow I$, free-standing restriction types, forgetful coercions, and strict reindexing.
+   - **Terms and substitution** interpret terms as sections in split cartesian comprehension. Pairing and its inverse use the actual context projection. The generic variable recovers the paired section after substitution, with explicit transports for identity and composition. [rzk-lean-core#7](https://github.com/higher-category-formalization/rzk-lean-core/pull/7)
    - **Universes**: Finite-height `UniverseStack` (SynthLean/HoTTLean strategy) for concrete proof-relevant interpretation in Lean.
    - **Concrete model**: Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
@@ -70,8 +74,8 @@ This track specifies the dedicated Org repository **`rzk-lean-core`** (mounted a
 | Boundary | Pinned evidence | Required for source-to-model coverage |
 |---|---|---|
 | Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, strict meta-prefix diagnostics, and reproducible safe-mode acceptance and rejection cases. The organizational sHoTT corpus is pinned separately at `76c5b0c`. | Verify the source-to-core translation, concrete schema instances, and the declaration dependency closure. |
-| Bounded core | Structural scope and substitution, finite level batches, and tope certificates. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
-| Model and extensions | CCTT contracts and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
+| Bounded core | Structural scope and substitution, finite level batches, tope certificates, and checked initial universe and variable rules. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
+| Model and extensions | CCTT contracts, sections with split substitution, and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
 
 The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266)
 

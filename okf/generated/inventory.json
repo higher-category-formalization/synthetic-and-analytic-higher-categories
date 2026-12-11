@@ -8426,10 +8426,32 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 14,
-      "lean_decl_count": 143,
+      "lean_file_count": 16,
+      "lean_decl_count": 200,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/RzkCore/Bounded.lean",
+          "decls": [
+            "PrincipalLevel.checkScope",
+            "CheckedTelescope.checkScope",
+            "CheckedContext.checkScope",
+            "UniverseType.univ_bounds",
+            "Derivable.univMember_bounds",
+            "Expr.univ_of_renameTerm",
+            "CheckedTelescope.allows_univ_annotation",
+            "Derivable.liftUniverseMember",
+            "Derivable.no_univ_self",
+            "Derivable.univForm_bound",
+            "twoLevels",
+            "emptyContext",
+            "emptyChecked",
+            "allowsOne",
+            "dependentContext",
+            "dependentChecked",
+            "invalidContext"
+          ]
+        },
         {
           "path": "external/rzk-lean-core/RzkCore/Cube.lean",
           "decls": [
@@ -8461,7 +8483,17 @@
           "path": "external/rzk-lean-core/RzkCore/Judgment.lean",
           "decls": [
             "Judgment",
+            "UniverseLimits",
+            "UniverseLimits.Allows",
+            "PrincipalLevel",
+            "UniverseType",
+            "PrincipalLevel.universeType",
+            "UniverseType.lift",
+            "CheckedTelescope",
+            "CheckedContext",
             "Derivable",
+            "Derivable.univForm",
+            "Derivable.liftType",
             "CertifyingChecker"
           ]
         },
@@ -8628,6 +8660,41 @@
             "SplitComprehensionCat",
             "CCTTWithShapes",
             "UniverseStack"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/Comprehension.lean",
+          "decls": [
+            "ArrowOver",
+            "Section",
+            "Section.transport",
+            "Section.transport_trans",
+            "ArrowOver.precomp",
+            "ComprehensionSquare",
+            "ComprehensionSquare.hom_ext",
+            "changeSource",
+            "comp_changeSource",
+            "Comprehension",
+            "pair",
+            "unpair",
+            "pair_unpair",
+            "unpair_pair",
+            "reindex",
+            "pair_reindex",
+            "reindex_id",
+            "pair_comp",
+            "unpair_precomp",
+            "reindex_comp",
+            "generic",
+            "pair_generic",
+            "unpair_transport",
+            "reindex_generic_pair",
+            "mapSection",
+            "mapSection_id",
+            "mapSection_comp",
+            "boolTypes",
+            "boolSquare",
+            "boolComprehension"
           ]
         },
         {
