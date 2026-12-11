@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 169,
-      "lean_decl_count": 1148,
+      "lean_file_count": 170,
+      "lean_decl_count": 1157,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1014,6 +1014,20 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean",
           "decls": [
             "categoricalFibrations_inf_categoricalEquivalences"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoconeFibersPushouts.lean",
+          "decls": [
+            "joinExtensionsRestrictTo",
+            "joinExtensionsRestrictTo_app_right",
+            "joinExtensionsRestrictTo_projection",
+            "isPullback_joinExtensionsRestrictTo_of_isPushout",
+            "joinExtensionsOverRestrictTo",
+            "coconeFiberRestrictTo",
+            "coconeFiberRestrictTo_fst",
+            "coconeFiberRestrictTo_snd",
+            "isPullback_coconeFiberRestrictTo_of_isPushout"
           ]
         },
         {
@@ -2469,8 +2483,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 173,
-      "rzk_decl_count": 1772,
+      "rzk_file_count": 174,
+      "rzk_decl_count": 1774,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5282,6 +5296,14 @@
             "ap-of-path-in-contractible-type-composite",
             "group-prism-pasting-with-reflexivity",
             "zero-naturality-path-agrees-with-absorption"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzt-loop-map-by-absorption.rzk.md",
+          "title": "The zero absorption comparison for the chosen loop map",
+          "decls": [
+            "chosen-loop-map-zero-comparison-is-reverse-absorption",
+            "represented-path-of-chosen-loop-map-via-absorption"
           ]
         }
       ],
