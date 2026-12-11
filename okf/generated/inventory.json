@@ -3452,8 +3452,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 207,
-      "rzk_decl_count": 1912,
+      "rzk_file_count": 208,
+      "rzk_decl_count": 1919,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6609,6 +6609,19 @@
             "actual-pullback-completion-type",
             "is-prop-is-pullback-span-cocone",
             "equiv-actual-pullback-completion-types"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md",
+          "title": "Transport of a span cocone along an actual target isomorphism",
+          "decls": [
+            "segal-associator-right-identity-coherence",
+            "postcomposed-square-path-with-coordinate-units",
+            "postcompose-span-cocone-with-arrow",
+            "postcompose-span-cocone-with-identity",
+            "transport-span-cocone-along-target-path",
+            "transport-span-cocone-along-rezk-isomorphism",
+            "is-pullback-postcompose-span-cocone-along-rezk-isomorphism"
           ]
         }
       ],
