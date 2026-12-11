@@ -406,8 +406,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 137,
-      "lean_decl_count": 939,
+      "lean_file_count": 138,
+      "lean_decl_count": 960,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1113,6 +1113,32 @@
             "finalVertices_trivialFibration",
             "finalVertices_kanComplex",
             "finalVertices_eq_bot_or_contractibleKan"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornFilling.lean",
+          "decls": [
+            "firstOuterJoinIso",
+            "hornOneZeroIso",
+            "hornOneZeroIso_hom_",
+            "range_isoHom_comp",
+            "firstOuterJoinIso_range_left",
+            "isIso_simplicialJoinInl_boundaryZero",
+            "firstOuterJoinIso_range_right_zero",
+            "firstOuterJoinIso_range_right_succ",
+            "firstOuterRightIndex",
+            "firstOuterJoinIso_range_right",
+            "firstOuterJoin_range_sup",
+            "joinedOuterOneHornToFirstOuterHorn",
+            "joinedBoundaryToFirstOuterHorn",
+            "joinedOuterOneHornToFirstOuterHorn_",
+            "joinedBoundaryToFirstOuterHorn_",
+            "firstOuterJoin_isPushout",
+            "firstOuterJoin_edge_equation",
+            "extend_join_boundary_on_inverse_edge",
+            "firstOuterHornInitialEdge",
+            "firstOuterHornInitialEdge_",
+            "exists_firstOuterHornExtension_of_invStruct"
           ]
         },
         {
