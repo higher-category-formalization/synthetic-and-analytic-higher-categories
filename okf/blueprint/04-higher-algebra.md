@@ -129,6 +129,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zze-pullback-square-recovery.rzk.md::recover-left-representable-pullback
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::transpose-representable-pullback-square
   - external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md::chosen-fibers-of-composite-pullback
+  - external/rzk-formalizations/src/categories/99zzg-loop-of-fiber-inclusion.rzk.md::chosen-loop-is-fiber-of-fiber-inclusion
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::rlp_joinExtensionsPostcomp_point_of_leftFibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean::leftAnodyneExtensions_simplicialJoinInl_point
@@ -340,6 +341,8 @@ Horizontal pasting of representable pullback squares compares the actual restric
 For a Segal type with explicit extension extensionality, the actual horizontal cone comparison is an equivalence on the fiber over the fixed left leg when the right square is a representable pullback. Its inverse recovers the left representable pullback from specified right and outer ones. Pasting returns the original outer arrow and path as a dependent pair. Cnossen Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#42](https://github.com/higher-category-formalization/rzk-formalizations/pull/42)
 
 The actual chosen fibers of a composite and its second arrow form a representable pullback over the first arrow. Transposition reverses the supplied square path and preserves its representable property. Pasting and restoring the original orientation recovers the chosen zero leg and nullhomotopy as a pair. The assumptions are a chosen zero object and fibers in a Segal type with explicit extension extensionality. Cnossen Definition 4.1.5, Exercise 1.7.17, Lemma 1.3.15 and Theorem 4.2.2. [rzk-formalizations#43](https://github.com/higher-category-formalization/rzk-formalizations/pull/43)
+
+For a chosen fiber inclusion, the actual chosen loop of the target is a fiber of that inclusion. The construction transports the selected map, nullhomotopy and representable pullback property together along the initial-arrow comparison and the terminal-arrow comparison. It assumes a Segal type with explicit extension extensionality, a chosen zero object and chosen fibers. Cnossen Definitions 4.1.5 and 4.1.6 and Theorem 4.2.2. [rzk-formalizations#44](https://github.com/higher-category-formalization/rzk-formalizations/pull/44)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
