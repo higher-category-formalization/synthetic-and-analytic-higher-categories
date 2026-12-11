@@ -9114,8 +9114,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 49,
-      "lean_decl_count": 874,
+      "lean_file_count": 51,
+      "lean_decl_count": 936,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9218,6 +9218,23 @@
             "CheckedBoundedDeclaration",
             "replayDeclaration",
             "boundedDeclarationVerifier"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Conversion.lean",
+          "decls": [
+            "Derivable.equalityFormation",
+            "Derivable.typeEqFormed",
+            "Derivable.termEqTyped",
+            "Derivable.typeEqRefl",
+            "Derivable.termEqRefl",
+            "Expr.cast",
+            "Derivable.cast",
+            "TermSubst.replaceNewest",
+            "Expr.renameTerm_replaceNewest",
+            "CheckedTermSubst.convertNewest",
+            "Derivable.convertNewest",
+            "Derivable.recOrSwap"
           ]
         },
         {
@@ -9324,7 +9341,6 @@
             "Expr.substTerm_single_after",
             "Expr.substCube_single_after_term",
             "CheckedContext.annotationScope",
-            "CheckedContext.guardScope",
             "guardWeakening",
             "CheckedTermSubst",
             "CheckedTermSubst.universeMember",
@@ -9351,7 +9367,8 @@
             "CheckedTermSubst.forPath",
             "Derivable.piBetaRhs",
             "Derivable.conversionScopeAux",
-            "Derivable.conversionScope"
+            "Derivable.conversionScope",
+            "Derivable.typeEqScope"
           ]
         },
         {
@@ -9481,6 +9498,7 @@
             "ShapeContextMap.mapEntails",
             "ShapeContextMap.withGuard",
             "Derivable.checkedContext",
+            "CheckedContext.guardScope",
             "Derivable.guardScope",
             "CheckedContext.faceScope",
             "ShapeContextMap.mapType",
@@ -9976,6 +9994,59 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/conversion/Examples.lean",
+          "decls": [
+            "limits",
+            "zero",
+            "one",
+            "U₀",
+            "redex",
+            "redexTyping",
+            "betaCodes",
+            "betaTypes",
+            "empty",
+            "emptyChecked",
+            "oldBinder",
+            "oldPath",
+            "images",
+            "newPath",
+            "Γ",
+            "checked",
+            "left",
+            "right",
+            "forward",
+            "backward",
+            "swapped",
+            "duplicate",
+            "Γa",
+            "checkedA",
+            "localVar",
+            "eta",
+            "branchCtx",
+            "afterA",
+            "context",
+            "A",
+            "a",
+            "R",
+            "witness",
+            "afterAChecked",
+            "contextChecked",
+            "AForm",
+            "aTyped",
+            "RForm",
+            "shapeFace",
+            "guarded",
+            "extLeft",
+            "extRight",
+            "equalExtTypes",
+            "oneLevel",
+            "impossible",
+            "impossibleChecked",
+            "level₂",
+            "level₁vs₀"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/dependent-pi/Examples.lean",
           "decls": [
             "limits",
@@ -10172,7 +10243,8 @@
             "valueTyped",
             "outerForm",
             "innerForm",
-            "realized"
+            "realized",
+            "chosen"
           ]
         },
         {
