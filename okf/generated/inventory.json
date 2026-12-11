@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 390,
-      "lean_decl_count": 3232,
+      "lean_file_count": 391,
+      "lean_decl_count": 3236,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2250,6 +2250,15 @@
             "rowZero_hasLiftingProperty_of_relativeHorizontalRestriction",
             "rowZero_quasicategoryIsofibrations_of_isReedyFibration",
             "rowZeroOnCompleteSegalSpaces_map_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroLocalEquivalenceCriterion.lean",
+          "decls": [
+            "rowZeroSimplicialHomMap_eq_preCounit",
+            "rowZeroNative_hom_categoricalEquivalence_iff_preCounit",
+            "rowZeroNative_hom_nerve_iff_preRealizedCounit",
+            "realizedVerticallyDiscreteCounit_categoricalEquivalence_iff_native_homs"
           ]
         },
         {

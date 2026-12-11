@@ -745,3 +745,4 @@ updated: "2026-12-12"
 - Classified enriched functors out of a simplicial collage by their restrictions and bridge transformation. [lean-formalizations#466](https://github.com/higher-category-formalization/lean-formalizations/pull/466)
 - Switched the Book’s ordinary simplicial join to the shared implementation, preserving both inclusions, all ordered cuts and the original Kan extension comparison. [higher-topos-theory#99](https://github.com/higher-category-formalization/higher-topos-theory/pull/99)
 - Check pinned source manifests and resolved Rzk declaration sites. [rzk-lean-core#38](https://github.com/higher-category-formalization/rzk-lean-core/pull/38)
+- Identified the native zero-row hom map with restriction along the actual vertically discrete counit and characterized its local equivalences into coherent nerve targets by the realized counit. [lean-formalizations#467](https://github.com/higher-category-formalization/lean-formalizations/pull/467)
