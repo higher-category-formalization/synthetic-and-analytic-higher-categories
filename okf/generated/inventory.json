@@ -739,8 +739,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 280,
-      "lean_decl_count": 2060,
+      "lean_file_count": 281,
+      "lean_decl_count": 2065,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1873,6 +1873,7 @@
             "edgeSectionEvaluation",
             "initialVertexHornIso",
             "leftAnodyneExtensions_initialEndpoint",
+            "rlp_monomorphisms_pointSectionEvaluation_of_leftAnodyne",
             "rlp_monomorphisms_edgeSectionEvaluation_source",
             "leftFibrations_edgeSectionEvaluation_target",
             "kanComplex_standardPoint",
@@ -1890,6 +1891,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransport.lean",
           "decls": [
             "comp_pointCotensorNatIso_hom_app",
+            "pullback_fst_after_point_cast",
             "pointSectionEvaluation_fst_eq_family",
             "edgeSectionEvaluation_fst_eq_family",
             "exists_section_edgeSectionEvaluation_source",
@@ -3181,7 +3183,6 @@
             "pointOvercategoryIdentity_comp_projection",
             "pointOvercategorySectionEvaluation",
             "rlp_monomorphisms_pointOvercategorySectionEvaluation",
-            "pullback_fst_after_point_cast",
             "pointOvercategorySectionEvaluation_fst_eq_family"
           ]
         },
@@ -3227,6 +3228,15 @@
           "decls": [
             "leftFibrations_joinExtensionsProjection_point",
             "quasicategory_joinExtensions_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryYoneda.lean",
+          "decls": [
+            "pointUndercategoryIdentity_comp_projection",
+            "pointUndercategorySectionEvaluation",
+            "rlp_monomorphisms_pointUndercategorySectionEvaluation",
+            "pointUndercategorySectionEvaluation_fst_eq_family"
           ]
         },
         {
