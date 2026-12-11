@@ -789,8 +789,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 287,
-      "lean_decl_count": 2128,
+      "lean_file_count": 288,
+      "lean_decl_count": 2161,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3019,6 +3019,44 @@
             "rightMappingSpace_kanComplex",
             "kanComplex_of_simplicialIso",
             "leftMappingSpace_kanComplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/NaturalBasedMappingLoops.lean",
+          "decls": [
+            "fixedSourceArrowsTargetNatTrans",
+            "underlying",
+            "pointDiagram",
+            "diagramPoint",
+            "pathTarget",
+            "basedLoopDiagram",
+            "pointMap",
+            "pathTarget_naturality",
+            "basedLoopDiagramObjIso",
+            "kanDiagram",
+            "kanDiagramMap",
+            "isoOfPointwiseHomotopyInverses",
+            "kanDiagramIso",
+            "fibration_pullbackFst_app",
+            "fibration_pullbackSnd_app",
+            "kanComplex_pullback_app",
+            "basedLoopDiagram_kanComplex",
+            "pullbackMapOver",
+            "pullbackMapOver_app",
+            "homotopyInverse_pullbackMapOver_app",
+            "homotopyInverse_pullbackSnd_app",
+            "pathTotal_kanComplex",
+            "pathTotal_terminal_homotopyInverse",
+            "repeatedPullbackDiagram",
+            "repeatedPullbackDiagramObjIso",
+            "repeatedPullbackDiagram_kanComplex",
+            "repeatedPullbackDiagramKan",
+            "basedLoopDiagramKan",
+            "repeatedPullbackDiagramIsoBasedLoop",
+            "hasSimplicialHomotopyInverse_of_comp_right",
+            "basedLoopDiagramIsoOfPointwiseHomotopyInverses",
+            "repeatedPullbackDiagramIsoCommonBasedLoop",
+            "representedMappingDiagramsIsoOfCommonBasedLoop"
           ]
         },
         {
