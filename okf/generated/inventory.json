@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 161,
-      "lean_decl_count": 1096,
+      "lean_decl_count": 1103,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1212,10 +1212,17 @@
             "joinedBoundaryToFirstOuterHorn_",
             "firstOuterJoin_isPushout",
             "firstOuterJoin_edge_equation",
+            "joined_boundary_diagram",
             "extend_join_boundary_on_inverse_edge",
             "firstOuterHornInitialEdge",
             "firstOuterHornInitialEdge_",
-            "exists_firstOuterHornExtension_of_invStruct"
+            "firstOuterHornToJoin",
+            "firstOuterHornToJoin_left",
+            "firstOuterHornToJoin_right",
+            "firstOuterJoin_inverseEdge",
+            "exists_firstOuterHornExtension_of_invStruct",
+            "lift_join_boundary_on_inverse_edge",
+            "hasLift_firstOuterHorn_of_invStruct"
           ]
         },
         {
