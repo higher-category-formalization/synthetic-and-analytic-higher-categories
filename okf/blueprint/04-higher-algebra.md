@@ -151,6 +151,12 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md::tetrahedron-right-comparison-to-long-diagonal
   - external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md::tetrahedron-comparisons-agree-along-associator
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::leftMappingSpace
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::colimitCoconeRestrictionAtVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::colimitCoconeApexRestrictionAtVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::rlp_colimitCoconeRestrictionAtVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::rlp_colimitCoconeApexRestrictionAtVertex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableColimitCocones.lean::exists_colimitCoconeRepresentableComparison
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::undercategoryCoconeDiagram
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::simplicialJoinInl_undercategoryCoconeDiagram
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::simplicialJoinInr_undercategoryCoconeDiagram
@@ -479,6 +485,8 @@ For HA-W4, `oppositeVertexFiberIso` identifies the opposite of a strict vertex f
 For HA-W4, `joinExtensionsOpIso_restrict` intertwines restriction along an actual diagram map with restriction along its opposite. `rlp_monomorphisms_joinExtensionsRestrict_of_op` transfers lifting against all simplicial monomorphisms from the actual opposite overcategory restriction to the undercategory restriction. The comparison requires a common universe, and the lifting corollary assumes the incoming lifting property. Lurie HTT, Proposition 1.2.9.2 and Remark 1.2.9.5. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #331](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/331) · [lean-formalizations#204](https://github.com/higher-category-formalization/lean-formalizations/pull/204)
 
 For HA-W4, `undercategoryCoconeDiagram` is the actual whole join extension of a specified cocone vertex. `oppositeConeOfCocone_wholeDiagram` identifies its opposite with the whole opposite cone. The join isomorphism compares both actual inclusions, with the standard simplex isomorphism at the apex, and the two restrictions recover the original diagram and apex. The comparison holds for same-universe simplicial sets. Lurie HTT, Definition 1.2.8.1, Proposition 1.2.9.2 and Definition 1.2.13.4. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #334](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/334) · [lean-formalizations#206](https://github.com/higher-category-formalization/lean-formalizations/pull/206)
+
+For HA-W4, `rlp_colimitCoconeRestrictionAtVertex` and `rlp_colimitCoconeApexRestrictionAtVertex` prove lifting against all simplicial monomorphisms for the actual restrictions of the whole cocone with any fixed target. Diagram restriction uses initiality of the specified colimit cocone and apex restriction uses the ambient quasicategory. Under both hypotheses, `exists_colimitCoconeRepresentableComparison` gives a section of the apex restriction whose composite with diagram restriction is a categorical equivalence from `leftMappingSpace` to the strict cocone fiber. Lurie HTT, Propositions 1.2.9.2 and 1.2.12.4 and Definition 1.2.13.4. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #339](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/339) · [lean-formalizations#209](https://github.com/higher-category-formalization/lean-formalizations/pull/209)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
