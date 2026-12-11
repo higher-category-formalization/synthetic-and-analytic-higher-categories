@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 210,
-      "lean_decl_count": 1575,
+      "lean_file_count": 211,
+      "lean_decl_count": 1578,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1621,6 +1621,14 @@
             "firstOuterHornPrismCorner_eq",
             "hasLift_firstOuterHorn_of_edge",
             "hasLift_firstOuterHornPrism_of_invStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrismAttachment.lean",
+          "decls": [
+            "firstOuterTwoHornPrismHornCorner",
+            "firstOuterTwoHornPrismHornCorner_",
+            "exists_firstOuterTwoHorn_extension_of_attach"
           ]
         },
         {
@@ -3156,8 +3164,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 195,
-      "rzk_decl_count": 1851,
+      "rzk_file_count": 196,
+      "rzk_decl_count": 1856,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6180,6 +6188,17 @@
             "simultaneous-zero-fiber-tests",
             "equiv-hom-mixed-span-fiber-to-simultaneous-tests",
             "equiv-hom-mixed-span-fiber-first-projection"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzp-mixed-span-loop-boundaries.rzk.md",
+          "title": "Both represented loop boundaries into the chosen mixed span fiber",
+          "decls": [
+            "realize-family-in-representable-test-equivalences",
+            "first-mixed-span-boundary-test",
+            "second-mixed-span-boundary-test",
+            "realized-first-mixed-span-boundary",
+            "realized-second-mixed-span-boundary"
           ]
         }
       ],
