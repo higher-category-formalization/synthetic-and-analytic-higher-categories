@@ -2918,7 +2918,7 @@
     {
       "name": "rzk-formalizations",
       "rzk_file_count": 187,
-      "rzk_decl_count": 1820,
+      "rzk_decl_count": 1823,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5834,6 +5834,9 @@
           "decls": [
             "path-in-homotopy-fiber-from-source-path",
             "precompose-representable-fiber-data",
+            "classify-hom-of-zero-square-precomposition",
+            "classify-hom-of-zero-square-from-identity",
+            "is-fiber-square-from-representable-comparison-at-identity",
             "equiv-hom-fiber-precomposition"
           ]
         },
