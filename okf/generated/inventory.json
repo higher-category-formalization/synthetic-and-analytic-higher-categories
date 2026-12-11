@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 216,
-      "lean_decl_count": 1618,
+      "lean_decl_count": 1623,
       "rzk_files": [],
       "lean_files": [
         {
@@ -701,6 +701,11 @@
             "coherentNerveRealizationProjectionIso_hom_app_fst",
             "coherentNerveRealizationProjectionIso_hom_app_snd",
             "coherentNerveCotensorIso",
+            "coherentNerveProductIso",
+            "coherentNerveCotensorEvaluation",
+            "rightAdjointUniq_inv_ofNatIsoLeft_counit",
+            "coherentNerveCotensorProductMate",
+            "coherentNerveCotensorIso_inv_app_uncurry",
             "realizationTensorLeftIso",
             "coherentNerveMappingSpaceIso",
             "mappingSourceAdj",
