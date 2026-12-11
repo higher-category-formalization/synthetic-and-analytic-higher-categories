@@ -168,6 +168,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzw-loop-arrow-by-absorption.rzk.md::represented-path-loop-arrow-basepoint-is-reverse-absorption
   - external/rzk-formalizations/src/categories/99zzw-loop-arrow-by-absorption.rzk.md::represented-path-in-loop-square-via-precomposition-absorption
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdgeToTarget
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::rlp_monomorphisms_leftMappingSpaceOverEdgeToTarget
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge_terminal_rlp_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isInitial
   - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge
@@ -547,6 +551,8 @@ For HA-W4, `isPullback_joinExtensionsRestrictTo_of_isPushout` gives the actual p
 For HA-W4, `isPullback_suspensionSpanCoconeFiber` identifies the actual fixed-target cocone fiber of a repeated edge span with the pullback of its two edge cocone fibers over the left mapping space from the common source. The pullback holds for arbitrary same-universe simplicial sets and a specified edge. The restriction to the common source is a Kan fibration when the ambient simplicial set is a quasicategory, by `fibration_leftMappingSpaceOverEdgeToSource`. Lurie HTT, Definition 1.2.8.1 and Propositions 1.2.9.2 and 2.1.2.5. Cnossen, Definition 4.1.6 and Lemma 4.1.7. [Hub #360](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/360) · [lean-formalizations#222](https://github.com/higher-category-formalization/lean-formalizations/pull/222)
 
 For HA-W4, `leftMappingSpace_terminal_rlp_of_isInitial` and `leftMappingSpace_terminal_rlp_of_isFinal` prove that the actual left mapping spaces out of an initial vertex and into a final vertex lift against every simplicial monomorphism over the terminal simplicial set. They use the opposite right mapping space, the actual double-opposite isomorphism and the strong boundary-filling vertex conditions. The ambient simplicial set is arbitrary. Lurie HTT, Remark 1.2.2.5, Definition 1.2.12.3, Proposition 1.2.12.4 and Remark 1.2.12.6. Cnossen, Definition 1.7.7 and Lemma 4.1.7. [Hub #363](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/363) · [lean-formalizations#223](https://github.com/higher-category-formalization/lean-formalizations/pull/223)
+
+For HA-W4, `rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne` is the terminal specialization of the relative undercategory comparison. The last vertex of the defining edge gives the actual fixed-target restriction `leftMappingSpaceOverEdgeToTarget`, which lifts against every simplicial monomorphism by `rlp_monomorphisms_leftMappingSpaceOverEdgeToTarget`. When the last vertex is initial, `leftMappingSpaceOverEdge_terminal_rlp_of_isInitial` gives terminal lifting for the entire edge cocone fiber. The ambient assumption is a quasicategory. Lurie HTT, Proposition 2.1.2.5. Cnossen, Definition 4.1.6 and Lemma 4.1.7. [Hub #366](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/366) · [lean-formalizations#227](https://github.com/higher-category-formalization/lean-formalizations/pull/227)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
