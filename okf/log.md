@@ -606,3 +606,4 @@ updated: "2026-12-11"
 - Identified relative Reedy matching maps with relative weighted boundary restrictions, with both actual projections and the equivalent fibration test. [lean-formalizations#390](https://github.com/higher-category-formalization/lean-formalizations/pull/390)
 - Proved the general forward implication of HTT 1.2.4.3 in the Book, filling each first outer horn of dimension at least two whose actual initial edge is an equivalence. [higher-topos-theory#71](https://github.com/higher-category-formalization/higher-topos-theory/pull/71)
 - Proved two cancellation laws for all-monomorphism lifting used in Cartesian triangle cancellation. [lean-formalizations#391](https://github.com/higher-category-formalization/lean-formalizations/pull/391)
+- Transposed actual relative weighted lifting tests, including both pullback legs and both lift equations. [lean-formalizations#392](https://github.com/higher-category-formalization/lean-formalizations/pull/392)

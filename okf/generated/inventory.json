@@ -935,8 +935,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 316,
-      "lean_decl_count": 2512,
+      "lean_file_count": 317,
+      "lean_decl_count": 2515,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1478,6 +1478,14 @@
             "relativeHorizontalRestrictionBoundaryTargetIso",
             "relativeHorizontalRestrictionBoundaryArrowIso",
             "isReedyFibration_iff_relativeHorizontalRestriction_boundary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RelativeHorizontalRestrictionTranspose.lean",
+          "decls": [
+            "horizontalWeightedMapTranspose_target",
+            "transposeRelativeHorizontalRestriction_hasLiftingProperty",
+            "relativeHorizontalRestriction_hasLiftingProperty_iff_transpose"
           ]
         },
         {
