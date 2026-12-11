@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 72,
-      "lean_decl_count": 788,
+      "lean_file_count": 73,
+      "lean_decl_count": 795,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1039,6 +1039,18 @@
             "isIso_simplicialUndercategoryFiber_snd_of_isInitial",
             "isIso_simplicialUndercategoryFiberPostcomp_of_isInitial",
             "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_iff_finalVertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberLimits.lean",
+          "decls": [
+            "simplicialUndercategoryFiberHomEquiv",
+            "simplicialUndercategoryFiberHomEquiv_restrict",
+            "simplicialUndercategoryChange_id",
+            "simplicialUndercategoryStrictFiberFunctor",
+            "isLimit_simplicialUndercategoryStrictFiberFunctor_of_isColimit",
+            "simplicialUndercategoryStrictFiberFunctorPostcomp",
+            "simplicialUndercategoryStrictFiberFunctorPostcomp_cocone_leg"
           ]
         },
         {
