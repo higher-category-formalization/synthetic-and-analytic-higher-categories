@@ -712,8 +712,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 276,
-      "lean_decl_count": 2048,
+      "lean_file_count": 277,
+      "lean_decl_count": 2049,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2352,6 +2352,12 @@
             "standardCylinderInitialPrism",
             "exists_initialPrismLift_of_rightFibrations",
             "hasLiftingProperty_boundaryZero_of_nonempty_fibers"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InitialVertexLeftAnodyne.lean",
+          "decls": [
+            "IsInitial.leftAnodyneExtensions_point"
           ]
         },
         {
