@@ -458,8 +458,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 166,
-      "lean_decl_count": 1134,
+      "lean_file_count": 167,
+      "lean_decl_count": 1140,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1118,6 +1118,17 @@
             "exists_higherHornExtension_of_invStruct",
             "kanComplex_of_quasicategory_of_invStruct",
             "kanComplex_equivalenceCore"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreKanFibration.lean",
+          "decls": [
+            "ambientSquare_of_coreMap",
+            "hasLift_coreMap_of_simplex",
+            "hasLift_coreMap_higherHorn",
+            "orientedCoherentIsoEdge",
+            "hasLift_coreMap_oneHorn",
+            "fibration_equivalenceCoreMap_of_quasicategoryIsofibrations"
           ]
         },
         {
