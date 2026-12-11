@@ -4,6 +4,25 @@
 
 This repository intentionally holds **no Lean or Rzk proof code directly**. All code lives in dedicated Organization repositories mounted as submodules under `external/` so each layer has independent CI, permissions, build times, and Palomar submission units.
 
+## Project Activity
+
+<!-- member-activity:start -->
+*Updated Dec 11, 2026 at 22:55 JST*
+
+| Project | Recent work | Contributors |
+| --- | --- | --- |
+| Higher Topos Theory in Lean | Constructed maps between [overcategories and their vertex fibers](https://github.com/higher-category-formalization/higher-topos-theory/pull/65) and documented how to [share Lean foundations across chapters](https://github.com/higher-category-formalization/higher-topos-theory/pull/60). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Higher Topos Theory in Rzk | Verified [cofinality for the inner horn and interval endpoints](https://github.com/higher-category-formalization/rzk-formalizations/pull/1) and proved a [pullback square for pushout descent](https://github.com/higher-category-formalization/rzk-formalizations/pull/5). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Quasicategories and fibrations in Lean | Proved the [cocartesian Kan-fiber criterion](https://github.com/higher-category-formalization/lean-formalizations/pull/375) and [Yoneda evaluation for representable mapping spaces](https://github.com/higher-category-formalization/lean-formalizations/pull/377). | [Keima](https://github.com/Yonoha) |
+| Filtered colimits and presentability | Characterized [filtered nerves of posets](https://github.com/higher-category-formalization/lean-formalizations/pull/41) and worked on [closure under strict κ-filtered colimits](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/424). | [Keima](https://github.com/Yonoha) |
+| Stable categories and Higher Algebra | Related [source loops to paths of squares in Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/516) and proved that the [twisted-arrow endpoint projection in Lean](https://github.com/higher-category-formalization/lean-formalizations/pull/378) is a right fibration. | [Keima](https://github.com/Yonoha) |
+| Algebraic K-theory | Specified the [Waldhausen construction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/91) and [BGT corepresentability requirements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/95) for connective K-theory. | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | Specified the [zero-object comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/56) and proved [closure of complete Segal spaces under simplicial cotensors](https://github.com/higher-category-formalization/lean-formalizations/pull/374). | [Keima](https://github.com/Yonoha) |
+| Rzk Core in Lean | Extended [cube substitutions under shape binders](https://github.com/higher-category-formalization/rzk-lean-core/pull/2) in the Mathlib-free verifier. | [Keima](https://github.com/Yonoha) |
+| sHoTT tooling | Restored [modal typechecking and formatting checks](https://github.com/higher-category-formalization/rzk-shott/pull/1) for the sHoTT library. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Updated the [declaration inventory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/3b0f06016b87e911c3add741b17b15da50cbc600) and added a [workflow for the three research pillars](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/bfaf055d8188f6ec58c22eca491d183a75312121). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+<!-- member-activity:end -->
+
 ## Repository Layout
 
 ```text
