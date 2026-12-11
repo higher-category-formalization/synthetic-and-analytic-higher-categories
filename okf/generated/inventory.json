@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 38,
-      "lean_decl_count": 321,
+      "lean_file_count": 39,
+      "lean_decl_count": 351,
       "rzk_files": [],
       "lean_files": [
         {
@@ -249,6 +249,41 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoin.lean",
+          "decls": [
+            "AugmentedSSet",
+            "augmentationFunctor",
+            "terminalAugmentation",
+            "terminalAugmentation_empty",
+            "augmentedOrdinalSum",
+            "pairOppositeFunctor",
+            "augmentedJoinInput",
+            "augmentedJoinBifunctor",
+            "augmentedJoinIsPointwiseLeftKanExtension",
+            "simplicialJoinBifunctor",
+            "simplicialJoin",
+            "leftBlock",
+            "rightBlock",
+            "ordinaryJoinUnit",
+            "simplicialJoinInl",
+            "simplicialJoinInr",
+            "combinedBlockMap",
+            "simplicialJoinInl_naturality",
+            "simplicialJoinInr_naturality",
+            "representableAtEmpty",
+            "augmentedRepresentable",
+            "pairRepresentable",
+            "joinInputRepresentable",
+            "ordinalTensor",
+            "joinedRepresentable",
+            "representableUnit",
+            "joinedRepresentable_unit",
+            "simplicialJoinStdIso",
+            "simplicialJoinStdIso_inl",
+            "simplicialJoinStdIso_inr"
           ]
         },
         {
