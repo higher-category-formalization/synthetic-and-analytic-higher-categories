@@ -2321,8 +2321,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 169,
-      "rzk_decl_count": 1729,
+      "rzk_file_count": 170,
+      "rzk_decl_count": 1733,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5067,6 +5067,16 @@
             "ap-span-cocone",
             "is-equiv-ap-span-cocone",
             "lift-pullback-span-cocone"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzp-tetrahedron-long-diagonal.rzk.md",
+          "title": "The two composite paths to a tetrahedron's long diagonal",
+          "decls": [
+            "zig-zag-with-end-whiskers-to-common-endpoint",
+            "tetrahedron-left-comparison-to-long-diagonal",
+            "tetrahedron-right-comparison-to-long-diagonal",
+            "tetrahedron-comparisons-agree-along-associator"
           ]
         }
       ],
