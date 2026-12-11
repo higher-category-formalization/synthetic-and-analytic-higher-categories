@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 243,
-      "lean_decl_count": 1785,
+      "lean_file_count": 244,
+      "lean_decl_count": 1790,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2811,6 +2811,16 @@
             "terminalFaceVertexIso",
             "terminalFaceVertexIso_hom_",
             "rightFibrations_iff_terminalEndpointComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceEdgeBaseChange.lean",
+          "decls": [
+            "rightMappingSpaceEdgePoint",
+            "rightMappingSpaceEdgePoint_edge",
+            "rightMappingSpaceMapTo_vertex_edge",
+            "edgeBaseChangeEndpoint",
+            "isPullback_rightMappingSpaceMap_of_edge"
           ]
         },
         {
