@@ -9137,8 +9137,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 51,
-      "lean_decl_count": 936,
+      "lean_file_count": 53,
+      "lean_decl_count": 988,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9167,6 +9167,41 @@
           "decls": []
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
+          "decls": [
+            "NamedDisplay",
+            "reindex",
+            "reindex_id",
+            "reindex_comp",
+            "extension",
+            "proj",
+            "displayLeg",
+            "extension_pullback",
+            "extensionDisplay",
+            "extension_fibrant",
+            "cartesianMap",
+            "cartesianMap_proj",
+            "cartesianMap_displayLeg",
+            "cartesianSquare",
+            "baseChange",
+            "comparePullback",
+            "comparePullback_original",
+            "comparePullback_proj",
+            "Hom",
+            "ofDisplay",
+            "ofDisplayIso",
+            "ofDisplayIso_hom_proj",
+            "terminalContext",
+            "terminalContextIsTerminal",
+            "splitDisplays",
+            "comprehensionSquare",
+            "changeSource_legs",
+            "square_id",
+            "square_comp",
+            "splitDisplayComprehension"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
           "decls": []
         },
@@ -9182,6 +9217,33 @@
             "squareSpace",
             "degreeZero",
             "fibers"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/SplitDisplays.lean",
+          "decls": [
+            "vertical",
+            "discrete",
+            "atZero",
+            "constant_map",
+            "weightedConst",
+            "pullbackConst",
+            "reedy_discrete",
+            "classify",
+            "select",
+            "varying",
+            "A",
+            "middle",
+            "source",
+            "first",
+            "second",
+            "model",
+            "comp",
+            "chosen",
+            "paired",
+            "pairedProjection",
+            "pairedDisplayLeg",
+            "independentPullback"
           ]
         },
         {
