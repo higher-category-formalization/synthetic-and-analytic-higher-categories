@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 213,
-      "lean_decl_count": 1604,
+      "lean_file_count": 214,
+      "lean_decl_count": 1610,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2649,6 +2649,17 @@
             "rightMappingSpaceMap_homEquiv",
             "rightMappingSpaceMap_id",
             "rightMappingSpaceMap_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SectionSpacePostcomposition.lean",
+          "decls": [
+            "vertexFiberMap",
+            "vertexFiberMap_id",
+            "vertexFiberMap_comp",
+            "sectionSpacePostcompose",
+            "sectionSpaceHomEquiv_comp_postcompose",
+            "sectionSpacePostcompose_edgeSectionEvaluation"
           ]
         },
         {
