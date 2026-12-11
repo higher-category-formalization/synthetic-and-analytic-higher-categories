@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 61,
-      "lean_decl_count": 644,
+      "lean_file_count": 62,
+      "lean_decl_count": 652,
       "rzk_files": [],
       "lean_files": [
         {
@@ -851,6 +851,19 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightHornJoinMonomorphism.lean",
           "decls": [
             "innerAnodyneExtensions_of_isPushout_rightHorn_join"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingSpaces.lean",
+          "decls": [
+            "standardPoint_kanComplex",
+            "kanComplex_simplicialOvercategoryFiber",
+            "simplicialOvercategoryFiberHomEquiv",
+            "simplicialOvercategoryFiberHomEquiv_naturality",
+            "rightMappingSpace",
+            "rightMappingSpaceStdSimplexEquiv",
+            "rightMappingSpaceStdSimplexEquiv_naturality",
+            "rightMappingSpace_kanComplex"
           ]
         },
         {
