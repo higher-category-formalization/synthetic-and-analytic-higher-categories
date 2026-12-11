@@ -173,6 +173,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzy-represented-loop-precomposition.rzk.md::ap-conjugate-loop-along-path
   - external/rzk-formalizations/src/categories/99zzy-represented-loop-precomposition.rzk.md::represented-path-in-loop-square-precomposition
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneOvercategoryRestriction.lean::rightFibrations_leftJoinExtensionsRestrict_of_mono
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightFibrations_rightMappingSpaceOverEdgeToTarget
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge_terminal_rlp_of_isFinal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightEdgeConeFibrations.lean::fibration_rightMappingSpaceOverEdgeToTarget
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo_app_right
   - external/lean-formalizations/LeanFormalizations/Quasicategories/ConeFibersPushouts.lean::leftJoinExtensionsRestrictTo_projection
@@ -579,6 +583,8 @@ For HA-W4, `rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne` is the ter
 For HA-W4, the two actual projections of the suspension cocone pullback are Kan fibrations, and the edge and span cocone fibers are Kan. `exists_suspensionCoconeRepresentableKanPullback` records the categorical equivalence induced by a section of apex restriction followed by span restriction, together with the actual pullback projections and terminal lifting for the two edge factors. It assumes an ambient quasicategory, an edge ending at an initial vertex, and a supplied colimit cocone of the repeated span. Lurie HTT, Proposition 1.2.2.3, Definition 1.2.13.4 and Proposition 2.1.2.5. Cnossen, Definitions 1.7.1 and 4.1.6 and Lemmas 2.4.8 and 4.1.7. [Hub #371](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/371) · [lean-formalizations#229](https://github.com/higher-category-formalization/lean-formalizations/pull/229)
 
 For HA-W4, `isPullback_leftJoinExtensionsRestrictTo_of_isPushout` computes the actual overcategory restriction as a pullback over a pushout of diagram shapes. `isPullback_coneFiberRestrictTo_of_isPushout` gives the strict pullback at a fixed source, with both projection equations. The hypotheses are arbitrary same-universe simplicial sets, the supplied pushout, and four diagram equalities. Lurie HTT, Definition 1.2.8.1, Remark 1.2.8.2 and Proposition 1.2.9.2. Cnossen, Definition 1.7.1 and Lemmas 2.4.8 and 4.1.7. [Hub #373](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/373) · [lean-formalizations#230](https://github.com/higher-category-formalization/lean-formalizations/pull/230)
+
+For HA-W4, `rightFibrations_leftJoinExtensionsRestrict_of_mono` gives the right fibration of actual overcategories along a monomorphic shape map in a quasicategory. The fixed-source edge cone restriction to the last vertex is a Kan fibration by `fibration_rightMappingSpaceOverEdgeToTarget`. If the first vertex is final, `rightMappingSpaceOverEdge_terminal_rlp_of_isFinal` gives terminal lifting for the entire edge cone fiber. Lurie HTT, Propositions 2.1.2.1 and 2.1.2.5 and Lemma 2.1.3.3, using duality. Cnossen, Definition 4.1.6 and Lemma 4.1.7. [Hub #377](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/377) · [lean-formalizations#233](https://github.com/higher-category-formalization/lean-formalizations/pull/233)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

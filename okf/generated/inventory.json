@@ -498,8 +498,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 181,
-      "lean_decl_count": 1235,
+      "lean_file_count": 182,
+      "lean_decl_count": 1240,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1671,6 +1671,7 @@
             "isTerminal_joinExtensions_of_terminal",
             "leftFibrations_joinExtensionsRestrict_of_mono",
             "rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne",
+            "rightFibrations_leftJoinExtensionsRestrict_of_mono",
             "rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne"
           ]
         },
@@ -2086,6 +2087,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightEdgeConeFibrations.lean",
+          "decls": [
+            "fibration_rightMappingSpaceOverEdgeToTarget"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationEdgeInverses.lean",
           "decls": [
             "rightHorn",
@@ -2137,9 +2144,12 @@
             "restrictOverVertexMap",
             "restrictOverVertexMap_projection",
             "restrictOverVertex",
+            "isPullback_restrictOverVertex",
             "rightMappingSpaceOverEdgeToSource",
             "rightMappingSpaceOverEdgeToTarget",
             "rlp_rightMappingSpaceOverEdgeToSource",
+            "rightFibrations_rightMappingSpaceOverEdgeToTarget",
+            "rightMappingSpaceOverEdge_terminal_rlp_of_isFinal",
             "rightMappingSpaceOverEdge_sectionExists",
             "rightMappingSpaceOverEdgeSection",
             "rightMappingSpaceOverEdgeSection_comp",
