@@ -51,6 +51,9 @@ lean_refs:
   - external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodyneProducts.lean::isLeftFibration_pullbackHom
   - external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodyneProducts.lean::trivialKanFibrations_pullbackHom
   - external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyExtensionLifting.lean::isLeftFibration_iff_initialEndpointComparison
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialJoinPushouts.lean::simplicialJoin_range_inf
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialJoinPushouts.lean::simplicialJoin_isPushout
+  - external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialJoinPushouts.lean::mono_of_isPushout_join
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftFibrations_iff_op_rightFibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FibrationDuality.lean::leftAnodyneExtensions_iff_op_rightAnodyneExtensions
   - external/higher-topos-theory/HigherToposTheory/Chapter2/OneSidedFibrationDuality.lean::isLeftFibration_iff_op_isRightFibration
@@ -224,6 +227,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 | Reflection of equivalences (HTT Proposition 2.1.1.5) | — | `isIso_homMk_of_isLeftFibration` | Quasicategories | An edge whose image under a left fibration is invertible in the target homotopy category is invertible in the source homotopy category. |
 | Lifting equivalences to a prescribed target (HTT Proposition 2.1.1.6) | — | `exists_equivalence_lift_at_target_of_isLeftFibration` | Quasicategories | Under a left fibration, a base equivalence ending at the image of a chosen vertex lifts to an equivalence ending at that vertex, with equality to the base edge after source transport. |
 | Initial-endpoint prisms (HTT Proposition 2.1.2.6) | — | `isLeftFibration_iff_initialPrism`, `isLeftFibration_iff_initialEndpoint_pushoutProduct` | Simplicial sets | Left horn inclusions, initial-endpoint prisms, and pushout-products of all monomorphisms with the initial endpoint have the same right lifting tests for arbitrary maps. |
+| Book comparison from the joined pushout (HTT Lemma 2.1.2.3) | — | **Proved**: `simplicialJoin_range_inf`, `simplicialJoin_isPushout`, `mono_of_isPushout_join` | Book `SSet` | The joined ranges intersect in the image of the join of both maps. For monomorphisms their union realizes the pushout and the comparison into the ambient join is monic. Both inner-anodyne implications are planned. |
 | Homotopy extension lifting (HTT Corollary 2.1.2.10) | — | `isLeftFibration_iff_initialEndpointComparison` | Simplicial sets | A map is a left fibration exactly when its initial-endpoint pullback-hom comparison has the right lifting property against every boundary inclusion. |
 | Left–right duality (HTT Remark 2.0.0.7) | — | Lean library: `leftFibrations_iff_op_rightFibrations`, `leftAnodyneExtensions_iff_op_rightAnodyneExtensions`. Book: `isLeftFibration_iff_op_isRightFibration`, `isLeftAnodyne_iff_op_isRightAnodyne` | `SSet` | Simplicial opposition reverses the horn index and exchanges the corresponding fibration and anodyne classes for arbitrary maps. |
 | Trivial Kan fibrations (HTT Example 2.0.0.2) | — | `trivialKanFibrations_llp_eq_monomorphisms` | `SSet` | All boundary inclusions test trivial Kan fibrations, and their left orthogonal is exactly the monomorphisms. |

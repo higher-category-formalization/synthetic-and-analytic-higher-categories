@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 46,
-      "lean_decl_count": 495,
+      "lean_file_count": 47,
+      "lean_decl_count": 500,
       "rzk_files": [],
       "lean_files": [
         {
@@ -713,6 +713,16 @@
             "selectedHorns_rlp_iff",
             "smallObjectForSelectedHorns",
             "hasSimplicialFunctorialFactorizations"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialJoinPushouts.lean",
+          "decls": [
+            "augmented_id_mem_range",
+            "simplicialJoin_range_inf",
+            "isPushout_of_range_sup_inf",
+            "simplicialJoin_isPushout",
+            "mono_of_isPushout_join"
           ]
         },
         {
