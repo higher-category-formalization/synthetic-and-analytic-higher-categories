@@ -26,13 +26,13 @@ This first edition counts the selected milestone rows below across [Blueprint tr
 
 ## Higher Topos Theory in Lean
 
-Source: [HTT ledger at `dc1b6c7`](https://github.com/higher-category-formalization/higher-topos-theory/blob/dc1b6c7e7137681a4fc5a2141e050caba8143889/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
+Source: [HTT ledger at `a291ba8`](https://github.com/higher-category-formalization/higher-topos-theory/blob/a291ba869c125e3dca38c53d4801101774ba57c6/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
 
 | Scope | Coverage | Proved | Reused |
 | --- | --- | ---: | ---: |
-| **Full book** | `▍░░░░░░░░░░░░░░░░░░░` **2.4%** (42 / 1,730) | 39 | 3 |
+| **Full book** | `▌░░░░░░░░░░░░░░░░░░░` **2.7%** (47 / 1,730) | 44 | 3 |
 | Chapter 1 | `████▋░░░░░░░░░░░░░░░` **23.6%** (26 / 110) | 23 | 3 |
-| Chapter 2 | `█▊░░░░░░░░░░░░░░░░░░` **9.0%** (16 / 177) | 16 | 0 |
+| Chapter 2 | `██▎░░░░░░░░░░░░░░░░░` **11.9%** (21 / 177) | 21 | 0 |
 | Chapter 3 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 128) | 0 | 0 |
 | Chapter 4 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 162) | 0 | 0 |
 | Chapter 5 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 427) | 0 | 0 |
