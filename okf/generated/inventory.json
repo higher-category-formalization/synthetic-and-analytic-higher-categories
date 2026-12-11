@@ -507,8 +507,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 185,
-      "lean_decl_count": 1269,
+      "lean_file_count": 186,
+      "lean_decl_count": 1278,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1178,6 +1178,20 @@
             "coneFiberRestrictTo_fst",
             "coneFiberRestrictTo_snd",
             "isPullback_coneFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiber.lean",
+          "decls": [
+            "leftCylinderEndpoint",
+            "leftCylinderEndpoint_natural",
+            "arrowEndpoint",
+            "curry_arrowEndpoint",
+            "arrowEndpoints",
+            "cylinderMappingFiber",
+            "curry_arrowEndpoints_iff",
+            "cylinderMappingFiberHomEquiv",
+            "cylinderMappingFiberHomEquiv_naturality"
           ]
         },
         {
@@ -2707,8 +2721,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 181,
-      "rzk_decl_count": 1798,
+      "rzk_file_count": 182,
+      "rzk_decl_count": 1802,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5594,6 +5608,16 @@
             "conjugated-ap-loops-agree-for-homotopy",
             "concatenate-reverse-whiskered-path",
             "represented-path-of-chosen-loop-map-at-test"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzb-realize-pointed-fiber-boundary.rzk.md",
+          "title": "Realizing the pointed boundary in a supplied fiber",
+          "decls": [
+            "first-transport-fiber-over-target",
+            "first-equiv-hom-fiber-is-postcomposition",
+            "realize-pointed-boundary-in-fiber",
+            "realize-chosen-loop-boundary-in-fiber"
           ]
         }
       ],
