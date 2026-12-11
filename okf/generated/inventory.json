@@ -1174,8 +1174,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 354,
-      "lean_decl_count": 2734,
+      "lean_file_count": 355,
+      "lean_decl_count": 2740,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2817,6 +2817,17 @@
             "covariantMappingSimplexMarkedEdges_of_degenerate",
             "covariantMappingSimplexMap_mem_markedEdges_iff",
             "covariantMappingSimplexDiagramMap_mem_markedEdges"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexQuasiEquivalence.lean",
+          "decls": [
+            "covariantMappingSimplexFiberComparison",
+            "covariantMappingSimplexFiberComparison_fst",
+            "covariantMappingSimplexFiberComparison_snd",
+            "IsCovariantMappingSimplexQuasiEquivalence",
+            "categoricalEquivalences_covariantMappingSimplexFiberComparison_zero_iff",
+            "IsCovariantMappingSimplexQuasiEquivalence.categoricalEquivalence_zero"
           ]
         },
         {
