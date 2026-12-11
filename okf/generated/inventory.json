@@ -1322,7 +1322,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 387,
-      "lean_decl_count": 3161,
+      "lean_decl_count": 3165,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3261,7 +3261,11 @@
             "covariantMappingSimplexTailAttachment_eq_initialTransition",
             "covariantMappingSimplexInitialCylinderMap",
             "isPushout_covariantMappingSimplexInitialEdgeCylinder",
-            "covariantMappingSimplexInitialCylinderMap_comparison"
+            "covariantMappingSimplexInitialCylinderMap_comparison",
+            "initialProductMap_at_initialVertex",
+            "mono_initialProductMap_at_initialVertex",
+            "mono_covariantMappingSimplexInitialCylinderMap",
+            "mono_covariantMappingSimplexInitialCylinderBoundary"
           ]
         },
         {
