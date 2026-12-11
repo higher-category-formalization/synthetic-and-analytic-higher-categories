@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 194,
-      "lean_decl_count": 1388,
+      "lean_file_count": 195,
+      "lean_decl_count": 1391,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1090,6 +1090,14 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean",
           "decls": [
             "categoricalFibrations_inf_categoricalEquivalences"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricallySmallDiagramCones.lean",
+          "decls": [
+            "exists_rightCone_iff_precomp_of_categoricalEquivalence",
+            "forall_exists_rightCone_iff_of_categoricalEquivalence",
+            "IsKappaFiltered.extend_of_categoricallySmall"
           ]
         },
         {
