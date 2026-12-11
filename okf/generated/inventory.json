@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 41,
-      "lean_decl_count": 369,
+      "lean_file_count": 42,
+      "lean_decl_count": 398,
       "rzk_files": [],
       "lean_files": [
         {
@@ -282,14 +282,26 @@
             "augmentedJoinIsPointwiseLeftKanExtension",
             "simplicialJoinBifunctor",
             "simplicialJoin",
+            "combinedBlockMap",
+            "simplicialJoinFixedRight",
+            "terminalAugmentation_preservesConnectedColimits",
+            "augmentedJoinInputFixedRight",
+            "augmentedJoinInputFixedRight_preservesColimits",
+            "simplicialJoinFixedRight_preservesConnectedColimits",
             "leftBlock",
             "rightBlock",
+            "augmentedRightBlock",
             "ordinaryJoinUnit",
             "simplicialJoinInl",
             "simplicialJoinInr",
-            "combinedBlockMap",
             "simplicialJoinInl_naturality",
             "simplicialJoinInr_naturality",
+            "initial_has_no_simplex",
+            "tensorMap_left_empty",
+            "emptyJoinProjection",
+            "augmentedJoinInr",
+            "simplicialJoinLeftUnitIso",
+            "simplicialJoinLeftUnitIso_hom",
             "representableAtEmpty",
             "augmentedRepresentable",
             "pairRepresentable",
@@ -307,11 +319,19 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOvercategories.lean",
           "decls": [
             "simplicialJoinUnderRight",
+            "simplicialJoinUnderRight_preservesColimitsOfShape",
             "simplicialOvercategory",
+            "simplicialJoinUnderRightHomEquiv",
             "simplicialOvercategorySimplexEquiv",
             "simplicialOvercategorySimplexEquiv_naturality",
             "simplicialOvercategoryStdHomEquiv",
-            "simplicialOvercategoryStdHomEquiv_naturality"
+            "simplicialOvercategoryStdHomEquiv_naturality",
+            "stdJoinUnderRight",
+            "stdJoinAdjunction",
+            "overcategoryComparison",
+            "simplicialOvercategoryHomEquiv",
+            "simplicialOvercategoryHomEquiv_naturality",
+            "simplicialOvercategoryHomEquiv_stdSimplex"
           ]
         },
         {
@@ -581,6 +601,20 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialOvercategories.lean",
+          "decls": [
+            "ordinal",
+            "edge",
+            "face",
+            "vertex",
+            "diagram",
+            "extension",
+            "right_restriction",
+            "lift",
+            "extracted"
+          ]
         }
       ]
     },
