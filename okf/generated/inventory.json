@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 32,
-      "lean_decl_count": 284,
+      "lean_file_count": 33,
+      "lean_decl_count": 291,
       "rzk_files": [],
       "lean_files": [
         {
@@ -109,6 +109,18 @@
             "pathComponentsEquivFundamentalGroupoid",
             "pathComponentsEquivFundamentalGroupoid_mk",
             "realUnitPath"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/FundamentalGroupoidComparison.lean",
+          "decls": [
+            "toFundamentalGroupoid",
+            "toFundamentalGroupoid_obj_mk",
+            "toFundamentalGroupoid_map_homMk",
+            "fromFundamentalGroupoid",
+            "fromFundamentalGroupoid_obj_mk",
+            "fromFundamentalGroupoid_map_homMk",
+            "homotopyCategoryIsoFundamentalGroupoid"
           ]
         },
         {
