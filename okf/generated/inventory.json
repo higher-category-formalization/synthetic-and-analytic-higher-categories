@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 73,
-      "lean_decl_count": 795,
+      "lean_file_count": 74,
+      "lean_decl_count": 810,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1042,6 +1042,26 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberLimitHomotopy.lean",
+          "decls": [
+            "isLimit_simplicialUndercategoryStrictFiberFunctor_of_natColimit",
+            "sourceFiberDiagram",
+            "targetFiberDiagram",
+            "fiberDiagramCompare",
+            "hasSimplicialHomotopyInverse_of_coneCompare",
+            "fibration_strictFiberFunctor_map",
+            "strictFiberDiagram_kan",
+            "strictFiberDiagram_fibration",
+            "strictFiberDiagram_limitHomotopy",
+            "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_of_natColimit",
+            "coneOfDiscreteOpFamily",
+            "discreteLimitHomotopy",
+            "precompCylinder",
+            "hasSimplicialHomotopyInverse_of_discreteLimitComparison",
+            "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_of_discreteColimit"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberLimits.lean",
           "decls": [
             "simplicialUndercategoryFiberHomEquiv",
@@ -1057,7 +1077,7 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberPushoutHomotopy.lean",
           "decls": [
             "hasSimplicialHomotopyInverse_of_kanPullbackSquares",
-            "fibration_fiberRestrictTo",
+            "fibration_simplicialUndercategoryFiberRestrictTo",
             "hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_of_isPushout"
           ]
         },
