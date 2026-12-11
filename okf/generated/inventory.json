@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 36,
-      "lean_decl_count": 313,
+      "lean_file_count": 37,
+      "lean_decl_count": 316,
       "rzk_files": [],
       "lean_files": [
         {
@@ -481,6 +481,14 @@
             "isLeftFibration_op_of_isRightFibration",
             "doubleOppositeArrowIso",
             "isLeftAnodyne_iff_op_isRightAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OrdinaryAnodyneProducts.lean",
+          "decls": [
+            "fibration_iff_isLeftFibration_and_isRightFibration",
+            "anodyneExtensions_eq_saturation_oneSidedAnodyne",
+            "anodyneExtensions_pushoutProduct"
           ]
         },
         {
