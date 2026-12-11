@@ -588,8 +588,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 254,
-      "lean_decl_count": 1861,
+      "lean_file_count": 255,
+      "lean_decl_count": 1872,
       "rzk_files": [],
       "lean_files": [
         {
@@ -600,6 +600,22 @@
             "BisimplicialSet",
             "IsSegalSpaceSpec",
             "IsCompleteSegalSpaceSpec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentEnrichedFunctors.lean",
+          "decls": [
+            "RowZeroEnrichedSimplicialSpace",
+            "rowZero_",
+            "rowZero_",
+            "realization_preserves_id",
+            "realization_preserves_comp",
+            "nerve_preserves_id",
+            "nerve_preserves_comp",
+            "rowZeroUnitHomEquiv",
+            "rowZeroUnitHomEquiv_apply",
+            "coherentRealizationEnrichedFunctor_map_vertex",
+            "coherentNerveEnrichedFunctor_map_vertex"
           ]
         },
         {
