@@ -653,8 +653,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 270,
-      "lean_decl_count": 1973,
+      "lean_file_count": 271,
+      "lean_decl_count": 1977,
       "rzk_files": [],
       "lean_files": [
         {
@@ -963,6 +963,15 @@
             "coherentNerveCotensorOnQCat",
             "coherentNerveOnQCatCotensorIso",
             "coherentNerveOnQCatCotensorIso_hom_app_hom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelEnrichedComparison.lean",
+          "decls": [
+            "completeSegalSpace_enriched_hom",
+            "coherentNerveOnQCatEnrichedFunctor",
+            "coherentNerveOnQCatEnrichedFunctor_map",
+            "coherentNerveOnQCatEnrichedFunctor_map_vertex"
           ]
         },
         {
