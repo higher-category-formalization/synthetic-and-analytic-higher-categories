@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 150,
-      "lean_decl_count": 1012,
+      "lean_decl_count": 1016,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2029,8 +2029,12 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean",
           "decls": [
             "joinedBoundaryMap",
+            "joinedBoundaryMap_mono",
             "range_precomp_iso",
             "joinedBoundaryMap_image",
+            "joinedBoundaryMap_range",
+            "suffixPointJoinBoundaryIso",
+            "suffixPointJoinBoundaryIso_hom_",
             "joinedBoundaryMap_sup_base",
             "joinedBoundaryMap_inf_base",
             "suffixPointJoinBoundaryToBoundary",

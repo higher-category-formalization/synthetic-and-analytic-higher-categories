@@ -57,6 +57,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact.comp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaRightExact_of_isIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::Idem
   - external/lean-formalizations/LeanFormalizations/Quasicategories/WalkingIdempotent.lean::walkingIdempotentCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/IdempotentSimplexAppend.lean::appendIdempotentBlock_map_cross
