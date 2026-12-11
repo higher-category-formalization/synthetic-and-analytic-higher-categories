@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 148,
-      "lean_decl_count": 1002,
+      "lean_decl_count": 1003,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2103,7 +2103,8 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeLifting.lean",
           "decls": [
             "joinExtensionsAssocIso_homEquiv",
-            "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout"
+            "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout",
+            "hasLiftingProperty_of_joinExtensionsRelativeComparison"
           ]
         },
         {
