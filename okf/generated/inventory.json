@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 177,
-      "lean_decl_count": 1204,
+      "lean_file_count": 178,
+      "lean_decl_count": 1212,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1324,6 +1324,19 @@
             "exists_firstOuterHornExtension_of_invStruct",
             "lift_join_boundary_on_inverse_edge",
             "hasLift_firstOuterHorn_of_invStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FirstOuterHornPrism.lean",
+          "decls": [
+            "hasLift_of_stage_lifts",
+            "hasLift_of_regularPairing",
+            "edge_mem_positiveBoundary_of_vertices_eq",
+            "firstOuterHornPrismCorner",
+            "firstOuterHornPrismCorner_val",
+            "firstOuterHornPrismCorner_eq",
+            "hasLift_firstOuterHorn_of_edge",
+            "hasLift_firstOuterHornPrism_of_invStruct"
           ]
         },
         {
