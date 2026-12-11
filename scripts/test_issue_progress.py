@@ -50,6 +50,16 @@ class QueueTest(unittest.TestCase):
         self.assertIn("Released [#549]", page)
         self.assertIn("No ready or active unit", page)
 
+    def test_declared_parents_and_references_to_readers(self):
+        both = dict(unit(689, "core", "Conversion"), body="Part of #530 · #31 · [Track 05](url)")
+        one = dict(unit(668, "integrator", "Display"), body="Part of #530 · [Track 05](url). Readers of #29, #30 and #31.")
+        indirect = dict(unit(539, "core", "Rules"), body="Part of #5 under #530.")
+        snap = read([both, one, indirect])
+        self.assertEqual(snap["projects"]["31"]["ready"], [689])
+        self.assertEqual(snap["projects"]["530"]["ready"], [539, 668, 689])
+        self.assertEqual(snap["lanes"]["core"]["ready"], 2)
+        self.assertEqual(snap["projects"]["30"]["ready"], [])
+
     def test_boundaries_and_stale_parent(self):
         snap = read(closed=[unit(69, hours=0), unit(12, hours=24), unit(11, hours=168),
                             dict(unit(10, hours=1), state_reason="not_planned"), unit(9, hours=-1)])

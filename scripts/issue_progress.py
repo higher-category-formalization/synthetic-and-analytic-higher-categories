@@ -57,11 +57,14 @@ def member(project, item, children):
         return True
     if project == 30 and "HTT-R" in title:
         return True
-    if project == 31 and "BR-" in title:
+    if project == 31 and ("BR-" in title or item["number"] == 5):
         return True
     if project == 580 and (item["number"] == 13 or "HTT integration" in title):
         return True
-    return bool(re.search(rf"^Part of #{project}\b", item["body"] or "", re.M))
+    # Read declared parents only. Later mentions of readers or examples do not
+    # assign a task to every tracker they name.
+    prefix = re.search(r"^Part of (#\d+(?: (?:·|and|under) #\d+)*)", item["body"] or "", re.M)
+    return bool(prefix and str(project) in re.findall(r"#(\d+)", prefix[1]))
 
 
 def stage_summary(number, body):
