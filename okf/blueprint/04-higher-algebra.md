@@ -317,6 +317,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzz-marked-source-loop-reflection.rzk.md::eq-loop-span-square-paths-from-marked-source-loops
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-pullback-completions-from-carried-cocone
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzzz-reflect-normalized-completion.rzk.md::eq-actual-completions-from-normalized-looped-square-path
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzz-loop-square-represented-path-action.rzk.md::represented-action-on-actual-looped-square-path
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::equiv-based-loops-of-original-pullback-classifier
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::projections-of-original-pullback-based-loop-classifier
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
@@ -613,6 +616,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinFunctor_preservesConnectedColimits
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::isPushout_pointFatJoinMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinConnectedColimits.lean::pointFatJoinComparisonUnderNatTrans
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAttachment.lean::categoricalEquivalences_pointFatJoinComparison_of_isPushout
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -849,6 +853,10 @@ For HA-W2, `lift-marked-cone-path-from-coherent-leg-projections` certifies a lif
 
 For HA-W2, `eq-actual-completions-from-normalized-looped-square-path` compares the full chosen and supplied completions of the original span under the explicit premise that the normalized supplied square path equals the chosen loop-span square path. It transports both entire looped cocones and reflects the resulting equality through the actual completion equivalence. It assumes a pointed Rezk Segal type with chosen fibers, equivalence of the actual loop function, and function and extension extensionality. Cnossen, Definitions 1.3.13 and 4.1.6 and Theorem 4.2.2. [Hub #519](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/519) · [rzk-formalizations#102](https://github.com/higher-category-formalization/rzk-formalizations/pull/102)
 
+For HA-W2, `represented-action-on-actual-looped-square-path` computes the represented action of the actual looped square path with both composition comparisons. It expresses the action of the original path using conjugation by the canonical zero-absorption paths. Cnossen, Definition 4.1.6 and Theorem 4.2.2. [Hub #524](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/524) · [rzk-formalizations#103](https://github.com/higher-category-formalization/rzk-formalizations/pull/103)
+
+For HA-W2, `equiv-based-loops-of-original-pullback-classifier` identifies based loops of the source of an actual pullback classifier with based loops of the full normalized zero cone. Its projections are computed by actual postcomposition and the canonical inverse zero-absorption paths. Cnossen, Definitions 1.3.13 and 4.1.6 and Theorem 4.2.2. [Hub #528](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/528) · [rzk-formalizations#104](https://github.com/higher-category-formalization/rzk-formalizations/pull/104)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -998,6 +1006,8 @@ For HA-W4, `mono_pointFatJoinMap_of_mono` shows that the actual fat point join m
 For HA-W4, `categoricalEquivalences_pushout_map_of_mono_left` proves that a pointwise categorical equivalence of spans induces a categorical equivalence on their actual pushout map when both left attaching maps are monic. It treats arbitrary right attaching maps by boundary factorization and tracks the original canonical map on both inclusions. The companion statements handle a change of one branch along the opposite monomorphism and the monomorphism case before factoring the right maps. Lurie HTT, Theorem 2.2.5.1, Proposition 4.2.1.2 and Proposition A.2.4.4. [Hub #514](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/514) · [lean-formalizations#329](https://github.com/higher-category-formalization/lean-formalizations/pull/329)
 
 For HA-W4, `pointFatJoinFunctor_preservesConnectedColimits` proves that the actual fat point join preserves connected colimits after forgetting its distinguished point. `isPushout_pointFatJoinMap` retains all four specified maps of any supplied pushout. `pointFatJoinComparisonUnderNatTrans` keeps the common distinguished point in the natural comparison. The connected diagram universes are independent of the simplicial universe. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #518](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/518) · [lean-formalizations#330](https://github.com/higher-category-formalization/lean-formalizations/pull/330)
+
+For HA-W4, `categoricalEquivalences_pointFatJoinComparison_of_isPushout` proves that the fat point join comparison on the fourth object of a supplied pushout is a categorical equivalence when its designated attaching map is monic and the other three comparisons are categorical equivalences. The proof preserves the specified pushout maps. Lurie HTT, Definition 4.2.1.1 and Proposition 4.2.1.2. [Hub #521](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/521) · [lean-formalizations#333](https://github.com/higher-category-formalization/lean-formalizations/pull/333)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

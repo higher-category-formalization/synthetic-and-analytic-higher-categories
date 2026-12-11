@@ -588,8 +588,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 252,
-      "lean_decl_count": 1849,
+      "lean_file_count": 253,
+      "lean_decl_count": 1850,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2664,6 +2664,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinAttachment.lean",
+          "decls": [
+            "categoricalEquivalences_pointFatJoinComparison_of_isPushout"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointFatJoinComparison.lean",
           "decls": [
             "pointJoinMap",
@@ -3703,8 +3709,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 214,
-      "rzk_decl_count": 1951,
+      "rzk_file_count": 216,
+      "rzk_decl_count": 1963,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6941,6 +6947,30 @@
           "decls": [
             "eq-actual-pullback-completions-from-carried-cocone",
             "eq-actual-completions-from-normalized-looped-square-path"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzz-loop-square-represented-path-action.rzk.md",
+          "title": "Represented action on the actual looped square path",
+          "decls": [
+            "represented-action-on-actual-looped-square-path"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md",
+          "title": "Based loops of the actual original pullback classifier",
+          "decls": [
+            "ap-constant-path",
+            "source-projection-of-path-in-homotopy-fiber",
+            "top-projection-of-total-fiber-path-at-fixed-index",
+            "top-projection-of-specified-pullback-path",
+            "left-projection-of-specified-pullback-path",
+            "equiv-conjugate-based-loop",
+            "ap-conjugate-based-loop",
+            "project-based-classifier-loop-with-mark",
+            "normalized-zero-cone-of-original-pullback",
+            "equiv-based-loops-of-original-pullback-classifier",
+            "projections-of-original-pullback-based-loop-classifier"
           ]
         }
       ],
