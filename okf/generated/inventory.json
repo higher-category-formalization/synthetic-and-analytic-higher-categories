@@ -653,8 +653,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 268,
-      "lean_decl_count": 1947,
+      "lean_file_count": 269,
+      "lean_decl_count": 1970,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2963,6 +2963,34 @@
             "leftJoinExtensionsProjection_app_identity",
             "lastOuterHornFinalEdge_eq_join",
             "isFinal_pointOvercategoryIdentity"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryEquivalence.lean",
+          "decls": [
+            "extends_of_mono_categoricalEquivalence",
+            "extends_across_categoricalEquivalence_relative",
+            "point",
+            "fat",
+            "ordinary",
+            "comparison",
+            "vertexObject",
+            "ordinaryEquiv",
+            "fatEquiv",
+            "fatEquiv_onCylinder",
+            "fatEquiv_naturality",
+            "compare_test",
+            "coherentEnd",
+            "attachEnds",
+            "const_coherent_ends_ne",
+            "mono_attachEnds",
+            "fatBinaryCofan",
+            "ordinaryBinaryCofan",
+            "mono_fat_map_right",
+            "mono_ordinary_map_right",
+            "compare_coherent_cylinders",
+            "approximate_fat_test",
+            "categoricalEquivalences_pointUndercategoryToFixedSourceArrows"
           ]
         },
         {
