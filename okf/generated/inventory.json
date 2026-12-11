@@ -397,8 +397,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 135,
-      "lean_decl_count": 915,
+      "lean_file_count": 136,
+      "lean_decl_count": 934,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1193,6 +1193,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean",
+          "decls": [
+            "overcategoryConeDiagram",
+            "simplicialJoinInr_overcategoryConeDiagram",
+            "overcategoryConeDiagram_homEquiv",
+            "coneBoundary_iff",
+            "overConeUnderEquiv",
+            "overConeUnderEquiv_naturality",
+            "overConeHomEquiv",
+            "overConeHomEquiv_naturality",
+            "iteratedOvercategoryIso",
+            "leftJoinExtensions_homEquiv_transport",
+            "overConeUnderEquiv_projection",
+            "iteratedOvercategoryIso_hom_comp_restrict"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinCutIndex.lean",
           "decls": [
             "JoinIndex",
@@ -1642,7 +1659,11 @@
             "restrict_augmentedJoinInl",
             "terminalAugmentation_map_inl",
             "restrict_terminalAugmentationJoinIso_hom",
-            "simplicialJoinInl_comp_associator"
+            "simplicialJoinInl_comp_associator",
+            "restrict_augmentedJoinInr",
+            "terminalAugmentation_map_inr",
+            "simplicialJoinMapInr_comp_associator",
+            "simplicialJoinMapInl_comp_associator"
           ]
         },
         {
@@ -1805,6 +1826,9 @@
             "augmentedJoinAssociator_naturality",
             "augmentedJoinInl_naturality_left",
             "augmentedJoinInl_comp_associator",
+            "augmentedJoinInr_naturality_right",
+            "augmentedJoinMapInr_comp_associator",
+            "augmentedJoinMapInl_comp_associator",
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"

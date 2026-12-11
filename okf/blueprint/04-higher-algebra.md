@@ -121,6 +121,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-pentagon-long-path
   - external/rzk-formalizations/src/categories/99zzc-segal-associator-pentagon.rzk.md::segal-associator-pentagon
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::overcategoryConeDiagram
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::simplicialJoinInr_overcategoryConeDiagram
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::iteratedOvercategoryIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean::iteratedOvercategoryIso_hom_comp_restrict
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rlp_leftJoinExtensionsProjection_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToSource
@@ -357,6 +361,8 @@ A terminal map with boundary lifting gives a relative simplicial contraction at 
 Fixing the free source of extensions over an actual edge yields a simplicial set with two endpoint restrictions. In a quasicategory the first restriction lifts against all monomorphisms by base change of left-horn restriction. The chosen section followed by the last restriction is an actual postcomposition map on right mapping simplicial sets, and at vertices its long edge has the actual composition triangle. Lurie HTT Proposition 1.2.2.3, Remark 1.2.2.4 and §2.1.2. Cnossen, Definition 1.7.1 for the downstream representable comparison. [lean-formalizations#154](https://github.com/higher-category-formalization/lean-formalizations/pull/154)
 
 The actual overcategory projection at a final vertex lifts against all simplicial monomorphisms. In a generating boundary square the bottom simplex may be arbitrary. The positive-dimensional pushout and the edge into the final vertex in degree zero give the two required lifting equations. Finality is the existing boundary condition on an arbitrary simplicial set. This specializes to the overcategory of a chosen limit cone. Lurie HTT Definitions 1.2.12.3 and 1.2.13.4, and Cnossen Definitions 1.7.1 and 1.7.7. [lean-formalizations#159](https://github.com/higher-category-formalization/lean-formalizations/pull/159)
+
+For an arbitrary diagram of simplicial sets and a chosen cone vertex, the iterated overcategory is simplicially isomorphic to extensions of the whole cone. Its projection to the original overcategory is restriction along the diagram inclusion into the join after the proved diagram equality. The construction uses the actual join associator and assumes only a common universe. Lurie HTT Proposition 1.2.9.2 and Definition 1.2.13.4, and Cnossen Definition 1.7.1. [lean-formalizations#166](https://github.com/higher-category-formalization/lean-formalizations/pull/166)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
