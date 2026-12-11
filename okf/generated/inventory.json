@@ -588,8 +588,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 253,
-      "lean_decl_count": 1850,
+      "lean_file_count": 254,
+      "lean_decl_count": 1861,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1204,6 +1204,22 @@
             "IsKappaSmall.subcomplex",
             "IsKappaSmall.vertices",
             "IsKappaSmall.vertexRange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianEdgeAmbientChange.lean",
+          "decls": [
+            "ambientOvercategoryIso",
+            "ambientOvercategoryIso_hom",
+            "ambientOvercategoryIso_restrict",
+            "ambientOvercategoryIso_postcomp",
+            "ambientOvercategoryIso_assoc",
+            "leftJoinExtensionsRelativeComparisonIsoOfAmbient",
+            "leftJoinExtensionsRelativeComparisonIsoOfAmbient_hom_right_fst",
+            "leftJoinExtensionsRelativeComparisonIsoOfAmbient_hom_right_snd",
+            "stdSimplex_opIso_one_involutive",
+            "opEdgeMap_opEdgeMap_hom",
+            "isCartesianEdge_iff_isCocartesianEdge_op"
           ]
         },
         {
