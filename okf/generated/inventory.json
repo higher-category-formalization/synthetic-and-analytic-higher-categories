@@ -1236,8 +1236,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 371,
-      "lean_decl_count": 2988,
+      "lean_file_count": 373,
+      "lean_decl_count": 2991,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1663,6 +1663,13 @@
             "completeSegalSpaceSimplicialCotensor_postcompose",
             "completeSegalSpaceSimplicialCotensor_hasConicalLeibnizPullback",
             "completeSegalSpaceSimplicialCotensor_leibniz_isReedyFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalInfinityCosmos.lean",
+          "decls": [
+            "completeSegalSpaceInfinityCosmos",
+            "completeSegalSpaceInfinityCosmos_isofibrations_iff"
           ]
         },
         {
@@ -2157,6 +2164,12 @@
             "recoveryAdjunct",
             "coherentNerveCounitSection",
             "coherentNerveCounitSection_comp_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/Basic.lean",
+          "decls": [
+            "InfinityCosmos"
           ]
         },
         {
