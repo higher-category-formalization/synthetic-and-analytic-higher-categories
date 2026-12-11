@@ -1236,8 +1236,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 361,
-      "lean_decl_count": 2810,
+      "lean_file_count": 362,
+      "lean_decl_count": 2814,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5297,6 +5297,15 @@
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonColimits.lean",
+          "decls": [
+            "categoricalEquivalences_stableUnderSequence",
+            "categoricalEquivalences_simplicialPullbackComparison_of_isColimit",
+            "categoricalEquivalences_simplicialPullbackComparison_of_isCofan",
+            "categoricalEquivalences_simplicialPullbackComparison_of_isColimit_sequence"
           ]
         },
         {
