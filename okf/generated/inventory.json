@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 64,
-      "lean_decl_count": 698,
+      "lean_file_count": 65,
+      "lean_decl_count": 708,
       "rzk_files": [],
       "lean_files": [
         {
@@ -973,6 +973,21 @@
             "standardHornBoundaryJoinIso_firstEdge",
             "standardHornBoundaryJoinArrowIso",
             "standardHornBoundaryJoin_innerAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryLeftFibration.lean",
+          "decls": [
+            "simplicialUndercategoryProjection",
+            "simplicialUndercategoryProjection_homEquiv",
+            "simplicialUndercategoryChange_projection",
+            "isIso_simplicialUndercategoryProjection_of_isInitial",
+            "isTerminal_simplicialUndercategory_of_terminal",
+            "terminalRelativeUndercategoryFst",
+            "isIso_terminalRelativeUndercategoryFst",
+            "isLeftFibration_simplicialUndercategoryProjection",
+            "quasicategory_simplicialUndercategory",
+            "trivialKanFibrations_simplicialUndercategoryRestrict"
           ]
         },
         {
