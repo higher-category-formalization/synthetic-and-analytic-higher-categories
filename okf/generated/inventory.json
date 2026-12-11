@@ -3425,8 +3425,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 205,
-      "rzk_decl_count": 1902,
+      "rzk_file_count": 206,
+      "rzk_decl_count": 1907,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6560,6 +6560,17 @@
             "oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism",
             "oriented-loop-recovery-agrees-with-leg-at-identity",
             "oriented-mixed-span-fiber-loop-of-pullback-target-isomorphism-on-legs"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzz-completion-cospan-recovery.rzk.md",
+          "title": "Recovery of the outgoing cospan of an actual pullback completion",
+          "decls": [
+            "path-of-dependent-product-elements",
+            "transport-hom-along-rezk-isomorphism",
+            "outgoing-cospan",
+            "equiv-outgoing-cospan-is-equiv",
+            "actual-outgoing-cospan-of-chosen-completion-agrees"
           ]
         }
       ],
