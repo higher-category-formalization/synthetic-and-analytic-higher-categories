@@ -1153,8 +1153,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 344,
-      "lean_decl_count": 2663,
+      "lean_file_count": 345,
+      "lean_decl_count": 2667,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1781,6 +1781,15 @@
             "relativeHorizontalRestriction_hasLiftingProperty_iff_externalPushoutProduct",
             "reedyGeneratingTrivialCofibrations",
             "isReedyFibration_iff_reedyGeneratingTrivialCofibrations_rlp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ReedyLeibnizCotensor.lean",
+          "decls": [
+            "verticallyDiscretePushoutProductIso",
+            "exteriorPushoutProductAssocIso",
+            "isReedyFibration_verticallyDiscreteLeibnizCotensor",
+            "isReedyFibration_ihom_verticallyDiscrete_map"
           ]
         },
         {
