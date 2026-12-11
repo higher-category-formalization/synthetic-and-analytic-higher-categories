@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 200,
-      "lean_decl_count": 1434,
+      "lean_file_count": 201,
+      "lean_decl_count": 1438,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2452,6 +2452,15 @@
             "sectionSpaceHomEquiv",
             "sectionSpaceRestriction",
             "isPullback_sectionSpaceRestriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCardinalPresentability.lean",
+          "decls": [
+            "hasCardinalLT_simplicialElements",
+            "hasCardinalLT_simplicialElements_arrows",
+            "isCardinalPresentable_of_isKappaSmall",
+            "exists_factor_of_isKappaSmall"
           ]
         },
         {
