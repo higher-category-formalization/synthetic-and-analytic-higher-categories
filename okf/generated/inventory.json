@@ -458,8 +458,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 167,
-      "lean_decl_count": 1140,
+      "lean_file_count": 168,
+      "lean_decl_count": 1143,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1601,6 +1601,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpacesKan.lean",
+          "decls": [
+            "rightMappingSpace_kanComplex",
+            "kanComplex_of_simplicialIso",
+            "leftMappingSpace_kanComplex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OneSidedFactorizations.lean",
           "decls": [
             "hornSubfamilyHasSmallObjectArgument",
@@ -2439,8 +2447,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 172,
-      "rzk_decl_count": 1767,
+      "rzk_file_count": 173,
+      "rzk_decl_count": 1772,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5241,6 +5249,17 @@
             "zero-composition-prism",
             "zero-naturality-path-from-contractions",
             "zero-naturality-path-agrees-with-contractions"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzs-zero-naturality-absorption.rzk.md",
+          "title": "The zero naturality square and the two absorption paths",
+          "decls": [
+            "segal-associator-middle-identity-coherence",
+            "path-through-coherent-middle-identity",
+            "ap-of-path-in-contractible-type-composite",
+            "group-prism-pasting-with-reflexivity",
+            "zero-naturality-path-agrees-with-absorption"
           ]
         }
       ],
