@@ -560,8 +560,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 248,
-      "lean_decl_count": 1823,
+      "lean_file_count": 250,
+      "lean_decl_count": 1835,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1194,6 +1194,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianFibrations.lean",
+          "decls": [
+            "cartesianFibrations",
+            "isCartesianEdge_of_rightFibrations",
+            "cartesianFibrations_of_rightFibrations"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodynePushouts.lean",
           "decls": [
             "categoricalAnodyneExtensions_of_isPushout"
@@ -1244,6 +1252,20 @@
             "categoricalEquivalences.whiskerLeft",
             "categoricalEquivalences.whiskerRight",
             "categoricalEquivalences.tensorHom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalPushoutSpanEquivalences.lean",
+          "decls": [
+            "isPushout_changeLeft",
+            "isPushout_changeRight",
+            "categoricalEquivalences_pushout_changeLeft",
+            "categoricalEquivalences_pushout_changeRight",
+            "categoricalEquivalences_pushout_map_fixedApex",
+            "isPushout_spanApex",
+            "categoricalEquivalences_pushout_map_of_mono",
+            "categoricalEquivalences_pushout_map_rightFactor",
+            "categoricalEquivalences_pushout_map_of_mono_left"
           ]
         },
         {
