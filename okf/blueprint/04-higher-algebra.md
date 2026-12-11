@@ -138,6 +138,10 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-zero-naturality-path
   - external/rzk-formalizations/src/categories/99zzl-loop-nullhomotopy-naturality.rzk.md::chosen-loop-nullhomotopy-naturality
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::colimitCoconeApex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::oppositeConeOfCocone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::isLimitCone_oppositeConeOfCocone
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean::limitConeApex_oppositeConeOfCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryOpposite.lean::joinExtensionsOpIso_projection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean::limitConeApex
@@ -433,6 +437,8 @@ In a quasicategory, restricting the undercategory along a monomorphism is a left
 For a chosen limit cone in a quasicategory, extensions of the whole cone with a specified source have actual restrictions to the right mapping simplicial set into its apex and to the strict simplicial set of cones from that source. Each lift exists against every monomorphism. A section on the apex side composes with diagram restriction to give a categorical equivalence in the repository model. The apex restriction uses the quasicategory hypothesis, and the diagram restriction uses finality of the cone. Lurie HTT Proposition 1.2.9.2, Definition 1.2.13.4 and §2.1.2, and Cnossen Definition 1.7.1. [lean-formalizations#188](https://github.com/higher-category-formalization/lean-formalizations/pull/188)
 
 The opposite of an actual undercategory is simplicially isomorphic to the overcategory of the opposite diagram, and its projection becomes the opposite of the original projection. The comparison uses the existing join and standard simplex reversals for an arbitrary diagram of simplicial sets. Lurie HTT Definition 1.2.8.1, Proposition 1.2.9.2 and Remark 1.2.9.5. [lean-formalizations#192](https://github.com/higher-category-formalization/lean-formalizations/pull/192)
+
+For HA-W4, `oppositeConeOfCocone` and `isLimitCone_oppositeConeOfCocone` send a specified initial cocone to a final cone of the opposite diagram using the actual simplicial undercategory isomorphism. `limitConeApex_oppositeConeOfCocone` identifies the apex with the opposite of `colimitCoconeApex` by the actual source and target projections. The duality uses same-universe simplicial sets and the specified colimit condition. Lurie HTT, Proposition 1.2.9.2, Remark 1.2.9.5 and Definitions 1.2.12.3 and 1.2.13.4. Cnossen, Definition 1.7.1 and Observation 1.7.2. [Hub #319](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/319) · [lean-formalizations#198](https://github.com/higher-category-formalization/lean-formalizations/pull/198)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

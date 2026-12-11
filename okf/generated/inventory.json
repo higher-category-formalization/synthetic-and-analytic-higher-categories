@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 157,
-      "lean_decl_count": 1060,
+      "lean_file_count": 158,
+      "lean_decl_count": 1067,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1009,6 +1009,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ColimitConeOpposite.lean",
+          "decls": [
+            "colimitCoconeApex",
+            "oppositeConeOfCocone",
+            "isLimitCone_oppositeConeOfCocone",
+            "limitConeApex_oppositeConeOfCocone"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean",
           "decls": [
             "rlp_joinExtensionsPostcomp_point_of_leftFibration",
@@ -1146,6 +1155,7 @@
             "milestoneFinalConstantFunctor",
             "boundaryLastVertex",
             "IsFinal",
+            "IsFinal.map_iso",
             "map_const_zero_self",
             "IsFinal.exists_hom",
             "homEquivIhomObj",
@@ -1294,6 +1304,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IteratedOvercategory.lean",
           "decls": [
             "overcategoryConeDiagram",
+            "overcategoryConeDiagram_eq_right",
             "simplicialJoinInr_overcategoryConeDiagram",
             "overcategoryConeDiagram_homEquiv",
             "coneBoundary_iff",
@@ -1731,6 +1742,7 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean",
           "decls": [
             "limitConeApex",
+            "limitConeApex_eq_projection",
             "simplicialJoinInl_overcategoryConeDiagram",
             "limitConeApexRestriction",
             "limitConeApexRestriction_projection",
