@@ -13,6 +13,12 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
 - `okf/references/lean-infty-prior-art.md` → optional external Lean 4 $(\infty,1)$-category / HTT prior art
 - `okf/log.md` → chronological record of decisions and milestones
 
+### Choose work for the whole project
+
+- Respect explicit project priorities. When choosing among eligible tasks, consider which results will become possible across repositories and how much code contributors will have to maintain. Shared abstractions, compatibility fixes and consolidation can unlock several milestones at once.
+- When the same obstacle repeatedly prevents reuse, prioritize fixing its cause over adding another workaround. Use the [issue planning procedure](okf/automation/issue-planning.md) to identify the affected work and route the fix to the owning lane. Other lanes can continue with independent work that will remain useful after the fix.
+- When revisiting a milestone, ask what can now be proved, which prerequisites have been discharged and where duplication is growing. Use counts of declarations, ledger entries and merged PRs as supporting evidence.
+
 ## 2. Hard Invariants
 
 1. **Pure OKF Hub (Option A)**: Do not add Lean (`lean/`) or Rzk (`src/`) proof source trees directly to this hub repository. Formalization code belongs in its dedicated Organization repository mounted under `external/`.
