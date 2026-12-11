@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 211,
-      "lean_decl_count": 1578,
+      "lean_file_count": 212,
+      "lean_decl_count": 1599,
       "rzk_files": [],
       "lean_files": [
         {
@@ -685,6 +685,21 @@
             "projectionAllPresheaves_natural_weight",
             "coherentNerveRealizationProjectionIso",
             "coherentNerveRealizationProjectionIso_natural_weight",
+            "projectionIso_hom_app_inverse",
+            "projectionIso_hom_app_productRepresentable",
+            "hom_ext_on_productRepresentables",
+            "compareOnProductRepresentables_snd",
+            "rowZero_recovery_comp_curry_snd",
+            "homEquiv_leftAdjointUniq_comp",
+            "externalRealization_zero_fst",
+            "externalProjection",
+            "externalProjection_app",
+            "externalRealization_fst",
+            "compareOnProductRepresentables_fst",
+            "canonicalRealizationProjection",
+            "projectionIso_hom_eq_canonical",
+            "coherentNerveRealizationProjectionIso_hom_app_fst",
+            "coherentNerveRealizationProjectionIso_hom_app_snd",
             "coherentNerveCotensorIso",
             "realizationTensorLeftIso",
             "coherentNerveMappingSpaceIso",
@@ -879,7 +894,9 @@
             "verticalSimplexCopowerAdjunction",
             "verticalSimplexAdjunction",
             "verticalSimplexAdjunction_counit_app_apply",
-            "externalStandardSimplexZeroIso"
+            "externalStandardSimplexZeroIso",
+            "externalStandardSimplexZeroIso_homEquiv",
+            "externalStandardSimplexZeroIso_hom_app_apply"
           ]
         },
         {
@@ -894,7 +911,8 @@
           "decls": [
             "verticallyDiscreteRealizationAdjunction",
             "verticallyDiscreteRealizationIso",
-            "verticallyDiscreteRealizationIso_hom_mate"
+            "verticallyDiscreteRealizationIso_hom_mate",
+            "verticallyDiscreteRealizationIso_hom_mate_comp"
           ]
         },
         {
@@ -1979,6 +1997,14 @@
             "rlp_monomorphisms_joinExtensionsRestrict_of_rightAnodyne",
             "rightFibrations_leftJoinExtensionsRestrict_of_mono",
             "rlp_monomorphisms_leftJoinExtensionsRestrict_of_leftAnodyne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftFibrationTransportFunctor.lean",
+          "decls": [
+            "leftFibrationTransportFunctor",
+            "leftFibrationTransportFunctor_obj_mk",
+            "leftFibrationTransportFunctor_map_homMk"
           ]
         },
         {
