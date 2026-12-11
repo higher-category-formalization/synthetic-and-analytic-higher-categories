@@ -166,6 +166,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md::is-equiv-source-loop-to-pointed-fiber-boundary-fiber
   - external/rzk-formalizations/src/categories/99zzv-actual-loop-second-fiber.rzk.md::represented-chosen-loop-map-second-fiber
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isInitial
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean::leftMappingSpace_terminal_rlp_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdge
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::leftMappingSpaceOverEdgeToSource
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuspensionCoconeFibers.lean::fibration_leftMappingSpaceOverEdgeToSource
@@ -539,6 +541,8 @@ For HA-W4, `rightMappingSpace_kanComplex` and `leftMappingSpace_kanComplex` prov
 For HA-W4, `isPullback_joinExtensionsRestrictTo_of_isPushout` gives the actual pullback of cocone restrictions over a pushout of diagram shapes. `isPullback_coconeFiberRestrictTo_of_isPushout` gives the corresponding strict pullback at any fixed target, with projection equations for both the actual restriction and the fixed point. The result works for arbitrary same-universe simplicial sets and the supplied diagram equalities. Lurie HTT, Definition 1.2.8.1, Remark 1.2.8.2, Proposition 1.2.9.2 and Remark 1.2.9.5. Cnossen, Definition 1.7.1 and Lemma 4.1.7. [Hub #352](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/352) · [lean-formalizations#218](https://github.com/higher-category-formalization/lean-formalizations/pull/218)
 
 For HA-W4, `isPullback_suspensionSpanCoconeFiber` identifies the actual fixed-target cocone fiber of a repeated edge span with the pullback of its two edge cocone fibers over the left mapping space from the common source. The pullback holds for arbitrary same-universe simplicial sets and a specified edge. The restriction to the common source is a Kan fibration when the ambient simplicial set is a quasicategory, by `fibration_leftMappingSpaceOverEdgeToSource`. Lurie HTT, Definition 1.2.8.1 and Propositions 1.2.9.2 and 2.1.2.5. Cnossen, Definition 4.1.6 and Lemma 4.1.7. [Hub #360](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/360) · [lean-formalizations#222](https://github.com/higher-category-formalization/lean-formalizations/pull/222)
+
+For HA-W4, `leftMappingSpace_terminal_rlp_of_isInitial` and `leftMappingSpace_terminal_rlp_of_isFinal` prove that the actual left mapping spaces out of an initial vertex and into a final vertex lift against every simplicial monomorphism over the terminal simplicial set. They use the opposite right mapping space, the actual double-opposite isomorphism and the strong boundary-filling vertex conditions. The ambient simplicial set is arbitrary. Lurie HTT, Remark 1.2.2.5, Definition 1.2.12.3, Proposition 1.2.12.4 and Remark 1.2.12.6. Cnossen, Definition 1.7.7 and Lemma 4.1.7. [Hub #363](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/363) · [lean-formalizations#223](https://github.com/higher-category-formalization/lean-formalizations/pull/223)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

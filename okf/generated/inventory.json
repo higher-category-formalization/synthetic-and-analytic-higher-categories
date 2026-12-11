@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 174,
-      "lean_decl_count": 1181,
+      "lean_file_count": 175,
+      "lean_decl_count": 1185,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1603,6 +1603,15 @@
             "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn",
             "hasLiftingProperty_of_leftJoinExtensionsRelativeComparison",
             "innerAnodyneExtensions_of_isPushout_join_leftHorn"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftMappingSpaceContractions.lean",
+          "decls": [
+            "rlp_terminal_leftMappingSpace_of_op",
+            "isInitial_op_of_isFinal",
+            "leftMappingSpace_terminal_rlp_of_isInitial",
+            "leftMappingSpace_terminal_rlp_of_isFinal"
           ]
         },
         {
