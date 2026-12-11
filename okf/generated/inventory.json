@@ -1126,8 +1126,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 339,
-      "lean_decl_count": 2634,
+      "lean_file_count": 340,
+      "lean_decl_count": 2643,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1573,6 +1573,20 @@
             "rowZeroOnCompleteSegalSpaces_preservesPullbackOfReedyFibration",
             "coherentNerveOnQCat_preservesPullbackOfIsofibration",
             "coherentNerveOnQCatCompRowZeroIso_pullbackComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelTowers.lean",
+          "decls": [
+            "rowZeroOnCompleteSegalSpaces_preservesLimitReedyTower",
+            "coherentNerveOnQCat_preservesLimitIsofibrationTower",
+            "coherentNerveOnQCatCompRowZeroIso_towerComparison",
+            "exampleProductProjection_isofibration",
+            "exampleProduct",
+            "exampleSide",
+            "exampleStage",
+            "exampleTransition",
+            "exampleTower"
           ]
         },
         {
