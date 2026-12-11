@@ -507,8 +507,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 186,
-      "lean_decl_count": 1278,
+      "lean_file_count": 187,
+      "lean_decl_count": 1285,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2247,6 +2247,18 @@
             "rightMappingSpaceMap_homEquiv",
             "rightMappingSpaceMap_id",
             "rightMappingSpaceMap_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SectionSpaceRestriction.lean",
+          "decls": [
+            "functionSpaceDiagramPoint",
+            "functionSpaceDiagramPoint_pre",
+            "sectionSpace",
+            "uncurry_functionSpaceDiagramPoint",
+            "sectionSpaceHomEquiv",
+            "sectionSpaceRestriction",
+            "isPullback_sectionSpaceRestriction"
           ]
         },
         {
