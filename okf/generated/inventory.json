@@ -654,7 +654,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 271,
-      "lean_decl_count": 1977,
+      "lean_decl_count": 1979,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3375,7 +3375,9 @@
             "pointedCylinderBoundaryMap",
             "range_",
             "range_",
+            "pointedContraction_of_boundary_extension",
             "exists_pointedContraction_of_terminal_rlp",
+            "IsFinal.exists_pointedContraction",
             "rightMappingSpace_pointedContraction_fromZero",
             "rightMappingSpace_pointedContraction_toZero"
           ]
