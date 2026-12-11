@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 146,
-      "lean_decl_count": 997,
+      "lean_file_count": 147,
+      "lean_decl_count": 998,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1508,6 +1508,12 @@
             "leftJoinExtensionsRelativeComparison",
             "leftJoinExtensionsRelativeComparison_fst",
             "leftJoinExtensionsRelativeComparison_snd"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean",
+          "decls": [
+            "leftFibrations_leftJoinExtensionsRelativeComparison"
           ]
         },
         {
