@@ -1126,8 +1126,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 340,
-      "lean_decl_count": 2643,
+      "lean_file_count": 341,
+      "lean_decl_count": 2651,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2639,6 +2639,19 @@
           "decls": [
             "covariantMappingSimplexMap",
             "isPullback_covariantMappingSimplexMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexSmooth.lean",
+          "decls": [
+            "initialFiberMap",
+            "initialFiberMap_isIso",
+            "productToMappingSimplex",
+            "productToMappingSimplex_projection",
+            "firstVertex_zero_of_outside_rightHorn",
+            "isPullback_tensor_snd",
+            "rightAnodyneExtensions_covariantMappingSimplex_horn",
+            "smoothMaps_covariantMappingSimplexProjection"
           ]
         },
         {
