@@ -18,6 +18,8 @@ import re
 import sys
 from typing import Dict, List, Set, Tuple
 
+from lean_scan import LEAN_DECL_RE, lean_code, LEAN_AXIOM_RE
+
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 OKF_ROOT = REPO_ROOT / "okf"
 EXTERNAL_ROOT = REPO_ROOT / "external"
@@ -25,13 +27,7 @@ EXTERNAL_ROOT = REPO_ROOT / "external"
 REQUIRED_FM_KEYS = ("type", "title", "description")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 RZK_DECL_RE = re.compile(r"^#(?:def|define|postulate)\s+([^\s:(]+)", re.MULTILINE)
-LEAN_DECL_RE = re.compile(
-    r"^(?:(?:private|protected|noncomputable|partial|unsafe|scoped|local)\s+)*"
-    r"(?:def|theorem|lemma|structure|inductive|abbrev|class|opaque|axiom)\s+([A-Za-z0-9_'.]+)",
-    re.MULTILINE,
-)
 LEAN_SORRY_RE = re.compile(r"\bsorry\b")
-LEAN_AXIOM_RE = re.compile(r"^\s*axiom\s+([A-Za-z0-9_'.]+)", re.MULTILINE)
 
 
 def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
@@ -85,12 +81,6 @@ def parse_frontmatter(text: str) -> Tuple[Dict[str, object], str, List[str]]:
     return data, body, errors
 
 
-def strip_lean_comments(text: str) -> str:
-    text = re.sub(r"/-.*?-/", "", text, flags=re.DOTALL)
-    text = re.sub(r"--.*", "", text)
-    return text
-
-
 def load_rzk_decls(path: pathlib.Path, cache: Dict[pathlib.Path, Set[str]]) -> Set[str]:
     if path not in cache:
         content = path.read_text(encoding="utf-8", errors="replace")
@@ -100,7 +90,7 @@ def load_rzk_decls(path: pathlib.Path, cache: Dict[pathlib.Path, Set[str]]) -> S
 
 def load_lean_decls(path: pathlib.Path, cache: Dict[pathlib.Path, Set[str]]) -> Set[str]:
     if path not in cache:
-        content = strip_lean_comments(path.read_text(encoding="utf-8", errors="replace"))
+        content = lean_code(path.read_text(encoding="utf-8", errors="replace"))
         cache[path] = set(LEAN_DECL_RE.findall(content))
     return cache[path]
 
@@ -198,7 +188,7 @@ def main() -> int:
                     continue
                 checked_lean_files += 1
                 rel_lean = lean_path.relative_to(REPO_ROOT).as_posix()
-                stripped = strip_lean_comments(lean_path.read_text(encoding="utf-8"))
+                stripped = lean_code(lean_path.read_text(encoding="utf-8"))
                 if LEAN_SORRY_RE.search(stripped):
                     errors.append(f"{rel_lean}: contains 'sorry' (violates Palomar hygiene)")
                 for ax in LEAN_AXIOM_RE.findall(stripped):

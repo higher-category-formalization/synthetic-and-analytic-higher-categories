@@ -15,22 +15,13 @@ import pathlib
 import re
 from typing import Any, Dict, List
 
+from lean_scan import LEAN_DECL_RE, lean_code
+
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 EXTERNAL_ROOT = REPO_ROOT / "external"
 OUT_DIR = REPO_ROOT / "okf" / "generated"
 
 RZK_DECL_RE = re.compile(r"^#(?:def|define|postulate)\s+([^\s:(]+)", re.MULTILINE)
-LEAN_DECL_RE = re.compile(
-    r"^(?:(?:private|protected|noncomputable|partial|unsafe|scoped|local)\s+)*"
-    r"(?:def|theorem|lemma|structure|inductive|abbrev|class|opaque|axiom)\s+([A-Za-z0-9_'.]+)",
-    re.MULTILINE,
-)
-
-
-def strip_lean_comments(text: str) -> str:
-    text = re.sub(r"/-.*?-/", "", text, flags=re.DOTALL)
-    text = re.sub(r"--.*", "", text)
-    return text
 
 
 def first_md_heading(text: str) -> str:
@@ -63,7 +54,7 @@ def scan_repo(repo_dir: pathlib.Path) -> Dict[str, Any]:
     for p in sorted(repo_dir.rglob("*.lean")):
         if any(part in p.parts for part in (".git", ".lake", "node_modules")):
             continue
-        text = strip_lean_comments(p.read_text(encoding="utf-8", errors="replace"))
+        text = lean_code(p.read_text(encoding="utf-8", errors="replace"))
         decls = LEAN_DECL_RE.findall(text)
         lean_decl_count += len(decls)
         lean_files.append(
