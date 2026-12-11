@@ -397,8 +397,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 133,
-      "lean_decl_count": 905,
+      "lean_file_count": 134,
+      "lean_decl_count": 913,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1331,6 +1331,19 @@
             "leftMap",
             "rightMap",
             "recombine"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryBoundaryRestriction.lean",
+          "decls": [
+            "simplicialJoin_isPushout_op",
+            "simplicialJoin_isPushout_of_arrow_iso",
+            "simplicialJoin_arrowIso_comm",
+            "identityArrowIso",
+            "hasLiftingProperty_leftJoinExtensionsRestrict_of_op_isPushout",
+            "opBoundaryArrowIso",
+            "innerAnodyneExtensions_op",
+            "rightFibrations_leftJoinExtensionsRestrict_boundary"
           ]
         },
         {
