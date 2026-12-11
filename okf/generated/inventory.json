@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 204,
-      "lean_decl_count": 1511,
+      "lean_file_count": 205,
+      "lean_decl_count": 1523,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1838,6 +1838,23 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanHomotopyCategory.lean",
+          "decls": [
+            "KanHomotopyCategory",
+            "homotopy_precomp",
+            "homotopy_postcomp",
+            "classOf",
+            "classOf_id",
+            "classOf_comp",
+            "classOf_eq_iff_homotopy",
+            "isIso_classOf_iff_hasSimplicialHomotopyInverse",
+            "vertexFiber",
+            "edgeTransportClass",
+            "edgeTransportClass_eq",
+            "fibration_iff_isIso_edgeTransportClass"
           ]
         },
         {
