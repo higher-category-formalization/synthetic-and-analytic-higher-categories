@@ -1088,8 +1088,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 336,
-      "lean_decl_count": 2622,
+      "lean_file_count": 337,
+      "lean_decl_count": 2625,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2560,6 +2560,14 @@
             "coneFiberRestrictTo_fst",
             "coneFiberRestrictTo_snd",
             "isPullback_coneFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplex.lean",
+          "decls": [
+            "covariantMappingSimplexFirstVertexMap",
+            "covariantMappingSimplex",
+            "covariantMappingSimplexProjection"
           ]
         },
         {
