@@ -408,7 +408,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 139,
-      "lean_decl_count": 971,
+      "lean_decl_count": 973,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1336,7 +1336,9 @@
           "decls": [
             "leftJoinExtensionsAssocIso_homEquiv",
             "hasLiftingProperty_leftJoinExtensionsRelativeComparison_of_isPushout",
-            "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn"
+            "rlp_monomorphisms_leftJoinExtensionsRelativeComparison_horn",
+            "hasLiftingProperty_of_leftJoinExtensionsRelativeComparison",
+            "innerAnodyneExtensions_of_isPushout_join_leftHorn"
           ]
         },
         {
