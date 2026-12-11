@@ -8903,10 +8903,31 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 40,
-      "lean_decl_count": 712,
+      "lean_file_count": 44,
+      "lean_decl_count": 753,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplicialPullback.lean",
+          "decls": [
+            "Degree",
+            "bidegree",
+            "Fiber",
+            "fiberEquiv",
+            "fiberEquiv_apply",
+            "fiberEquiv_symm_fst",
+            "fiberEquiv_symm_snd",
+            "mapCell",
+            "mapCell_natural",
+            "mapFiber",
+            "Fiber.transport",
+            "fiberEquiv_natural",
+            "fiberEquiv_symm_natural",
+            "SmallReedyDisplay",
+            "CartesianDisplay",
+            "SmallReedyDisplay.baseChange"
+          ]
+        },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
           "decls": []
@@ -8914,6 +8935,20 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/Fibers.lean",
+          "decls": [
+            "constSpace",
+            "sourceProj",
+            "targetProj",
+            "swap",
+            "fromPullback",
+            "square",
+            "squareSpace",
+            "degreeZero",
+            "fibers"
+          ]
         },
         {
           "path": "external/rzk-lean-core/RzkCore/Bounded.lean",
@@ -9346,6 +9381,12 @@
             "orderedSquareBranches",
             "transportedEndpoint_check",
             "pairEndpoint_check"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/UnitAndBottom.lean",
+          "decls": [
+            "Derivable.recBotOfCert"
           ]
         },
         {
@@ -9813,6 +9854,26 @@
           "decls": [
             "limits",
             "context"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/unit-bottom/Examples.lean",
+          "decls": [
+            "limits",
+            "emptyContext",
+            "zeroFace",
+            "oneFace",
+            "inconsistent",
+            "U₀",
+            "zero",
+            "one",
+            "emptyChecked",
+            "zeroGuard",
+            "inconsistentChecked",
+            "contradictionCert",
+            "contradictionChecked",
+            "abortInFamily",
+            "substituteZero"
           ]
         }
       ]
