@@ -1153,8 +1153,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 348,
-      "lean_decl_count": 2677,
+      "lean_file_count": 349,
+      "lean_decl_count": 2683,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2710,6 +2710,17 @@
             "covariantMappingSimplexZeroIso_inv_app",
             "covariantMappingSimplexVertexFiberIso",
             "covariantMappingSimplexVertexFiberIso_inv_fst"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexFunctoriality.lean",
+          "decls": [
+            "covariantMappingSimplexDiagramMap",
+            "covariantMappingSimplexDiagramMap_id",
+            "covariantMappingSimplexDiagramMap_comp",
+            "covariantMappingSimplexDiagramMap_projection",
+            "covariantMappingSimplexMap_diagramMap",
+            "covariantMappingSimplexInitialProductMap_diagramMap"
           ]
         },
         {
