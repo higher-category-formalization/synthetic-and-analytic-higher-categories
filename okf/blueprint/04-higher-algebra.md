@@ -110,6 +110,7 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplices-on-spine
   - external/rzk-formalizations/src/categories/99zza-segal-four-simplex.rzk.md::four-simplex-on-spine-is-segal
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinal.lean::rlp_leftJoinExtensionsProjection_of_isFinal
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdge
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToSource
   - external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpacePostcomposition.lean::rightMappingSpaceOverEdgeToTarget
@@ -339,6 +340,8 @@ The right mapping simplicial set from an initial vertex fills all standard bound
 A terminal map with boundary lifting gives a relative simplicial contraction at a specified vertex. The cylinder lift extends the identity, the constant map, and the constant cylinder on the given vertex. For right mapping simplicial sets from or toward zero, the vertex is the actual chosen zero-edge factorization. Initiality or finality supplies lifting, and the quasicategory instance supplies the chosen zero composite. Lurie HA Definitions 1.1.1.1 and 1.1.1.6, and Cnossen Definition 1.7.7 and Lemma 4.1.7. [lean-formalizations#148](https://github.com/higher-category-formalization/lean-formalizations/pull/148)
 
 Fixing the free source of extensions over an actual edge yields a simplicial set with two endpoint restrictions. In a quasicategory the first restriction lifts against all monomorphisms by base change of left-horn restriction. The chosen section followed by the last restriction is an actual postcomposition map on right mapping simplicial sets, and at vertices its long edge has the actual composition triangle. Lurie HTT Proposition 1.2.2.3, Remark 1.2.2.4 and §2.1.2. Cnossen, Definition 1.7.1 for the downstream representable comparison. [lean-formalizations#154](https://github.com/higher-category-formalization/lean-formalizations/pull/154)
+
+The actual overcategory projection at a final vertex lifts against all simplicial monomorphisms. In a generating boundary square the bottom simplex may be arbitrary. The positive-dimensional pushout and the edge into the final vertex in degree zero give the two required lifting equations. Finality is the existing boundary condition on an arbitrary simplicial set. This specializes to the overcategory of a chosen limit cone. Lurie HTT Definitions 1.2.12.3 and 1.2.13.4, and Cnossen Definitions 1.7.1 and 1.7.7. [lean-formalizations#159](https://github.com/higher-category-formalization/lean-formalizations/pull/159)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
