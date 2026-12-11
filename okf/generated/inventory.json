@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 153,
-      "lean_decl_count": 1031,
+      "lean_file_count": 154,
+      "lean_decl_count": 1032,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2158,6 +2158,12 @@
             "joinExtensionsAssocIso_homEquiv",
             "hasLiftingProperty_joinExtensionsRelativeComparison_of_isPushout",
             "hasLiftingProperty_of_joinExtensionsRelativeComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/UndercategoryRelativeTrivialFibration.lean",
+          "decls": [
+            "rlp_monomorphisms_joinExtensionsRelativeComparison_of_rightAnodyne"
           ]
         },
         {
