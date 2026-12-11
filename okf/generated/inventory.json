@@ -449,8 +449,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 163,
-      "lean_decl_count": 1120,
+      "lean_file_count": 164,
+      "lean_decl_count": 1123,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1571,6 +1571,14 @@
           "decls": [
             "hornSubfamilyHasSmallObjectArgument",
             "collapse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OneSidedFibrationsKanBase.lean",
+          "decls": [
+            "nonempty_invStruct_of_kanComplex",
+            "fibration_of_rightFibrations_of_kanComplex",
+            "fibration_of_leftFibrations_of_kanComplex"
           ]
         },
         {
