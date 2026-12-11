@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 77,
-      "lean_decl_count": 837,
+      "lean_file_count": 78,
+      "lean_decl_count": 838,
       "rzk_files": [],
       "lean_files": [
         {
@@ -545,6 +545,12 @@
             "singularEnrichment",
             "singularEnrichmentHomIso",
             "topologicalNerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalNerveQuasicategory.lean",
+          "decls": [
+            "topologicalNerve_quasicategory"
           ]
         },
         {
