@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 150,
-      "lean_decl_count": 1016,
+      "lean_file_count": 151,
+      "lean_decl_count": 1018,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1360,6 +1360,13 @@
             "simplicialJoinOpIsoWithFirst",
             "simplicialJoinOpIsoWithFirst_naturality",
             "leftAnodyneExtensions_of_isPushout_horn_join"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinInnerAnodyneExtensions.lean",
+          "decls": [
+            "innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne",
+            "innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join"
           ]
         },
         {
