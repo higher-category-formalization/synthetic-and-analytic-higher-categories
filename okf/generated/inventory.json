@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 78,
-      "lean_decl_count": 838,
+      "lean_file_count": 79,
+      "lean_decl_count": 867,
       "rzk_files": [],
       "lean_files": [
         {
@@ -290,6 +290,40 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCategoryDegreewise.lean",
+          "decls": [
+            "homCategoryAtDegree",
+            "degreeCat",
+            "degreeFunctor",
+            "degreeRestriction",
+            "degreewiseCategory",
+            "degreewiseCategories",
+            "homCastDegree",
+            "degreewiseFaithful",
+            "assembledFunctorObj",
+            "assembledFunctor_obj_eq",
+            "restriction_cast",
+            "assembledFunctorMap",
+            "assembledFunctor",
+            "degreewiseFull",
+            "FixedObjects",
+            "degreewiseCategoriesFullyFaithful",
+            "simplicialCategoryObjects",
+            "degreewiseCategoriesObjectsIso",
+            "assembledHom",
+            "assembledEnrichment",
+            "simplicialCategoryOfFixedObjects",
+            "assemblyComparison",
+            "assemblyComparisonNat",
+            "assemblyInverse",
+            "assemblyComparisonFaithful",
+            "assemblyDegreeIso",
+            "degreewiseCategoryOfFixedObjectsIso",
+            "degreewiseCategoryOfFixedObjectsIso_hom_obj",
+            "degreewiseCategoryOfFixedObjectsIso_hom_map"
           ]
         },
         {
