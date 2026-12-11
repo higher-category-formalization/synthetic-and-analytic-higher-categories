@@ -515,8 +515,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 202,
-      "lean_decl_count": 1471,
+      "lean_file_count": 203,
+      "lean_decl_count": 1484,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1312,6 +1312,24 @@
             "edgeSectionEvaluation_fst_eq_family",
             "exists_section_edgeSectionEvaluation_source",
             "exists_edgeTransport_coherentHomotopy_of_sections"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransportKanCriterion.lean",
+          "decls": [
+            "HasSimplicialHomotopyInverse",
+            "homotopyOfCylinder",
+            "homotopyOfCoherentCylinder",
+            "whiskerHomotopy",
+            "whiskerLeft_source",
+            "whiskerLeft_target",
+            "homotopyCommonSource",
+            "homotopyRefl",
+            "homotopyTrans",
+            "equivalence_simplicialHomotopy",
+            "rlp_monomorphisms_edgeSectionEvaluation_target_of_transport_inverse",
+            "hasSimplicialHomotopyInverse_edgeTransport_of_fibration",
+            "fibration_iff_edgeTransport_homotopyInverse"
           ]
         },
         {
