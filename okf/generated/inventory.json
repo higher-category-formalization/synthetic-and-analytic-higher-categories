@@ -978,8 +978,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 320,
-      "lean_decl_count": 2525,
+      "lean_file_count": 321,
+      "lean_decl_count": 2538,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4018,9 +4018,27 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeOvercategoryCommonBase.lean",
           "decls": [
+            "isPullback_relativeComparison_parameter",
             "isPullback_relativeComparison_baseChange",
             "leftJoinExtensionsRestrictTo_comp",
             "isPullback_leftJoinExtensionsRelativeComparison_baseChange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeOvercategoryParameterChange.lean",
+          "decls": [
+            "relativeOvercategoryRestrictionWithParameter",
+            "normalizedRestriction_assocIso",
+            "normalizedParameterPullback",
+            "relativeOvercategoryParameterMap",
+            "relativeOvercategoryParameterMap_fst",
+            "relativeOvercategoryParameterMap_snd",
+            "isPullback_relativeOvercategoryParameterMap",
+            "isPullback_relativeOvercategoryRestrictionWithParameter",
+            "surjective_vertices_of_isPullback",
+            "rightFibrations_relativeOvercategoryRestrictionWithParameter",
+            "rlp_monomorphisms_relativeOvercategoryRestrictionWithParameter_of_leftAnodyne",
+            "rlp_monomorphisms_relativeOvercategoryRestrictionWithParameter_iff"
           ]
         },
         {
