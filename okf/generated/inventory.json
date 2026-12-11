@@ -1056,8 +1056,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 332,
-      "lean_decl_count": 2604,
+      "lean_file_count": 333,
+      "lean_decl_count": 2611,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1624,6 +1624,18 @@
             "horizontalRestriction_fibration_of_isReedyFibrant",
             "mono_tensorLeft_map",
             "isReedyFibrant_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ReedyExternalProductLifting.lean",
+          "decls": [
+            "simplicialSpaceExternalProduct",
+            "horizontalWeightedLimits",
+            "externalProductHomEquiv",
+            "simplicialSpaceExternalProductAdjunction",
+            "relativeHorizontalRestriction_hasLiftingProperty_iff_externalPushoutProduct",
+            "reedyGeneratingTrivialCofibrations",
+            "isReedyFibration_iff_reedyGeneratingTrivialCofibrations_rlp"
           ]
         },
         {
