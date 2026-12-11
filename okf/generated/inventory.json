@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 160,
-      "lean_decl_count": 1078,
+      "lean_file_count": 161,
+      "lean_decl_count": 1084,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1220,6 +1220,17 @@
             "functionSpaceVertexEquiv",
             "functionSpaceVertexEquiv_pre",
             "functionSpaceVertexEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean",
+          "decls": [
+            "terminal_oneSidedFibrations_of_kanComplex",
+            "edge_invStruct_of_terminal_rightFibration",
+            "rightFibrations_terminal_iff_kanComplex",
+            "leftFibrations_terminal_iff_kanComplex",
+            "toEdgeHomotopyCategory",
+            "kanComplex_iff_quasicategory_and_isGroupoid"
           ]
         },
         {

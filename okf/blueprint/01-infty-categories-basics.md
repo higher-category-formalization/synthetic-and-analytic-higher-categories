@@ -41,6 +41,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99r-left-kan-cartesian-comma-squares.rzk.md::equiv-pointwise-left-kan-reflected-comma-pullback
   - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::kanComplex_iff_quasicategory_and_isGroupoid
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::leftFibrations_terminal_iff_kanComplex
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean::rightFibrations_terminal_iff_kanComplex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::milestoneFinalConstantFunctor
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::boundaryLastVertex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::IsFinal
@@ -216,6 +219,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 | Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
 |---|---|---|---|---|
+| Kan complexes as ∞-groupoids (HTT Proposition 1.2.5.1) | — | **Proved**: `kanComplex_iff_quasicategory_and_isGroupoid`, `leftFibrations_terminal_iff_kanComplex`, `rightFibrations_terminal_iff_kanComplex` | `SSet` | For an arbitrary simplicial set, Kan fibrancy is equivalent to each one-sided horn filling condition and to being a quasicategory with groupoid homotopy category. |
 | Constant functor at final object is final in $B^A$ | `is-final-constant-is-final` (`01-final-objects.rzk.md`) | **Proved**: `IsFinal`, `isFinal_constFunctor`, `isFinal_constFunctor_quasicategory` (`FinalObjects.lean`, Mathlib `v4.35.0`) | Quasicategory / `SSet` (direct) / CSS (via Track 05) | Rzk: `FunExt` (no Segalness needed); Lean: arbitrary `A B : SSet.{u}` via boundary-lifting `IsFinal` (HTT Prop. 1.2.12.4) + `[Quasicategory B]` specialization; witnesses `isFinal_stdSimplexOne_one`, `not_isFinal_stdSimplexOne_zero` |
 | Space of final vertices (HTT Prop. 1.2.12.9) | — | **Proved**: `finalVertices_eq_bot_or_contractibleKan` | Quasicategory / `SSet` | The full subcomplex on boundary-defined strongly final vertices is empty or a Kan complex with a trivial terminal projection. The proof applies to arbitrary simplicial sets with the boundary predicate of HTT Def. 1.2.12.3. |
 | Simplicial joins (HTT Def. 1.2.8.1) | — | **Constructed**: `simplicialJoinBifunctor`, `simplicialJoinStdIso`; **Proved**: `simplicialJoinInl_naturality`, `simplicialJoinInr_naturality` | `SSet` | The join applies to arbitrary same-universe simplicial sets. Its two inclusions are natural in both factors and agree with the ordered block inclusions on representables. The construction supplies the joins used for cones and slices. |
