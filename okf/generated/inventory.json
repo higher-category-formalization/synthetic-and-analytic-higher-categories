@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 34,
-      "lean_decl_count": 300,
+      "lean_file_count": 35,
+      "lean_decl_count": 309,
       "rzk_files": [],
       "lean_files": [
         {
@@ -472,6 +472,20 @@
             "isLeftFibration_op_of_isRightFibration",
             "doubleOppositeArrowIso",
             "isLeftAnodyne_iff_op_isRightAnodyne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialFactorizations.lean",
+          "decls": [
+            "trivialKanFibrations",
+            "trivialKanFibrations_iff",
+            "smallObjectForFiniteDomains",
+            "smallObjectForBoundaries",
+            "trivialKanFibrations_llp_eq_monomorphisms",
+            "selectedHorns",
+            "selectedHorns_rlp_iff",
+            "smallObjectForSelectedHorns",
+            "hasSimplicialFunctorialFactorizations"
           ]
         },
         {
