@@ -484,8 +484,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 179,
-      "lean_decl_count": 1226,
+      "lean_file_count": 181,
+      "lean_decl_count": 1235,
       "rzk_files": [],
       "lean_files": [
         {
@@ -739,6 +739,7 @@
             "pointProjectionGroupoidSimplex",
             "pointProjectionHorn",
             "categoricalAnodyneExtensions_ordinalGroupoidHorn",
+            "anodyneExtensions_initialVertexStdSimplexOne",
             "anodyneExtensions_of_compatible_deformation",
             "anodyneExtensions_ordinalGroupoidHorn",
             "categoricalAnodyneExtensions_ordinalGroupoidHorn_pushoutProduct",
@@ -1075,6 +1076,13 @@
             "ordinalGroupoidOneIso_forwardEdge",
             "anodyneExtensions_coherentIso_forwardEdge",
             "nonempty_invStruct_iff_exists_coherentIso_extension"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSourceLeftAnodyne.lean",
+          "decls": [
+            "leftAnodyneExtensions_of_anodyneExtensions_of_kanComplex",
+            "leftAnodyneExtensions_coherentSource"
           ]
         },
         {
@@ -1436,6 +1444,17 @@
             "opFullyFaithful",
             "isInitial_iff_boundary",
             "IsInitial.exists_hom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InitialPrismFiberLift.lean",
+          "decls": [
+            "lowerEndpoint",
+            "lowerEndpoint_",
+            "whiskerLeft_lowerEndpoint",
+            "standardCylinderInitialPrism",
+            "exists_initialPrismLift_of_rightFibrations",
+            "hasLiftingProperty_boundaryZero_of_nonempty_fibers"
           ]
         },
         {
