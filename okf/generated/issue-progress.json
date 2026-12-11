@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-11T18:48:51+00:00",
+  "as_of": "2026-12-11T19:47:57+00:00",
   "lanes": {
     "rzk": {
       "ready": 3,
       "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 100,
+      "day": 95,
       "week": 104
     },
     "lean": {
       "ready": 7,
-      "claimed": 1,
-      "in-review": 2,
+      "claimed": 3,
+      "in-review": 0,
       "blocked": 1,
-      "day": 463,
-      "week": 506
+      "day": 442,
+      "week": 517
     },
     "core": {
-      "ready": 0,
-      "claimed": 1,
-      "in-review": 0,
-      "blocked": 41,
-      "day": 18,
-      "week": 18
+      "ready": 2,
+      "claimed": 0,
+      "in-review": 2,
+      "blocked": 34,
+      "day": 21,
+      "week": 22
     },
     "blueprint": {
       "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 1,
-      "day": 6,
+      "day": 4,
       "week": 8
     },
     "integrator": {
@@ -71,15 +71,15 @@
         683,
         684
       ],
-      "claimed": [],
+      "claimed": [
+        754
+      ],
       "in-review": [
-        743
+        677,
+        679
       ],
       "blocked": [
         5,
-        677,
-        678,
-        679,
         680,
         681,
         682,
@@ -116,28 +116,25 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 22/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 25/71 child boxes checked",
       "ready": [
+        544,
+        546,
         667,
         683,
         684
       ],
       "claimed": [
-        545,
         664
       ],
-      "in-review": [],
+      "in-review": [
+        677,
+        679
+      ],
       "blocked": [
         5,
-        544,
-        546,
-        550,
-        551,
         554,
         557,
-        677,
-        678,
-        679,
         680,
         681,
         682,
@@ -171,7 +168,9 @@
         714,
         715
       ],
-      "discrepancies": []
+      "discrepancies": [
+        678
+      ]
     },
     "580": {
       "progress": "2/6 migration steps checked",
@@ -179,9 +178,7 @@
         13
       ],
       "claimed": [],
-      "in-review": [
-        740
-      ],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     }
@@ -198,16 +195,6 @@
       "Informal proof · Transport recOR branch certificates through local refinement without capturing assumptions"
     ],
     [
-      545,
-      7630696676,
-      "Conditional proof · the second projection needs two different substitution laws"
-    ],
-    [
-      551,
-      7629649622,
-      "Informal proof · Represent the specified boundary by a subfamily stable under every substitution"
-    ],
-    [
       554,
       7630260230,
       "Conditional proof · The missing generator square follows from boundary representation"
@@ -221,11 +208,6 @@
       677,
       7630700967,
       "Partial result · the pinned dependent Unit eliminator uses judgmental uniqueness"
-    ],
-    [
-      678,
-      7629641223,
-      "Informal proof · A sharp finite test for directed tope inclusions"
     ],
     [
       679,

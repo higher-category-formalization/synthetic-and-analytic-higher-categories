@@ -75,7 +75,7 @@ PROJECTS = {
     "Rzk Core and Path 2 semantics": (
         (5, "Cube substitution and sound tope certificate checking", "Complete"),
         (5, "Verifier for full universe-stratified Rzk", "Partial"),
-        (5, "Direct CCTT restriction semantics and concrete bisimplicial soundness", "Specified"),
+        (5, "Direct CCTT restriction semantics and concrete bisimplicial soundness", "Partial"),
     ),
 }
 

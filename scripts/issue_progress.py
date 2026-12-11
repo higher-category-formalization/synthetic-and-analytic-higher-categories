@@ -21,7 +21,7 @@ FOCUS = {
     30: "R1 needs the diagonal test for filtered colimits. R3 needs compatible descent maps (#69, #170).",
     31: "The downstream Bridge package is mounted (#675). Connect checked finality and Yoneda to their CSS targets (#683, #684).",
     530: "Prove source-to-model soundness (#712), replay both libraries (#714) and export checked results (#715).",
-    580: "Reuse the narrow Book imports verified in #739. Broader mapping-space cylinder imports still hit the adjunction compatibility gap (#599). Track finality in #13.",
+    580: "The Book pin now includes the Yoneda adjunction compatibility fix (#740) and narrow Kan-cospan API (#742). Reuse them for the strict fiber comparison (#725). Track finality in #13.",
 }
 
 
