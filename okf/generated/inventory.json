@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 203,
-      "lean_decl_count": 1491,
+      "lean_decl_count": 1493,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1471,7 +1471,9 @@
           "decls": [
             "exists_factor_of_finite",
             "quasicategory_of_filtered_isColimit",
-            "isFiltered_of_filtered_isColimit"
+            "isFiltered_of_filtered_isColimit",
+            "isKappaFiltered_of_cardinalFiltered_isColimit",
+            "isKappaFilteredSimplicialSet_of_cardinalFiltered_isColimit"
           ]
         },
         {
