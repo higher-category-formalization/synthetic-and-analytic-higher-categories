@@ -302,6 +302,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-loop-span-test-cone-source-path-computation
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::actual-loop-span-test-equivalence-source-loop
   - external/rzk-formalizations/src/categories/99zzzr-actual-chosen-loop-span-pullback.rzk.md::eq-actual-loop-span-test-cones-of-eq-source-loop
+  - external/rzk-formalizations/src/categories/99zzzzzzzzz-loop-span-whiskered-projection.rzk.md::project-concatenated-path-through-homotopic-function
+  - external/rzk-formalizations/src/categories/99zzzzzzzzz-loop-span-whiskered-projection.rzk.md::actual-loop-span-source-path-through-mixed-inclusion
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
@@ -585,6 +587,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberKan.lean::exists_relativeDeformationRetraction_of_anodyne
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PullbackRelativeDeformation.lean::exists_pullback_relativeDeformationRetraction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PullbackRelativeDeformation.lean::anodyneExtensions_pullback_snd_of_relativeDeformation
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackHomotopyEquivalence.lean::hasSimplicialHomotopyInverse_of_rlp_monomorphisms
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackHomotopyEquivalence.lean::hasSimplicialHomotopyInverse_pullback_snd_of_fibration
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -811,6 +815,8 @@ For HA-W2, `square-path-of-actual-marked-pullback-identity-cone` recovers the su
 
 For HA-W2, `equiv-actual-loop-span-test-cones-to-source-loop` identifies the whole dependent test cone of the chosen loop span with its source loop. The decoder projects the actual mapped commutation path in the simultaneous fiber. The canonical test of a supplied arrow decodes to its represented loop, and equality of decoded loops implies equality of the whole test cones. The calculation uses a pointed Segal type with chosen zero and fibers and extension extensionality. Cnossen, Definitions 1.3.13 and 4.1.5 and Theorem 4.2.2. HoTT Book, §§2.7 and 4.7. [Hub #502](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/502) · [rzk-formalizations#97](https://github.com/higher-category-formalization/rzk-formalizations/pull/97)
 
+For HA-W2, `actual-loop-span-source-path-through-mixed-inclusion` expands the source decoder of an actual test cone. It retains the two projected boundary paths and computes the middle path by postcomposition with the actual composite mixed-fiber inclusion, using naturality at both endpoints. The specialization uses Segal structure, extension extensionality, chosen zero and fibers. Cnossen, Definitions 1.3.13 and 4.1.5 and Theorem 4.2.2. HoTT Book, Lemma 2.4.3 and §§2.7 and 4.7. [Hub #506](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/506) · [rzk-formalizations#98](https://github.com/higher-category-formalization/rzk-formalizations/pull/98)
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -950,6 +956,8 @@ For HA-W4, `categoricalAnodyneExtensions_of_isPushout` proves that a supplied pu
 For HA-W4, `exists_cylinderExtension_of_anodyne` extends a given relative cylinder along an ordinary anodyne extension into a Kan target, retaining the actual two prescribed endpoint maps. For an ordinary anodyne inclusion of Kan complexes, `exists_relativeDeformationRetraction_of_anodyne` gives a strict retraction and a homotopy from the retraction composite to the identity, constant on the full source cylinder. Lurie HTT, Definition A.3.1.1(a), Example A.3.1.4 and Proposition 4.2.1.2. [Hub #496](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/496) · [lean-formalizations#318](https://github.com/higher-category-formalization/lean-formalizations/pull/318)
 
 For HA-W4, `exists_pullback_relativeDeformationRetraction` lifts the actual relative simplicial deformation along a Kan fibration. The lift projects to the supplied homotopy, fixes the actual pullback inclusion and recovers a strict retraction with the specified original projection. The companion theorem proves the ordinary anodyne condition on that same inclusion. Lurie HTT, Definition A.3.1.1(a), Example A.3.1.4 and Proposition 4.2.1.2. [Hub #501](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/501) · [lean-formalizations#320](https://github.com/higher-category-formalization/lean-formalizations/pull/320)
+
+For HA-W4, `hasSimplicialHomotopyInverse_pullback_snd_of_fibration` carries a supplied homotopy equivalence between Kan complexes to the actual pullback projection along a Kan fibration. It combines the ordinary horn small-object factorization, relative deformation retractions and monomorphism lifting for the fibration factor. The companion theorem constructs a homotopy inverse from monomorphism lifting alone. Lurie HTT, [Kan–Quillen right properness](https://github.com/mjdonovan/HTT/blob/38bec533b6c3f80180a4d33425dd329e21602a67/chap0-appendix.tex#L1866-L1881) and Proposition 4.2.1.2. [Hub #505](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/505) · [lean-formalizations#323](https://github.com/higher-category-formalization/lean-formalizations/pull/323)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

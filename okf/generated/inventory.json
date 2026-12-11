@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 244,
-      "lean_decl_count": 1792,
+      "lean_file_count": 245,
+      "lean_decl_count": 1797,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2099,6 +2099,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanPullbackHomotopyEquivalence.lean",
+          "decls": [
+            "simplicialHomotopyOfCylinder",
+            "hasSimplicialHomotopyInverse_of_strictRetraction",
+            "hasSimplicialHomotopyInverse_of_rlp_monomorphisms",
+            "fibration_pullback_fst_of_fibration",
+            "hasSimplicialHomotopyInverse_pullback_snd_of_fibration"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KappaFilteredProducts.lean",
           "decls": [
             "quasicategory_prod",
@@ -3543,8 +3553,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 210,
-      "rzk_decl_count": 1934,
+      "rzk_file_count": 211,
+      "rzk_decl_count": 1936,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6740,6 +6750,14 @@
             "actual-marked-pullback-identity-cone",
             "square-path-of-actual-marked-pullback-identity-cone",
             "eq-square-path-of-eq-actual-marked-pullback-identity-cones"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzz-loop-span-whiskered-projection.rzk.md",
+          "title": "Projecting the actual loop-span square through the mixed-fiber inclusion",
+          "decls": [
+            "project-concatenated-path-through-homotopic-function",
+            "actual-loop-span-source-path-through-mixed-inclusion"
           ]
         }
       ],
