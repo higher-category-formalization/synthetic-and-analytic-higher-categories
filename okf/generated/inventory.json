@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 168,
-      "lean_decl_count": 1143,
+      "lean_file_count": 169,
+      "lean_decl_count": 1148,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1542,6 +1542,16 @@
             "exists_lastOuterHornExtension_of_invStruct",
             "hasLift_lastOuterHorn_of_invStruct",
             "finalEdge_coherentIso_invHomId"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftAnodyneCartesianProduct.lean",
+          "decls": [
+            "leftAnodyneExtensions_of_pairing",
+            "leftAnodyneExtensions_unionProd_horn_boundary",
+            "leftFibrations_internalHomComparison",
+            "leftAnodyneExtensions_cartesianPushoutProduct",
+            "rlp_monomorphisms_internalHomComparison_of_leftAnodyne"
           ]
         },
         {
