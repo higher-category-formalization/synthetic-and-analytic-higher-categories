@@ -526,7 +526,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 227,
-      "lean_decl_count": 1703,
+      "lean_decl_count": 1706,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1179,7 +1179,8 @@
             "IsCocartesianEdge",
             "cocartesianFibrations",
             "isCocartesianEdge_of_leftFibrations",
-            "cocartesianFibrations_of_leftFibrations"
+            "cocartesianFibrations_of_leftFibrations",
+            "leftFibrations_iff_cocartesianFibrations_and_all_edges"
           ]
         },
         {
@@ -1676,6 +1677,8 @@
             "firstOuterHornToJoin",
             "firstOuterHornToJoin_left",
             "firstOuterHornToJoin_right",
+            "hasLiftingProperty_firstOuterHorn_of_relativeComparisons",
+            "hasLiftingProperty_leftOneHorn_iff_initialEndpoint",
             "firstOuterJoin_inverseEdge",
             "exists_firstOuterHornExtension_of_invStruct",
             "lift_join_boundary_on_inverse_edge",
