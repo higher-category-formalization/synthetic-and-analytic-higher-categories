@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 218,
-      "lean_decl_count": 1633,
+      "lean_file_count": 219,
+      "lean_decl_count": 1637,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2050,6 +2050,15 @@
             "leftFibrationTransportFunctor",
             "leftFibrationTransportFunctor_obj_mk",
             "leftFibrationTransportFunctor_map_homMk"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftFibrationTransportNaturalTransformation.lean",
+          "decls": [
+            "leftFibrationTransportNatTrans",
+            "leftFibrationTransportNatTrans_app_mk",
+            "leftFibrationTransportNatTrans_id",
+            "leftFibrationTransportNatTrans_comp"
           ]
         },
         {
