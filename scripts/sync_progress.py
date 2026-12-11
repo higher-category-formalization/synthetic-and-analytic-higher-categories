@@ -73,6 +73,83 @@ PROJECTS = {
     ),
 }
 
+# Each book view follows the stages in its Hub proposal. Evidence links for
+# partial stages point to the pinned work summarized in the Blueprint.
+BOOK_ROADMAPS = {
+    "Cisinski — Higher Categories and Homotopical Algebra": (9, (
+        ("CIS-1", "Ch. 3 · Joyal model structure, equivalences, joins and slices", "Partial", 1),
+        ("CIS-2", "Ch. 4–5 · Finality, limits, fibrations and Yoneda", "Partial", 2),
+        ("CIS-3", "Ch. 6 · Pointwise Kan extensions and limits", "Open", None),
+        ("CIS-4", "Ch. 7 · Localization and calculus of fractions", "Open", None),
+    )),
+    "Riehl–Verity — Elements of ∞-Category Theory": (8, (
+        ("RV-1", "∞-Cosmoi and homotopy 2-categories", "Partial", 0),
+        ("RV-2", "Adjunctions, limits and comma constructions", "Open", None),
+        ("RV-3", "Cartesian fibrations and model-independent Yoneda", "Open", None),
+        ("RV-4", "Cosmological functors and the CSS–quasicategory comparison", "Partial", 0),
+    )),
+    "Lurie — Higher Algebra": (6, (
+        ("HA-1", "Pointed and stable ∞-categories", "Partial", 4),
+        ("HA-2", "∞-Operads and symmetric monoidal ∞-categories", "Open", None),
+        ("HA-3", "Algebras, modules and monadicity", "Open", None),
+        ("HA-4", "Presentable tensor products and Eₖ-algebras", "Open", None),
+    )),
+    "Clausen–Scholze — Condensed Mathematics": (7, (
+        ("CM-1", "Condensed sets, anima and abelian groups", "Open", None),
+        ("CM-2", "Solid modules", "Open", None),
+        ("CM-3", "Analytic rings and gaseous modules", "Open", None),
+    )),
+    "Martini–Wolf and Weinberger — Internal and Synthetic Higher Categories": (10, (
+        ("MW-1", "Internal fibrations and straightening", "Partial", 2),
+        ("MW-2", "Internal Yoneda, adjunctions and Kan extensions", "Partial", 3),
+        ("MW-3", "Internal presentability and localizations", "Open", None),
+        ("MW-4", "Interpretation in an ambient ∞-topos", "Open", None),
+    )),
+}
+
+
+def book_roadmaps():
+    symbols = {"Complete": "█", "Partial": "▒", "Open": "░"}
+    lines = [
+        "",
+        "## Book and source roadmaps",
+        "",
+        "Each bar shows the tracked proposal stages in source order."
+        " `█` Complete · `▒` Partial · `░` Open."
+        " Partial stages have formalized components or prerequisites."
+        " These stages measure proposal milestones independently of the HTT item ledger"
+        " and the organization roadmap.",
+        "",
+        "| Source | Stage progress |",
+        "| --- | --- |",
+    ]
+    for title, (_, stages) in BOOK_ROADMAPS.items():
+        bar = "".join(symbols[status] for _, _, status, _ in stages)
+        counts = Counter(status for _, _, status, _ in stages)
+        lines.append(
+            f"| {title} | `{bar}` {counts['Complete']} / {len(stages)} complete"
+            f" · {counts['Partial']} partial |"
+        )
+
+    for title, (issue, stages) in BOOK_ROADMAPS.items():
+        url = (
+            "https://github.com/higher-category-formalization/"
+            f"synthetic-and-analytic-higher-categories/issues/{issue}"
+        )
+        lines += [
+            "",
+            f"### {title}",
+            "",
+            f"[Hub roadmap #{issue}]({url})",
+            "",
+            "| Stage | Target | Status | Blueprint evidence |",
+            "| --- | --- | --- | --- |",
+        ]
+        for stage, target, status, track in stages:
+            evidence = f"[Track {track:02}](../blueprint/{TRACKS[track]}.md)" if track is not None else "—"
+            lines.append(f"| {stage} | {target} | {status} | {evidence} |")
+    return lines
+
 
 def progress(done, total):
     ratio = done / total
@@ -116,7 +193,7 @@ def main():
         "",
         f"**Organization roadmap** {roadmap} of selected Blueprint milestones",
         "",
-        "[Project milestones and Lean HTT chapter coverage](okf/generated/progress.md)",
+        "[Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md)",
         "",
     ]
     book_total = sum(chapters.values(), Counter())
@@ -128,7 +205,7 @@ def main():
         "---",
         "type: progress-dashboard",
         "title: Formalization Progress",
-        "description: Organization-wide Blueprint milestones and Lean coverage of the HTT source ledger.",
+        "description: Organization-wide Blueprint milestones, book roadmaps, and Lean coverage of the HTT source ledger.",
         "---",
         "",
         "# Formalization Progress",
@@ -170,6 +247,7 @@ def main():
             f"| {label} | {progress(done, sum(counts.values()))} | {counts['proved']:,} | {counts['reused']:,} |"
         )
 
+    lines += book_roadmaps()
     lines += [
         "",
         "## Blueprint milestones by project",

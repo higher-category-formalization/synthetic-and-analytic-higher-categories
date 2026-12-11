@@ -197,7 +197,9 @@ Refresh the formalization dashboard from a current hub main checkout with the su
 
 Review milestone status changes against the Blueprint and declarations integrated at the hub pins. Use linked Issues and PRs to trace the evidence. Mark a milestone Complete when its stated deliverable is formalized. Use Partial for verified pieces, Specified for a documented target, and Open for a remaining deliverable. Keep the selected scope stable unless the Blueprint changes. Count shared deliverables once across the roadmap.
 
-Run python scripts/sync_progress.py. The README shows one organization-wide bar for selected Blueprint milestones. The linked dashboard shows project milestones and a separate Lean HTT table for the full book, chapters 1–7, and Appendix A. The HTT ledger counts proved and reused entries as covered.
+Review BOOK_ROADMAPS in scripts/sync_progress.py against the linked Hub proposals and pinned Blueprint evidence. Keep each source's stated stages and mark Partial when only components or prerequisites are checked. Use Complete when the full stage has evidence. Keep the book stages outside the organization-wide count.
+
+Run python scripts/sync_progress.py. The README shows one organization-wide bar for selected Blueprint milestones. The linked dashboard shows project milestones, book roadmap stages, and a separate Lean HTT table for the full book, chapters 1–7, and Appendix A. The HTT ledger counts proved and reused entries as covered.
 
 Check that the README bar matches the dashboard and the Project Activity block is untouched. Run python scripts/check_okf.py and inspect the diff. If evidence or a pinned ledger is unavailable, preserve the last verified status or snapshot and report the gap. Summarize changed milestones with links to their evidence.
 ```

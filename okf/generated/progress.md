@@ -1,7 +1,7 @@
 ---
 type: progress-dashboard
 title: Formalization Progress
-description: Organization-wide Blueprint milestones and Lean coverage of the HTT source ledger.
+description: Organization-wide Blueprint milestones, book roadmaps, and Lean coverage of the HTT source ledger.
 ---
 
 # Formalization Progress
@@ -26,7 +26,7 @@ This first edition counts the selected milestone rows below across [Blueprint tr
 
 ## Higher Topos Theory in Lean
 
-Source: [HTT ledger at `32c2b88`](https://github.com/higher-category-formalization/higher-topos-theory/blob/32c2b88bea6cb334b1b85b83c21330f96d53a28a/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
+Source: [HTT ledger at `71ecf44`](https://github.com/higher-category-formalization/higher-topos-theory/blob/71ecf443f98b3118728673229a825ac9781da296/docs/ledger.csv). Coverage counts `proved` and `reused` entries among all ledger items in each row.
 
 | Scope | Coverage | Proved | Reused |
 | --- | --- | ---: | ---: |
@@ -39,6 +39,72 @@ Source: [HTT ledger at `32c2b88`](https://github.com/higher-category-formalizati
 | Chapter 6 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 297) | 0 | 0 |
 | Chapter 7 | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 203) | 0 | 0 |
 | Appendix A | `░░░░░░░░░░░░░░░░░░░░` **0.0%** (0 / 226) | 0 | 0 |
+
+## Book and source roadmaps
+
+Each bar shows the tracked proposal stages in source order. `█` Complete · `▒` Partial · `░` Open. Partial stages have formalized components or prerequisites. These stages measure proposal milestones independently of the HTT item ledger and the organization roadmap.
+
+| Source | Stage progress |
+| --- | --- |
+| Cisinski — Higher Categories and Homotopical Algebra | `▒▒░░` 0 / 4 complete · 2 partial |
+| Riehl–Verity — Elements of ∞-Category Theory | `▒░░▒` 0 / 4 complete · 2 partial |
+| Lurie — Higher Algebra | `▒░░░` 0 / 4 complete · 1 partial |
+| Clausen–Scholze — Condensed Mathematics | `░░░` 0 / 3 complete · 0 partial |
+| Martini–Wolf and Weinberger — Internal and Synthetic Higher Categories | `▒▒░░` 0 / 4 complete · 2 partial |
+
+### Cisinski — Higher Categories and Homotopical Algebra
+
+[Hub roadmap #9](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9)
+
+| Stage | Target | Status | Blueprint evidence |
+| --- | --- | --- | --- |
+| CIS-1 | Ch. 3 · Joyal model structure, equivalences, joins and slices | Partial | [Track 01](../blueprint/01-infty-categories-basics.md) |
+| CIS-2 | Ch. 4–5 · Finality, limits, fibrations and Yoneda | Partial | [Track 02](../blueprint/02-fibrations-and-straightening.md) |
+| CIS-3 | Ch. 6 · Pointwise Kan extensions and limits | Open | — |
+| CIS-4 | Ch. 7 · Localization and calculus of fractions | Open | — |
+
+### Riehl–Verity — Elements of ∞-Category Theory
+
+[Hub roadmap #8](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8)
+
+| Stage | Target | Status | Blueprint evidence |
+| --- | --- | --- | --- |
+| RV-1 | ∞-Cosmoi and homotopy 2-categories | Partial | [Track 00](../blueprint/00-foundations-and-models.md) |
+| RV-2 | Adjunctions, limits and comma constructions | Open | — |
+| RV-3 | Cartesian fibrations and model-independent Yoneda | Open | — |
+| RV-4 | Cosmological functors and the CSS–quasicategory comparison | Partial | [Track 00](../blueprint/00-foundations-and-models.md) |
+
+### Lurie — Higher Algebra
+
+[Hub roadmap #6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6)
+
+| Stage | Target | Status | Blueprint evidence |
+| --- | --- | --- | --- |
+| HA-1 | Pointed and stable ∞-categories | Partial | [Track 04](../blueprint/04-higher-algebra.md) |
+| HA-2 | ∞-Operads and symmetric monoidal ∞-categories | Open | — |
+| HA-3 | Algebras, modules and monadicity | Open | — |
+| HA-4 | Presentable tensor products and Eₖ-algebras | Open | — |
+
+### Clausen–Scholze — Condensed Mathematics
+
+[Hub roadmap #7](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/7)
+
+| Stage | Target | Status | Blueprint evidence |
+| --- | --- | --- | --- |
+| CM-1 | Condensed sets, anima and abelian groups | Open | — |
+| CM-2 | Solid modules | Open | — |
+| CM-3 | Analytic rings and gaseous modules | Open | — |
+
+### Martini–Wolf and Weinberger — Internal and Synthetic Higher Categories
+
+[Hub roadmap #10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10)
+
+| Stage | Target | Status | Blueprint evidence |
+| --- | --- | --- | --- |
+| MW-1 | Internal fibrations and straightening | Partial | [Track 02](../blueprint/02-fibrations-and-straightening.md) |
+| MW-2 | Internal Yoneda, adjunctions and Kan extensions | Partial | [Track 03](../blueprint/03-presentability-and-htt.md) |
+| MW-3 | Internal presentability and localizations | Open | — |
+| MW-4 | Interpretation in an ambient ∞-topos | Open | — |
 
 ## Blueprint milestones by project
 
