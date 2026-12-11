@@ -610,3 +610,4 @@ updated: "2026-12-11"
 - Proved the four-way Kan criterion of HTT 1.2.5.1 in the Book, including both actual one-sided horn tests in all positive dimensions. [higher-topos-theory#72](https://github.com/higher-category-formalization/higher-topos-theory/pull/72)
 - Proved that left and right fibrations over Kan complexes are Kan fibrations in the Book, covering HTT Lemma 2.1.3.3 and its dual. [higher-topos-theory#73](https://github.com/higher-category-formalization/higher-topos-theory/pull/73)
 - Extended the relative Reedy boundary lifting test to every horizontal monomorphism for an arbitrary simplicial lifting class. [lean-formalizations#393](https://github.com/higher-category-formalization/lean-formalizations/pull/393)
+- Verified that the shared join adjunction and slice restrictions compile at the foundation and HTT Book pins. [lean-formalizations#394](https://github.com/higher-category-formalization/lean-formalizations/pull/394)

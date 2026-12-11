@@ -964,7 +964,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 318,
-      "lean_decl_count": 2518,
+      "lean_decl_count": 2520,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3074,7 +3074,9 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean",
           "decls": [
-            "unliftRestrictedYoneda",
+            "simplexCocone",
+            "adjointOnSimplices",
+            "simplexHomEquiv",
             "adjunctionFromColimitPreservation",
             "adjunctionFromColimitPreservation_app",
             "underMkIso",
