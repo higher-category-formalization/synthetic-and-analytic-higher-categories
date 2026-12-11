@@ -291,6 +291,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::transport-span-cocone-along-rezk-isomorphism
   - external/rzk-formalizations/src/categories/99zzzzzz-square-target-transport.rzk.md::is-pullback-postcompose-span-cocone-along-rezk-isomorphism
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_fibration
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCorePullbacks.lean::isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations
   - external/lean-formalizations/LeanFormalizations/Quasicategories/EquivalenceCoreIsoClasses.lean::bijective_hoIsoClasses_equivalenceCore_inclusion
@@ -917,6 +919,8 @@ For HA-W4, `hasSimplicialHomotopyInverse_equivalenceCoreMap_of_categoricalEquiva
 For HA-W4, `bijective_hoIsoClasses_equivalenceCore_inclusion` identifies the actual equivalence core isomorphism classes with the ambient quasicategory isomorphism classes. The two lifts are the original point and coherent interval with both specified endpoints. `bijective_hoIsoClasses_of_rlp_equivalenceCoreMap` transfers monomorphism lifting on the actual core map to a bijection on ambient isomorphism classes. Riehl–Verity, Corollary 1.1.16 and the maximal Kan subcomplex discussion in §1.1. [Hub #479](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/479) · [lean-formalizations#304](https://github.com/higher-category-formalization/lean-formalizations/pull/304)
 
 For HA-W4, `isPullback_equivalenceCoreMap_of_fibration` shows that the actual equivalence cores of a supplied simplicial pullback form a pullback when one core map is a Kan fibration and the opposite source is a quasicategory. The comparison retains both given projections. `isPullback_equivalenceCoreMap_of_quasicategoryIsofibrations` specializes this to an isofibration with quasicategory base. Riehl–Verity, Corollary 1.1.16 and §§1.1, 1.3.7. [Hub #482](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/482) · [lean-formalizations#307](https://github.com/higher-category-formalization/lean-formalizations/pull/307)
+
+For HA-W4, `isPullback_pre_of_isPushout` sends a supplied simplicial pushout to the actual pullback of the four internal hom restrictions into an arbitrary fixed simplicial target. The proof uses tensoring the pushout and uncurrying, with both actual projections. `quasicategoryIsofibrations_pre_of_mono` gives the isofibration condition for restriction along a monomorphism into a quasicategory. Lurie HTT, Proposition 4.2.1.2. Riehl–Verity, Proposition D.5.2(ii). [Hub #486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/486) · [lean-formalizations#310](https://github.com/higher-category-formalization/lean-formalizations/pull/310)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

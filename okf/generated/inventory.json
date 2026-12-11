@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 235,
-      "lean_decl_count": 1746,
+      "lean_file_count": 236,
+      "lean_decl_count": 1748,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1893,6 +1893,13 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneVertices.lean",
           "decls": [
             "innerAnodyneExtensions.bijective_app_zero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean",
+          "decls": [
+            "isPullback_pre_of_isPushout",
+            "quasicategoryIsofibrations_pre_of_mono"
           ]
         },
         {
