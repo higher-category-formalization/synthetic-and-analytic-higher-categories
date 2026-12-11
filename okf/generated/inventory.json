@@ -397,8 +397,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 132,
-      "lean_decl_count": 897,
+      "lean_file_count": 133,
+      "lean_decl_count": 905,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1356,6 +1356,19 @@
             "oppositeJoinSimplexIso_inv_free",
             "yonedaEquiv_map_op",
             "leftJoinExtensionsOpIso_projection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeComparison.lean",
+          "decls": [
+            "leftJoinExtensionsPostcomp",
+            "leftJoinExtensionsPostcomp_projection",
+            "leftJoinExtensionsPostcomp_homEquiv",
+            "leftJoinExtensionsAssocIso",
+            "leftJoinExtensionsRestrict_postcomp",
+            "leftJoinExtensionsRelativeComparison",
+            "leftJoinExtensionsRelativeComparison_fst",
+            "leftJoinExtensionsRelativeComparison_snd"
           ]
         },
         {
