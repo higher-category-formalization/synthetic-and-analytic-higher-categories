@@ -871,8 +871,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 304,
-      "lean_decl_count": 2368,
+      "lean_file_count": 305,
+      "lean_decl_count": 2376,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1156,6 +1156,19 @@
           "decls": [
             "quasicategory_transposeHorizontalWeightedLimit_of_isSegalSpace",
             "isCompleteSegalSpaceSpec_verticallyDiscreteCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CompleteSegalSimplicialCotensor.lean",
+          "decls": [
+            "closedCotensorExchange",
+            "closedCotensorExchange_uncurry",
+            "rowZeroAdjunct_tensor",
+            "verticallyDiscrete_prodComparison_braiding",
+            "completeSegalSpaceCotensorObj",
+            "completeSegalSpaceCotensorEval",
+            "completeSegalSpaceCotensorComparison_eq",
+            "completeSegalSpaceSimplicialCotensor"
           ]
         },
         {
