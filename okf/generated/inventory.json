@@ -525,8 +525,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 216,
-      "lean_decl_count": 1623,
+      "lean_file_count": 217,
+      "lean_decl_count": 1629,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1394,6 +1394,17 @@
             "rlp_monomorphisms_edgeSectionEvaluation_target_of_transport_inverse",
             "hasSimplicialHomotopyInverse_edgeTransport_of_fibration",
             "fibration_iff_edgeTransport_homotopyInverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EdgeTransportNaturality.lean",
+          "decls": [
+            "vertexFiberMap_rebase",
+            "sectionSpacePostcompose_edgeSourceEvaluation",
+            "sectionSpacePostcompose_edgeTargetEvaluation",
+            "rlp_monomorphisms_edgeSourceEvaluation",
+            "vertexFiberClass",
+            "transportOnEdge_natural"
           ]
         },
         {
