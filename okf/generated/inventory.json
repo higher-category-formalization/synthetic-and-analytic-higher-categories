@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 45,
-      "lean_decl_count": 491,
+      "lean_file_count": 46,
+      "lean_decl_count": 495,
       "rzk_files": [],
       "lean_files": [
         {
@@ -315,6 +315,7 @@
             "augmentationFunctor",
             "terminalAugmentation",
             "terminalAugmentation_empty",
+            "mono_terminalAugmentation_map",
             "augmentedOrdinalSum",
             "pairOppositeFunctor",
             "augmentedJoinInput",
@@ -385,6 +386,14 @@
             "simplicialJoinDegreeEquiv",
             "simplicialJoinDegreeEquiv_mk",
             "simplicialJoinDegreeEquiv_map"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinMonomorphisms.lean",
+          "decls": [
+            "simplicialJoin_map_mem_range_iff",
+            "terminalAugmentation_map_injective",
+            "simplicialJoin_map_mono"
           ]
         },
         {
