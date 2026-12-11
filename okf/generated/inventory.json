@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 70,
-      "lean_decl_count": 774,
+      "lean_file_count": 71,
+      "lean_decl_count": 784,
       "rzk_files": [],
       "lean_files": [
         {
@@ -667,6 +667,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftMappingSpaces.lean",
+          "decls": [
+            "simplicialUndercategoryPointFiberIsoLeftMappingSpace",
+            "leftMappingSpacePostcomp",
+            "simplicialUndercategoryPointFiberIsoLeftMappingSpace_postcomp",
+            "isIso_classOf_iso",
+            "simplicialUndercategoryPointFiberChange_hasSimplicialHomotopyInverse_iff_leftMappingSpace"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveInnerFibrations.lean",
           "decls": [
             "nerveMap_existsUnique_innerHornLift",
@@ -1044,7 +1054,12 @@
             "simplicialUndercategoryFiberIsoShared_snd",
             "simplicialUndercategoryFiberRestrictTo",
             "simplicialUndercategoryFiberIsoShared_restrict",
-            "isPullback_simplicialUndercategoryFiberRestrictTo_of_isPushout"
+            "isPullback_simplicialUndercategoryFiberRestrictTo_of_isPushout",
+            "simplicialUndercategoryIsoShared_postcomp",
+            "sharedUndercategoryFiberPostcomp",
+            "simplicialUndercategoryFiberIsoShared_postcomp",
+            "sharedUndercategoryFiberPostcompTo",
+            "simplicialUndercategoryFiberIsoShared_postcompTo"
           ]
         },
         {
