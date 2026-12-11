@@ -1047,8 +1047,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 329,
-      "lean_decl_count": 2596,
+      "lean_file_count": 330,
+      "lean_decl_count": 2599,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1461,6 +1461,14 @@
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelProducts.lean",
           "decls": [
             "coherentNerveOnQCatCompRowZeroIso_prodComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelPullbacks.lean",
+          "decls": [
+            "rowZeroOnCompleteSegalSpaces_preservesPullbackOfReedyFibration",
+            "coherentNerveOnQCat_preservesPullbackOfIsofibration",
+            "coherentNerveOnQCatCompRowZeroIso_pullbackComparison"
           ]
         },
         {
