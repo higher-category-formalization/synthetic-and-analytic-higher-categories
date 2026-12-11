@@ -963,8 +963,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 317,
-      "lean_decl_count": 2515,
+      "lean_file_count": 318,
+      "lean_decl_count": 2518,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1514,6 +1514,14 @@
             "horizontalWeightedMapTranspose_target",
             "transposeRelativeHorizontalRestriction_hasLiftingProperty",
             "relativeHorizontalRestriction_hasLiftingProperty_iff_transpose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RelativeReedyFibrations.lean",
+          "decls": [
+            "relativeMatchingMap_rlp_iff_relativeHorizontalRestriction_mono",
+            "isReedyFibration_iff_relativeHorizontalRestriction_mono",
+            "isReedyTrivialFibration_iff_relativeHorizontalRestriction_mono"
           ]
         },
         {
