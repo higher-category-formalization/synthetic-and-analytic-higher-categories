@@ -58,6 +58,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact.comp
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaRightExact_of_isIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SuffixPointJoinBoundaryPushout.lean::suffixPointJoinBoundaryIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredBoundaryCones.lean::IsKappaFiltered.extend_boundaryToLastHorn
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PointOvercategoryFinal.lean::isFinal_pointOvercategoryIdentity
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::isKappaFiltered_pointOvercategory
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KappaRightExact.lean::IsKappaRightExact.pointOvercategoryPullback
@@ -101,6 +102,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Join smallness (HTT Lem. 5.3.1.21) | The size counts nondegenerate simplices in all degrees and is strictly less than an infinite $\kappa$. | A nondegenerate join simplex is determined by two blocks, each empty or carrying a nondegenerate simplex. The resulting injection proves `IsKappaSmall.join`. |
 | **HTT-2** | Join reassociation and slice inclusions (HTT Lem. 5.3.1.21) | The two bracketings use the actual joins. | The associator carries the left pair inclusion to the join of the identity of the first factor and the inclusion of the middle factor. |
 | **HTT-2** | Filteredness of small-diagram undercategories (HTT Lem. 5.3.1.21) | The base diagram is $\kappa$-small in a $\kappa$-filtered quasicategory. | The actual simplicial undercategory is a quasicategory and its $\kappa$-small diagrams admit right-cone extensions. It is $\kappa$-filtered at the same cardinal. |
+| **HTT-2** | Boundary diagrams in filtered quasicategories (HTT Lemma 5.3.1.14, forward implication) | The target is `κ`-filtered. | Every standard boundary diagram extends over the actual last outer horn of the next simplex with equality on its base boundary. This includes the empty boundary. |
 | **HTT-2** | Filteredness from a final object (HTT Remark 5.3.1.17) | A quasicategory has a specified final vertex and $\kappa$ is regular. | Every diagram extends over its actual right cone with the specified apex. The quasicategory is $\kappa$-filtered at every regular cardinal. |
 | **HTT-2** | $\kappa$-right exact functors (HTT Def. 5.3.2.1 and Prop. 5.3.2.4) | Functors between quasicategories and a regular $\kappa$. | The predicate tests the actual pullback along each right fibration with $\kappa$-filtered domain. It is closed under composition and holds for simplicial isomorphisms. |
 | **HTT-2** | Point-overcategory test for right exactness (HTT Prop. 5.3.2.5, forward implication) | The functor is $\kappa$-right exact. | At each target vertex the point overcategory is $\kappa$-filtered and projects by a right fibration, so the actual pullback is $\kappa$-filtered. |

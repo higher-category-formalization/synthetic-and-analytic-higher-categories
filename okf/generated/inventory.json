@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 170,
-      "lean_decl_count": 1157,
+      "lean_file_count": 171,
+      "lean_decl_count": 1161,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1199,6 +1199,15 @@
             "innerFibrations_iff_op_innerFibrations",
             "quasicategory_op",
             "leftAnodyneExtensions_iff_op_rightAnodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredBoundaryCones.lean",
+          "decls": [
+            "initialBoundaryZero",
+            "boundaryToLastHorn",
+            "boundaryToLastHorn_comp_",
+            "IsKappaFiltered.extend_boundaryToLastHorn"
           ]
         },
         {
