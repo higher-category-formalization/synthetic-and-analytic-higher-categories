@@ -630,6 +630,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentZeroTriangles.lean::rlp_monomorphisms_zeroFactorizationTrianglesEndpoints
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::leftFibrations_fiberwiseBasedLoopsProjection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::fiberwiseBasedLoopsVertexFiberIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowHorn.lean::rightFibrations_twistedArrowProjection
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -1037,6 +1038,8 @@ For HA-W4, `representedMappingDiagramsIsoOfCommonBasedLoop` compares two supplie
 For HA-W4, `rlp_monomorphisms_zeroFactorizationTrianglesEndpoints` proves that the actual endpoint projection of the simplicial set of triangles with constant middle vertex at a given zero lifts against every simplicial monomorphism in any quasicategory. Both endpoint diagrams can vary, and the relative lift retains the entire given triangle. The section theorem chooses coherent zero triangles over all pairs of endpoints, with the long edge computed from the actual triangle and the same two endpoints. This supplies the zero basepoint data for the varying mapping-space diagrams. Lurie HA Definition 1.1.1.1 and Remark 1.1.2.8, and HTT Lemma 2.1.3.4 and Proposition 4.2.1.5. [Hub #603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/603) · [lean-formalizations#368](https://github.com/higher-category-formalization/lean-formalizations/pull/368)
 
 For HA-W4, `leftFibrations_fiberwiseBasedLoopsProjection` constructs a left fibration of actual vertical based loops from any left fibration of simplicial sets with a specified simplicial section. The base is arbitrary, the base path is constant, and both endpoints are the actual section. `fiberwiseBasedLoopsVertexFiberIso` identifies every strict vertex fiber with the strict cylinder loop space of the original vertex fiber at the section value. The computation theorem retains the entire vertical path. This supplies the based loop family for the varying mapping spaces. Lurie HA Remark 1.1.2.8 and HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/608) · [lean-formalizations#373](https://github.com/higher-category-formalization/lean-formalizations/pull/373)
+
+For HA-W4, `rightFibrations_twistedArrowProjection` proves that the actual twisted-arrow endpoint projection of any quasicategory is a right fibration over the product with its opposite. The relative lift retains the prescribed twisted horn and both full endpoint simplices. This supplies the mapping-space family with both endpoints varying. Lurie HA §5.2.1, Construction 5.2.1.1 and Proposition 5.2.1.3. [Hub #614](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/614) · [lean-formalizations#378](https://github.com/higher-category-formalization/lean-formalizations/pull/378)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 
