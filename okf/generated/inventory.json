@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 37,
-      "lean_decl_count": 316,
+      "lean_file_count": 38,
+      "lean_decl_count": 321,
       "rzk_files": [],
       "lean_files": [
         {
@@ -101,6 +101,16 @@
           "decls": [
             "constZero",
             "constOne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/FunctorSimplicialSets.lean",
+          "decls": [
+            "functorSimplicialSet",
+            "functorSimplicialSetSimplexEquiv",
+            "functorSimplicialSetSimplexEquiv_naturality",
+            "functorSimplicialSetVertexEquiv",
+            "functorSimplicialSet_quasicategory"
           ]
         },
         {
