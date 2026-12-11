@@ -2081,8 +2081,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 159,
-      "rzk_decl_count": 1703,
+      "rzk_file_count": 160,
+      "rzk_decl_count": 1705,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -4741,6 +4741,14 @@
             "paste-left-data-agrees-with-cone-comparison",
             "is-outer-representable-pullback-data",
             "recover-left-representable-pullback"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzf-fibers-of-composites.rzk.md",
+          "title": "The chosen fibers of a map and a composite",
+          "decls": [
+            "transpose-representable-pullback-square",
+            "chosen-fibers-of-composite-pullback"
           ]
         }
       ],
