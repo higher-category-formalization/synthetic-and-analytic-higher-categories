@@ -470,8 +470,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 171,
-      "lean_decl_count": 1161,
+      "lean_file_count": 172,
+      "lean_decl_count": 1165,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1966,6 +1966,15 @@
             "limitConeApexRestrictionAtVertex",
             "rlp_limitConeApexRestrictionAtVertex",
             "exists_limitConeRepresentableComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneCartesianProduct.lean",
+          "decls": [
+            "leftAnodyneExtensions_op_of_rightAnodyne",
+            "rightAnodyneExtensions_cartesianPushoutProduct",
+            "rightFibrations_internalHomComparison",
+            "rlp_monomorphisms_internalHomComparison_of_rightAnodyne"
           ]
         },
         {
