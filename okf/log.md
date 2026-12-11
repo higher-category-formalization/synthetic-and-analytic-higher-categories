@@ -717,3 +717,4 @@ updated: "2026-12-12"
 - Proved the inner-anodyne comparison from the initial-edge and opposite-face pushout into the standard simplex. [lean-formalizations#448](https://github.com/higher-category-formalization/lean-formalizations/pull/448)
 - Proved that zero row is a cosmological functor from complete Segal spaces to quasicategories in their native enrichments. [lean-formalizations#449](https://github.com/higher-category-formalization/lean-formalizations/pull/449)
 - Constructed small colimits of simplicial categories and the coherent realization of every simplicial set as the left adjoint of the actual simplicial nerve, as in HTT §1.1.5. [higher-topos-theory#95](https://github.com/higher-category-formalization/higher-topos-theory/pull/95)
+- Proved the comparison from the initial-edge approximation to the full covariant mapping simplex is inner anodyne. [lean-formalizations#451](https://github.com/higher-category-formalization/lean-formalizations/pull/451)

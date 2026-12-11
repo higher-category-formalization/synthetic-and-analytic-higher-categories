@@ -1302,8 +1302,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 379,
-      "lean_decl_count": 3029,
+      "lean_file_count": 381,
+      "lean_decl_count": 3068,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1819,6 +1819,41 @@
             "horn.hom_to_const_eq",
             "horn.constHomEquiv",
             "fibration_of_const"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Finality.lean",
+          "decls": [
+            "Vertex",
+            "boundary_one_apply_eq",
+            "orderedBoundaryMap",
+            "orderedBoundaryMap_face",
+            "orderedBoundaryMap_source",
+            "orderedBoundaryMap_target",
+            "orderedBoundaryMap_comp",
+            "orderedBoundaryPoint",
+            "matchingMap_face",
+            "matchingMap_eq_orderedBoundaryPoint_iff",
+            "orderedMappingSpace",
+            "orderedMappingSpaceObjEquiv",
+            "kanComplex_orderedMappingSpace",
+            "IsContractible",
+            "IsFinalVertex",
+            "IsInitialVertex",
+            "vertexObject",
+            "vertexObjectIsTerminal",
+            "vertexMapEquiv",
+            "vertexMapEquiv_eq_app",
+            "constantMap",
+            "constantMap_vertex",
+            "functorObject",
+            "constantFunctorVertex",
+            "uncurry_constantFunctorVertex",
+            "IsFinalConstant",
+            "walkingArrow",
+            "walkingVertex",
+            "walkingMappingSpaceObjEquiv",
+            "walkingMappingSpace_isContractible_iff"
           ]
         },
         {
@@ -3097,6 +3132,20 @@
             "covariantMappingSimplexProductRestriction_snd",
             "isPushout_covariantMappingSimplex_of_face_zero_le_range",
             "isPushout_covariantMappingSimplex_firstCoface"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CovariantMappingSimplexInitialEdgeApproximation.lean",
+          "decls": [
+            "tailCoface",
+            "tailToInitialEdgeFace",
+            "tailProductToMappingSimplex",
+            "covariantMappingSimplexInitialEdgeApproximation",
+            "tailProduct_comparison",
+            "covariantMappingSimplexInitialEdgeComparison",
+            "covariantMappingSimplexInitialEdgeComparison_inl",
+            "covariantMappingSimplexInitialEdgeComparison_inr",
+            "innerAnodyneExtensions_covariantMappingSimplexInitialEdgeComparison"
           ]
         },
         {
