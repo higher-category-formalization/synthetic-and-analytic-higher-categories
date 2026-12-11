@@ -516,7 +516,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 202,
-      "lean_decl_count": 1453,
+      "lean_decl_count": 1471,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1254,6 +1254,7 @@
             "cylinderMappingFiber",
             "curry_arrowEndpoints_iff",
             "cylinderMappingFiberHomEquiv",
+            "cylinderMappingFiberHomEquiv_uncurry",
             "cylinderMappingFiberHomEquiv_naturality"
           ]
         },
@@ -1576,6 +1577,7 @@
             "fixedSourceArrowsInclusion",
             "fixedSourceArrowsTarget",
             "fixedSourceArrowsHomEquiv",
+            "fixedSourceArrowsHomEquiv_uncurry",
             "fixedSourceArrowsHomEquiv_naturality",
             "fixedSourceArrowsHomEquiv_target",
             "isPullback_fixedSourceArrowsTarget",
@@ -1977,7 +1979,23 @@
             "rightMappingSpaceToCylinderFiber_computation",
             "leftMappingSpaceToCylinderFiber_computation",
             "mono_rightMappingSpaceToCylinderFiber",
-            "mono_leftMappingSpaceToCylinderFiber"
+            "mono_leftMappingSpaceToCylinderFiber",
+            "pointUndercategoryJoinMap",
+            "pointUndercategoryJoinMap_source",
+            "pointUndercategoryJoinMap_target",
+            "pointUndercategoryJoinMap_naturality",
+            "pointUndercategoryCylinderFamily",
+            "pointUndercategoryCylinderFamily_computation",
+            "pointUndercategoryCylinderFamily_naturality",
+            "pointUndercategoryToFixedSourceArrows",
+            "pointUndercategoryToFixedSourceArrows_computation",
+            "pointUndercategoryToFixedSourceArrows_target",
+            "fixedSourceTargetFiber_pullback",
+            "fixedSourceTargetFiberIso",
+            "fixedSourceTargetFiberIso_computation",
+            "pointUndercategoryToFixedSourceArrowsFiber",
+            "leftMappingSpaceHomEquiv_val",
+            "pointUndercategoryToFixedSourceArrowsFiber_comp_iso"
           ]
         },
         {
@@ -2984,8 +3002,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 189,
-      "rzk_decl_count": 1830,
+      "rzk_file_count": 190,
+      "rzk_decl_count": 1834,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5951,6 +5969,16 @@
             "chosen-loop-boundary-square-from-identity-determined-tests",
             "chosen-loop-boundary-tests-are-identity-determined",
             "chosen-loop-boundary-fiber-square"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzj-actual-boundary-test-inclusion.rzk.md",
+          "title": "Actual boundary maps in the test fibers of the fiber inclusion",
+          "decls": [
+            "equiv-family-to-first-projection-fiber",
+            "equiv-fiber-inclusion-at-test-to-first-projection",
+            "equiv-hom-chosen-loop-to-inclusion-test-fiber",
+            "equiv-hom-chosen-loop-to-inclusion-test-fiber-projection"
           ]
         }
       ],
