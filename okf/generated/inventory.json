@@ -407,8 +407,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 151,
-      "lean_decl_count": 1018,
+      "lean_file_count": 152,
+      "lean_decl_count": 1027,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1548,7 +1548,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OvercategoryRelativeLeftFibration.lean",
           "decls": [
-            "leftFibrations_leftJoinExtensionsRelativeComparison"
+            "leftFibrations_leftJoinExtensionsRelativeComparison",
+            "leftAnodyneExtensions_of_isPushout_join"
           ]
         },
         {
@@ -1673,6 +1674,19 @@
             "quasicategoryReplacementUnit",
             "innerAnodyneExtensions_quasicategoryReplacementUnit",
             "categoricalEquivalences_quasicategoryReplacement_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableLimitCones.lean",
+          "decls": [
+            "limitConeApex",
+            "simplicialJoinInl_overcategoryConeDiagram",
+            "limitConeApexRestriction",
+            "limitConeApexRestriction_projection",
+            "rlp_limitConeApexRestriction",
+            "limitConeApexRestrictionAtVertex",
+            "rlp_limitConeApexRestrictionAtVertex",
+            "exists_limitConeRepresentableComparison"
           ]
         },
         {
