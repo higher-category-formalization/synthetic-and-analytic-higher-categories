@@ -1276,8 +1276,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 376,
-      "lean_decl_count": 3008,
+      "lean_file_count": 377,
+      "lean_decl_count": 3019,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4750,6 +4750,7 @@
             "prefixPointJoinHorn_range",
             "prefixPointJoinStdIso",
             "prefixPointJoinStdIso_base",
+            "prefixPointJoinStdIso_point",
             "prefixPointJoinStdIso_map_delta",
             "shiftedFaces_sup_base",
             "prefixPointJoinHorn_image",
@@ -5752,6 +5753,21 @@
             "standardSimplexCylinderCollapse",
             "standardSimplexCylinderCollapse_endpoints",
             "standardSimplexCylinderCollapse_initialEdge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StandardSimplexInitialEdgeFace.lean",
+          "decls": [
+            "initialVertex",
+            "initialEdge",
+            "leftAnodyneExtensions_initialVertex",
+            "initialEdge_terminal_vertex",
+            "initialEdge_initial_vertex",
+            "joinedInitialVertex_eq_initialEdge",
+            "initialEdgeFaceComparison",
+            "initialEdgeFaceComparison_inl",
+            "initialEdgeFaceComparison_inr",
+            "innerAnodyneExtensions_initialEdgeFaceComparison"
           ]
         },
         {
