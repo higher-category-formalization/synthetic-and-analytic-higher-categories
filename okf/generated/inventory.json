@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 55,
-      "lean_decl_count": 582,
+      "lean_file_count": 56,
+      "lean_decl_count": 589,
       "rzk_files": [],
       "lean_files": [
         {
@@ -736,6 +736,18 @@
             "simplicialOvercategoryProjection_homEquiv",
             "isRightFibration_simplicialOvercategoryProjection",
             "quasicategory_simplicialOvercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RelativeOvercategories.lean",
+          "decls": [
+            "simplicialOvercategoryPostcomp",
+            "simplicialOvercategoryHomEquiv_postcomp",
+            "relativeSimplicialOvercategory",
+            "simplicialOvercategoryRelativeComparison",
+            "simplicialOvercategoryRelativeComparison_fst",
+            "simplicialOvercategoryRelativeComparison_snd",
+            "simplicialOvercategoryRelativeComparison_homEquiv"
           ]
         },
         {
