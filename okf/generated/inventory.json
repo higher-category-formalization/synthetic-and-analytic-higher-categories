@@ -3080,8 +3080,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 192,
-      "rzk_decl_count": 1844,
+      "rzk_file_count": 193,
+      "rzk_decl_count": 1846,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -6079,6 +6079,14 @@
             "is-contravariant-fiberwise-fibers-over-total-type",
             "is-contravariant-sum-over-contravariant-family",
             "is-contravariant-pullback-hom-cones"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzm-pullback-cone-at-identity.rzk.md",
+          "title": "The actual pullback cone at the identity",
+          "decls": [
+            "path-in-homotopy-pullback-from-leg-paths",
+            "restrict-hom-to-pullback-cone-at-identity"
           ]
         }
       ],
