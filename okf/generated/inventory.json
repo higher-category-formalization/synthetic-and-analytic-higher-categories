@@ -857,8 +857,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 303,
-      "lean_decl_count": 2361,
+      "lean_file_count": 304,
+      "lean_decl_count": 2368,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1746,8 +1746,18 @@
             "postcomp_app_right",
             "map_right",
             "exists_edgeInOvercategory_of_fixedBaseTriangle",
-            "lastOuterHornFinalEdge_zero_eq",
             "cartesianFibrations_factors_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianInverseEdges.lean",
+          "decls": [
+            "lastOuterHornFinalEdge_one'",
+            "triangleFacesCompatible",
+            "invStruct_of_cartesian_of_map",
+            "isCartesianEdge_of_invStruct",
+            "invStruct_iff_isCartesianEdge_and_invStruct_map",
+            "isCartesianEdge_iff_invStruct_of_isTerminal"
           ]
         },
         {
@@ -2991,6 +3001,7 @@
             "finalEdge_card",
             "lastOuterHornFinalEdge",
             "lastOuterHornFinalEdge_comp_inclusion",
+            "lastOuterHornFinalEdge_zero_eq",
             "yonedaEquiv_opEdgeMap",
             "reverse_initialStandardEdge",
             "opHornIso_at_reversedIndex",
@@ -3867,6 +3878,7 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationEdgeInverses.lean",
           "decls": [
+            "exists_backwardEdge_of_lift_markedHorn",
             "rightHorn",
             "rightFibrations_reflect_edgeInvStruct",
             "rightFibrations_lift_invEdge",
