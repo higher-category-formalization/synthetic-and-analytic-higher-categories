@@ -2483,8 +2483,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 174,
-      "rzk_decl_count": 1774,
+      "rzk_file_count": 175,
+      "rzk_decl_count": 1780,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -5304,6 +5304,18 @@
           "decls": [
             "chosen-loop-map-zero-comparison-is-reverse-absorption",
             "represented-path-of-chosen-loop-map-via-absorption"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzu-pointed-boundary-fiber.rzk.md",
+          "title": "The second homotopy fiber of a pointed boundary map",
+          "decls": [
+            "pointed-fiber-boundary",
+            "pointed-fiber-boundary-source-loop-transport",
+            "equiv-pointed-fiber-boundary-to-source-loops",
+            "source-loop-to-pointed-fiber-boundary-fiber",
+            "equiv-pointed-fiber-boundary-recovers-source-loop",
+            "is-equiv-source-loop-to-pointed-fiber-boundary-fiber"
           ]
         }
       ],
