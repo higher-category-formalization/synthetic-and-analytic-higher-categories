@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 460,
-      "lean_decl_count": 4233,
+      "lean_file_count": 461,
+      "lean_decl_count": 4241,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6499,6 +6499,19 @@
             "rightMappingSpaceSimplexEquiv",
             "rightMappingSpaceSimplexEquiv_naturality",
             "rightMappingSpaceSimplexEquiv_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeightPushout.lean",
+          "decls": [
+            "coneLeg",
+            "pointLeg",
+            "nat_inv",
+            "isPushout",
+            "source",
+            "target",
+            "pointLeg_naturality",
+            "coneLeg_naturality"
           ]
         },
         {
