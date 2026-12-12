@@ -114,6 +114,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::Bounded.safe
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.subst
+  - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.sndPair
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascription.verify_sound
   - external/rzk-lean-core/RzkCore/ModalApplication.lean::Applied.subst
   - external/rzk-lean-core/RzkCore/ModalApplication.lean::Valid.sound
@@ -361,6 +362,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #91](https://github.com/higher-category-formalization/rzk-lean-core/pull/91) checks identity types, reflexivity and dependent J under modal locks. The motive binds an endpoint and its path. Admissible substitution instantiates both together. Computation requires reflexivity at the exact carrier and point. The height audit revisits the path even when the result ignores it. General implicit conversion and a modal model remain open.
 
 モダリティのロック下で同一視型、反射律、依存する J を検査する。動機は終点とそこへのパスを束縛し、許容される代入は両者を同時に具体化する。計算には型と点が厳密に一致する反射律を要求する。結果でパスを使わない場合も高さの検査に含める。一般の暗黙の変換とモーダルモデルは未完。
+
+[Core #92](https://github.com/higher-category-formalization/rzk-lean-core/pull/92) checks ordinary dependent pair projections inside modal contexts. The second type uses the actual first projection. First projection computation converts the stored and projected fibers in both directions. Raw second projection computation requires exact agreement of the two types. Both projections from nonidentity Σ binders remain excluded in this fragment even when accepted by the pins.
+
+モダリティ付きの文脈で通常の依存対の射影を検査する。第2射影の型には実際の第1射影を代入する。第1射影の計算により格納した成分の型と射影の型を双方向に変換できる。第2射影の直接の計算には型の厳密な一致を要求する。固定版で受理される場合でも、恒等以外のモードで束縛した Σ からの射影はこの断片では扱わない。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
