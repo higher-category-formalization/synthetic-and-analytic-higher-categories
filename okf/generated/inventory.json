@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 428,
-      "lean_decl_count": 3716,
+      "lean_file_count": 429,
+      "lean_decl_count": 3720,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6672,6 +6672,15 @@
             "comparisonEquivalence_coproduct",
             "comparisonEquivalence_skeleton",
             "categoricalEquivalences_simplicialPullbackComparison_iff_simplex_tests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialThickeningJoin.lean",
+          "decls": [
+            "isIso_simplicialThickening_map",
+            "extendAcrossCut",
+            "existsUnique_simplicialThickening_extension",
+            "uniqueMixedSimplices_simplicialNerve"
           ]
         },
         {
