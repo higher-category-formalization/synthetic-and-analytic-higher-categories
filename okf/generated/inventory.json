@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 407,
-      "lean_decl_count": 3443,
+      "lean_file_count": 408,
+      "lean_decl_count": 3450,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5837,6 +5837,18 @@
             "simplicialJoinDegreeEquiv_map",
             "pointSimplex",
             "mixedPoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinDetermination.lean",
+          "decls": [
+            "stdSimplexWithEmpty_isDense",
+            "isConnected_augmentedSimplexDiagram",
+            "stdSimplexWithEmpty_restriction_bijective",
+            "restrictedComponents",
+            "stdSimplexWithEmpty_prod_restriction_bijective",
+            "preserves_augmentedSimplexDiagram_of_under",
+            "simplicialJoin_unique_of_under_colimits"
           ]
         },
         {
