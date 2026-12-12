@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 431,
-      "lean_decl_count": 3745,
+      "lean_file_count": 432,
+      "lean_decl_count": 3764,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2738,6 +2738,30 @@
             "CosmologicalFunctor",
             "mapCotensor",
             "isLimit_representable_mapCone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean",
+          "decls": [
+            "changeEnrichment",
+            "homFunctor_obj_map",
+            "mapHom",
+            "mapHom_comp_homFunctor",
+            "base_mapHom",
+            "base_hComp",
+            "mapHom_obj_comp",
+            "mapHom_hComp",
+            "mapEnriched",
+            "IsBiequivalence",
+            "homotopyTwoFunctor",
+            "homotopyTwoFunctor_obj",
+            "homotopyTwoFunctor_map",
+            "homotopyTwoFunctor_map₂",
+            "homotopyTwoFunctor_mapFunctor_comp_homFunctor",
+            "IsBiequivalence.isEquivalence_mapFunctor",
+            "IsBiequivalence.toHomotopyTwoCategory",
+            "rowZeroHomotopyTwoFunctor_isBiequivalence",
+            "coherentNerveHomotopyTwoFunctor_isBiequivalence"
           ]
         },
         {
