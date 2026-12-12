@@ -12753,8 +12753,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 202,
-      "lean_decl_count": 5487,
+      "lean_file_count": 204,
+      "lean_decl_count": 5531,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14543,6 +14543,7 @@
             "CheckedAt.bottoms",
             "CheckedAt.discretes",
             "CheckedAt.transports",
+            "CheckedAt.topeFamilies",
             "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
@@ -14556,6 +14557,7 @@
             "run",
             "run_sound",
             "Sound.namedTerms",
+            "Sound.topeTerms",
             "Sound.shapeTerms"
           ]
         },
@@ -15214,6 +15216,30 @@
           "path": "external/rzk-lean-core/RzkCore/TopeElimination.lean",
           "decls": [
             "Derivable.recOrOfCert"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/TopeFamily.lean",
+          "decls": [
+            "Family",
+            "effective",
+            "widen",
+            "check",
+            "Valid",
+            "check_sound",
+            "Valid.scoped",
+            "Valid.trans",
+            "subst",
+            "check_subst",
+            "Valid.guard_iff",
+            "Application",
+            "guard",
+            "functionType",
+            "verify",
+            "Valid",
+            "verify_sound",
+            "Valid.typed",
+            "Valid.retained"
           ]
         },
         {
@@ -18567,6 +18593,34 @@
             "corner",
             "unitFunction",
             "plain"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/TopeFamily.lean",
+          "decls": [
+            "L",
+            "core",
+            "base",
+            "hT",
+            "lo",
+            "hi",
+            "edge",
+            "narrow",
+            "first",
+            "second",
+            "original",
+            "larger",
+            "viaOld",
+            "checked",
+            "fiber",
+            "sectionAt",
+            "endpoint",
+            "byBody",
+            "ambient",
+            "useOnly",
+            "empty",
+            "consistent",
+            "program"
           ]
         },
         {

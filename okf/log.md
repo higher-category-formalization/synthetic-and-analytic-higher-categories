@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-12"
+updated: "2026-12-13"
 ---
 
 # Change Log
@@ -944,3 +944,8 @@ updated: "2026-12-12"
 - Bounded the size of ordinal classifiers and constructed coherent lifts in [Core #101](https://github.com/higher-category-formalization/rzk-lean-core/pull/101) for [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690).
 - Constructed conditional finite universe stacks on selected ordinal tables in [Core #102](https://github.com/higher-category-formalization/rzk-lean-core/pull/102) for [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690).
 - Proved Riehl–Verity 2.4.4 for diagram families. Equivalences preserve, reflect and create limits and colimits up to isomorphism of cones and cocones. [lean-formalizations#569](https://github.com/higher-category-formalization/lean-formalizations/pull/569)
+
+## 2026-12-13 — Rzk Core
+
+- Preserved the original domain when widening bounded tope families in [Core #103](https://github.com/higher-category-formalization/rzk-lean-core/pull/103) for [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
+- Automated digest checks and extraction of the two constant-finality replay inputs without executing them in [Core #104](https://github.com/higher-category-formalization/rzk-lean-core/pull/104) for [#1082](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1082).
