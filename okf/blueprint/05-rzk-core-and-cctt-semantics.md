@@ -86,6 +86,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/PointReplay.lean::run_sound
   - external/rzk-lean-core/RzkCore/PointReplay.lean::Accepted.compute
   - external/rzk-lean-core/RzkCore/PointReplay.lean::Accepted.permute
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::run_sound
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Accepted.shared
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Accepted.compute
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::OrderedAt.project
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::modalDependencies
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -253,6 +258,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #74](https://github.com/higher-category-formalization/rzk-lean-core/pull/74) proves that any product with a universe as its domain or codomain can inhabit only a strictly higher universe. This rules out closed certificates at the same level for both Hurkens arguments, the predicate type and the quantified type itself. The positive controls raise the outer domain or instantiate the quantified function at Unit. In the identity example both types form and the last endpoint requires equality of codes. A checked forgetful map fails there. These checks work on resolved terms.
 
 定義域または値域が宇宙である依存関数型は、それより真に高い宇宙にしか属せない。このため Hurkens の構成で、述語型も量化された型自身も同じレベルの引数としては検査を通らない。外側の定義域のレベルを上げる場合と Unit への適用は通る。等式型の例では両方の型が形成できても、最後の端点で必要なコードの等しさを一方向の忘却写像で代用することはできない。これらは解決済みの項に対する検査である。
+
+[Core #75](https://github.com/higher-category-formalization/rzk-lean-core/pull/75) checks ordinary and modal point matches against a shared declaration prefix. Uses at the same slot of this prefix resolve to the same family. The ordinary match checks its full signature and generated entry. It reports methods in constructor order and computes with the child results in indexed induction. The typed parameters, scrutinee, motive and method implementations are local inputs. Removing ordinary matches preserves the locked derivation, ordered modal lookups, mixed splits and ordinary dependency reports. Indexed modal motives remain open.
+
+通常のパターン照合とモーダルな照合で宣言履歴を共有し、同じ時点の同じ位置から同じ型族を参照することを証明した。通常の照合ではシグネチャ全体と生成された除去規則を検査し、コンストラクタ順にメソッドを記録する。添字付き帰納法では各子の計算結果を使う。型付きのパラメータ、照合対象、動機、メソッドの実装はローカルな入力である。通常の照合を取り除いても、ロック付き導出、モーダルな参照順、混合区間の分岐と通常宣言の依存記録が保たれる。添字付きのモーダルな動機は未対応である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
