@@ -5,7 +5,7 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 88,
+      "lean_file_count": 89,
       "lean_decl_count": 924,
       "rzk_files": [],
       "lean_files": [
@@ -1313,6 +1313,10 @@
         },
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/RightMappingComparisonImports.lean",
           "decls": []
         },
         {
