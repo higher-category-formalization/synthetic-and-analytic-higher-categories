@@ -1555,8 +1555,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 464,
-      "lean_decl_count": 4257,
+      "lean_file_count": 465,
+      "lean_decl_count": 4276,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5020,6 +5020,30 @@
           "decls": [
             "innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne",
             "innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinWithTerminal.lean",
+          "decls": [
+            "collapse",
+            "inclLeft_collapse",
+            "inclRight_collapse",
+            "collapse_map_edge",
+            "insert",
+            "incl_insert",
+            "insert_obj_star",
+            "insert_map_homFrom",
+            "insert_collapse",
+            "collapse_insert",
+            "collapse_naturality",
+            "insert_naturality",
+            "FixedRight",
+            "FixedStar",
+            "fixedEquiv",
+            "fixedEquiv_apply",
+            "fixedEquiv_symm_apply",
+            "fixedEquiv_naturality",
+            "fixedEquiv_symm_naturality"
           ]
         },
         {
