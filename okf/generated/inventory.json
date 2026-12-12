@@ -1380,8 +1380,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 432,
-      "lean_decl_count": 3764,
+      "lean_file_count": 433,
+      "lean_decl_count": 3772,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3935,6 +3935,19 @@
             "mapsOfEquiv",
             "existsUnique_enrichedExtension",
             "existsUnique_enrichedJoinComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean",
+          "decls": [
+            "enrichedFunctorTransport",
+            "enrichedFunctorTransport_obj",
+            "enrichedFunctorTransport_map",
+            "enrichedFunctorTransport_id",
+            "enrichedFunctorTransport_comp",
+            "transport",
+            "transportOfPreserves",
+            "existsUnique_transportedSimplicialNerveJoinIso"
           ]
         },
         {
