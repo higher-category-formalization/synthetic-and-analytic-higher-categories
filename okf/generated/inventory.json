@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 422,
-      "lean_decl_count": 3660,
+      "lean_file_count": 423,
+      "lean_decl_count": 3663,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4515,10 +4515,18 @@
             "functionSpaceIsoClass_eq_iff_homotopy_of_kan",
             "categoricalEquivalences_iff_hasSimplicialHomotopyInverse_of_kan",
             "kanRestriction_iff_replacement",
+            "isIso_toKanHomotopyCategory_map_iff_categoricalEquivalences_kanReplacement_map",
             "isIso_toKanHomotopyCategory_map_iff_kanTests",
             "isIso_toKanHomotopyCategory_map_of_categoricalEquivalences",
             "categoricalEquivalences_iff_kanComplex_and_isIso",
             "categoricalEquivalences_kanReplacementUnit_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanCoproductGluing.lean",
+          "decls": [
+            "isIso_toKanHomotopyCategory_map_sigmaMap",
+            "isIso_toKanHomotopyCategory_map_of_isColimit_discrete"
           ]
         },
         {
