@@ -34,6 +34,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/TermSubstitution.lean::Expr.substTerm_substCube
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
+  - external/rzk-lean-core/RzkCore/ConversionCertificate.lean::verifyConversion_sound
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_subst
   - external/rzk-lean-core/RzkCore/ShapeTyping.lean::Derivable.shapeBetaRhs
   - external/rzk-lean-core/RzkCore/DependentPi.lean::Derivable.substTerm
@@ -274,6 +275,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #77](https://github.com/higher-category-formalization/rzk-lean-core/pull/77) checks a fixed parameter instance with one small index and one nullary constructor. The modal motive binds the index and subject. Substitution gives the method type at the constructor and the result type at the actual input. Indexed slots count only indexed declarations and record each lookup with its source, mode and argument in order. Constructor computation in the free one-point family assumes a local interpretation preserving the constructor and motive substitution. General lock semantics and arbitrary parameter instantiation remain open.
 
 パラメータを固定し、小さい型の添字を一つ、引数のないコンストラクタを一つ持つ型族を検査する。モーダルな動機は添字と照合対象を束縛する。代入により、コンストラクタでのメソッドの型と実際の入力での結果型が得られる。添字付き宣言だけで位置を数え、各参照の宣言元、モダリティと引数を順に記録する。自由な一点型族での計算則は、コンストラクタと動機への代入を保つ局所的な解釈を仮定する。一般のロックの意味論と任意のパラメータの具体化は未解決である。
+
+[Core #78](https://github.com/higher-category-formalization/rzk-lean-core/pull/78) compares reflexivity proofs and based identity eliminations by invariant conversion. Both results must type at the left result type. For a fixed carrier, base and motive the checker compares methods at reflexivity, endpoints in the carrier and paths at the left endpoint. Ordinary and cube substitution preserve these judgments. The existing evaluation equations suffice for soundness. The test with a motive depending on both binders retains all five conversion references in order.
+
+反射律の証明と基点を固定した恒等型の除去を、不変な型変換のもとで比較する。両辺に左辺の結果型での型付けを要求する。台となる型、基点と動機を固定し、メソッドは反射律での型、終点は台となる型、経路は左辺の終点での型で比較する。通常の代入とキューブ代入はこれらの判断を保ち、既存の評価の等式から健全性が従う。二つの束縛変数に依存する動機の例で、変換に使った五つの参照が順序どおり残ることを検査した。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
