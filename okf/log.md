@@ -758,3 +758,4 @@ updated: "2026-12-12"
 - Characterized when endpoint data over the realised interval preserve all Segal pairs. The interval conditions and comparison with the simplicial join in HTT 1.2.8.3 remain open. [rzk-formalizations#108](https://github.com/higher-category-formalization/rzk-formalizations/pull/108)
 - Record bounded soundness for the initial core under explicit model laws. [rzk-lean-core#43](https://github.com/higher-category-formalization/rzk-lean-core/pull/43)
 - Constructed the actual coherent-nerve homotopy to the nerve of the recovered zero-row map using natural ordinal-groupoid interpolation, with both endpoints computed. [lean-formalizations#474](https://github.com/higher-category-formalization/lean-formalizations/pull/474)
+- Record unchanged-term invariant conversion for the bounded verifier. [rzk-lean-core#44](https://github.com/higher-category-formalization/rzk-lean-core/pull/44)
