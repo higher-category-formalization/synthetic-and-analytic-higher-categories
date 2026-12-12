@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 430,
-      "lean_decl_count": 3729,
+      "lean_file_count": 431,
+      "lean_decl_count": 3745,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6655,6 +6655,27 @@
             "exists_hornThickening_desc",
             "map",
             "innerFibration_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveJoin.lean",
+          "decls": [
+            "mono_simplicialNerve_map",
+            "lift_simplicialNerve_simplex",
+            "blockLabel",
+            "blockLabel_left",
+            "blockLabel_right",
+            "blockLabel_mono",
+            "simplicialNerveColor",
+            "simplicialNerveColor_left",
+            "simplicialNerveColor_right",
+            "blockLabel_eq",
+            "existsUnique_simplicialNerveJoinIso",
+            "simplicialNerveJoinIso",
+            "simplicialNerveJoinIso_inl",
+            "simplicialNerveJoinIso_inr",
+            "simplicialNerveMap_comp",
+            "simplicialNerveJoinIso_naturality"
           ]
         },
         {
