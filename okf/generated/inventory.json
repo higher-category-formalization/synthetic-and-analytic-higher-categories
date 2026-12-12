@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 478,
-      "lean_decl_count": 4515,
+      "lean_file_count": 479,
+      "lean_decl_count": 4525,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3056,6 +3056,21 @@
             "covariantYonedaEvaluation_identity",
             "covariantRepresentableObjEquiv",
             "covariantRepresentableProjection_objEquiv"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingAdjunction.lean",
+          "decls": [
+            "rightLiftEquiv",
+            "rightLiftEquiv_symm_apply",
+            "isAbsoluteRightKanLift",
+            "right_triangle_of_lift",
+            "adjunctionOfRightLift",
+            "adjunctionOfAbsoluteRightLift",
+            "adjunctionOfAbsoluteRightLift_counit",
+            "adjunctionOfAbsoluteLeftLift_unit",
+            "unit_iff_isAbsoluteLeftLift",
+            "counit_iff_isAbsoluteRightLift"
           ]
         },
         {
