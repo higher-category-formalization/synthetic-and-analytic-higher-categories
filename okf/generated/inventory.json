@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 93,
-      "lean_decl_count": 970,
+      "lean_file_count": 95,
+      "lean_decl_count": 993,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1148,6 +1148,29 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingComparison.lean",
+          "decls": [
+            "rightMappingSpaceHomEquiv",
+            "rightMappingSpaceMap",
+            "rightMappingSpaceHomEquiv_naturality",
+            "rightMappingSpaceMap_homEquiv",
+            "sharedProbe",
+            "sharedProbe_val",
+            "sharedProbe_comp",
+            "rightMappingSpaceIso",
+            "rightMappingSpaceIso_probe",
+            "rightMappingSpaceIso_naturality",
+            "rightMappingRealization",
+            "rightMappingMarkedMap",
+            "rightMappingMarkedMap_source",
+            "rightMappingMarkedMap_target",
+            "rightMappingMarkedMap_restrict",
+            "rightMappingComparison",
+            "rightMappingComparison_generator",
+            "rightMappingComparison_naturality"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingSpaces.lean",
           "decls": [
             "standardPoint_kanComplex",
@@ -1378,6 +1401,16 @@
           "path": "external/higher-topos-theory/tests/NerveJoin.lean",
           "decls": [
             "indiscreteCG"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/RightMappingComparison.lean",
+          "decls": [
+            "x",
+            "y",
+            "edge",
+            "forward",
+            "imageEdge"
           ]
         },
         {
@@ -11424,8 +11457,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 112,
-      "lean_decl_count": 3041,
+      "lean_file_count": 114,
+      "lean_decl_count": 3116,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12153,6 +12186,59 @@
             "execute",
             "run",
             "run_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/MixedGuards.lean",
+          "decls": [
+            "bits",
+            "test",
+            "test_bit",
+            "Cubes",
+            "layer",
+            "visible",
+            "sorted",
+            "AtomKind",
+            "Atom",
+            "Atom.pointwise",
+            "Atom.guard",
+            "Atom.holds",
+            "Formula",
+            "Formula.guard",
+            "Formula.holds",
+            "Formula.exact",
+            "Formula.access",
+            "Formula.typed",
+            "Formula.scoped",
+            "relation",
+            "certified",
+            "Arm",
+            "Arm.lower",
+            "Boundary",
+            "Boundary.lower",
+            "Split",
+            "Split.lower",
+            "Split.forms",
+            "Split.access",
+            "Formula.atVertex",
+            "Across",
+            "across",
+            "Formula.localHyp",
+            "Formula.weaken",
+            "Split.onOverlap",
+            "ordered",
+            "endpoint",
+            "Vertex",
+            "VertexCover",
+            "coverAtVertex",
+            "Uniform",
+            "uniform",
+            "Valid",
+            "verify",
+            "verify_sound",
+            "Valid.covered",
+            "Valid.overlap",
+            "Valid.vertexOverlap"
           ]
         },
         {
@@ -14339,6 +14425,38 @@
             "sharpUse",
             "prior",
             "loop"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/Mixed.lean",
+          "decls": [
+            "x",
+            "y",
+            "one",
+            "p",
+            "either",
+            "V",
+            "arm",
+            "bad",
+            "diagnostic",
+            "low",
+            "cover",
+            "meet",
+            "dep",
+            "eqn",
+            "localSplit",
+            "ord",
+            "total",
+            "ends",
+            "discrete",
+            "joinOK",
+            "weakened",
+            "sharpBoundary",
+            "mix",
+            "tip",
+            "recover",
+            "useFace",
+            "agreeFace"
           ]
         },
         {
