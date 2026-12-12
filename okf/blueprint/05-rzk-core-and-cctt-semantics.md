@@ -62,6 +62,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/LockedReplay.lean::run_sound
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
+  - external/rzk-lean-core/RzkCore/MixedAdmission.lean::Valid.admitted
+  - external/rzk-lean-core/RzkCore/MixedAdmission.lean::verify_sound
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
   - external/rzk-lean-core/RzkCore/MixedReplay.lean::run_sound
   - external/rzk-lean-core/RzkCore/MixedCover.lean::Valid.bounded
@@ -366,6 +368,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #92](https://github.com/higher-category-formalization/rzk-lean-core/pull/92) checks ordinary dependent pair projections inside modal contexts. The second type uses the actual first projection. First projection computation converts the stored and projected fibers in both directions. Raw second projection computation requires exact agreement of the two types. Both projections from nonidentity Σ binders remain excluded in this fragment even when accepted by the pins.
 
 モダリティ付きの文脈で通常の依存対の射影を検査する。第2射影の型には実際の第1射影を代入する。第1射影の計算により格納した成分の型と射影の型を双方向に変換できる。第2射影の直接の計算には型の厳密な一致を要求する。固定版で受理される場合でも、恒等以外のモードで束縛した Σ からの射影はこの断片では扱わない。
+
+[Core #93](https://github.com/higher-category-formalization/rzk-lean-core/pull/93) checks the original faces of a binary ordered split. Each face needs a point in the premise, unless the premise is provably contradictory after forgetting local sharp assumptions. The two points can differ. The guard projection alone still permits empty faces in synthetic covers. General contradiction search remains open.
+
+順序付きの二分岐では、それぞれの面が前提と交わる点を検査する。両者は別の点でもよい。局所的な sharp 仮定を除いても前提が矛盾すると証明できる場合は、点を要求しない。被覆だけを検査する内部の規則では空の面も許す。一般の矛盾探索は未完。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
