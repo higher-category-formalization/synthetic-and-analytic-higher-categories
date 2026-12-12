@@ -10,7 +10,7 @@ tags:
   - straightening-unstraightening
   - directed-univalence
   - amazing-covariance
-updated: "2026-12-11"
+updated: "2026-12-12"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/08-covariant.rzk.md::is-covariant
   - external/rzk-shott/src/simplicial-hott/09-yoneda.rzk.md::yoneda-lemma
@@ -557,7 +557,7 @@ $$
 
 ### Reuse boundary and next Lane B unit
 
-[Book `4125e86`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4125e8633fc5092cc29c3d6383ffcddcb2a2716d/lake-manifest.json) fixes shared `e67de3eba2cdf5ba3017f5a602ab071ed4d8adde` and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Prefix Book modules below by `HigherToposTheory.` and shared modules by `LeanFormalizations.Quasicategories.`. The same $u$ applies throughout except for the representable formula as indicated.
+[Book `bc3d80b`](https://github.com/higher-category-formalization/higher-topos-theory/blob/bc3d80be6da5ee778b3695b6a157561188008cd3/lake-manifest.json) fixes shared `bfff4ddb90ecf0499b611057d0e3558abd1368d2` and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Prefix Book modules below by `HigherToposTheory.` and shared modules by `LeanFormalizations.Quasicategories.`. The same $u$ applies throughout except for the representable formula as indicated.
 
 | Import | Reusable declarations at these pins |
 |---|---|
@@ -568,7 +568,11 @@ $$
 | Shared `MappingSpacesKan`, `KanFiberEquivalence`, `MappingSpaceCylinderOpposite` | `leftMappingSpace_kanComplex`, `rightMappingSpace_kanComplex`, `hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber`, `hasSimplicialHomotopyInverse_rightMappingSpaceToCylinderFiber` require a quasicategory. |
 | Shared `KanReplacement` | `kanHomotopyEnrichmentMap` applies `toKanHomotopyCategory` to the actual enriched map. `toKanHomotopyCategory_isLocalization_of_le` requires anodyne inclusion and inversion. `isIso_toKanHomotopyCategory_map_iff_of_kan` requires Kan source and target. |
 
-**Next independent unit.** Specialize [#845](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/845) to Book realization. The newer [shared `RightMappingComparison`](https://github.com/higher-category-formalization/lean-formalizations/blob/99a5e12d95157db1616e454456099decf6b232cd/LeanFormalizations/Quasicategories/RightMappingComparison.lean) imports `RightMappingWeight` from #838. Neither module is in the above Book dependency. First verify the dependency upgrade in isolation. In namespace `RightMappingComparison`, instantiate `rightMappingCoherentWeight`, `rightMappingComparison_generator` and `rightMappingComparison_naturality` at the Book functor and vertex iso. Check agreement of its local enriched category instance and `realizedHomMap` with the Book map including endpoint transports. This supplies the generator and square in step 3, leaving the weak equivalence proof separate.
+**Book dependency ([#895](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/895)).** The [import check](https://github.com/higher-category-formalization/higher-topos-theory/blob/bc3d80be6da5ee778b3695b6a157561188008cd3/tests/RightMappingComparisonImports.lean) exercises the shared weight, generator and naturality square alongside the Book realization and right mapping spaces. The Book root and public declarations are unchanged.
+
+**Next independent unit.** Specialize the [shared comparison](https://github.com/higher-category-formalization/lean-formalizations/blob/bfff4ddb90ecf0499b611057d0e3558abd1368d2/LeanFormalizations/Quasicategories/RightMappingComparison.lean) from [#845](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/845) to `coherentRealization` and `coherentRealizationObjectsIso`. The weight and both theorems live directly in `LeanFormalizations.Quasicategories`. Compare the local enriched category instance and `RightMappingComparison.realizedHomMap` with the Book hom action, including both ordered endpoint transports. The weak equivalence in step 3 remains open.
+
+Book で共通ライブラリの重み、生成元の式、自然性を読み込めることを確認した。次は Book の実現関手に特殊化し、両端点の移送を含めて射空間への作用を比較する。弱同値性は未証明である。
 
 For the inner coface $\delta^1:[1]\to[2]$, the endpoint path $\{0,1\}$ goes to $\{0,2\}$ by direct image (`thickeningFunctor_endpointVertex`). The maximum goes from $1$ to $2$. In particular $Q(\delta^1):Q^1\to Q^2$ goes **forward** on weights, whereas the marked generator $j:J^2\to X$ restricts to $j\circ J(\delta^1)$. Thus $H(j)Q(\delta^1)=H(j\circ J(\delta^1))$. This tests direction without assuming the quotient computation.
 
