@@ -804,3 +804,4 @@ updated: "2026-12-12"
 - Record weak homotopy equivalences of spaces (HTT 1.1.3.4, #274). [higher-topos-theory#104](https://github.com/higher-category-formalization/higher-topos-theory/pull/104)
 - Proved the local equivalence of zero row for every pair of complete Segal spaces by unrestricted monomorphism lifting on the actual native functor-space comparison. [lean-formalizations#501](https://github.com/higher-category-formalization/lean-formalizations/pull/501)
 - Proved that maps inverted by Kan replacement are closed under small coproducts, including the induced comparison of arbitrary discrete colimit cocones. [lean-formalizations#502](https://github.com/higher-category-formalization/lean-formalizations/pull/502)
+- Constructed enriched joins and proved their functorial action by unique extension from the two blocks (HTT §1.2.8, pp. 40–41). [lean-formalizations#503](https://github.com/higher-category-formalization/lean-formalizations/pull/503)

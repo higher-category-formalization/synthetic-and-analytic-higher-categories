@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 423,
-      "lean_decl_count": 3663,
+      "lean_file_count": 424,
+      "lean_decl_count": 3684,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3839,6 +3839,32 @@
             "rlp_monomorphisms_edgeSourceEvaluation",
             "vertexFiberClass",
             "transportOnEdge_natural"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoin.lean",
+          "decls": [
+            "EnrichedJoinPresentation",
+            "EnrichedJoin",
+            "hom",
+            "identity",
+            "composition",
+            "inclLeft",
+            "inclRight",
+            "presentation",
+            "descObj",
+            "descMap",
+            "desc",
+            "inclLeft_comp_desc",
+            "inclRight_comp_desc",
+            "existsUnique_desc",
+            "mapPair",
+            "inclLeft_comp_mapPair",
+            "inclRight_comp_mapPair",
+            "mapPair_unique",
+            "mapPair_id",
+            "mapPair_comp",
+            "simplicialPresentation"
           ]
         },
         {
