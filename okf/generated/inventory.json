@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 393,
-      "lean_decl_count": 3251,
+      "lean_file_count": 394,
+      "lean_decl_count": 3255,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1617,6 +1617,15 @@
             "horizontalColumnFunctors",
             "coherentNerveHorizontalColumnsIso",
             "coherentNerveHorizontalColumnsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentRealizationCoreLifting.lean",
+          "decls": [
+            "categoricalEquivalences_iff_equivalenceCore_boundary_lifting",
+            "coherentNerveRestrictionCoreArrowIso",
+            "realizedVerticallyDiscreteCounit_categoricalEquivalence_iff_coreBoundaryLifting",
+            "rowZeroNative_homs_iff_coreBoundaryLifting"
           ]
         },
         {
