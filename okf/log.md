@@ -762,3 +762,4 @@ updated: "2026-12-12"
 - Proved Riehl–Verity Remark 1.1.24 and invariance of Kan fibrancy under categorical equivalences between quasicategories. [lean-formalizations#476](https://github.com/higher-category-formalization/lean-formalizations/pull/476)
 - Proved the pentagon and triangle for the simplicial join with empty unit and packaged its monoidal structure (HTT Definition 1.2.8.1). [lean-formalizations#477](https://github.com/higher-category-formalization/lean-formalizations/pull/477)
 - Compared categorical equivalences with Kan target tests on arbitrary simplicial sets and proved the replacement-unit criterion of HTT §1.2.5 for quasicategories. [lean-formalizations#478](https://github.com/higher-category-formalization/lean-formalizations/pull/478)
+- Record ordinary indexed data and stable point elimination. [rzk-lean-core#45](https://github.com/higher-category-formalization/rzk-lean-core/pull/45)
