@@ -118,6 +118,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedShape.lean::bounds_agree
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.pathTerms
   - external/rzk-lean-core/RzkCore/OrderedPaths.lean::Applied.derivable
+  - external/rzk-lean-core/RzkCore/PathFamily.lean::Installed.reserved
+  - external/rzk-lean-core/RzkCore/PathFamily.lean::AppliedAll.witness
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::checkedFamily
   - external/rzk-lean-core/RzkCore/IndexedModal.lean::specialize_typed
   - external/rzk-lean-core/RzkCore/CubeFieldReplay.lean::installed
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
@@ -347,6 +350,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #89](https://github.com/higher-category-formalization/rzk-lean-core/pull/89) checks uniqueness in the unit cube and both projection computations and reconstruction for products of directed cubes. The whole pair must be sorted, including coordinates discarded during a comparison. The certificates survive cube substitution and are valid at every point of the directed interval model. The pinned solver still need not derive projection congruence from an assumed equality.
 
 単位キューブの一意性、直積の二つの射影の計算と対の再構成を検査する。比較中に捨てる成分も含めて対全体のソートを確認する。証明書はキューブの代入で保たれ、有向区間のモデルの各点で妥当となる。仮定した等式の射影に関する合同性は、固定版のソルバーでは導出できない場合がある。
+
+[Core #90](https://github.com/higher-category-formalization/rzk-lean-core/pull/90) reserves the common point and eliminator names once for a nonempty family of paths after the point constructors. A joint check requires an exact computation and a supplied witness for each path under the same local interpretation. It expands to an ordered declaration and the exact path lookups when other namespaces are fresh. This proves specialized laws only. Arbitrary uses can still instantiate the declaration differently.
+
+点構成子の後に空でないパスの族を宣言するとき、共通の点と除去子の名前を一度だけ確保する。一括検査では、同じ局所解釈の下で各パスに対応する正確な計算則とその証人を要求する。他の名前空間と衝突しなければ、順序付きの宣言と各パスの参照列が得られる。証明の対象は特殊化した計算則で、個々の使用では異なる解釈も選べる。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
