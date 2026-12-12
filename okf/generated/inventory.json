@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 117,
-      "lean_decl_count": 1219,
+      "lean_file_count": 119,
+      "lean_decl_count": 1241,
       "rzk_files": [],
       "lean_files": [
         {
@@ -126,6 +126,24 @@
             "coherentRealizationComponentsIso_vertex",
             "essSurj_iff_of_square",
             "coherentRealization_isEssentiallySurjective_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationHoms.lean",
+          "decls": [
+            "IsFullyFaithful",
+            "IsEssentiallySurjective",
+            "isEssentiallySurjective_iff",
+            "vertex_surjective",
+            "isFullyFaithful_iff",
+            "coherentHomEquiv",
+            "hom_square",
+            "coherentHomEquiv_naturality",
+            "localizedCoherentHomEquiv",
+            "localizedCoherentHomEquiv_naturality",
+            "ordinaryFullyFaithful_iff",
+            "IsFullyFaithful.ordinary",
+            "IsFullyFaithful.isEquivalence_iff"
           ]
         },
         {
@@ -1628,6 +1646,20 @@
             "pair",
             "first",
             "collapse"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CoherentRealizationHoms.lean",
+          "decls": [
+            "K",
+            "v",
+            "e₀₁",
+            "e₁₂",
+            "noEdge",
+            "I",
+            "t",
+            "collapse",
+            "readOrder"
           ]
         },
         {
