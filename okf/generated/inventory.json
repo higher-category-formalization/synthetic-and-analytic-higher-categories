@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 410,
-      "lean_decl_count": 3485,
+      "lean_file_count": 411,
+      "lean_decl_count": 3516,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5529,6 +5529,42 @@
             "terminalFaceVertexIso",
             "terminalFaceVertexIso_hom_ι",
             "rightFibrations_iff_terminalEndpointComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingComparison.lean",
+          "decls": [
+            "SCat",
+            "enrichedFunctorCategory",
+            "objects",
+            "vertices",
+            "homMap",
+            "homMap_id",
+            "homMap_comp",
+            "vertex",
+            "realizedHom",
+            "vertex_map",
+            "realizedHomMap",
+            "realizedHomMap_id",
+            "realizedHomMap_comp",
+            "source",
+            "target",
+            "map_source",
+            "map_target",
+            "rightMappingCoherentWeight",
+            "rightMappingRealization",
+            "rightMappingRealizationStdSimplexIso",
+            "rightMappingMarkedMap",
+            "rightMappingMarkedMap_source",
+            "rightMappingMarkedMap_target",
+            "rightMappingComparisonSimplex",
+            "rightMappingComparisonSimplex_restrict",
+            "rightMappingComparisonSimplex_post",
+            "rightMappingComparisonCocone",
+            "rightMappingComparison",
+            "rightMappingComparison_ι",
+            "rightMappingComparison_generator",
+            "rightMappingComparison_naturality"
           ]
         },
         {
