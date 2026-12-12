@@ -1846,8 +1846,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 486,
-      "lean_decl_count": 4640,
+      "lean_file_count": 487,
+      "lean_decl_count": 4659,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3337,6 +3337,30 @@
             "SimplicialCotensor",
             "homIso",
             "unit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramLimits.lean",
+          "decls": [
+            "rightOfAdjunction",
+            "leftOfAdjunction",
+            "diagrams",
+            "constant",
+            "eval_constant",
+            "HasLimitsOfShape",
+            "HasColimitsOfShape",
+            "IsLimit",
+            "IsColimit",
+            "HasLimit",
+            "HasColimit",
+            "isLimit_of_adjunction",
+            "isColimit_of_adjunction",
+            "isLimit_id_iff",
+            "isColimit_id_iff",
+            "hasLimitsOfShape_iff_id",
+            "hasColimitsOfShape_iff_id",
+            "hasLimitsOfShape_iff",
+            "hasColimitsOfShape_iff"
           ]
         },
         {
