@@ -61,6 +61,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/FaceReplay.lean::derive
   - external/rzk-lean-core/RzkCore/FaceReplay.lean::coherent
   - external/rzk-lean-core/RzkCore/FaceReplay.lean::FaceStep.admitted
+  - external/rzk-lean-core/RzkCore/FaceReplay.lean::assemble
+  - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::formation
+  - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::prescribed
+  - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::computeAfter
+  - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::BoundaryStep.admitted
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -184,6 +189,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #61](https://github.com/higher-category-formalization/rzk-lean-core/pull/61) reconstructs dependent projections from one checked scrutinee. Its unit and tuple patterns require the corresponding type structure even when unused. [Core #62](https://github.com/higher-category-formalization/rzk-lean-core/pull/62) compiles nonempty ordinary recOR lists to binary cases. Checking each first branch against the remaining case on their overlap gives computation at any active arm and agreement of every pair on its intersection. Each source guard needs a closed witness in the supplied context unless that context is contradictory. Later refinements can exclude previously checked siblings.
 
 依存対の第2射影の型には、検査済みの組の第1射影を代入する。使わない単位型や組のパターンにも型の構造を要求する。通常の recOR は空でない分岐列を二分岐に変換し、各段階で先頭の枝と残りの分岐を共通部分で比較する。これにより、有効な任意の枝での計算と任意の2枝の共通部分での一致が従う。元の文脈が矛盾していなければ、各ガードと元の仮定を満たす閉じた代入も検査する。後で仮定を追加した結果、他の枝が使えなくなることは許す。
+
+[Core #63](https://github.com/higher-category-formalization/rzk-lean-core/pull/63) derives the compiled comparisons from the individual pairwise equations. A finite nonempty family of prescriptions gives one restriction on their union. Forming the type or computing an existing section at an active face allows disjoint siblings. Checking a fresh section requires each prescription to meet the supplied site unless that site is contradictory.
+
+[Core #63](https://github.com/higher-category-formalization/rzk-lean-core/pull/63) では各対の等式から二分岐で必要な等式を導く。空でない有限個の境界条件を、それらの和集合上の一つの制限にまとめる。型の形成と既存の切断の計算では、文脈と交わらない別の面があってもよい。新しい切断の検査では、文脈が矛盾していない限り各面がその文脈と交わることを確認する。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
