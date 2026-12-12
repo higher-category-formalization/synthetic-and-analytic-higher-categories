@@ -1410,8 +1410,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 443,
-      "lean_decl_count": 4030,
+      "lean_file_count": 444,
+      "lean_decl_count": 4048,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3997,6 +3997,29 @@
             "mapsOfEquiv",
             "existsUnique_enrichedExtension",
             "existsUnique_enrichedJoinComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinFull.lean",
+          "decls": [
+            "copy",
+            "copyMap",
+            "copyMap_id",
+            "copyMap_comp",
+            "double",
+            "comparison_obj_left",
+            "comparison_obj_right",
+            "isInitial_of_comparison",
+            "side",
+            "copyMap_of_same_side",
+            "double_left",
+            "double_right",
+            "comp_mapPair",
+            "double_eq",
+            "objectEquivOfComparison",
+            "isIso_first",
+            "isIso_composite",
+            "fullOfComparison"
           ]
         },
         {
