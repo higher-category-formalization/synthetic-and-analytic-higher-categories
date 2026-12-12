@@ -78,6 +78,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/AdaptReplay.lean::compile
   - external/rzk-lean-core/RzkCore/AdaptReplay.lean::plan
   - external/rzk-lean-core/RzkCore/ShapeSubstitution.lean::CubeSubst.fresh_lift_weaken
+  - external/rzk-lean-core/RzkCore/PatternCompilation.lean::checkSpine
+  - external/rzk-lean-core/RzkCore/ShapeReplay.lean::ShapeMatch
+  - external/rzk-lean-core/RzkCore/FullVerify.lean::Rule.references
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -221,6 +224,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #67](https://github.com/higher-category-formalization/rzk-lean-core/pull/67) checks an explicit transformation between shape functions. Under the target guard, the source function must accept the same fresh cube variable. The comparison of the two result types uses that guard too. Two local tests require the corrected upstream rule at `575d595` and fail on v0.11.4.
 
 図形を定義域とする関数の変換では、移行先の条件の下で、新しいキューブ変数を元の関数にも渡せることを検査する。結果の型の比較にも同じ条件を使う。局所的な条件に依存するテスト2件は上流の修正版 `575d595` では通り、v0.11.4 では失敗する。
+
+[Core #69](https://github.com/higher-category-formalization/rzk-lean-core/pull/69) checks a resolved Shape match at a supplied point. The family and method must refer to the exact earlier instances under the generic guard. Typing records both as proof dependencies. Point computation records both as conversion dependencies. Matching a neutral subject remains open.
+
+図形の点を指定した場合、分岐に書かれた型族とメソッドを、一般の点の条件の下で先に検査した宣言のインスタンスと照合する。型付けでは両方を証明の依存先に、点での計算では変換の依存先に記録する。対象が中立項のままの照合は未解決である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
