@@ -1326,8 +1326,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 413,
-      "lean_decl_count": 3554,
+      "lean_file_count": 414,
+      "lean_decl_count": 3567,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4829,7 +4829,7 @@
             "postcompose_tests_bijective",
             "cylinderMappingFiberMap_isIso",
             "rightMappingSpaceMap_isIso",
-            "actual_right_comparison_ambientMap",
+            "rightMappingSpaceToCylinderFiber_naturality",
             "hasSimplicialHomotopyInverse_of_iso_square",
             "kanComplex_of_iso",
             "hasSimplicialHomotopyInverse_rightMappingSpaceToCylinderFiber_op",
@@ -4846,6 +4846,24 @@
             "leftMappingSpaceOpIso",
             "leftMappingSpaceOpIso_hom_fst",
             "leftMappingSpaceOpIso_hom_snd"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MappingSpaceTransport.lean",
+          "decls": [
+            "leftMappingSpaceMap",
+            "leftMappingSpaceMap_homEquiv",
+            "leftMappingSpaceMap_id",
+            "leftMappingSpaceMap_comp",
+            "leftMappingSpaceToCylinderFiber_naturality",
+            "rightMappingKan",
+            "leftMappingKan",
+            "cylinderMappingKan",
+            "leftComparison_isIso",
+            "rightLeftMappingIso",
+            "rightLeftMappingIso_hom_comp",
+            "rightLeftMappingIso_naturality",
+            "hasSimplicialHomotopyInverse_leftMappingSpaceMap_iff_rightMappingSpaceMap"
           ]
         },
         {
