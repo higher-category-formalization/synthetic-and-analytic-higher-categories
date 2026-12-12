@@ -781,3 +781,4 @@ updated: "2026-12-12"
 - Record ordered modal contexts and typed dependent elimination. [rzk-lean-core#51](https://github.com/higher-category-formalization/rzk-lean-core/pull/51)
 - Proved that the standard comparisons and preservation of colimits under either fixed factor determine the simplicial join up to a unique compatible isomorphism (HTT Remark 1.2.8.2). [lean-formalizations#488](https://github.com/higher-category-formalization/lean-formalizations/pull/488)
 - Constructed the cosimplicial collapsed cone of HTT §2.2.2 and proved its natural presentation of right mapping simplices. [lean-formalizations#487](https://github.com/higher-category-formalization/lean-formalizations/pull/487)
+- Record resolved patterns and dependent match compilation. [rzk-lean-core#53](https://github.com/higher-category-formalization/rzk-lean-core/pull/53)
