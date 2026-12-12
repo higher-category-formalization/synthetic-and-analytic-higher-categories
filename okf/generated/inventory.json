@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 429,
-      "lean_decl_count": 3720,
+      "lean_file_count": 430,
+      "lean_decl_count": 3729,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6459,6 +6459,20 @@
             "preservesColimitsOfShape_tensorRight",
             "isIso_simplicialJoinInl_initial",
             "isIso_simplicialJoinInr_initial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLeftAdjointMonomorphisms.lean",
+          "decls": [
+            "liftBoundarySimplex",
+            "mono_map_boundary_succ",
+            "mono_map_coface",
+            "agree_of_coface_retraction",
+            "agree_of_lt_cofaces",
+            "mono_map_boundaries",
+            "preservesMonomorphisms_iff_mono_map_boundary_one",
+            "disjoint_map_endpoints",
+            "preservesMonomorphisms_of_projection"
           ]
         },
         {
