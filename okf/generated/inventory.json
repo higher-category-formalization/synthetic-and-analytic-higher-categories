@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 107,
-      "lean_decl_count": 1090,
+      "lean_decl_count": 1092,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1370,7 +1370,8 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/StrongFinality.lean",
           "decls": [
-            "isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection"
+            "isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection",
+            "trivialKanFibrations_simplicialOvercategoryProjection_iff_rightMappingSpace"
           ]
         },
         {
@@ -1626,7 +1627,8 @@
           "path": "external/higher-topos-theory/tests/StrongFinality.lean",
           "decls": [
             "vertex",
-            "point"
+            "point",
+            "noDescendingVertex"
           ]
         }
       ]
