@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T20:55:02+00:00",
+  "as_of": "2026-12-12T21:50:00+00:00",
   "lanes": {
     "rzk": {
       "ready": 1,
@@ -14,7 +14,7 @@
       "claimed": 1,
       "in-review": 3,
       "blocked": 3,
-      "day": 162,
+      "day": 152,
       "week": 691
     },
     "core": {
@@ -22,7 +22,7 @@
       "claimed": 1,
       "in-review": 1,
       "blocked": 16,
-      "day": 24,
+      "day": 21,
       "week": 51
     },
     "blueprint": {
