@@ -34,7 +34,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 13, 2026 at 02:26 JST*
+*Updated Dec 13, 2026 at 03:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -49,8 +49,8 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Stable categories and Higher Algebra | [Recovered the supplied pullback completion from the normalized loop square](https://github.com/higher-category-formalization/rzk-formalizations/pull/113). | [Keima](https://github.com/Yonoha) |
 | Rzk–Lean model comparison | [Lifted adjunctions along smothering 2-functors with a specified unit or counit](https://github.com/higher-category-formalization/lean-formalizations/pull/552) and [lifted adjoint equivalences and applied the result to slices](https://github.com/higher-category-formalization/lean-formalizations/pull/547). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Transported absolute liftings along compatible isomorphisms](https://github.com/higher-category-formalization/lean-formalizations/pull/567) and [proved that right adjoints preserve limits and left adjoints preserve colimits of specified families](https://github.com/higher-category-formalization/lean-formalizations/pull/566). | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Checked dependent second projections at a common ascribed type](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1061) and [added instantiation of earlier ordinary definitions under modal locks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1063). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Hub integration and automation | [Recorded a native postcomposition test for walking adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1035) and [expanded the dashboard’s work queues and verification evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Rzk Core and semantics | [Mounted the bounded tope-family check and pinned replay-input preparation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1089) and [added instantiation of earlier ordinary definitions under modal locks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1063). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Recorded a native postcomposition test for walking adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1035). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
