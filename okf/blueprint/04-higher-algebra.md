@@ -10,7 +10,7 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-11"
+updated: "2026-12-12"
 rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
@@ -320,6 +320,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzz-loop-square-represented-path-action.rzk.md::represented-action-on-actual-looped-square-path
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::equiv-based-loops-of-original-pullback-classifier
   - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzz-original-pullback-based-loop-classifier.rzk.md::projections-of-original-pullback-based-loop-classifier
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzu-actual-looped-square-recovery.rzk.md::normalized-supplied-looped-square-equals-chosen
+  - external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzu-actual-looped-square-recovery.rzk.md::chosen-pullback-completion-equals-supplied
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::isPullback_pre_of_isPushout
   - external/lean-formalizations/LeanFormalizations/Quasicategories/InternalHomPushout.lean::quasicategoryIsofibrations_pre_of_mono
@@ -634,6 +636,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowZeroSection.lean::exists_twistedArrowZeroSection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FiberwiseBasedLoops.lean::rightFibrations_fiberwiseBasedLoopsProjection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowBasedLoops.lean::exists_twistedArrowZeroBasedLoops
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFibers.lean::pointOvercategoryToTwistedArrowAtTarget_source
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFibers.lean::hasSimplicialHomotopyInverse_rightMappingSpaceToTwistedArrowFiber
 ---
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
@@ -874,6 +878,10 @@ For HA-W2, `represented-action-on-actual-looped-square-path` computes the repres
 
 For HA-W2, `equiv-based-loops-of-original-pullback-classifier` identifies based loops of the source of an actual pullback classifier with based loops of the full normalized zero cone. Its projections are computed by actual postcomposition and the canonical inverse zero-absorption paths. Cnossen, Definitions 1.3.13 and 4.1.6 and Theorem 4.2.2. [Hub #528](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/528) · [rzk-formalizations#104](https://github.com/higher-category-formalization/rzk-formalizations/pull/104)
 
+For HA-W2, in the specified Rezk model with extensionality, zero, chosen fibers and an equivalence on objects given by the loop operation, the normalized supplied loop square agrees with the chosen one, including the commutation path corrected at both endpoints. Reflection recovers the entire supplied pullback completion of the fixed span. This proves the recovery step of Cnossen, Theorem 4.2.2, p. 112. [Hub #549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549) · [rzk-formalizations#113](https://github.com/higher-category-formalization/rzk-formalizations/pull/113)
+
+指定した仮定の下で、両端の補正を用いてループ化した正方形の可換性の証明まで同定し、固定したスパンに与えられた引き戻しのデータ全体を復元した。安定性の判定条件全体は未証明である。
+
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
 For the two cone shapes, `simplicialJoinPoint_target_diagonal` and `simplicialJoinSource_point_diagonal` identify both joined edges with the standard face $\delta_1\colon\Delta[1]\to\Delta[2]$ in same-universe simplicial sets. The endpoints are the first and last vertices. This makes the gluing spans agree. [lean-formalizations#69](https://github.com/higher-category-formalization/lean-formalizations/pull/69)
@@ -1047,6 +1055,10 @@ For HA-W4, `rightFibrations_twistedArrowProjection` proves that the actual twist
 For HA-W4, `exists_twistedArrowZeroSection` constructs a simplicial section of the actual twisted-arrow endpoint projection in any quasicategory with a specified zero vertex. One coherent joined map defines both the section and its zero-middle triangles. Each selected vertex is exactly the long edge of the corresponding triangle. This supplies the actual moving zero basepoint. Lurie HA Definition 1.1.1.1, Remark 1.1.2.8 and Construction 5.2.1.1. [Hub #623](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/623) · [lean-formalizations#382](https://github.com/higher-category-formalization/lean-formalizations/pull/382)
 
 For HA-W4, `exists_twistedArrowZeroBasedLoops` constructs the right fibration of vertical loops on the twisted-arrow endpoint family of a quasicategory with a specified zero vertex. Both endpoints use the coherent zero section over the two varying endpoints. The strict fiber is the cylinder loop space of the original strict twisted-arrow fiber at the selected zero arrow. The isomorphism preserves the entire vertical path. The construction applies to arbitrary right fibrations with sections via `rightFibrations_fiberwiseBasedLoopsProjection`. Lurie HA Remark 1.1.2.8, Construction 5.2.1.1 and Proposition 5.2.1.3, and the right-fibration dual of HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #629](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/629) · [lean-formalizations#385](https://github.com/higher-category-formalization/lean-formalizations/pull/385)
+
+For HA-W4, collapsing the entire reversed target block gives a fixed-target comparison over the source. For a quasicategory the induced map from the right mapping space to the ordered strict twisted-arrow fiber preserves the underlying edge on vertices and admits a simplicial homotopy inverse. Lurie HA, pp. 808–810, 812. [Hub #634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634) · [lean-formalizations#504](https://github.com/higher-category-formalization/lean-formalizations/pull/504)
+
+準圏の右写像空間から twisted-arrow の順序付き厳密ファイバーへの比較写像は、頂点で元の辺を保ち、単体的ホモトピー逆を持つ。米田埋め込みによる分類は別の課題である。
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

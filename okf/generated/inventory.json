@@ -1380,8 +1380,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 436,
-      "lean_decl_count": 3812,
+      "lean_file_count": 442,
+      "lean_decl_count": 4022,
       "rzk_files": [],
       "lean_files": [
         {
@@ -7146,6 +7146,191 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredBoundary.lean",
+          "decls": [
+            "SimplexFacePairing",
+            "support",
+            "support_iff",
+            "face_support",
+            "notMem_iff",
+            "eq_simplex_iff_support",
+            "Lower",
+            "lower_card_pos",
+            "lowerDim",
+            "upperSimplex",
+            "support_upper",
+            "pivotIndex",
+            "upper_at_pivotIndex",
+            "lowerSimplex",
+            "support_lower",
+            "pairingCore",
+            "regular",
+            "inner",
+            "innerAnodyneExtensions",
+            "Vertex",
+            "middle",
+            "left",
+            "right",
+            "left_lt_middle",
+            "middle_lt_right",
+            "leftArm",
+            "rightArm",
+            "doubledFace",
+            "Cover",
+            "sliceFace",
+            "twistedFace",
+            "sliceDomain",
+            "twistedDomain",
+            "nonempty_face_le_iSup",
+            "missing_doubledFace",
+            "SliceMissing",
+            "sliceMissing_iff",
+            "sliceMissing_insert",
+            "sliceMissing_erase",
+            "slicePairing",
+            "innerAnodyne_sliceDomain",
+            "TwistedMissing",
+            "twistedMissing_iff",
+            "leftIndices",
+            "leftIndices_nonempty",
+            "firstLeft",
+            "left_firstLeft_mem",
+            "left_ne_right",
+            "right_injective",
+            "leftIndices_insert_right",
+            "leftIndices_erase_right",
+            "twistedMissing_insert_right",
+            "twistedMissing_erase_pivot",
+            "twistedPairing",
+            "lowerRank",
+            "twisted_rank_decreases",
+            "twistedLowerDim_pos",
+            "twistedPivot_ne_zero",
+            "firstLeft_le_of_mem",
+            "twistedPivot_ne_last",
+            "twistedUpper_penultimate_in_rightArm",
+            "rightArm_le_twistedDomain",
+            "lastCell_hasLift",
+            "lastPositiveCell_hasLift",
+            "exists_extension_twistedDomain"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFaces.lean",
+          "decls": [
+            "splitVertex",
+            "leftFormula",
+            "middleFormula",
+            "rightFormula",
+            "map_left",
+            "map_middle",
+            "map_right",
+            "centeredMono",
+            "range_left",
+            "range_right",
+            "commonFactor",
+            "suffix_val",
+            "target_val",
+            "target_mono",
+            "target_range",
+            "tip_left",
+            "tip_right",
+            "Side",
+            "Side.ordinal",
+            "Side.inc",
+            "Side.contains",
+            "Side.inc_mono",
+            "Side.inc_range",
+            "Side.factor",
+            "suffix_factor",
+            "noLeft_of_comp",
+            "Side.domain",
+            "Side.mem_domain"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredFibers.lean",
+          "decls": [
+            "proj",
+            "source",
+            "source_eq",
+            "atPoint",
+            "atPoint_comp",
+            "center",
+            "blockAt",
+            "sectionAt",
+            "blockAt_fst",
+            "sectionAt_fst",
+            "sectionAt_blockAt",
+            "rlp_at",
+            "rlp_blockAt",
+            "twistedArrowAtTarget",
+            "pointOvercategoryToTwistedArrowAtTarget",
+            "pointOvercategoryToTwistedArrowAtTarget_fst",
+            "pointOvercategoryToTwistedArrowAtTarget_source",
+            "twistedArrowFiber",
+            "twistedArrowFiberInclusion",
+            "fiber_ext",
+            "endpoints",
+            "fiberLift",
+            "tipAt",
+            "tipAt_inclusion",
+            "rlp_tipAt",
+            "inverse_of_span",
+            "rightMappingSpaceToTwistedArrowFiber",
+            "rightMappingSpaceToTwistedArrowFiber_inclusion",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceToTwistedArrowFiber",
+            "free_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredGluing.lean",
+          "decls": [
+            "Piece",
+            "Piece.simplex",
+            "inBoundary",
+            "Piece.mem",
+            "exists_piece",
+            "Piece.precomp",
+            "Piece.precomp_simplex",
+            "bdValue",
+            "bdValue_precomp",
+            "Data",
+            "Piece.value",
+            "Piece.precomp_value",
+            "target_noLeft",
+            "Piece.constant",
+            "side_face",
+            "Piece.compatible",
+            "pieceOf",
+            "pieceOf_simplex",
+            "Data.glued",
+            "Data.glued_value",
+            "Data.arm",
+            "Data.extension",
+            "Data.exists_simplex",
+            "Data.filler"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowCenteredLifting.lean",
+          "decls": [
+            "sliceValue",
+            "sliceValue_forget",
+            "sliceValue_injective",
+            "slice_factor",
+            "sliceData",
+            "rlp_block",
+            "targetConst",
+            "targetFiber",
+            "tip",
+            "tip_fst",
+            "twisted_factor",
+            "twistedData",
+            "rlp_tip"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowHorn.lean",
           "decls": [
             "Vertices",
@@ -7241,6 +7426,61 @@
             "extend_hornDomainMap",
             "twistedArrow_hasLiftingProperty_horn",
             "rightFibrations_twistedArrowProjection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TwistedArrowMappingSpace.lean",
+          "decls": [
+            "tensorHomOf_comp",
+            "inl_comp_tensorHomOf",
+            "inr_comp_tensorHomOf",
+            "suffixPointOrdinal",
+            "centeredTwistedOrdinal",
+            "collapseToPoint",
+            "comp_collapseToPoint",
+            "collapseTwistedOrdinal",
+            "includeSuffixPointOrdinal",
+            "includeTwistedOrdinal",
+            "pointOvercategory",
+            "pointOvercategorySimplexMap",
+            "pointOvercategorySimplexMap_naturality",
+            "pointOvercategorySimplexMap_inl",
+            "pointOvercategorySimplexMap_inr",
+            "collapseOvercategorySimplex",
+            "collapseOvercategorySimplex_naturality",
+            "pointOvercategoryToTwistedArrow",
+            "pointOvercategoryToTwistedArrow_source",
+            "pointOvercategoryToTwistedArrow_target",
+            "prefixPointReversedOrdinal",
+            "includeCenteredTargetOrdinal",
+            "centeredTwistedArrow",
+            "centeredTwistedTargetSimplex",
+            "constantOrdinalSimplex",
+            "map_constantOrdinalSimplex",
+            "centeredFixedTarget",
+            "map_ordinal_comp_apply",
+            "includeTwistedOrdinal_right",
+            "includeSuffixPointOrdinal_tip",
+            "centeredForgetTip",
+            "centeredForgetTip_target",
+            "centeredForgetBlockMap",
+            "centeredForgetBlockMap_tip",
+            "centeredForgetBlockSimplex",
+            "centeredForgetBlock_naturality",
+            "centeredForgetBlock",
+            "centeredAssoc",
+            "collapseCenteredApp",
+            "collapseCenteredApp_left",
+            "collapseCenteredApp_right",
+            "collapseCenteredApp_tip",
+            "collapseCenteredApp_section",
+            "collapseCenteredOrdinal",
+            "collapseCenteredOrdinal_forgetTip",
+            "collapseCenteredOrdinal_forgetSuffix",
+            "centeredSectionSimplex",
+            "centeredSection",
+            "centeredSection_forgetTip",
+            "centeredSection_forgetBlock"
           ]
         },
         {
@@ -7378,8 +7618,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 222,
-      "rzk_decl_count": 2036,
+      "rzk_file_count": 243,
+      "rzk_decl_count": 2120,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -10750,6 +10990,216 @@
             "equiv-based-loops-of-original-pullback-classifier",
             "projections-of-original-pullback-based-loop-classifier"
           ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzza-loop-span-boundaries.rzk.md",
+          "title": "The two boundaries of the mixed span fiber",
+          "decls": [
+            "looped-span-apex-of-recovery",
+            "looped-object-of-recovery",
+            "first-looped-boundary-of-recovery",
+            "second-looped-boundary-of-recovery"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzb-covariant-section-paths.rzk.md",
+          "title": "Identity types of sections of a covariant family",
+          "decls": [
+            "is-covariant-section-paths"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzc-represent-supplied-square-path.rzk.md",
+          "title": "Representing a specified square path by its actual two triangles",
+          "decls": [
+            "comparison-of-transported-composition-witness",
+            "actual-square-from-composite-path",
+            "read-actual-square-from-composite-path"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzd-forward-loop-recovery-for-cocones.rzk.md",
+          "title": "Forward loop recovery for a supplied cocone",
+          "decls": [
+            "simultaneous-zero-test-to-cocone-path",
+            "simultaneous-zero-test-path-is-actual-equivalence",
+            "forward-mixed-span-loop",
+            "forward-mixed-span-loop-is-actual-recovery",
+            "forward-looped-recovery-comparison",
+            "forward-looped-recovery-comparison-is-actual",
+            "forward-looped-recovery-comparison-at-test",
+            "forward-recovery-at-test-is-actual"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzze-square-contraction-from-source.rzk.md",
+          "title": "Source-preserving contraction of a directed square",
+          "decls": [
+            "directed-square-with-fixed-source",
+            "directed-square-constant-at-source",
+            "directed-square-from-constant-source",
+            "extend-covariant-square-family-from-constant"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzf-forward-loop-recovery-marks.rzk.md",
+          "title": "Forward recovery marks of a cocone",
+          "decls": [
+            "forward-simultaneous-fiber-to-base-path-computation",
+            "forward-recovered-loop-of-simultaneous-test",
+            "forward-recovered-loop-of-zero-leg-loops",
+            "forward-recovered-loop-of-first-mixed-span-boundary-test",
+            "forward-recovered-loop-of-second-mixed-span-boundary-test",
+            "forward-loop-recovery-agrees-with-leg-at-identity",
+            "forward-looped-recovery-on-legs",
+            "forward-recovery-marks-are-actual"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzg-forward-recovered-square-comparison.rzk.md",
+          "title": "Comparing the recovered and supplied squares after forward recovery",
+          "decls": [
+            "forward-recovered-square-data",
+            "forward-recovered-square-data-on-directed-square",
+            "forward-recovered-square-comparison-family",
+            "forward-recovered-square-comparison-is-covariant",
+            "forward-recovered-square-comparison-from-constant"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzh-marked-square-normalization.rzk.md",
+          "title": "Recovering a normalized square from the constant-square comparison",
+          "decls": [
+            "constant-directed-square-readback",
+            "duplicate-composite-image-is-reflexive",
+            "constant-test-by-reflexive-commutation",
+            "projection-of-path-between-lifts",
+            "representable-unit-lift",
+            "representable-covariant-unit-is-comp-id",
+            "normalize-square-at-target",
+            "normalize-square-at-reflexivity",
+            "normalize-postcomposed-identity",
+            "target-mark-of-path-and-isomorphism",
+            "normalize-postcomposed-isomorphism",
+            "normalize-postcomposed-square-with-marks",
+            "readback-square-predicate",
+            "forward-recovered-square-readback",
+            "normalized-square-equality-from-constant"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzi-segal-left-unit-coherence.rzk.md",
+          "title": "Cancelling both left units of the constant square",
+          "decls": [
+            "left-unit-through-a-mark",
+            "constant-square-from-unit-corrected-path"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzj-marked-cospan-paths.rzk.md",
+          "title": "Endpoint changes on the path of a mapped homotopy pullback",
+          "decls": [
+            "map-cospan-path-with-specified-legs",
+            "cone-path-component-after-leg-projections",
+            "change-cone-path-through-specified-intermediate-marks",
+            "cospan-image-path-of-a-specified-cone"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzk-chosen-loop-square-pure-path.rzk.md",
+          "title": "The pure identity-test path of the actual chosen loop square",
+          "decls": [
+            "image-of-specified-identity-mark",
+            "cancel-projected-identity-test-mark",
+            "chosen-loop-square-path-from-actual-identity-cone"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzl-common-mark.rzk.md",
+          "title": "Comparing both unit-corrected markings by path induction",
+          "decls": [
+            "corrected-mark",
+            "decoded-path-agrees-on-tests",
+            "compare-mark-at-same-test",
+            "compare-corrected-marks"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzm-slide-decoded-path.rzk.md",
+          "title": "Changing both test labels along the same equality",
+          "decls": [
+            "slide-decoded-path-comparison"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzn-decoded-source-loop.rzk.md",
+          "title": "The constant square from the action of the decoded source loop",
+          "decls": [
+            "constant-square-from-decoded-source-loop"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzo-symmetric-source-slide.rzk.md",
+          "title": "Sliding the same loop across a simultaneous fiber",
+          "decls": [
+            "simultaneous-path-with-two-marks",
+            "simultaneous-path-across-diagonal",
+            "decoded-symmetric-slide",
+            "simultaneous-second-marking-path",
+            "decoded-source-loop-via-diagonal"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzp-diagonal-evaluation.rzk.md",
+          "title": "Evaluating a pair of paths differing by a right factor",
+          "decls": [
+            "diagonal-raw",
+            "diagonal-evaluation",
+            "inverse-factor-image",
+            "diagonal-evaluation-at-factor"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzq-marks-at-varying-endpoints.rzk.md",
+          "title": "Normalization with varying endpoints at a trivial base",
+          "decls": [
+            "two-arms-at-trivial-base",
+            "first-trivial-arm",
+            "second-trivial-arm"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzr-diagonal-absorption.rzk.md",
+          "title": "The specified zero absorption on both arms",
+          "decls": [
+            "contractible-composite-comparison",
+            "agreement-after-diagonal-absorption",
+            "both-marks-after-diagonal-absorption"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzs-transfer-boundaries.rzk.md",
+          "title": "Transferring boundary computations along the decoder comparison",
+          "decls": [
+            "transfer-second-boundary",
+            "transfer-first-boundary",
+            "decoded-path-from-boundary-computations"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzt-actual-constant-recovery.rzk.md",
+          "title": "Computing forward recovery on the reflexive square",
+          "decls": [
+            "forward-recovered-square-at-constant"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zzzzzzzzzzzzzzzzu-actual-looped-square-recovery.rzk.md",
+          "title": "Recovering the supplied pullback completion from the actual loop equivalence",
+          "decls": [
+            "normalized-supplied-looped-square-equals-chosen",
+            "chosen-pullback-completion-equals-supplied"
+          ]
         }
       ],
       "lean_files": []
@@ -10758,8 +11208,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 105,
-      "lean_decl_count": 2810,
+      "lean_file_count": 108,
+      "lean_decl_count": 2871,
       "rzk_files": [],
       "lean_files": [
         {
@@ -11005,11 +11455,11 @@
           "path": "external/rzk-lean-core/RzkCore/ConversionCertificate.lean",
           "decls": [
             "ConversionRule",
-            "Premises",
+            "ConversionPlan.Premises",
             "ConversionPlan",
             "assumeEach",
             "refinePlan",
-            "compileRule",
+            "ConversionRule.plan",
             "ConversionPremiseChecker",
             "boundedConversionPremises",
             "ConversionTrace",
@@ -12182,6 +12632,42 @@
             "levelsFit_requiredUniverseHeight",
             "exampleConstraints",
             "exampleLevels"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Verify.lean",
+          "decls": [
+            "Rule",
+            "blank",
+            "weakenClosed",
+            "binary",
+            "compile",
+            "Step",
+            "Fact",
+            "Failure",
+            "collect",
+            "add",
+            "replay",
+            "requireGoal",
+            "Certificate",
+            "checkOne",
+            "checker",
+            "limits",
+            "fixed",
+            "Valid",
+            "checkEntry",
+            "declarationVerifier",
+            "Program",
+            "submissions",
+            "every",
+            "Verified",
+            "combine",
+            "verify",
+            "run",
+            "run_sound",
+            "resolved",
+            "Verified.support",
+            "Verified.prepared"
           ]
         },
         {
@@ -14058,6 +14544,23 @@
           "decls": []
         },
         {
+          "path": "external/rzk-lean-core/tests/source-replay/Verified.lean",
+          "decls": [
+            "Γ",
+            "l",
+            "k",
+            "U",
+            "x",
+            "Δ",
+            "goal",
+            "steps",
+            "universeFormation",
+            "altered",
+            "higher",
+            "liftSteps"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/unit-bottom/Examples.lean",
           "decls": [
             "limits",
@@ -14081,6 +14584,29 @@
           "path": "external/rzk-lean-core/tools/final-object/Driver.lean",
           "decls": [
             "reject",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tools/final-object/Replay.lean",
+          "decls": [
+            "RawContext",
+            "RawStep",
+            "InputProgram",
+            "Node",
+            "Nodes",
+            "expr",
+            "cube",
+            "face",
+            "level",
+            "node",
+            "context",
+            "rule",
+            "decode",
+            "describe",
+            "loadJson",
+            "reject",
+            "controls",
             "main"
           ]
         },
