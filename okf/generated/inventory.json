@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 427,
-      "lean_decl_count": 3704,
+      "lean_file_count": 428,
+      "lean_decl_count": 3716,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2756,6 +2756,23 @@
             "of",
             "twoCellEquiv",
             "exists_edge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean",
+          "decls": [
+            "ofHom",
+            "homFunctor",
+            "postcomposition",
+            "postcomposition_obj",
+            "postcomposition_map",
+            "postcomp_comp_homFunctor",
+            "isEquivalence_postcomposition",
+            "isEquivalence_postcomp",
+            "equivalenceOfRepresentableEquivalence",
+            "equivalenceOfRepresentableEquivalence_hom",
+            "exists_inverse_of_representableEquivalence",
+            "essSurj_of_isBiequivalence"
           ]
         },
         {
