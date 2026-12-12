@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 87,
-      "lean_decl_count": 912,
+      "lean_file_count": 88,
+      "lean_decl_count": 924,
       "rzk_files": [],
       "lean_files": [
         {
@@ -698,6 +698,23 @@
           "decls": [
             "IsWeakHausdorff.prod",
             "IsWeakHausdorff.compactlyGenerated"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/WeakHomotopyEquivalences.lean",
+          "decls": [
+            "zerothHomotopyMap",
+            "zerothHomotopyMap_mk",
+            "zerothHomotopyMap_id",
+            "postcomposeGenLoop",
+            "postcomposeGenLoop_apply",
+            "postcomposeGenLoop_transAt",
+            "homotopyGroupMap",
+            "homotopyGroupMap_mk",
+            "homotopyGroupMap_id",
+            "IsWeakHomotopyEquivalence",
+            "IsWeakHomotopyEquivalence.groupIso",
+            "isWeakHomotopyEquivalence_id"
           ]
         },
         {
