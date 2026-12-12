@@ -154,6 +154,11 @@ lean_refs:
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
   - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
   - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
+  - external/rzk-lean-core/Bridge/RzkBridge/ReedyLocality.lean::smallReedyDisplay_iff_cartesianBisimplex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalCharts.lean::extend_graph
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalTables.lean::ordinalTablePresheaf
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalCodes.lean::RealizedTable.code_injective
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalCodes.lean::RealizedTable.code_extend
   - external/rzk-lean-core/Semantics/Soundness.lean::ModelInterpretation
   - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel
   - external/rzk-lean-core/Semantics/Fundamental.lean::fundamental
@@ -411,6 +416,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #98](https://github.com/higher-category-formalization/rzk-lean-core/pull/98) instantiates earlier ordinary open definitions under locks. Lookup checks the exact judgment, qualified key, valuation and height. The argument checks produce an admissible dependent substitution. Ordered replay retains repeated uses and gives both the ordinary derivation and the bounded locked typing. Introducing the enclosing box requires one more classifier check. Extracting the open definition from source remains separate.
 
 先行する通常の開いた定義をロック下で具体化する。判断、修飾されたキー、レベル評価、高さの一致を調べ、引数の検査から許容される依存代入を構成する。繰り返しの参照を順に記録し、元の導出とロック下での高さ付きの型付けを得る。外側の箱の導入にはその型の分類子も検査する必要がある。ソースから開いた定義を取り出す処理は別に残る。
+
+[Core #99](https://github.com/higher-category-formalization/rzk-lean-core/pull/99) tests relative Reedy fibrancy and strict fiber bounds on the pullbacks of a fixed projection to bisimplices. For κ ≤ μ in the universe of the cells, charts label each small fiber by an initial interval in the ordinal of μ. A classifying map recovers the cuts and graphs exactly. An existing cartesian extension over a mono admits charts preserving that map on the old base. Extending the display itself remains open.
+
+固定した射影の相対 Reedy 条件とファイバーの大きさの上限を、各双単体への引き戻しで判定する。セルと同じ宇宙で κ ≤ μ とし、小さなファイバーに μ の順序数の始切片を使って座標を与える。分類写像から切断点と作用のグラフを復元できる。モノ射に沿う束の延長と引き戻し正方形が既にあれば、元の分類写像を保って座標を延長できる。束自体の延長は未解決。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
