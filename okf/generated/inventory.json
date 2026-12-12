@@ -12560,8 +12560,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 174,
-      "lean_decl_count": 5033,
+      "lean_file_count": 176,
+      "lean_decl_count": 5082,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13726,6 +13726,9 @@
           "decls": [
             "rebox",
             "rebox_sub",
+            "expandPi",
+            "expandPi_sub",
+            "expandPi_typed",
             "EqAt",
             "EqAt.refl",
             "EqAt.typed",
@@ -17063,6 +17066,62 @@
             "stream",
             "constant",
             "bodyCheck"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalPairEta.lean",
+          "decls": [
+            "v",
+            "U",
+            "p",
+            "q",
+            "test",
+            "underFlat",
+            "product",
+            "locals",
+            "crisp",
+            "hidden",
+            "S",
+            "pair",
+            "boxed",
+            "fiber",
+            "dep",
+            "B",
+            "depTy",
+            "repack",
+            "neutral",
+            "singleUnit",
+            "high",
+            "closed",
+            "expanded",
+            "after",
+            "T",
+            "L",
+            "program"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalPiEta.lean",
+          "decls": [
+            "v",
+            "U",
+            "test",
+            "underFlat",
+            "dep",
+            "locals",
+            "expanded",
+            "modes",
+            "crisp",
+            "F",
+            "t",
+            "arrow",
+            "ctx",
+            "ga",
+            "body",
+            "T",
+            "idFn",
+            "high",
+            "after"
           ]
         },
         {
