@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 100,
-      "lean_decl_count": 1045,
+      "lean_file_count": 101,
+      "lean_decl_count": 1056,
       "rzk_files": [],
       "lean_files": [
         {
@@ -653,6 +653,13 @@
             "joinedArrowsEquiv_naturality",
             "appendLast_naturality",
             "sliceFromTerminating_naturality",
+            "fixedRightAt",
+            "ordinaryOvercategoryHomEquiv",
+            "ordinaryOvercategoryAtHomEquiv",
+            "ordinaryOvercategoryHomEquiv_inclLeft",
+            "ordinaryOvercategoryHomEquiv_edge",
+            "ordinaryOvercategoryHomEquiv_symm_naturality",
+            "ordinaryOvercategoryHomEquiv_naturality",
             "nerveSliceSimplexEquiv_naturality",
             "nerveOvercategoryIso",
             "nerveOvercategoryIso_hom_app_forget"
@@ -1455,6 +1462,15 @@
           "path": "external/higher-topos-theory/tests/NerveJoin.lean",
           "decls": [
             "indiscreteCG"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/OrdinaryOvercategory.lean",
+          "decls": [
+            "timesBool",
+            "diagram",
+            "point",
+            "extension"
           ]
         },
         {
