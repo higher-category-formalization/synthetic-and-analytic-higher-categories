@@ -115,6 +115,8 @@ Use [the live queue](https://github.com/higher-category-formalization/synthetic-
 
    - **Two interval sorts** check the directed inclusion into the auxiliary bounded distributive lattice. Inequalities, equalities and directed cover are valid under typed substitutions in each pointwise interpretation with a totally ordered bounded sublattice. The Boolean square separates unrestricted auxiliary cover. Modal integration, naturality and tininess remain open. [rzk-lean-core#50](https://github.com/higher-category-formalization/rzk-lean-core/pull/50)
 
+   - **Ordered modal locks** now check local accessibility across the three layers and reverse directed comparisons. Explicit motives for modal lets distinguish the boxed argument from its content. Admissible substitution respects all future locks and preserves typed head computation. No unrestricted projection of modal sum fields is available. Modal tope entailment, full conversion and stable modal displays remain open. [rzk-lean-core#51](https://github.com/higher-category-formalization/rzk-lean-core/pull/51)
+
    - **Target concrete model** — Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
 3. **Transport Bridge**
