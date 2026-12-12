@@ -1380,8 +1380,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 432,
-      "lean_decl_count": 3764,
+      "lean_file_count": 434,
+      "lean_decl_count": 3781,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3935,6 +3935,19 @@
             "mapsOfEquiv",
             "existsUnique_enrichedExtension",
             "existsUnique_enrichedJoinComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransport.lean",
+          "decls": [
+            "enrichedFunctorTransport",
+            "enrichedFunctorTransport_obj",
+            "enrichedFunctorTransport_map",
+            "enrichedFunctorTransport_id",
+            "enrichedFunctorTransport_comp",
+            "transport",
+            "transportOfPreserves",
+            "existsUnique_transportedSimplicialNerveJoinIso"
           ]
         },
         {
@@ -6899,6 +6912,20 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubcomplexRangePushout.lean",
           "decls": [
             "isPushout_of_range_sup_inf"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean",
+          "decls": [
+            "subdivisionMaximum",
+            "subdivisionLastVertex",
+            "subdivisionLastVertex_apply",
+            "SubdivisionCollapse",
+            "SubdivisionCollapse.restrict",
+            "tail_mem_image",
+            "SubdivisionCollapse.map",
+            "maximum_le_of_tail",
+            "SubdivisionCollapse.lastVertex_eq"
           ]
         },
         {
