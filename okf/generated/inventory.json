@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 109,
-      "lean_decl_count": 1113,
+      "lean_file_count": 111,
+      "lean_decl_count": 1134,
       "rzk_files": [],
       "lean_files": [
         {
@@ -474,6 +474,29 @@
             "simplicialRightConeVertex",
             "simplicialLeftConeVertex_map",
             "simplicialRightConeVertex_map"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricComponents.lean",
+          "decls": [
+            "realizedVertex",
+            "realizedVertex_naturality",
+            "sameComponent",
+            "componentLabel",
+            "realizedLabel",
+            "realizedLabel_vertex",
+            "realizedComponent",
+            "realizedComponent_injective",
+            "realizedComponent_surjective",
+            "realizationComponentEquiv",
+            "realizationComponentEquiv_mk",
+            "realizationComponentEquiv_naturality",
+            "simplicialGeometricWeakEquivalences",
+            "simplicialGeometricWeakEquivalences_invertedBy_components",
+            "bijective_mapπ₀_of_localized_isIso",
+            "IsFullyFaithful",
+            "isFullyFaithful_iff",
+            "IsFullyFaithful.bijective_mapπ₀"
           ]
         },
         {
@@ -1560,6 +1583,14 @@
         {
           "path": "external/higher-topos-theory/tests/RightMappingComparisonImports.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialGeometricComponents.lean",
+          "decls": [
+            "two",
+            "label",
+            "collapse"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialJoin.lean",
