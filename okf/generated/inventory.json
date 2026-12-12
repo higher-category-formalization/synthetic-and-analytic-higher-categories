@@ -12372,8 +12372,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 166,
-      "lean_decl_count": 4856,
+      "lean_file_count": 167,
+      "lean_decl_count": 4868,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14301,6 +14301,7 @@
             "TopeCert",
             "verifyTopeCertNode",
             "verifyTopeCert",
+            "eqLeftTyped",
             "verifyTopeCertNode_sound",
             "verifyTopeCert_sound",
             "verifyTopeCert_sorted",
@@ -15193,6 +15194,7 @@
             "Value.HasSort.fst",
             "Value.HasSort.snd",
             "Value.HasSort.isStar",
+            "Value.HasSort.eta",
             "Value.HasSort.isPoint",
             "Value.map",
             "Value.map_id",
@@ -16086,6 +16088,21 @@
             "named",
             "law",
             "history"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/CubeCompute.lean",
+          "decls": [
+            "Ξ",
+            "u",
+            "v",
+            "i",
+            "j",
+            "p",
+            "laws",
+            "cert",
+            "checked",
+            "σ"
           ]
         },
         {
