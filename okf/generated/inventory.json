@@ -1571,8 +1571,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 469,
-      "lean_decl_count": 4369,
+      "lean_file_count": 470,
+      "lean_decl_count": 4395,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3187,6 +3187,37 @@
             "postcompose_id",
             "postcompose_comp",
             "leibnizMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceComparison.lean",
+          "decls": [
+            "IsSmotheringTwoFunctor",
+            "asObj",
+            "asMap",
+            "endpoint",
+            "ambient",
+            "ambient_eq",
+            "ambient_comp",
+            "transport_hComp",
+            "unit_quasicategory",
+            "IsCast",
+            "unit_cast",
+            "unit_iso",
+            "map_cast",
+            "fiber_eq",
+            "ambient_over",
+            "comparisonHom",
+            "comparisonTwoFunctor",
+            "comparisonTwoFunctor_obj",
+            "comparisonTwoFunctor_map",
+            "comparisonTwoFunctor_local",
+            "comparisonTwoFunctor_map₂",
+            "FullOver",
+            "ambient_fullOver",
+            "comparisonHom_full",
+            "comparisonHom_reflectsIsomorphisms",
+            "comparisonTwoFunctor_isSmothering"
           ]
         },
         {
