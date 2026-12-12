@@ -1571,8 +1571,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 468,
-      "lean_decl_count": 4347,
+      "lean_file_count": 469,
+      "lean_decl_count": 4369,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4232,6 +4232,33 @@
             "rlp_monomorphisms_edgeSourceEvaluation",
             "vertexFiberClass",
             "transportOnEdge_natural"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedEquivalence.lean",
+          "decls": [
+            "precomp",
+            "postcomp",
+            "congr_id",
+            "congr_comp",
+            "map_precomp",
+            "map_postcomp",
+            "map_congr",
+            "FullyFaithful",
+            "homIso",
+            "forgetFullyFaithful",
+            "IsoFromId",
+            "naturality_iff",
+            "IsoFromId.inv_naturality",
+            "IsEquivalence",
+            "iso_first",
+            "IsoFromId.fullyFaithful",
+            "inverseHom",
+            "inverseHom_map",
+            "inverse",
+            "of_fullyFaithful_essSurj",
+            "isEquivalence_iff",
+            "IsEquivalence.forget"
           ]
         },
         {
