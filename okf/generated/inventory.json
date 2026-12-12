@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 391,
-      "lean_decl_count": 3238,
+      "lean_file_count": 392,
+      "lean_decl_count": 3240,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1617,6 +1617,13 @@
             "horizontalColumnFunctors",
             "coherentNerveHorizontalColumnsIso",
             "coherentNerveHorizontalColumnsIso_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentRealizationMonomorphisms.lean",
+          "decls": [
+            "mono_realizedVerticallyDiscreteCounit",
+            "realizedVerticallyDiscreteCounit_categoricalAnodyne_iff_native_homs"
           ]
         },
         {
