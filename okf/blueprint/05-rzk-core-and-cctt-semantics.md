@@ -66,6 +66,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/MixedBottom.lean::Valid.point
   - external/rzk-lean-core/RzkCore/MixedBottom.lean::Valid.probe
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.bottoms
+  - external/rzk-lean-core/RzkCore/Named.lean::Spine.admissible
+  - external/rzk-lean-core/RzkCore/Named.lean::At.typed
+  - external/rzk-lean-core/RzkCore/Named.lean::At.introSafe_iff
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::namedDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Sound.namedTerms
   - external/rzk-lean-core/RzkCore/MixedAdmission.lean::verify_sound
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
   - external/rzk-lean-core/RzkCore/MixedDiscrete.lean::Valid.select
@@ -402,6 +407,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #97](https://github.com/higher-category-formalization/rzk-lean-core/pull/97) checks dependent second projection computation at a common ascribed type. The right endpoint must be the stored field. A first projection step converts the fibers. A type conversion can transport an existing equation, and all intermediate expressions must fit the declared height. Raw comparison is unchanged.
 
 共通の型を指定し、依存対の第2射影の計算を検査する。右辺には格納された成分そのものを要求する。第1射影の計算で両者の型を変換する。既存の等式を別の型へ移すときも中間の式を含めて高さを検査する。直接の比較規則は変更していない。
+
+[Core #98](https://github.com/higher-category-formalization/rzk-lean-core/pull/98) instantiates earlier ordinary open definitions under locks. Lookup checks the exact judgment, qualified key, valuation and height. The argument checks produce an admissible dependent substitution. Ordered replay retains repeated uses and gives both the ordinary derivation and the bounded locked typing. Introducing the enclosing box requires one more classifier check. Extracting the open definition from source remains separate.
+
+先行する通常の開いた定義をロック下で具体化する。判断、修飾されたキー、レベル評価、高さの一致を調べ、引数の検査から許容される依存代入を構成する。繰り返しの参照を順に記録し、元の導出とロック下での高さ付きの型付けを得る。外側の箱の導入にはその型の分類子も検査する必要がある。ソースから開いた定義を取り出す処理は別に残る。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
