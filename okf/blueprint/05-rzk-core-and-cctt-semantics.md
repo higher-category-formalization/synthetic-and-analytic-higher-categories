@@ -71,6 +71,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::Faces.System.common
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::RestrictedCase.plan
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::CommonCase.plan
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::compareBoundary
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::weakenSection
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::invariant
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::BoundaryChange.plan
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -202,6 +206,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #64](https://github.com/higher-category-formalization/rzk-lean-core/pull/64) checks a recOR against a finite restriction. Each branch and prescription pair needs either an equation on the intersection with admission there or a proof of empty intersection. The result retains the full restriction. A common syntactic branch value with ambient typing computes on the joint cover before choosing any guard.
 
 有限個の境界条件を持つ型で recOR を検査する。枝と境界条件の各対について、共通部分での等式とそこでの面の受理証拠、または共通部分が空である証明を求める。結果の型には元の境界条件をすべて残す。全枝の値が構文上同じで元の文脈でも型がつくときは、どの枝が有効かを決める前にその値へ計算できる。
+
+[Core #65](https://github.com/higher-category-formalization/rzk-lean-core/pull/65) compares two finite restrictions at the same underlying type. The source must cover the target prescriptions and agree on every overlap to use a section via an explicit cast. Invariant equality also requires coverage in the other direction.
+
+同じ型に付けた二つの有限な境界指定を比較する。元の指定が移行先の指定を覆い、各共通部分で値が一致すれば、明示的な型変換を通して元の切断を使える。型の等しさを導くときには逆方向の被覆も検査する。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
