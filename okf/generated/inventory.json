@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 81,
-      "lean_decl_count": 878,
+      "lean_file_count": 83,
+      "lean_decl_count": 887,
       "rzk_files": [],
       "lean_files": [
         {
@@ -469,6 +469,20 @@
           "decls": [
             "simplicialJoin_map_mem_range_iff",
             "simplicialJoin_map_mono"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinStructure.lean",
+          "decls": [
+            "simplicialJoin_tensor",
+            "simplicialJoin_leftUnitor",
+            "simplicialJoin_rightUnitor",
+            "simplicialJoinAugmentedStdNatIso",
+            "simplicialJoinAugmentedStdNatIso_of_of",
+            "simplicialJoinAugmentedStdNatIso_empty_left",
+            "simplicialJoinAugmentedStdNatIso_empty_right",
+            "simplicialJoinAugmentedStdNatIso_empty_empty",
+            "quasicategory_simplicialJoin"
           ]
         },
         {
@@ -1276,6 +1290,10 @@
             "lift",
             "underRestriction"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialJoinStructure.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialOvercategories.lean",
