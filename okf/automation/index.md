@@ -24,10 +24,12 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 ## Documents
 
 - [Planning the Main Blueprint and Cross-Lane Issues](issue-planning.md) — Dot's rules for drafting milestones, assigning prerequisites across lanes, and tracking shared book and paper dependencies.
-- [Copy-Paste LLM Prompts (Orchestrator, Workers, Reviewer, Integrator, Intake & Scout)](prompts.md) — Canonical English prompt templates for launching agents, human-to-issue intake, and literature scouting.
+- [Copy-Paste LLM Prompts (Issue Worker, Reviewer, Integrator, Intake & Scout)](prompts.md) — Canonical English prompt templates for launching agents, human-to-issue intake, and literature scouting.
 - [Parallel Multi-Lane Workflow & GitHub Issues Protocol](parallel-workflow.md) — Lanes A–E, issue labels, claim/lease rules, worktree isolation, and the 6-step Work Unit lifecycle.
 - [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) — Independent reviewer persona, 5 adversarial attack vectors, non-trivial witness checks, verdicts, and human escalation criteria.
 - [Mechanical Verification Gates & Prior-Art Audit](verification-gates.md) — Per-lane automated checks (`rzk typecheck`, `lake build`, `#print axioms`, `check_okf.py`) and external reuse audit rules.
+
+Start with [one Hub Issue](prompts.md#1-run-one-hub-issue). Before dispatch, check the [contributor inbox](parallel-workflow.md#contributor-inbox) and outstanding integrations.
 
 ## Cycle Logs
 

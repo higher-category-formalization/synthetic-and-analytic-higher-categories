@@ -26,7 +26,9 @@ rzk typecheck
 - Formatting matches repository conventions (`.editorconfig` / `.prettierrc.json` if present).
 - Never inject OKF YAML frontmatter into `.rzk.md` files.
 
-## Lane B — Analytic Lean (`lean-formalizations`)
+## Lane B — Analytic Lean (`lean-formalizations`, `higher-topos-theory`)
+
+For Book work follow the [Book checks](../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
 
 ```sh
 lake build
@@ -47,6 +49,8 @@ lake build
 - **Strict `RzkCore` purity**: zero `import Mathlib` anywhere under `RzkCore/` (enforces fast iteration and minimal TCB).
 - **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../open-problems/normalization-and-tope-conversion.md)).
 - Verify `#print axioms` on soundness theorems (`verifyTopeCert_sound`, future `verify_sound`, `IsSoundModel` instances).
+
+For Bridge changes build both the root and downstream Bridge package with their respective locks.
 
 ## Lanes D & E — OKF Hub (`synthetic-and-analytic-higher-categories`)
 

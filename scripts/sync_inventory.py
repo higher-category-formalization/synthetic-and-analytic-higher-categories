@@ -37,7 +37,7 @@ def scan_repo(repo_dir: pathlib.Path) -> Dict[str, Any]:
     rzk_decl_count = 0
     lean_decl_count = 0
 
-    for p in sorted(repo_dir.rglob("*.rzk.md")):
+    for p in sorted(repo_dir.rglob("*.rzk.md"), key=lambda p: p.parts):
         if any(part in p.parts for part in (".git", "dependencies", "node_modules")):
             continue
         text = p.read_text(encoding="utf-8", errors="replace")
@@ -51,7 +51,7 @@ def scan_repo(repo_dir: pathlib.Path) -> Dict[str, Any]:
             }
         )
 
-    for p in sorted(repo_dir.rglob("*.lean")):
+    for p in sorted(repo_dir.rglob("*.lean"), key=lambda p: p.parts):
         if any(part in p.parts for part in (".git", ".lake", "node_modules")):
             continue
         text = lean_code(p.read_text(encoding="utf-8", errors="replace"))

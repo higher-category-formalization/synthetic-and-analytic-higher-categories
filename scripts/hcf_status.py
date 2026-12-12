@@ -124,14 +124,14 @@ def main() -> int:
     p_claim.add_argument("--issue", type=int, default=None)
     p_claim.add_argument("--branch", default=None)
     p_claim.add_argument("--summary", default=None)
-    p_claim.add_argument("--ttl", type=int, default=7200, help="Lease TTL in seconds (default 7200)")
+    p_claim.add_argument("--ttl", type=int, default=14400, help="Lease TTL in seconds (default 14400)")
 
     p_renew = sub.add_parser("renew", help="Heartbeat/extend an active lease")
     p_renew.add_argument("--id", required=True)
     p_renew.add_argument("--agent", required=True)
     p_renew.add_argument("--branch", default=None)
     p_renew.add_argument("--summary", default=None)
-    p_renew.add_argument("--ttl", type=int, default=7200)
+    p_renew.add_argument("--ttl", type=int, default=14400)
 
     p_rel = sub.add_parser("release", help="Release an active lease")
     p_rel.add_argument("--id", required=True)

@@ -59,7 +59,8 @@ def member(project, item, children):
         return True
     if project == 31 and ("BR-" in title or item["number"] == 5):
         return True
-    if project == 580 and (item["number"] == 13 or "HTT integration" in title):
+    # Reviewed Book consumers predating the standard parent line.
+    if project == 580 and (item["number"] in {13, 1071, 1072, 1076} or "HTT integration" in title):
         return True
     # Read declared parents only. Later mentions of readers or examples do not
     # assign a task to every tracker they name.
@@ -119,6 +120,8 @@ def collect(get=github, now=None):
 
     lanes = {key: dict.fromkeys((*STATES, "day", "week"), 0) for key in LANES}
     notes = []
+    unmatched = []
+    paused_ready = []
     for num, item in sorted(issues.items()):
         tags = labels(item)
         if "kind:work-unit" not in tags:
@@ -140,9 +143,15 @@ def collect(get=github, now=None):
             raise ValueError(f"Review workflow state for #{num}")
         state = status[0]
         lanes[lane][state] += 1
+        matched = []
         for n, group in parents.items():
             if member(int(n), item, children[int(n)]):
                 group[state].append(num)
+                matched.append(int(n))
+        if not matched:
+            unmatched.append(num)
+        if state == "ready" and any(n in PAUSES for n in matched):
+            paused_ready.append(num)
 
         if lane == "core" and item["comments"]:
             for comment in pages(f"issues/{num}/comments", get):
@@ -154,7 +163,8 @@ def collect(get=github, now=None):
                     title = re.sub(r"[^\w ·,.!?()’'–+⁻¹≥≤∞=→↔∏ΣΠ-]", " ", title)
                     notes.append([num, int(comment["id"]), " ".join(title.split())[:180]])
 
-    return {"as_of": end.isoformat(), "lanes": lanes, "projects": parents, "astra": notes}
+    return {"as_of": end.isoformat(), "lanes": lanes, "projects": parents, "astra": notes,
+            "unmatched": unmatched, "paused_ready": paused_ready}
 
 
 def link(n):
@@ -180,6 +190,10 @@ def render(data):
         row = data["lanes"][key]
         values = " | ".join(str(row[k]) for k in (*STATES, "day", "week"))
         lines.append(f"| [{name}]({URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit) | {values} |")
+    for key, heading in (("unmatched", "Outside the five tracker lists"),
+                         ("paused_ready", "Ready label on a paused project — check before claiming")):
+        if data.get(key):
+            lines.extend(["", f"**{heading}** " + ", ".join(map(link, data[key]))])
     lines += ["", "### Long-term projects", "",
               "Parent checkboxes describe different goals. They do not affect the roadmap score. "
               "Linked work may serve multiple projects. Check current handoffs before claiming a unit. The [snapshot](issue-progress.json) includes all matched issue numbers.", "",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T15:48:26+00:00",
+  "as_of": "2026-12-12T16:41:13+00:00",
   "lanes": {
     "rzk": {
       "ready": 1,
@@ -10,11 +10,11 @@
       "week": 114
     },
     "lean": {
-      "ready": 1,
+      "ready": 2,
       "claimed": 1,
       "in-review": 3,
       "blocked": 1,
-      "day": 223,
+      "day": 213,
       "week": 691
     },
     "core": {
@@ -22,7 +22,7 @@
       "claimed": 1,
       "in-review": 1,
       "blocked": 13,
-      "day": 49,
+      "day": 44,
       "week": 50
     },
     "blueprint": {
@@ -30,7 +30,7 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 7,
+      "day": 6,
       "week": 12
     },
     "integrator": {
@@ -142,9 +142,15 @@
     },
     "580": {
       "progress": "3/6 migration steps checked",
-      "ready": [],
+      "ready": [
+        1076,
+        1080
+      ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1071,
+        1072
+      ],
       "blocked": [],
       "discrepancies": []
     }
@@ -205,5 +211,10 @@
       7630653028,
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
-  ]
+  ],
+  "unmatched": [
+    2,
+    725
+  ],
+  "paused_ready": []
 }

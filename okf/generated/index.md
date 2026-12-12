@@ -5,7 +5,7 @@ description: Mechanically extracted file and declaration counts across all mount
 tags:
   - generated
   - inventory
-updated: "2026-12-12"
+updated: "2026-12-13"
 ---
 
 # Auto-Generated Declaration Inventory

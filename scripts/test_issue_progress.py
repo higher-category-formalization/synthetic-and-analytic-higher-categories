@@ -36,6 +36,14 @@ def read(opened=(), closed=(), comments=()):
 
 
 class QueueTest(unittest.TestCase):
+    def test_unmatched_and_paused(self):
+        snap = read([unit(2, "lean", "Standalone"), unit(549, name="HA-W2"),
+                     dict(unit(8, "lean", "Shared"), body="Part of #580 · #31")])
+        self.assertEqual(snap["unmatched"], [2])
+        self.assertEqual(snap["paused_ready"], [549])
+        self.assertEqual(snap["projects"]["580"]["ready"], [8])
+        self.assertIn("Outside the five tracker lists", "\n".join(queue.render(snap)))
+
     def test_reopened_shared_units_aliases_and_pauses(self):
         a = unit(69, tags=("track:03-htt", "track:03-presentability"))
         b = unit(170, tags=("track:03-presentability",))
