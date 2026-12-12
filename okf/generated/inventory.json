@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 101,
-      "lean_decl_count": 1056,
+      "lean_file_count": 103,
+      "lean_decl_count": 1059,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1330,6 +1330,12 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/StrongFinality.lean",
+          "decls": [
+            "isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberHomotopy.lean",
           "decls": [
             "simplicialUndercategoryChange_comp",
@@ -1563,6 +1569,13 @@
             "inclusion",
             "in_range",
             "leg"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/StrongFinality.lean",
+          "decls": [
+            "vertex",
+            "point"
           ]
         }
       ]
