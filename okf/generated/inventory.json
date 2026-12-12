@@ -1380,8 +1380,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 434,
-      "lean_decl_count": 3781,
+      "lean_file_count": 435,
+      "lean_decl_count": 3795,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2733,6 +2733,25 @@
             "categoricalEquivalence_unionOfCoherentContraction",
             "categoricalAnodyneExtensions_pushoutProduct_of_coherentContraction",
             "categoricalAnodyneExtensions_coherentSource_pushoutProduct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean",
+          "decls": [
+            "liftAdjunction",
+            "map₂_liftAdjunction_unit",
+            "map₂_liftAdjunction_counit",
+            "mapAdjunction_liftAdjunction",
+            "liftAdjunction_mapAdjunction",
+            "fullyFaithful_mapFunctor",
+            "reflectAdjunction",
+            "adjunctionEquiv",
+            "mapAdjunction_reflectAdjunction",
+            "reflectAdjunction_unit",
+            "reflectAdjunction_counit",
+            "nonempty_adjunction_iff",
+            "rowZero_nonempty_adjunction_iff",
+            "coherentNerve_nonempty_adjunction_iff"
           ]
         },
         {
