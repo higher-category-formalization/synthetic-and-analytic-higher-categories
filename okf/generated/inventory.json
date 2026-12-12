@@ -11848,8 +11848,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 139,
-      "lean_decl_count": 3928,
+      "lean_file_count": 140,
+      "lean_decl_count": 3950,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13137,6 +13137,25 @@
             "Resolved",
             "Resolved.Output",
             "elaborateMatch"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/PointReplay.lean",
+          "decls": [
+            "History",
+            "symbols",
+            "symbols_iff",
+            "Report",
+            "fresh",
+            "locals",
+            "Accepted",
+            "exactInstall",
+            "run",
+            "run_sound",
+            "Report.value",
+            "Accepted.exact",
+            "Accepted.compute",
+            "Accepted.permute"
           ]
         },
         {
@@ -16136,6 +16155,14 @@
             "bitScope",
             "inferredBit",
             "computeBit",
+            "ordinary",
+            "first",
+            "firstUse",
+            "history",
+            "ind",
+            "recEntry",
+            "replay",
+            "summary",
             "circle",
             "hit",
             "G",

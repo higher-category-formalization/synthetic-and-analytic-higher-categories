@@ -81,6 +81,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/PatternCompilation.lean::checkSpine
   - external/rzk-lean-core/RzkCore/ShapeReplay.lean::ShapeMatch
   - external/rzk-lean-core/RzkCore/FullVerify.lean::Rule.references
+  - external/rzk-lean-core/RzkCore/PointReplay.lean::run_sound
+  - external/rzk-lean-core/RzkCore/PointReplay.lean::Accepted.compute
+  - external/rzk-lean-core/RzkCore/PointReplay.lean::Accepted.permute
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -228,6 +231,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #69](https://github.com/higher-category-formalization/rzk-lean-core/pull/69) checks a resolved Shape match at a supplied point. The family and method must refer to the exact earlier instances under the generic guard. Typing records both as proof dependencies. Point computation records both as conversion dependencies. Matching a neutral subject remains open.
 
 図形の点を指定した場合、分岐に書かれた型族とメソッドを、一般の点の条件の下で先に検査した宣言のインスタンスと照合する。型付けでは両方を証明の依存先に、点での計算では変換の依存先に記録する。対象が中立項のままの照合は未解決である。
+
+[Core #70](https://github.com/higher-category-formalization/rzk-lean-core/pull/70) replays an ordinary point match after a closed declaration history. With the resolved instance and typed methods supplied, it checks the generated eliminator and reports the selected methods in constructor order. Permuting whole arms of two accepted matches changes neither the report of methods nor the resulting function. Recursive families follow the corrected namespace at 575d595.
+
+型付け済みのメソッドと解決済みのインスタンスを入力に、外部仮定なしで検査した宣言列に続く通常の点構成子の照合を扱う。生成された除去則を検査し、使用したメソッドを構成子の順に報告する。分岐を丸ごと並べ替えた両方の照合が通れば、メソッドの列と得られる関数は変わらない。再帰的な族の生成名は修正版 575d595 に従う。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
