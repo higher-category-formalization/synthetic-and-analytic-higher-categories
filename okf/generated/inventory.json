@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 111,
-      "lean_decl_count": 1134,
+      "lean_file_count": 113,
+      "lean_decl_count": 1154,
       "rzk_files": [],
       "lean_files": [
         {
@@ -606,6 +606,29 @@
             "simplicialJoinAugmentedStdNatIso_empty_right",
             "simplicialJoinAugmentedStdNatIso_empty_empty",
             "quasicategory_simplicialJoin"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialLocalizedVertices.lean",
+          "decls": [
+            "segment",
+            "segment_continuous",
+            "groups_of_contraction",
+            "realizedSimplexGroups",
+            "simplicialGeometricWeakEquivalences_stdSimplex",
+            "firstVertex",
+            "localized_into_stdSimplex",
+            "localized_edge",
+            "localizedComponent",
+            "localizedComponent_injective",
+            "localizedComponent_naturality",
+            "localizedComponent_surjective",
+            "localizedSimplexEquiv",
+            "localizedSimplexEquiv_mk",
+            "localizedSimplexEquiv_vertex",
+            "localizedSimplexEquiv_naturality",
+            "localizedSimplexEquiv_precomp",
+            "localizedSimplexEquiv_map"
           ]
         },
         {
@@ -1632,6 +1655,13 @@
         {
           "path": "external/higher-topos-theory/tests/SimplicialJoinStructure.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialLocalizedVertices.lean",
+          "decls": [
+            "two",
+            "Q"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialOvercategories.lean",
