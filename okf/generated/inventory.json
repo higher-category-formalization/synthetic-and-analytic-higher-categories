@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 426,
-      "lean_decl_count": 3699,
+      "lean_file_count": 427,
+      "lean_decl_count": 3704,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4737,6 +4737,16 @@
             "inverted_colimMap_of_mono",
             "isIso_toKanHomotopyCategory_map_colimMap_of_sequence",
             "isIso_toKanHomotopyCategory_map_of_isColimit_sequence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexTests.lean",
+          "decls": [
+            "mono_map_sigmaMap",
+            "kanTest_coproduct",
+            "emptyInclusion",
+            "kanTest_skeleton",
+            "isIso_toKanHomotopyCategory_map_iff_simplex_tests"
           ]
         },
         {
