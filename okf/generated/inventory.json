@@ -1891,8 +1891,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 487,
-      "lean_decl_count": 4659,
+      "lean_file_count": 488,
+      "lean_decl_count": 4672,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3261,6 +3261,24 @@
             "rightFactor_whisker",
             "restrictLeft",
             "restrictRight"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionPreservesLimits.lean",
+          "decls": [
+            "right_congr",
+            "left_congr",
+            "right_paste",
+            "left_paste",
+            "mapRight",
+            "mapLeft",
+            "imageBase",
+            "mapCone",
+            "mapCocone",
+            "mapCone_eq",
+            "mapCocone_eq",
+            "IsLimit.mapRightAdjoint",
+            "IsColimit.mapLeftAdjoint"
           ]
         },
         {
