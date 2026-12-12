@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 113,
-      "lean_decl_count": 1154,
+      "lean_file_count": 115,
+      "lean_decl_count": 1178,
       "rzk_files": [],
       "lean_files": [
         {
@@ -649,6 +649,24 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialNerveFibrations.lean",
           "decls": [
             "simplicialNerveMap_innerFibration"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialOrdinaryAction.lean",
+          "decls": [
+            "localizedSimplexProduct",
+            "localizedSimplexProduct_apply",
+            "localizedSimplexProduct_symm_mk",
+            "localizedHomEquiv",
+            "localizedHomEquiv_homMk",
+            "localizedHomEquiv_id",
+            "localizedHomEquiv_comp",
+            "localizedHomEquiv_map",
+            "IsEssentiallySurjective",
+            "mk_eq_iff_joined",
+            "composite_eq_id_iff",
+            "isEssentiallySurjective_iff",
+            "IsFullyFaithful.isEquivalence_iff"
           ]
         },
         {
@@ -1661,6 +1679,22 @@
           "decls": [
             "two",
             "Q"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialOrdinaryAction.lean",
+          "decls": [
+            "I",
+            "v",
+            "turn",
+            "mul",
+            "mul_left",
+            "mul_right",
+            "mul_assoc",
+            "F",
+            "segment",
+            "reach",
+            "point"
           ]
         },
         {
