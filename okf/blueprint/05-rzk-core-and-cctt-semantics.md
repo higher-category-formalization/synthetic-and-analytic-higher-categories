@@ -315,6 +315,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 
 通常の依存和の η 則では、定義域とその上の型族が整形式であることを確認し、型検査した同じ項から両方の射影を取って対を復元する。変換に使った宣言の重複と順序も保持する。射影の β 則だけでは射影が等しい別の要素が存在し得るため、初期健全性定理には、有界な許容型族の依存和の要素に対する復元則 `ProductComparison.sigma` を追加した。Reedy モデルでの実現は #703 に残る。
 
+[Core #84](https://github.com/higher-category-formalization/rzk-lean-core/pull/84) maps the 17 profile rows in #682 and the separate options entry to the pinned grammar. The [audit](https://github.com/higher-category-formalization/rzk-lean-core/blob/main/tests/soundness/README.md#checking-the-pinned-profile) checks 122 primary productions and 47 aliases, representative Lean declaration kinds and registered controls. The paired matrix checks first diagnostics separately. The release fails early on unsupported sharp matching in the generated-name fixtures. Only the corrected pin tests the collisions. The inventory records gaps in source correspondence and models.
+
+#682 の17項目とオプションを固定版の文法に対応付けた。文法規則122件と別名47件、代表的な Lean 宣言の種類と検証例の登録を確認する。最初のエラーの内容と位置は別に実行して照合する。生成名の検証例では、旧版は未対応の sharp 照合で先に止まり、修正版だけが名前の衝突を検査する。原文との対応やモデルに残る課題も記録している。
+
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
 共終性と正方形の完全性の証明で、証人をスキーマ引数として直接渡し、定理の仮定を保ったまま6件の警告を解消した。上流の sHoTT の4件については、定義域との共通部分が指定されたホーンの面と両脚の共有頂点をそれぞれ選ぶことを確認した。
