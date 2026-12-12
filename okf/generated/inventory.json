@@ -1572,7 +1572,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 468,
-      "lean_decl_count": 4345,
+      "lean_decl_count": 4347,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5695,6 +5695,8 @@
             "pointMap",
             "pathTarget_naturality",
             "basedLoopDiagramObjIso",
+            "basedLoopDiagramObjIso_onCylinder",
+            "basedLoopDiagram_map_onCylinder",
             "kanDiagram",
             "kanDiagramMap",
             "isoOfPointwiseHomotopyInverses",
