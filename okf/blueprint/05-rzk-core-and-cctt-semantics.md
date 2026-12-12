@@ -63,6 +63,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
   - external/rzk-lean-core/RzkCore/MixedAdmission.lean::Valid.admitted
+  - external/rzk-lean-core/RzkCore/MixedBottom.lean::Valid.point
+  - external/rzk-lean-core/RzkCore/MixedBottom.lean::Valid.probe
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.bottoms
   - external/rzk-lean-core/RzkCore/MixedAdmission.lean::verify_sound
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
   - external/rzk-lean-core/RzkCore/MixedReplay.lean::run_sound
@@ -372,6 +375,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #93](https://github.com/higher-category-formalization/rzk-lean-core/pull/93) checks the original faces of a binary ordered split. Each face needs a point in the premise, unless the premise is provably contradictory after forgetting local sharp assumptions. The two points can differ. The guard projection alone still permits empty faces in synthetic covers. General contradiction search remains open.
 
 順序付きの二分岐では、それぞれの面が前提と交わる点を検査する。両者は別の点でもよい。局所的な sharp 仮定を除いても前提が矛盾すると証明できる場合は、点を要求しない。被覆だけを検査する内部の規則では空の面も許す。一般の矛盾探索は未完。
+
+[Core #94](https://github.com/higher-category-formalization/rzk-lean-core/pull/94) checks empty elimination under locks. A local sharp hypothesis remains hidden. An outer sharp contradiction can contribute after the appropriate lock. Structural proofs of bottom or direct endpoint clashes rule out points of mixed interval models and nonempty Boolean probes. The target must still be well formed at the declared height. If a hidden bottom precedes a visible clash, Lean follows the corrected pin. The release drops that clash. A model of modal terms remains open.
+
+ロック下での空の除去を検査する。局所的な sharp 仮定は見えないままだが、外側の sharp 付きの矛盾は適切なロックの下で使える。偽または異なる端点の等式から、混合区間モデルの点と空でないブール値のプローブでの矛盾を証明する。結果型には指定した高さでの型形成を要求する。見えない偽が先に来ると旧版は後続の端点の矛盾を見落とすが、Lean は修正版に従う。モーダルな項のモデルは未完。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 

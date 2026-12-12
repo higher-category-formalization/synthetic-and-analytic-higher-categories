@@ -12560,8 +12560,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 172,
-      "lean_decl_count": 5004,
+      "lean_file_count": 174,
+      "lean_decl_count": 5033,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13458,6 +13458,23 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/MixedBottom.lean",
+          "decls": [
+            "Bottom",
+            "Refutes",
+            "refute",
+            "atPoint",
+            "Refutes.point",
+            "Refutes.probe",
+            "Valid",
+            "Valid.scoped",
+            "Valid.point",
+            "Valid.probe",
+            "verify",
+            "verify_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/MixedCover.lean",
           "decls": [
             "Branch",
@@ -13901,6 +13918,7 @@
             "CheckedAt.project",
             "Command.localValid",
             "CheckedAt.localValid",
+            "CheckedAt.bottoms",
             "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
@@ -16901,6 +16919,27 @@
             "ann",
             "L",
             "stream"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalBottom.lean",
+          "decls": [
+            "diagnostic",
+            "base",
+            "live",
+            "modes",
+            "tagged",
+            "clash",
+            "reverseClash",
+            "branches",
+            "condition",
+            "ctx",
+            "dependent",
+            "discard",
+            "L",
+            "program",
+            "result",
+            "failure"
           ]
         },
         {
