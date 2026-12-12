@@ -12121,8 +12121,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 154,
-      "lean_decl_count": 4477,
+      "lean_file_count": 155,
+      "lean_decl_count": 4528,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13339,6 +13339,11 @@
             "Lookup.pathUse",
             "Command.pathUse",
             "pathDependencies",
+            "ShapeUse",
+            "Lookup.shapeUse",
+            "Command.shapeUse",
+            "shapeDependencies",
+            "CheckedAt.shapeTerms",
             "CheckedAt.pathTerms",
             "CheckedAt.project",
             "CheckedAt.splits",
@@ -13351,7 +13356,31 @@
             "execute",
             "Sound",
             "run",
-            "run_sound"
+            "run_sound",
+            "Sound.shapeTerms"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/OrderedShape.lean",
+          "decls": [
+            "values",
+            "bounds",
+            "bounds_agree",
+            "Block",
+            "Entry",
+            "separate",
+            "Error",
+            "install",
+            "installed",
+            "Use",
+            "Use.family",
+            "Use.method",
+            "Use.dependencies",
+            "resolves",
+            "resolved",
+            "agrees",
+            "Applied",
+            "applyAt"
           ]
         },
         {
@@ -16625,7 +16654,34 @@
             "accepted",
             "single",
             "other",
-            "aliasM"
+            "aliasM",
+            "L",
+            "header",
+            "put",
+            "useValue",
+            "useBeta",
+            "get",
+            "step",
+            "diag",
+            "wrongF",
+            "wrongM",
+            "pointBlock",
+            "stream",
+            "limits",
+            "block",
+            "diagnostic",
+            "pointBlock",
+            "cubeBlock",
+            "indexBlock",
+            "pathBlock",
+            "installed",
+            "coexists",
+            "generated",
+            "earlier",
+            "contextUse",
+            "instanceAt",
+            "finite",
+            "atBounds"
           ]
         },
         {
