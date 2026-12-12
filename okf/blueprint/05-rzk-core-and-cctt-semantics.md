@@ -154,6 +154,11 @@ lean_refs:
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
   - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
   - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalSplit.lean::ordinalComprehension
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalSections.lean::sections_reindex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalSections.lean::sections_lift
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalHierarchy.lean::decode_lower
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalHierarchy.lean::decoded
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean::ordinalInclusion_comp
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean::ordinalInclusion_isPullback
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalSelected.lean::ordinalDecode_classify
@@ -438,6 +443,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #101](https://github.com/higher-category-formalization/rzk-lean-core/pull/101) lifts codes at a common ambient bound μ while preserving the decoded table. The generic projections form a pullback. For infinite κ the number of codes in each bidegree is at most 2^κ, independently of μ. Given 2^κ < ν ≤ μ and the display extension property at κ, the lower classifier has a code at ν. Choosing its charts once gives the same decoded table at all such higher levels. The cardinal estimate does not use the extension property.
 
 共通の上限 μ を固定してコードを持ち上げると、復号した表は変わらず、汎用の射影は引き戻し正方形をなす。無限基数 κ に対し各双次数のコード数は μ によらず 2^κ 以下である。2^κ < ν ≤ μ と κ での束の延長条件を仮定すると、下位の分類空間を ν で分類できる。座標を一度だけ選ぶことで、どの上位レベルで復号しても同じ表を得る。濃度の評価には延長条件を使わない。
+
+[Core #102](https://github.com/higher-category-formalization/rzk-lean-core/pull/102) constructs a finite stack of universes on the split category of selected ordinal tables. Codes are actual sections. Given an extension property at each infinite level κ, with 2^κ strictly below every later level and the ambient bound, the construction supplies DecodedUniverses for any shape and restriction layer on that category. The height-two test assumes the two extension properties. It lifts a singleton code, decodes the lower universe after substitution and rules out a successor above the top. Existence of extensions and the concrete shape layer remain open.
+
+選んだ順序数の表による分裂内包圏で、実際の切断をコードとする有限の宇宙階層を構成する。各レベルの無限基数 κ で束の延長条件を仮定し、2^κ が後続の各レベルと共通の上限を厳密に下回るとする。この圏に形状と制限の構造を与えれば DecodedUniverses が得られる。高さ2のテストでは両レベルで延長条件を仮定し、1点の族のコードを持ち上げ、代入後に下位宇宙を復号し、最上位に後続がないことを確認した。延長の存在と具体的な形状の実装は未解決。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
