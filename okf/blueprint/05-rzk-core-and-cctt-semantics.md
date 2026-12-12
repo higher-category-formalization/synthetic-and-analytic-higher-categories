@@ -240,9 +240,13 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 
 依存関数の適用を比較する際、関数同士と引数同士の等しさに加えて、右の結果型から左の結果型への等しさを共通の宇宙で検査する。結果型が構文上異なる場合には、項を変更せず左の型に移せることも要求する。通常の項とキューブの代入および基本補題を、モデルへの仮定を増やさずに証明した。
 
-[Core #72](https://github.com/higher-category-formalization/rzk-lean-core/pull/72) compares first and second projections of equal terms at the same dependent sum. For second projections the right fiber must equal the left at a common classifier. Changing fibers requires a permitted target for unchanged-term transport. For example, this step still excludes distinct projection-headed fibers in the sum of pairs (A, a) with a : A.
+[Core #72](https://github.com/higher-category-formalization/rzk-lean-core/pull/72) compares first and second projections of equal terms at the same dependent sum. For second projections the right fiber must equal the left at a common classifier. Changing fibers requires a permitted target for unchanged-term transport.
 
-同じ依存和で等しい項の第1射影と第2射影を比較できる。第2射影では、右のファイバーと左のファイバーの等しさを同じ宇宙で確認する。ファイバーを変更するには、項を変えずに移せる型であることが必要になる。この段階では、型 A とその要素 a の組で、第1射影そのものが異なるファイバーとなる場合は扱えない。
+同じ依存和で等しい項の第1射影と第2射影を比較できる。第2射影では、右のファイバーと左のファイバーの等しさを同じ宇宙で確認する。ファイバーを変更するには、項を変えずに移せる型であることが必要になる。
+
+[Core #73](https://github.com/higher-category-formalization/rzk-lean-core/pull/73) checks both written pairs at one sum and compares their second components in the left fiber. Both projections now support unchanged-term transport. In particular, the checker can compare second projections when a pair consists of a type and an element of that type. A proof at the wrong fiber still fails.
+
+同じ依存和に属する二つの組について、各組の型を確認し、第2成分同士を左のファイバーで比較する。第1射影と第2射影のどちらを先頭とする型にも項を変えずに移せるので、型とその要素からなる組の第2射影も比較できる。右のファイバーだけで成り立つ等式を左のファイバーで使うことはできない。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
