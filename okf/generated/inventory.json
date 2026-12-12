@@ -6856,8 +6856,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 219,
-      "rzk_decl_count": 1996,
+      "rzk_file_count": 220,
+      "rzk_decl_count": 2018,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -8406,6 +8406,34 @@
             "is-equiv-endpoint-join-inr-empty",
             "iff-endpoint-join-right-unit",
             "iff-endpoint-join-left-unit"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/81e-endpoint-join-pushouts.rzk.md",
+          "title": "Pushouts of endpoint joins",
+          "decls": [
+            "pushout-at-index",
+            "pushout-of-total-spaces",
+            "include-indexed-left",
+            "include-indexed-right",
+            "include-indexed-glue",
+            "separate-pushout-index",
+            "separate-pushout-index-path",
+            "equiv-cocones-on-indexed-spans",
+            "is-equiv-separate-pushout-index",
+            "indexed-pushout-comparison",
+            "indexed-pushout-glue",
+            "total-pushout-comparison",
+            "total-pushout-comparison-factors",
+            "iff-total-pushout-comparison",
+            "endpoint-join-map-at",
+            "pushout-glue-on-functions",
+            "fixed-left-join-glue-at",
+            "fixed-left-join-pushout-comparison",
+            "iff-fixed-left-join-preserves-pushout",
+            "fixed-right-join-glue-at",
+            "fixed-right-join-pushout-comparison",
+            "iff-fixed-right-join-preserves-pushout"
           ]
         },
         {
