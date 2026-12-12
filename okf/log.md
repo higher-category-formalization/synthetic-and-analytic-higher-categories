@@ -773,3 +773,4 @@ updated: "2026-12-12"
 - Extended the natural comparison between joins and ordered sums of standard simplices to all augmented ordinals, including maps out of empty blocks (HTT Definition 1.2.8.1). [lean-formalizations#483](https://github.com/higher-category-formalization/lean-formalizations/pull/483)
 - Record typed restriction comparison at a generic guarded point. [rzk-lean-core#48](https://github.com/higher-category-formalization/rzk-lean-core/pull/48)
 - Record unindexed path methods and propositional computation types. [rzk-lean-core#49](https://github.com/higher-category-formalization/rzk-lean-core/pull/49)
+- Characterized categorical anodyne extensions by full restriction lifting into quasicategories and proved that the actual transposed coherent-nerve matching maps are categorical fibrations. [lean-formalizations#484](https://github.com/higher-category-formalization/lean-formalizations/pull/484)
