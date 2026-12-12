@@ -1326,8 +1326,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 414,
-      "lean_decl_count": 3567,
+      "lean_file_count": 415,
+      "lean_decl_count": 3581,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6103,6 +6103,25 @@
             "fill_mixed",
             "fill_over_interval",
             "quasicategory_simplicialJoin"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinRecognition.lean",
+          "decls": [
+            "UniqueMixedSimplices",
+            "RespectsPure",
+            "RespectsPure.precomp",
+            "respectsPure_splice",
+            "disjoint_blocks",
+            "UniqueMixedSimplices.simplex",
+            "UniqueMixedSimplices.extension",
+            "UniqueMixedSimplices.extension_spec",
+            "simplex_ext",
+            "UniqueMixedSimplices.existsUnique",
+            "endpoint_mixed",
+            "injective_extension",
+            "UniqueMixedSimplices.surjective_extension",
+            "UniqueMixedSimplices.isIso"
           ]
         },
         {
