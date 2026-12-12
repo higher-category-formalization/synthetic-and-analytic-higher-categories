@@ -1555,8 +1555,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 463,
-      "lean_decl_count": 4245,
+      "lean_file_count": 464,
+      "lean_decl_count": 4257,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4736,6 +4736,23 @@
             "leftFibrations_terminal_iff_kanComplex",
             "toEdgeHomotopyCategory",
             "kanComplex_iff_quasicategory_and_isGroupoid"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackComparison.lean",
+          "decls": [
+            "hom_ext_of_isPullback_cat",
+            "IsSmothering",
+            "bijective_obj",
+            "comparison",
+            "comparison_fst",
+            "comparison_snd",
+            "LiftPair",
+            "full",
+            "reflectsIsomorphisms",
+            "bijective_and_isSmothering",
+            "comparison_isSmothering",
+            "pullbackComparison_hoFunctor_isSmothering"
           ]
         },
         {
