@@ -9800,8 +9800,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 72,
-      "lean_decl_count": 1574,
+      "lean_file_count": 76,
+      "lean_decl_count": 1662,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10429,6 +10429,40 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/SourceReplay.lean",
+          "decls": [
+            "Origin",
+            "Template",
+            "Plan",
+            "Entry",
+            "Entry.goal",
+            "Entry.use",
+            "Entry.footprint",
+            "signature",
+            "Entry.instanceData",
+            "Entry.declaration",
+            "locate",
+            "lookupName",
+            "slots",
+            "instantiate",
+            "rootName",
+            "Request",
+            "prepare",
+            "Recorded",
+            "recording",
+            "Request.entries",
+            "Request.submissions",
+            "audit",
+            "Report",
+            "report",
+            "Entry.report",
+            "matchesReports",
+            "accepts",
+            "accepts_sound",
+            "exact_replay"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/Syntax.lean",
           "decls": [
             "Modality",
@@ -10918,7 +10952,40 @@
             "submitted",
             "valid",
             "interpreted",
-            "fromParsedClaim"
+            "fromParsedClaim",
+            "elem",
+            "elem_inj",
+            "point_ext",
+            "values",
+            "ctx",
+            "low",
+            "high",
+            "self",
+            "G",
+            "point",
+            "interp",
+            "I",
+            "exactLookup",
+            "z",
+            "s",
+            "checked",
+            "ready",
+            "lower",
+            "a",
+            "principal",
+            "raised",
+            "distinct",
+            "onlyUnit",
+            "singleton",
+            "witness",
+            "forget",
+            "forgetPreserves",
+            "boundary",
+            "wrong",
+            "eval",
+            "J",
+            "K",
+            "viaPath"
           ]
         },
         {
@@ -11038,6 +11105,30 @@
             "pullbackForget",
             "forget_pullback",
             "restrictPullback_over"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/SectionValues.lean",
+          "decls": [
+            "encode_transport",
+            "read_pair_zero",
+            "read_pair_succ",
+            "Preserves",
+            "actions_agree",
+            "restrict_subst",
+            "realize",
+            "realize_iff",
+            "Evaluates",
+            "evaluates_var",
+            "OtherValues",
+            "value",
+            "withEvaluator",
+            "evaluates_withEvaluator",
+            "Evaluates.retype",
+            "Evaluates.restrict",
+            "Evaluates.lift",
+            "Evaluates.path",
+            "Evaluates.lift_subst"
           ]
         },
         {
@@ -11192,6 +11283,11 @@
             "depth",
             "lookup",
             "lookup_exists",
+            "SectionValues",
+            "pack_eq",
+            "tagged",
+            "read",
+            "read_tagged",
             "PartialInterpretation",
             "ContextReady",
             "TermDenotes",
@@ -11708,6 +11804,10 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/source-replay/Audit.lean",
+          "decls": []
+        },
+        {
           "path": "external/rzk-lean-core/tests/unit-bottom/Examples.lean",
           "decls": [
             "limits",
@@ -11725,6 +11825,13 @@
             "contradictionChecked",
             "abortInFamily",
             "substituteZero"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tools/final-object/Driver.lean",
+          "decls": [
+            "reject",
+            "main"
           ]
         },
         {
