@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 424,
-      "lean_decl_count": 3684,
+      "lean_file_count": 425,
+      "lean_decl_count": 3695,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2114,6 +2114,22 @@
             "coherentNerveOnQCatCompRowZeroIso",
             "coherentNerveOnQCatCompRowZeroIso_hom_app_hom",
             "rowZeroOnCompleteSegalSpaces_essSurj"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ModelCosmologicalBiequivalence.lean",
+          "decls": [
+            "IsRepresentableEquivalence",
+            "IsRepresentableEquivalence.of_isIso",
+            "eCoyoneda_map_naturality",
+            "IsRepresentableEquivalence.of_map",
+            "CosmologicalFunctor.IsBiequivalence",
+            "rowZeroOnCompleteSegalSpaces_full",
+            "coherentNerveRowZeroComparison",
+            "rowZero_map_coherentNerveRowZeroComparison",
+            "isRepresentableEquivalence_coherentNerveRowZeroComparison",
+            "rowZeroCosmologicalFunctor_isBiequivalence",
+            "coherentNerveCosmologicalFunctor_isBiequivalence"
           ]
         },
         {
