@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 425,
-      "lean_decl_count": 3695,
+      "lean_file_count": 426,
+      "lean_decl_count": 3699,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3881,6 +3881,15 @@
             "mapPair_id",
             "mapPair_comp",
             "simplicialPresentation"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinExtension.lean",
+          "decls": [
+            "existsUnique_enrichedFactor",
+            "mapsOfEquiv",
+            "existsUnique_enrichedExtension",
+            "existsUnique_enrichedJoinComparison"
           ]
         },
         {
