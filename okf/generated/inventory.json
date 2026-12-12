@@ -12651,8 +12651,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 178,
-      "lean_decl_count": 5117,
+      "lean_file_count": 180,
+      "lean_decl_count": 5168,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13970,6 +13970,28 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/ModalTransport.lean",
+          "decls": [
+            "AscribedEq",
+            "AscribedEq.typed",
+            "AscribedEq.refl",
+            "AscribedEq.sndBeta",
+            "AscribedEq.subst",
+            "TransportTrace",
+            "TransportAt",
+            "TransportAt.eq",
+            "TypedAt.convert",
+            "TransportAt.typed",
+            "checkTransport",
+            "checkTransport_sound",
+            "Transport",
+            "Valid",
+            "verify",
+            "verify_sound",
+            "Valid.sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/OrderedPaths.lean",
           "decls": [
             "Block",
@@ -14037,6 +14059,7 @@
             "CheckedAt.localValid",
             "CheckedAt.bottoms",
             "CheckedAt.discretes",
+            "CheckedAt.transports",
             "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
@@ -17291,6 +17314,44 @@
             "expand",
             "L",
             "stream"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalTransport.lean",
+          "decls": [
+            "q",
+            "app",
+            "inputs",
+            "D",
+            "P",
+            "x",
+            "c",
+            "b",
+            "F",
+            "A",
+            "pair",
+            "projected",
+            "fibers",
+            "beta",
+            "projection",
+            "reverse",
+            "atProjection",
+            "redex",
+            "chain",
+            "high",
+            "detour",
+            "hiddenTerm",
+            "hiddenFiber",
+            "hiddenChange",
+            "bare",
+            "closed",
+            "neutral",
+            "diag",
+            "path",
+            "second",
+            "L",
+            "program",
+            "failure"
           ]
         },
         {

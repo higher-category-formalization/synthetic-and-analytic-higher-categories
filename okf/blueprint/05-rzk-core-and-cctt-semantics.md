@@ -127,6 +127,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.subst
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.sndPair
+  - external/rzk-lean-core/RzkCore/ModalTransport.lean::AscribedEq.sndBeta
+  - external/rzk-lean-core/RzkCore/ModalTransport.lean::AscribedEq.subst
+  - external/rzk-lean-core/RzkCore/ModalTransport.lean::Valid.sound
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.transports
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascription.verify_sound
   - external/rzk-lean-core/RzkCore/ModalApplication.lean::Applied.subst
   - external/rzk-lean-core/RzkCore/ModalApplication.lean::Valid.sound
@@ -394,6 +398,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #96](https://github.com/higher-category-formalization/rzk-lean-core/pull/96) allows different terms at the two endpoints of a flat coordinate in either interval. The two arms must check at the same target under the lock. Every nonempty probe satisfying the vertex conditions selects exactly one typed arm. Both arms have singleton witnesses. The rule generates the faces from a single slot and assumes no further restriction.
 
 どちらの区間でも、flat 座標の両端点で異なる項を返せる。両枝にロック下で同じ型を要求する。頂点の条件を満たす空でないプローブでは、型検査を通った枝がただ一つ選ばれる。各枝が成立する一点の証人もある。両面は同じ一つの座標から生成し、追加の制約は扱わない。
+
+[Core #97](https://github.com/higher-category-formalization/rzk-lean-core/pull/97) checks dependent second projection computation at a common ascribed type. The right endpoint must be the stored field. A first projection step converts the fibers. A type conversion can transport an existing equation, and all intermediate expressions must fit the declared height. Raw comparison is unchanged.
+
+共通の型を指定し、依存対の第2射影の計算を検査する。右辺には格納された成分そのものを要求する。第1射影の計算で両者の型を変換する。既存の等式を別の型へ移すときも中間の式を含めて高さを検査する。直接の比較規則は変更していない。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
