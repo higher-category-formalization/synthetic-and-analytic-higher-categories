@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 83,
-      "lean_decl_count": 887,
+      "lean_file_count": 85,
+      "lean_decl_count": 889,
       "rzk_files": [],
       "lean_files": [
         {
@@ -462,6 +462,13 @@
             "simplicialJoinDegreeEquiv",
             "simplicialJoinDegreeEquiv_mk",
             "simplicialJoinDegreeEquiv_map"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialJoinDetermination.lean",
+          "decls": [
+            "simplicialJoin_unique_of_under_colimits",
+            "simplicialJoinBifunctorComparison_unique"
           ]
         },
         {
@@ -1290,6 +1297,10 @@
             "lift",
             "underRestriction"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialJoinDetermination.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialJoinStructure.lean",
