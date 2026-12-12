@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 85,
-      "lean_decl_count": 889,
+      "lean_file_count": 86,
+      "lean_decl_count": 895,
       "rzk_files": [],
       "lean_files": [
         {
@@ -632,6 +632,17 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalNerveQuasicategory.lean",
           "decls": [
             "topologicalNerve_quasicategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalStrongEquivalence.lean",
+          "decls": [
+            "cg_isIso_iff_isHomeomorph",
+            "IsStrongEquivalence",
+            "isStrongEquivalence_iff",
+            "isStrongEquivalence_id",
+            "indiscrete",
+            "inclusionOfPoint"
           ]
         },
         {
