@@ -1410,8 +1410,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 444,
-      "lean_decl_count": 4048,
+      "lean_file_count": 445,
+      "lean_decl_count": 4070,
       "rzk_files": [],
       "lean_files": [
         {
@@ -7033,6 +7033,33 @@
             "SubdivisionCollapse.map",
             "maximum_le_of_tail",
             "SubdivisionCollapse.lastVertex_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionQuotientDeformation.lean",
+          "decls": [
+            "initialSegment",
+            "maximum_initialSegment",
+            "le_initialSegment_maximum",
+            "sectionMap",
+            "sectionMap_projection",
+            "enlargeSet",
+            "enlargeSet_mono",
+            "maximum_enlargeSet",
+            "enlarge",
+            "enlarge_collapse",
+            "deformClass",
+            "deformation",
+            "deformation_zero",
+            "deformation_one",
+            "deformation_projection",
+            "sectionMap_deformation",
+            "deformationHomotopy",
+            "isIso_map_projection",
+            "simplicialWeightRealizationProjection",
+            "simplicialWeightRealizationProjection_simplex",
+            "isIso_map_simplicialWeightRealizationProjection",
+            "isIso_map_subdivisionQuotientRealizationProjection"
           ]
         },
         {
