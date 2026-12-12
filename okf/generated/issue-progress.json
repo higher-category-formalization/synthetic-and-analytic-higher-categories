@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-12T19:48:20+00:00",
+  "as_of": "2026-12-12T20:55:02+00:00",
   "lanes": {
     "rzk": {
       "ready": 1,
       "claimed": 0,
       "in-review": 0,
       "blocked": 1,
-      "day": 10,
+      "day": 9,
       "week": 114
     },
     "lean": {
-      "ready": 2,
+      "ready": 3,
       "claimed": 1,
       "in-review": 3,
       "blocked": 3,
-      "day": 174,
+      "day": 162,
       "week": 691
     },
     "core": {
@@ -22,7 +22,7 @@
       "claimed": 1,
       "in-review": 1,
       "blocked": 16,
-      "day": 29,
+      "day": 24,
       "week": 51
     },
     "blueprint": {
@@ -128,7 +128,8 @@
       "progress": "4/6 migration steps checked",
       "ready": [
         1076,
-        1080
+        1080,
+        1097
       ],
       "claimed": [],
       "in-review": [
