@@ -9985,8 +9985,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 86,
-      "lean_decl_count": 2028,
+      "lean_file_count": 91,
+      "lean_decl_count": 2092,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10574,6 +10574,17 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/ProductComparison.lean",
+          "decls": [
+            "atTermVar",
+            "atCubeVar",
+            "atTermVar_substTerm",
+            "atTermVar_substCube",
+            "atCubeVar_substTerm",
+            "atCubeVar_substCube"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/Restriction.lean",
           "decls": [
             "Derivable.restrictSelf",
@@ -11048,6 +11059,8 @@
             "pullCube",
             "substTerm",
             "substCube",
+            "pullTermEq",
+            "pullCubeEq",
             "boundary"
           ]
         },
@@ -11261,6 +11274,7 @@
             "depth",
             "interp",
             "presentation",
+            "comparison",
             "allRules",
             "L",
             "low",
@@ -11575,6 +11589,23 @@
             "Family.ext_id",
             "Denotes",
             "source_coherent"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/ProductComparison.lean",
+          "decls": [
+            "ProductComparison",
+            "applyTerm",
+            "applyCube"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/ProductSections.lean",
+          "decls": [
+            "cancelTransport",
+            "eq_iff_apply",
+            "applyAt_generic",
+            "eq_iff_applyAt"
           ]
         },
         {
@@ -11930,6 +11961,64 @@
             "assumed",
             "externalChecker",
             "externalCert"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/conversion-certificate/GenericEdge.lean",
+          "decls": [
+            "I",
+            "Varies",
+            "Chain",
+            "parallel",
+            "diagram",
+            "arrow",
+            "constant",
+            "vertices",
+            "distinct",
+            "generic"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/conversion-certificate/ProductEta.lean",
+          "decls": [
+            "L",
+            "one",
+            "U",
+            "f",
+            "Δ",
+            "F",
+            "Γ",
+            "X",
+            "p",
+            "body",
+            "Ω",
+            "face",
+            "lifted",
+            "S",
+            "Y",
+            "Z",
+            "inner",
+            "sBody",
+            "s",
+            "Leaf",
+            "ordinary",
+            "guarded",
+            "checker",
+            "Trace",
+            "node",
+            "beta",
+            "piTrace",
+            "sbeta",
+            "actual",
+            "shapeTrace",
+            "check",
+            "ordinaryEta",
+            "guardedEta",
+            "other",
+            "identityMap",
+            "instantiated",
+            "zero",
+            "specialized"
           ]
         },
         {

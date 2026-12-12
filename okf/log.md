@@ -765,3 +765,4 @@ updated: "2026-12-12"
 - Record ordinary indexed data and stable point elimination. [rzk-lean-core#45](https://github.com/higher-category-formalization/rzk-lean-core/pull/45)
 - Characterized both empty unit laws for endpoint joins by conditions on paths from the two endpoints. The conditions and the comparison with the ordered simplicial join remain open. [rzk-formalizations#109](https://github.com/higher-category-formalization/rzk-formalizations/pull/109)
 - Proved the Joyal hFun test for the categorical-equivalence predicate on arbitrary simplicial maps and both postcomposition tests for maps between quasicategories. [lean-formalizations#479](https://github.com/higher-category-formalization/lean-formalizations/pull/479)
+- Integrate typed product eta and its model assumptions. [rzk-lean-core#46](https://github.com/higher-category-formalization/rzk-lean-core/pull/46)
