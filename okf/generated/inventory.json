@@ -12372,8 +12372,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 164,
-      "lean_decl_count": 4795,
+      "lean_file_count": 166,
+      "lean_decl_count": 4856,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13251,6 +13251,34 @@
             "execute",
             "run",
             "run_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/MixedCover.lean",
+          "decls": [
+            "Branch",
+            "Cover",
+            "arms",
+            "union",
+            "restFace",
+            "lower",
+            "individual",
+            "CheckedArm",
+            "Valid",
+            "Valid.bounded",
+            "Valid.arms",
+            "Valid.individual",
+            "Valid.available",
+            "Valid.reachable",
+            "member",
+            "Valid.covered",
+            "Valid.vertexAvailable",
+            "Valid.localAvailable",
+            "Valid.vertexCovered",
+            "Valid.localCovered",
+            "checkArms",
+            "verify",
+            "verify_sound"
           ]
         },
         {
@@ -16439,6 +16467,49 @@
             "recover",
             "useFace",
             "agreeFace"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/MixedCover.lean",
+          "decls": [
+            "T",
+            "x",
+            "y",
+            "z",
+            "s",
+            "t",
+            "idApp",
+            "extract",
+            "fiber",
+            "source",
+            "target",
+            "via",
+            "A",
+            "family",
+            "i",
+            "j",
+            "k",
+            "one",
+            "branch",
+            "a",
+            "b",
+            "c",
+            "triple",
+            "good",
+            "diagnostic",
+            "variants",
+            "rejectEach",
+            "domain",
+            "outside",
+            "joined",
+            "anchor",
+            "hidden",
+            "localTest",
+            "large",
+            "high",
+            "L",
+            "stream",
+            "wrong"
           ]
         },
         {
