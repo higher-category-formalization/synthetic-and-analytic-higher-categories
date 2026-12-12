@@ -775,3 +775,4 @@ updated: "2026-12-12"
 - Record unindexed path methods and propositional computation types. [rzk-lean-core#49](https://github.com/higher-category-formalization/rzk-lean-core/pull/49)
 - Characterized categorical anodyne extensions by full restriction lifting into quasicategories and proved that the actual transposed coherent-nerve matching maps are categorical fibrations. [lean-formalizations#484](https://github.com/higher-category-formalization/lean-formalizations/pull/484)
 - Constructed the ordinary Kan reflection after categorical localization and identified the unit with the localized Kan replacement map. [lean-formalizations#485](https://github.com/higher-category-formalization/lean-formalizations/pull/485)
+- Separate auxiliary lattice order from directed interval cover. [rzk-lean-core#50](https://github.com/higher-category-formalization/rzk-lean-core/pull/50)

@@ -113,6 +113,8 @@ Use [the live queue](https://github.com/higher-category-formalization/synthetic-
 
    - **Unindexed path constructors** now check one path over a small point prefix with type and map parameters. Endpoint images, dependent transport and recursion hypotheses commute with substitution. With checked realization premises including point conversion, J gives the type of the opaque computation law. Circle, pushout and truncation still need stable model witnesses in [#704](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/704). Multiple paths and full source elaboration remain open. [rzk-lean-core#49](https://github.com/higher-category-formalization/rzk-lean-core/pull/49)
 
+   - **Two interval sorts** check the directed inclusion into the auxiliary bounded distributive lattice. Inequalities, equalities and directed cover are valid under typed substitutions in each pointwise interpretation with a totally ordered bounded sublattice. The Boolean square separates unrestricted auxiliary cover. Modal integration, naturality and tininess remain open. [rzk-lean-core#50](https://github.com/higher-category-formalization/rzk-lean-core/pull/50)
+
    - **Target concrete model** — Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
 3. **Transport Bridge**
