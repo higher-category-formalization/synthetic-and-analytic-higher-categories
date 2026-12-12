@@ -50,6 +50,8 @@ lean_refs:
   - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
   - external/rzk-lean-core/Semantics/Soundness.lean::ModelInterpretation
   - external/rzk-lean-core/Semantics/Soundness.lean::IsSoundModel
+  - external/rzk-lean-core/Semantics/Fundamental.lean::fundamental
+  - external/rzk-lean-core/Semantics/CoreSoundness.lean::sound
   - external/rzk-lean-core/Semantics/Validity.lean::term_eq_of_valid
   - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet
 ---
@@ -62,7 +64,7 @@ lean_refs:
 
 | Result | Evidence required |
 |---|---|
-| Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) integrates the local rule proofs into a fundamental theorem over explicit model laws. |
+| Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) proves the fundamental theorem for the bounded rules under the evaluation and realization laws below. |
 | First transports | BR-1 checks a bounded derivation and its dependencies. BR-2 supplies the concrete interpretation. BR-3 identifies the checked source judgment with an analytic final-object or Yoneda statement. Each result records its assumptions. |
 | Full language | For every admitted rule in the pinned profile, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
 | Library use | Replay the upstream-dependent formalizations and the organizational sHoTT fork separately. Link each result to its revision, checked imports and assumptions. Export validated HTT and HA statements to downstream Lean consumers. |
@@ -96,6 +98,8 @@ Use [the live queue](https://github.com/higher-category-formalization/synthetic-
    - **Dependent types in a split comprehension category** use stable product and sum section correspondences, a terminal family and a stable based identity extension with its reflexivity equation. At fixed limits, local validity depends on the specified decoding, smallness and interpretation equations. Explicit examples cover dependent evaluation, second projection with varying fibers and identity elimination at reflexivity. The uniform interpretation remains in [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5). [rzk-lean-core#37](https://github.com/higher-category-formalization/rzk-lean-core/pull/37)
 
    - **Implicit coercions on guarded universe codes** commute with substitution. All permitted paths with common endpoints give the same map, including lift followed by forgetting and the reverse order. Shape variance is restricted to guard inclusion on fixed coordinates. The parsed variable example uses an independent source interpretation. General dependent function variance and arbitrary display representations remain open. [rzk-lean-core#39](https://github.com/higher-category-formalization/rzk-lean-core/pull/39)
+
+   - **Initial soundness** follows by induction over all 68 bounded rules at one valuation and height. The theorem uses admissible binder functions, a pointwise evaluation and a realization by actual telescope values, decoded classifiers and sections. The explicit forgetful map computes on an entailed face. Comparing the resulting section after substitution with its pullback requires type and value stability on scoped expressions. A terminal ordinary model with the horizontal interval witnesses these assumptions. General natural families over the Reedy model remain open in [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703). [rzk-lean-core#43](https://github.com/higher-category-formalization/rzk-lean-core/pull/43)
 
    - **Target concrete model** — Reedy-fibrant bisimplicial sets $\mathsf{ssSet}_u = \mathrm{Fun}(\Delta^{\mathrm{op}} \times \Delta^{\mathrm{op}}, \mathrm{Type}_u)$, aligning with the Complete Segal Space definitions in `lean-formalizations`.
 
