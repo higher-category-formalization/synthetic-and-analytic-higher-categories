@@ -33,6 +33,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/UniverseBounds.lean::checkUniverseBounds_iff
   - external/rzk-lean-core/RzkCore/TermSubstitution.lean::Expr.substTerm_substCube
   - external/rzk-lean-core/RzkCore/Judgment.lean::Derivable
+  - external/rzk-lean-core/RzkCore/Conversion.lean::Derivable.termEqTyped
+  - external/rzk-lean-core/RzkCore/ConversionCertificate.lean::ConversionRule.plan
+  - external/rzk-lean-core/Semantics/ProductComparison.lean::ProductComparison
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/RzkCore/ConversionCertificate.lean::verifyConversion_sound
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_subst
@@ -307,6 +310,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #82](https://github.com/higher-category-formalization/rzk-lean-core/pull/82) checks explicit modal type annotations and mixed splits with a converted result type. Each branch supplies its own Boolean point satisfying the premise and face. The two terms must agree throughout the locked context at their shared synthesized type. The checker separately compares that type to the requested one at a fixed classifier. Ordered replay retains the original terms and traces. The guard projection alone uses the left representative on both faces. Contradictory premises and agreement valid only on the overlap remain outside this rule.
 
 モーダルな型注釈と、結果型の変換を伴う混合区間の分岐を検査する。各分岐には前提とその面の条件を同時に満たすブール値の割り当てが必要で、分岐ごとに異なる割り当てを使える。両項は共通の推論型のもとでロックされた文脈全体で一致する必要がある。その型と指定された型は同一の宇宙レベルで別に比較する。順序付き検査は元の両項と変換の証拠を保持し、面の条件を調べる射影だけが左の項を両面で使う。矛盾した前提と重なりでのみ成立する一致はこの規則の対象外である。
+
+[Core #83](https://github.com/higher-category-formalization/rzk-lean-core/pull/83) checks ordinary dependent sum η. The checker forms the domain and family and checks the member before reconstructing both projections from that same term. Repeated conversion dependencies remain in order. The initial soundness theorem now requires `ProductComparison.sigma` for actual members over a bounded admissible family. Projection β alone permits distinct members with identical projections. Realization in the Reedy model remains open in #703.
+
+通常の依存和の η 則では、定義域とその上の型族が整形式であることを確認し、型検査した同じ項から両方の射影を取って対を復元する。変換に使った宣言の重複と順序も保持する。射影の β 則だけでは射影が等しい別の要素が存在し得るため、初期健全性定理には、有界な許容型族の依存和の要素に対する復元則 `ProductComparison.sigma` を追加した。Reedy モデルでの実現は #703 に残る。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
