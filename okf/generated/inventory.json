@@ -1763,8 +1763,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 482,
-      "lean_decl_count": 4564,
+      "lean_file_count": 483,
+      "lean_decl_count": 4574,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3105,6 +3105,21 @@
             "adjunctionOfAbsoluteLeftLift_unit",
             "unit_iff_isAbsoluteLeftLift",
             "counit_iff_isAbsoluteRightLift"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingComposition.lean",
+          "decls": [
+            "pasteRight",
+            "pasteRight_lift",
+            "pasteRight_counit",
+            "rightFactor_pasteRight",
+            "isAbsKan_iff_pasteRight",
+            "pasteLeft",
+            "pasteLeft_lift",
+            "pasteLeft_unit",
+            "leftFactor_pasteLeft",
+            "isAbsKan_iff_pasteLeft"
           ]
         },
         {
