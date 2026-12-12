@@ -778,3 +778,4 @@ updated: "2026-12-12"
 - Separate auxiliary lattice order from directed interval cover. [rzk-lean-core#50](https://github.com/higher-category-formalization/rzk-lean-core/pull/50)
 - Verified the Book join with empty unit and all augmented ordinal comparisons, and reused Joyal’s theorem on joins of quasicategories (HTT 1.2.8.1 and 1.2.8.3). [higher-topos-theory#100](https://github.com/higher-category-formalization/higher-topos-theory/pull/100)
 - Identified the relative latching domain in every vertical degree and proved that its inclusion is categorical anodyne for columnwise categorical anodyne maps, including the vertical counit. [lean-formalizations#486](https://github.com/higher-category-formalization/lean-formalizations/pull/486)
+- Record ordered modal contexts and typed dependent elimination. [rzk-lean-core#51](https://github.com/higher-category-formalization/rzk-lean-core/pull/51)
