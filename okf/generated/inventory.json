@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 456,
-      "lean_decl_count": 4202,
+      "lean_file_count": 457,
+      "lean_decl_count": 4207,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5481,6 +5481,16 @@
             "homMap_image",
             "chain_naturality",
             "toQuotient_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MixedPushoutHom.lean",
+          "decls": [
+            "Identification",
+            "lineEquiv",
+            "ofIsPushout",
+            "Identification.exists_mixed",
+            "Identification.naturality"
           ]
         },
         {
