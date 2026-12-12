@@ -91,6 +91,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Accepted.compute
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::OrderedAt.project
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::modalDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::cubeDependencies
+  - external/rzk-lean-core/RzkCore/CubeFieldReplay.lean::installed
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -262,6 +264,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #75](https://github.com/higher-category-formalization/rzk-lean-core/pull/75) checks ordinary and modal point matches against a shared declaration prefix. Uses at the same slot of this prefix resolve to the same family. The ordinary match checks its full signature and generated entry. It reports methods in constructor order and computes with the child results in indexed induction. The typed parameters, scrutinee, motive and method implementations are local inputs. Removing ordinary matches preserves the locked derivation, ordered modal lookups, mixed splits and ordinary dependency reports. Indexed modal motives remain open.
 
 通常のパターン照合とモーダルな照合で宣言履歴を共有し、同じ時点の同じ位置から同じ型族を参照することを証明した。通常の照合ではシグネチャ全体と生成された除去規則を検査し、コンストラクタ順にメソッドを記録する。添字付き帰納法では各子の計算結果を使う。型付きのパラメータ、照合対象、動機、メソッドの実装はローカルな入力である。通常の照合を取り除いても、ロック付き導出、モーダルな参照順、混合区間の分岐と通常宣言の依存記録が保たれる。添字付きのモーダルな動機は未対応である。
+
+[Core #76](https://github.com/higher-category-formalization/rzk-lean-core/pull/76) adds ordered checks for a closed nonrecursive family with one constructor and directed interval fields. Installation fixes the field modalities. Under an opposite match a plain consumer can access the opposite field. A flat match exposes both fields to a flat consumer. Cube and point slots are distinct but share reserved names, including sharp eliminators at the corrected Rzk pin. Cube lookups retain their slot, source, mode and order separately from the point projection.
+
+非再帰的で閉じた型族について、コンストラクタが一つで各フィールドが有向区間に属する場合の検査を追加した。各フィールドのモダリティは登録時に決まる。逆向きの照合では通常の関数が逆向きのフィールドを利用でき、flat の照合では flat の関数が両方を利用できる。点とキューブは別々に位置を数えるが、修正版 Rzk の sharp 除去規則を含め、名前の重複を共通に検査する。キューブの参照は位置、宣言元、モダリティと順序を個別に記録する。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
