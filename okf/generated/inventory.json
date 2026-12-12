@@ -12307,8 +12307,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 161,
-      "lean_decl_count": 4717,
+      "lean_file_count": 163,
+      "lean_decl_count": 4765,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13255,6 +13255,23 @@
             "Checked",
             "run",
             "run_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/ModalApplication.lean",
+          "decls": [
+            "Applied",
+            "Applied.formed",
+            "Applied.subst",
+            "Application",
+            "term",
+            "Checked",
+            "Valid",
+            "Checked.pi",
+            "Checked.applied",
+            "Valid.sound",
+            "verify",
+            "verify_sound"
           ]
         },
         {
@@ -16384,6 +16401,47 @@
             "noLocal",
             "wrongZero",
             "illSorted"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalApplication.lean",
+          "decls": [
+            "T",
+            "U",
+            "x",
+            "y",
+            "z",
+            "s",
+            "p",
+            "d",
+            "idApp",
+            "extract",
+            "fiber",
+            "locals",
+            "indexed",
+            "wrongIndex",
+            "wrongConsumer",
+            "consume",
+            "dependent",
+            "wrongType",
+            "wrongOutput",
+            "accessible",
+            "inaccessible",
+            "redex",
+            "specialize",
+            "high",
+            "detour",
+            "simple",
+            "highInput",
+            "highConsumer",
+            "discard",
+            "highFn",
+            "highArg",
+            "hidden",
+            "locked",
+            "L",
+            "commands",
+            "failure"
           ]
         },
         {

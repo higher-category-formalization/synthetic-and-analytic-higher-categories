@@ -106,6 +106,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.subst
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascription.verify_sound
+  - external/rzk-lean-core/RzkCore/ModalApplication.lean::Applied.subst
+  - external/rzk-lean-core/RzkCore/ModalApplication.lean::Valid.sound
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.localValid
   - external/rzk-lean-core/RzkCore/OrderedShape.lean::bounds_agree
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.pathTerms
@@ -323,6 +325,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #85](https://github.com/higher-category-formalization/rzk-lean-core/pull/85) checks the equation that opens a modal box and immediately returns its contents in the same mode. It requires a right adjoint mode (identity, opposite or sharp), the exact weakened constant motive and both typed endpoints. The scrutinee must be available at the outer lock and in the ambient context. For a flat variable the two endpoints can typecheck separately while this η comparison fails. Substitution preserves the unbounded comparison. The checker audits the height of substituted arguments again.
 
 モーダルな箱を開き、取り出した値を同じモードで包み直す η 則を検査する。右随伴をなす恒等・反対・sharp の各モードに限り、弱化した定数動機と両端の型を確認する。対象の項は外側のロックの下と元の文脈の両方で利用できる必要がある。flat では両端を個別に型検査できても、変数に対するこの η 則は成立しない。高さ制限を外した比較は代入で保たれ、検査器は代入後の引数の高さを改めて調べる。
+
+[Core #86](https://github.com/higher-category-formalization/rzk-lean-core/pull/86) checks the use of an ascribed argument by a function. The synthesized type, explicit annotation and inferred domain are compared in two steps under the argument lock. A dependent result must equal the substituted codomain and form independently at its original level. The derived application judgment respects admissible substitution. The ordered checker records the original evidence. Raw synthesis still requires exact domains.
+
+型注釈を付けた引数を関数に渡す際、引数のロックの下で推論型から注釈へ、続いて注釈から関数の定義域へと二段階で比較する。依存する結果型は余域へ引数を代入した式と一致し、元のレベルで独立に整形式である必要がある。導出した適用判断は許容される代入で保たれ、順序付き検査は元の証拠を保持する。基礎の型推論では引き続き定義域の厳密な一致を要求する。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
