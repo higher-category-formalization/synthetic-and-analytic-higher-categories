@@ -236,6 +236,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 
 型付け済みのメソッドと解決済みのインスタンスを入力に、外部仮定なしで検査した宣言列に続く通常の点構成子の照合を扱う。生成された除去則を検査し、使用したメソッドを構成子の順に報告する。分岐を丸ごと並べ替えた両方の照合が通れば、メソッドの列と得られる関数は変わらない。再帰的な族の生成名は修正版 575d595 に従う。
 
+[Core #71](https://github.com/higher-category-formalization/rzk-lean-core/pull/71) compares dependent applications at invariantly equal functions and arguments. It checks equality of the right fiber with the left at one classifier. When the fibers differ syntactically, the left fiber must support transport without changing the term. The two substitution lemmas and the fundamental lemma hold with the existing model laws.
+
+依存関数の適用を比較する際、関数同士と引数同士の等しさに加えて、右の結果型から左の結果型への等しさを共通の宇宙で検査する。結果型が構文上異なる場合には、項を変更せず左の型に移せることも要求する。通常の項とキューブの代入および基本補題を、モデルへの仮定を増やさずに証明した。
+
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
 共終性と正方形の完全性の証明で、証人をスキーマ引数として直接渡し、定理の仮定を保ったまま6件の警告を解消した。上流の sHoTT の4件については、定義域との共通部分が指定されたホーンの面と両脚の共有頂点をそれぞれ選ぶことを確認した。
