@@ -212,3 +212,17 @@ Start from current Hub main. Verify submodule HEADs against its recorded pins. R
 
 Run python scripts/sync_progress.py --refresh-issues with GitHub CLI access. If GitHub data, the pinned ledger or necessary evidence is unavailable, preserve the last verified snapshot and timestamp for that view and report the gap. Regenerate offline with python scripts/sync_progress.py and check that the same inputs give identical output. Verify the README summary matches the dashboard and Project Activity is unchanged. Run python scripts/check_okf.py and inspect the diff. Link evidence for each changed milestone.
 ```
+
+---
+
+## 12. Dot scout for reusable formalizations
+
+```text
+On each run, search public repositories for new or updated formalizations of higher category theory, HTT, HA and their foundations. Start at okf/index.md in higher-category-formalization/synthetic-and-analytic-higher-categories. Check known prior art, Blueprint milestones, repository dependencies, the declaration inventory and current target code and PRs.
+
+For up to three promising projects, open one Hub Issue per project titled “[Prior art] <lane or Org-wide> — <project>”. Use the relevant lane label from okf/automation/parallel-workflow.md. For shared or unassigned projects, use Org-wide and list potential uses by lane.
+
+Summarize the project and link specific declarations at a fixed revision. Identify the target repo, milestone and missing prerequisite. Recommend direct import, adaptation or reference only. Compare models and hypotheses, flag license, toolchain and proof gaps, and suggest one concrete test. Mark unverified claims explicitly.
+
+Search open and closed Hub Issues before posting. Add only material updates to an existing thread. Skip unchanged findings. Never mark reports ready or change dependencies.
+```
