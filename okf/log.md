@@ -767,3 +767,4 @@ updated: "2026-12-12"
 - Proved the Joyal hFun test for the categorical-equivalence predicate on arbitrary simplicial maps and both postcomposition tests for maps between quasicategories. [lean-formalizations#479](https://github.com/higher-category-formalization/lean-formalizations/pull/479)
 - Integrate typed product eta and its model assumptions. [rzk-lean-core#46](https://github.com/higher-category-formalization/rzk-lean-core/pull/46)
 - Proved the actual coherent realization–nerve counit is a categorical equivalence on all simplicial sets by a coherent deformation retraction, giving local equivalence of the native coherent nerve on every pair of quasicategories. [lean-formalizations#480](https://github.com/higher-category-formalization/lean-formalizations/pull/480)
+- Record ordinary guarded shape realization. [rzk-lean-core#47](https://github.com/higher-category-formalization/rzk-lean-core/pull/47)
