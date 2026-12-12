@@ -1326,8 +1326,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 417,
-      "lean_decl_count": 3602,
+      "lean_file_count": 418,
+      "lean_decl_count": 3631,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4941,6 +4941,40 @@
             "basedLoopDiagramIsoOfPointwiseHomotopyInverses",
             "repeatedPullbackDiagramIsoCommonBasedLoop",
             "representedMappingDiagramsIsoOfCommonBasedLoop"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/NerveJoin.lean",
+          "decls": [
+            "lift_chain",
+            "cancel_chain",
+            "nerveMap_mono_of_injective",
+            "leftBlock",
+            "rightBlock",
+            "leftBlock_val",
+            "rightBlock_val",
+            "block_lt",
+            "appendBlocks",
+            "append_injective",
+            "append_surjective",
+            "append_faithful",
+            "append_full",
+            "split_blocks",
+            "mapPair_eq",
+            "mixed_chain",
+            "uniqueMixedSimplices_nerveJoin",
+            "joinLabel",
+            "joinLabel_mono",
+            "nerveJoinColor",
+            "nerveJoinColor_left",
+            "nerveJoinColor_right",
+            "label_eq",
+            "lift_nerve_simplex",
+            "nerveJoinIso_exists",
+            "nerveJoinIso",
+            "nerveJoinIso_inl",
+            "nerveJoinIso_inr",
+            "nerveJoinIso_naturality"
           ]
         },
         {
