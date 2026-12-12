@@ -24,7 +24,8 @@ def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
 def read(opened=(), closed=(), comments=()):
     trackers = {29: "- [x] **HA-W1**", 30: "- [ ] **HTT-R3**\n  - [ ] #69",
                 31: "- [ ] **BR-1**", 530: "- [ ] **General**\n## Linked work\n- [ ] #69",
-                580: "1. [ ] **Port**"}
+                580: "1. [ ] **Port**",
+                1090: "- [ ] **Source input.**\n- [x] **CLI.**\n## Linked work\n- [ ] #1091"}
     parents = [dict(number=n, state="open", labels=[dict(name="kind:policy")], body=b)
                for n, b in trackers.items()]
 
@@ -42,7 +43,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["unmatched"], [2])
         self.assertEqual(snap["paused_ready"], [549])
         self.assertEqual(snap["projects"]["580"]["ready"], [8])
-        self.assertIn("Outside the five tracker lists", "\n".join(queue.render(snap)))
+        self.assertIn("Outside the tracked projects", "\n".join(queue.render(snap)))
 
     def test_reopened_shared_units_aliases_and_pauses(self):
         a = unit(69, tags=("track:03-htt", "track:03-presentability"))
@@ -67,6 +68,19 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["530"]["ready"], [539, 668, 689])
         self.assertEqual(snap["lanes"]["core"]["ready"], 2)
         self.assertEqual(snap["projects"]["30"]["ready"], [])
+
+    def test_compiler_coverage_is_separate_from_source_replay(self):
+        parser = unit(1091, "core", "Parser")
+        cli = dict(unit(1093, "core", "CLI"), body="Part of #1090 · [Track 05](url)\nReuses #530.")
+        shared = dict(unit(1100, "core", "Proof"), body="Part of #1090 · #530")
+        snap = read([parser, cli, shared])
+        compiler = snap["projects"]["1090"]
+        self.assertEqual(compiler["progress"], "1/2 acceptance criteria checked · 0/1 child boxes checked")
+        self.assertEqual(compiler["ready"], [1091, 1093, 1100])
+        self.assertEqual(snap["projects"]["530"]["ready"], [1100])
+        self.assertEqual(snap["projects"]["31"]["ready"], [])
+        self.assertEqual(snap["lanes"]["core"]["ready"], 3)
+        self.assertIn("Standalone Rzk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
 
     def test_boundaries_and_stale_parent(self):
         snap = read(closed=[unit(69, hours=0), unit(12, hours=24), unit(11, hours=168),

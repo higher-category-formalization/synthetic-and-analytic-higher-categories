@@ -6,7 +6,7 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-12"
+updated: "2026-12-13"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
@@ -29,7 +29,8 @@ For example, transporting covariant Yoneda into complete Segal spaces spans Trac
 |---|---|---|
 | HTT, HA and other adopted books or papers | The default scope is the entire work. Every definition and construction has a formal counterpart, and every stated result (including lemmas, propositions and corollaries) has a machine-checked proof with its original hypotheses and size bounds. For bilingual milestones, identify both formulations and prove the promised correspondence. | For Giraud, relate descent conditions to left-exact accessible localization of a presheaf category. For relative tensor products, construct the two-sided bar object and establish its universal property under the required colimit hypotheses. Finite limits and colimits already support early stability results independently of Giraud. |
 | Type theory | For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits. | Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../open-problems/index.md). |
-| Theorem prover | A named Rzk source declaration and its dependencies produce a checked core judgment, which Lean can interpret as the intended mathematical theorem. The regression example includes its hypotheses and expected failures. | Identify the source-to-core correspondence, certificate generation and the soundness of executable verification. Join checker soundness and model soundness at the same judgment. Full normalization becomes a prerequisite when the promised result requires a total decision procedure. |
+| [Standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) | Users can install the Lean 4 CLI and check both pinned projects from source. A proof connects successful checking of the supported language to the original claim, its imports and assumptions. | Trace the executable from file input through parsing, resolution, elaboration and kernel checks. Pair accepted examples with failing inputs. Track external capture and elaboration dependencies until the installed compiler runs without them. |
+| First theorem transport | A named Rzk source declaration and its dependencies produce a checked core judgment, which Lean can interpret as the intended mathematical theorem. The regression example includes its hypotheses and expected failures. | Identify the source-to-core correspondence, certificate generation and the soundness of executable verification. Join checker soundness and model soundness at the same judgment. Full normalization becomes a prerequisite when the promised result requires a total decision procedure. |
 
 Record major outcomes, models and hypotheses in the [Blueprint](../blueprint/index.md). Keep a proposal's book-specific milestones on its Issue. Shared results live in their foundational library; book repositories import that library. A result in another model supplies a candidate comparison theorem until its hypotheses and interpretation have been matched.
 
@@ -60,7 +61,7 @@ For a new book or paper, state its endpoint, source, staged prerequisites, targe
 
 ## Maintaining the queue
 
-On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), #31 (first transports), #530 (full Rzk verification) and #580 (HTT library reuse). Read the latest tracker and work-unit handoffs. Respect explicit pauses until resumed, even if a released unit is labeled `status:ready`.
+On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), #31 (first transports), #530 (full Rzk verification), #580 (HTT library reuse) and #1090 (standalone Rzk compiler). Read the latest tracker and work-unit handoffs. Respect explicit pauses until resumed, even if a released unit is labeled `status:ready`.
 
 - For each unfinished milestone in scope, identify the next checkable statement and its consumers. Follow linked Issues and PRs across historical label variants. Reuse one unit for a shared prerequisite.
 - When an active milestone has no matching work, issue the first independent result whose prerequisites are available. If blocked, record the missing premise and follow it upstream. Avoid splitting work to meet a queue quota.
@@ -68,7 +69,7 @@ On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), 
 
 After integration, revisit direct dependents before opening another Issue. Check the target branch, actual statements, tests and remaining blockers. Promote a blocked unit to ready only when its prerequisites hold and its work is active. Preserve claims and reviews. If a result needs several PRs, keep one integration theorem and link the smaller proof obligations.
 
-For Track 05, follow [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) through full rule coverage alongside [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Each affected verifier or model proof must account for the relevant audit results. Record which rule rejects each negative example and which nearby positive case still works. An unsupported feature stays open. After the first transports, continue through checked elaboration, joint model validity and replay of both source trees.
+For Track 05, plan [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) alongside the theory and transport work. After each compiler milestone, find the next unsupported source construct in a real consumer and reuse existing checker proofs. Follow [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) through full rule coverage alongside [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Each affected verifier or model proof must account for the relevant audit results. Record which rule rejects each negative example and which nearby positive case still works. An unsupported feature stays open. After the first transports, continue through checked elaboration, joint model validity and replay of both source trees.
 
 ## Worked routing decisions
 

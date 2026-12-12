@@ -11,7 +11,8 @@ LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
          "blueprint": "D · Blueprint", "integrator": "E · Integration"}
 STATES = ("ready", "claimed", "in-review", "blocked")
 TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
-            530: "Full Rzk verification", 580: "HTT library reuse"}
+            530: "Full Rzk verification", 580: "HTT library reuse",
+            1090: "Standalone Rzk compiler in Lean 4"}
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
@@ -21,6 +22,7 @@ FOCUS = {
     30: "R1 has the fixed-shape diagonal criterion and final-object case (#734). The same-apex restriction of iterated colimits along a supplied final binary diagonal is queued in #1078; cardinal-bounded filteredness and commutation with finite limits are not established. R3 has the canonical apex glue comparison for spans (#733), not general Giraud descent. The synthetic type-equivalence result (#925) and the shared simplicial postcomposition result (#923) are mounted separately. Matching their indexing shapes, slice models and notions of equivalence remains open.",
     31: "Zero row and coherent nerve preserve and reflect existence of terminal elements over a base (#1011, #1014). Adjoints to the diagonal compute limits and colimits of diagram families (#1046, #1051). Right adjoints preserve each specified limit cone and left adjoints preserve each specified colimit cocone without global completeness (#1054, #1057). Equivalences also reflect and create them up to compatible cone isomorphism (#1066, #1074). The Rzk transports (#706, #707) and results across a cosmological biequivalence remain separate.",
     530: "BR-1 replays 37 constant-finality declarations at valuation [0] and height three (#697, #906), with FunExt explicit and source capture, elaboration and decoding trusted. For nested Reedy classifiers (#690), the generic small display is fibrant exactly when the prescribed generator extensions exist (#1068); the coherent-lift and size results separate unconditional size bounds from conditional names (#1070). A finite stack of ordinal universes uses actual sections but requires an extension property at each level and a compatible shape and restriction layer (#1073). These conditional constructions do not establish those premises, full verification (#705), concrete soundness (#703), or both-corpus replay (#714).",
+    1090: "Start with a Lean parser (#1091), a checked elaboration (#1092), an installed CLI (#1093) and an ordered project with imports (#1094). Full coverage requires the actual source path without trusted external capture or elaboration, sharing #705, #708 and #712 with #530.",
     580: "Strong finality for the Book point projection and right mapping spaces (HTT 1.2.12.3–4, #980, #1000) is mounted; H-enriched finality remains open. The actual geometric realization projection is a homeomorphism on pairs of standard simplices (#1056) and is bijective on locally compact probes for arbitrary products (#1064); global inverse continuity for arbitrary products is not claimed. Product stability of geometric equivalences and monoidal localization remain in #1072. For the strict slice comparison, the straightening factorization, identity triangle and ordinary pushout Hom bijection are mounted (#1042, #1053, #1062); the lifted point isomorphism (#1071) and strict diagram-fiber invariance (#725) remain open.",
 }
 
@@ -76,7 +78,7 @@ def stage_summary(number, body):
         done = [name for mark, name in matches if mark != " "]
         if matches:
             return (", ".join(done) if done else "No stage") + f" checked ({len(done)}/{len(matches)})"
-    if number == 530:
+    if number in (530, 1090):
         marks = re.findall(r"^- \[([xX ])\] \*\*", body.partition("## Linked work")[0], re.M)
         noun = "acceptance criteria"
     elif number == 580:
@@ -110,7 +112,7 @@ def collect(get=github, now=None):
         checklist = re.findall(r"^[ \t]*- \[([ xX])\] #(\d+)\b", body, re.M)
         children[n] = {int(i) for _, i in checklist}
         checked = {int(i) for mark, i in checklist if mark != " "}
-        if n == 530 and children[n]:
+        if n in (530, 1090) and children[n]:
             parents[str(n)]["progress"] += f" · {len(checked)}/{len(children[n])} child boxes checked"
         stale = [i for i in sorted(children[n]) if i in issues and
                  ((i in checked and issues[i]["state"] == "open") or
@@ -190,14 +192,14 @@ def render(data):
         row = data["lanes"][key]
         values = " | ".join(str(row[k]) for k in (*STATES, "day", "week"))
         lines.append(f"| [{name}]({URL}?q=is%3Aissue+is%3Aopen+label%3Alane%3A{key}+label%3Akind%3Awork-unit) | {values} |")
-    for key, heading in (("unmatched", "Outside the five tracker lists"),
+    for key, heading in (("unmatched", "Outside the tracked projects"),
                          ("paused_ready", "Ready label on a paused project — check before claiming")):
         if data.get(key):
             lines.extend(["", f"**{heading}** " + ", ".join(map(link, data[key]))])
     lines += ["", "### Long-term projects", "",
               "Parent checkboxes describe different goals. They do not affect the roadmap score. "
               "Linked work may serve multiple projects. Check current handoffs before claiming a unit. The [snapshot](issue-progress.json) includes all matched issue numbers.", "",
-              "| Tracker | Parent checklist | Linked work units | Mathematical focus |",
+              "| Tracker | Parent checklist | Linked work units | Current focus |",
               "| --- | --- | --- | --- |"]
     for n, name in TRACKERS.items():
         group = data["projects"][str(n)]
