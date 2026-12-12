@@ -10,7 +10,7 @@ tags:
   - quasicategories
   - infinity-cosmos
   - kerodon
-updated: "2026-12-10"
+updated: "2026-12-12"
 ---
 
 # External Lean 4 $(\infty,1)$-Category & HTT Prior Art
@@ -60,6 +60,10 @@ Proves that the homotopy coherent nerve of a locally Kan simplicial category is 
 - **Homotopy coherent nerve**: <https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/AlgebraicTopology/SimplicialNerve/Quasicategory.lean#L49>
 - **Construction of $\mathrm{Cat}_\infty$**: <https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/AlgebraicTopology/Quasicategory/CatInfty.lean>
 - **Relevant Blueprint tracks**: [Track 00](../blueprint/00-foundations-and-models.md), [Track 02](../blueprint/02-fibrations-and-straightening.md).
+
+[Walking adjunctions and postcomposition](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/968) (checked 2026-12-12). TauCeti's [represented equivalence](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/CategoryTheory/DoubleCategory/WalkingAdjunction/Represented.lean#L49-L57) uses horizontal representations. The [naturality laws](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/CategoryTheory/DoubleCategory/WalkingAdjunction/Naturality.lean#L52-L92) cover both directions and preserve the specified unit and counit. Use this as a proof reference. The [Apache-2.0 source](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/LICENSE) uses Lean 4.37.0-rc1 and Mathlib `9a422c5`. We inspected its statements without building or importing it.
+
+A separate scratch check on Lean 4.35.0 and Mathlib `56a0058` used the [native coherent-nerve example](https://github.com/higher-category-formalization/lean-formalizations/blob/93590fb6e248dd0a323498806f63710d0fecc4e8/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean#L205-L248). It generated a strict 2-category inside a product of models. For strict targets `D : Type 1` with `Bicategory.{0,0} D`, extension and evaluation were inverse and respected postcomposition. The check compared each generating cell with the specified image after transport of its endpoints. The source unit had distinct endpoints. The domain has large hom universes. Smallness, a comparison with Schanuel–Street and the [enriched extension of Riehl and Verity](https://arxiv.org/abs/1310.8279) remain open. The two-dimensional comparison is relevant to [RV-2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8).
 
 ### `Shamrock-Frost/atoms-formal`
 Constructs the **Joyal model structure** on simplicial sets, proves its fibrant objects are quasicategories, and establishes a Quillen equivalence with the model structure for diagrammatic $(\infty,1)$-categories.
