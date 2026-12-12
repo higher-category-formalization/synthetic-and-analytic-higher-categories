@@ -12152,8 +12152,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 155,
-      "lean_decl_count": 4528,
+      "lean_file_count": 157,
+      "lean_decl_count": 4587,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13205,6 +13205,25 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/ModalConversion.lean",
+          "decls": [
+            "EqAt",
+            "EqAt.refl",
+            "EqAt.typed",
+            "EqAt.subst",
+            "Trace",
+            "Bounded",
+            "Bounded.eqAt",
+            "Bounded.safe",
+            "Bounded.availableType",
+            "endpoints",
+            "check",
+            "check_sound",
+            "verify",
+            "verify_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/ModalElimination.lean",
           "decls": [
             "Row",
@@ -13377,6 +13396,7 @@
             "CheckedAt.shapeTerms",
             "CheckedAt.pathTerms",
             "CheckedAt.project",
+            "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
             "WithCubes.splits",
@@ -16130,6 +16150,55 @@
             "noLocal",
             "wrongZero",
             "illSorted"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalConversion.lean",
+          "decls": [
+            "T",
+            "x",
+            "y",
+            "z",
+            "beta",
+            "box",
+            "flatT",
+            "extractFlat",
+            "two",
+            "crisp",
+            "ordinary",
+            "test",
+            "l",
+            "boxTrace",
+            "family",
+            "fiber",
+            "fiberTrace",
+            "dep",
+            "atArg",
+            "atType",
+            "combine",
+            "bin",
+            "funcs",
+            "left",
+            "right",
+            "bodyTrace",
+            "fn",
+            "fnTy",
+            "neutral",
+            "stuck",
+            "binary",
+            "branchTrace",
+            "pair",
+            "twice",
+            "copied",
+            "twiceType",
+            "fromBox",
+            "fromApp",
+            "productTrace",
+            "high",
+            "throughHigh",
+            "ignored",
+            "L",
+            "stream"
           ]
         },
         {
