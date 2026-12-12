@@ -12623,8 +12623,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 176,
-      "lean_decl_count": 5082,
+      "lean_file_count": 178,
+      "lean_decl_count": 5117,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13566,6 +13566,29 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/MixedDiscrete.lean",
+          "decls": [
+            "DiscreteSplit",
+            "bit",
+            "arm",
+            "Checked",
+            "Valid",
+            "Valid.access",
+            "Valid.typed",
+            "Valid.available",
+            "views",
+            "Valid.vertexCovered",
+            "Valid.covered",
+            "holds_iff",
+            "disjoint",
+            "vertexDisjoint",
+            "Valid.select",
+            "reachable",
+            "verify",
+            "verify_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/MixedGuards.lean",
           "decls": [
             "bits",
@@ -13985,6 +14008,7 @@
             "Command.localValid",
             "CheckedAt.localValid",
             "CheckedAt.bottoms",
+            "CheckedAt.discretes",
             "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
@@ -17055,6 +17079,27 @@
             "ignored",
             "L",
             "stream"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalDiscrete.lean",
+          "decls": [
+            "good",
+            "diagnostic",
+            "reversed",
+            "deeper",
+            "aux",
+            "modes",
+            "fiber",
+            "indexed",
+            "large",
+            "unused",
+            "varying",
+            "ordinary",
+            "L",
+            "program",
+            "result",
+            "failure"
           ]
         },
         {
