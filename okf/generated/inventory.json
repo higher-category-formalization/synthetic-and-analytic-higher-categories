@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 107,
-      "lean_decl_count": 1092,
+      "lean_file_count": 109,
+      "lean_decl_count": 1113,
       "rzk_files": [],
       "lean_files": [
         {
@@ -746,6 +746,22 @@
             "cgTensorUnit_eq",
             "TopologicalCategory",
             "twoObjects"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalEquivalenceCriterion.lean",
+          "decls": [
+            "pathComponentFunctor",
+            "pathComponentFunctor_map",
+            "localized_comp",
+            "compareComponents",
+            "compareComponentsFullyFaithful",
+            "pathComponentFunctor_geometric_map",
+            "IsFullyFaithful",
+            "isFullyFaithful_iff",
+            "IsEssentiallySurjective",
+            "isEssentiallySurjective_iff",
+            "isGeometricEquivalence_iff"
           ]
         },
         {
@@ -1629,6 +1645,21 @@
             "vertex",
             "point",
             "noDescendingVertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/TopologicalEquivalenceCriterion.lean",
+          "decls": [
+            "square",
+            "M",
+            "combine",
+            "cgExt",
+            "pair",
+            "swap",
+            "F",
+            "arr",
+            "firstObj",
+            "loop"
           ]
         }
       ]
