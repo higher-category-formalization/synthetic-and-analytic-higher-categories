@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 398,
-      "lean_decl_count": 3347,
+      "lean_file_count": 399,
+      "lean_decl_count": 3356,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2994,6 +2994,7 @@
             "functionSpaceIsoClass_surjective",
             "pre_functionSpaceIsoClass",
             "post_functionSpaceIsoClass",
+            "exists_inverse_of_pre_surjective_injective",
             "categoricalEquivalences_iff_exists_inverse",
             "categoricalEquivalences_iff_postcomposition"
           ]
@@ -4204,6 +4205,19 @@
             "kanFibrations_eq_left_inf_right",
             "leftAnodyneExtensions_le_anodyneExtensions",
             "rightAnodyneExtensions_le_anodyneExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean",
+          "decls": [
+            "anodyneExtensions.rlp_pre",
+            "functionSpaceIsoClass_eq_iff_homotopy_of_kan",
+            "categoricalEquivalences_iff_hasSimplicialHomotopyInverse_of_kan",
+            "kanRestriction_iff_replacement",
+            "isIso_toKanHomotopyCategory_map_iff_kanTests",
+            "isIso_toKanHomotopyCategory_map_of_categoricalEquivalences",
+            "categoricalEquivalences_iff_kanComplex_and_isIso",
+            "categoricalEquivalences_kanReplacementUnit_iff"
           ]
         },
         {
