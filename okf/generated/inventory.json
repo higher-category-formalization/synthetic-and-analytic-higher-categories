@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 397,
-      "lean_decl_count": 3337,
+      "lean_file_count": 398,
+      "lean_decl_count": 3347,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5690,6 +5690,20 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonoidal.lean",
+          "decls": [
+            "eq_join_iso_of_restrictions",
+            "inl_inl_associator",
+            "simplicialJoin_pentagon",
+            "simplicialJoinLeftUnitor",
+            "simplicialJoinRightUnitor",
+            "simplicialJoinLeftUnitor_naturality",
+            "simplicialJoinRightUnitor_naturality",
+            "simplicialJoin_triangle",
+            "simplicialJoinMonoidalCategory"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinMonomorphisms.lean",
           "decls": [
             "simplicialJoin_map_mem_range_iff",
@@ -5751,6 +5765,7 @@
             "pure_left",
             "pure_right",
             "color_ext",
+            "simplicialJoin_endomorphism_eq_id",
             "block_cases",
             "through_block",
             "blocks_in_horn",

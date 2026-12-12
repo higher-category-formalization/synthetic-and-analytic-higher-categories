@@ -760,3 +760,4 @@ updated: "2026-12-12"
 - Constructed the actual coherent-nerve homotopy to the nerve of the recovered zero-row map using natural ordinal-groupoid interpolation, with both endpoints computed. [lean-formalizations#474](https://github.com/higher-category-formalization/lean-formalizations/pull/474)
 - Record unchanged-term invariant conversion for the bounded verifier. [rzk-lean-core#44](https://github.com/higher-category-formalization/rzk-lean-core/pull/44)
 - Proved Riehl–Verity Remark 1.1.24 and invariance of Kan fibrancy under categorical equivalences between quasicategories. [lean-formalizations#476](https://github.com/higher-category-formalization/lean-formalizations/pull/476)
+- Proved the pentagon and triangle for the simplicial join with empty unit and packaged its monoidal structure (HTT Definition 1.2.8.1). [lean-formalizations#477](https://github.com/higher-category-formalization/lean-formalizations/pull/477)
