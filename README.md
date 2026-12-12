@@ -34,12 +34,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 12, 2026 at 23:34 JST*
+*Updated Dec 13, 2026 at 00:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Higher Topos Theory in Lean | [Identified realization of products of standard simplices with the topological product](https://github.com/higher-category-formalization/higher-topos-theory/pull/123) and [proved unique lifts of locally compact probes for arbitrary simplicial products](https://github.com/higher-category-formalization/higher-topos-theory/pull/124). | [Keima](https://github.com/Yonoha) |
-| Shared Lean foundations for HTT | [Transferred the strong finality criterion to the Book’s actual right mapping spaces](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) and [proved Brown’s lemma for arbitrary simplicial diagrams](https://github.com/higher-category-formalization/lean-formalizations/pull/524). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Shared Lean foundations for HTT | [Transferred the strong finality criterion to the Book’s actual right mapping spaces](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) and [proved Brown’s lemma for arbitrary simplicial diagrams](https://github.com/higher-category-formalization/lean-formalizations/pull/524). | [Keima](https://github.com/Yonoha) |
 | Right mapping spaces and coherent realization | [Proved the identity-point straightening triangle for a slice](https://github.com/higher-category-formalization/lean-formalizations/pull/565) and [computed Homs in the strict pushout used for point straightening](https://github.com/higher-category-formalization/lean-formalizations/pull/568). | [Keima](https://github.com/Yonoha) |
 | Enriched equivalences in Lean and Rzk | [Characterized enriched equivalences by full faithfulness and essential surjectivity](https://github.com/higher-category-formalization/lean-formalizations/pull/545) and [proved the corresponding criterion for Rezk maps](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Slices, cones and cocones | [Identified the ordinary slice using diagrams on a literal join with a point](https://github.com/higher-category-formalization/higher-topos-theory/pull/111) and [constructed the nerve comparison for the strict topological slice](https://github.com/higher-category-formalization/higher-topos-theory/pull/110). | [Keima](https://github.com/Yonoha) |
