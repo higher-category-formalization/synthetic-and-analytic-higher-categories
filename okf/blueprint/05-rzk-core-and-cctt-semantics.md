@@ -39,6 +39,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Judgment.lean::CertifyingChecker
   - external/rzk-lean-core/RzkCore/ConversionCertificate.lean::verifyConversion_sound
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_subst
+  - external/rzk-lean-core/Semantics/ShapeContexts.lean::certificate_sound
   - external/rzk-lean-core/RzkCore/ShapeTyping.lean::Derivable.shapeBetaRhs
   - external/rzk-lean-core/RzkCore/DependentPi.lean::Derivable.substTerm
   - external/rzk-lean-core/RzkCore/DependentPi.lean::Derivable.piBetaRhs
@@ -342,6 +343,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #88](https://github.com/higher-category-formalization/rzk-lean-core/pull/88) checks nonempty finite mixed covers. Each arm has a point meeting its face and the premise, a domain proof throughout that restriction, and a bounded comparison with a common representative under the lock. The original ordered evidence retains the arms. Coverage is checked under the lock, at vertices and with local assumptions. This sufficient condition excludes comparisons valid only on overlaps.
 
 混合区間上の空でない有限被覆を検査する。各枝には前提と面の両方を満たす点、その制限全体での定義域の証明、ロック下での共通の代表項との有界な比較が必要となる。順序付き検査は元の各枝の証拠を保持し、ロック下、頂点、局所仮定の各場合に被覆を確認する。重なりの上だけで成立する比較には未対応。
+
+[Core #89](https://github.com/higher-category-formalization/rzk-lean-core/pull/89) checks uniqueness in the unit cube and both projection computations and reconstruction for products of directed cubes. The whole pair must be sorted, including coordinates discarded during a comparison. The certificates survive cube substitution and are valid at every point of the directed interval model. The pinned solver still need not derive projection congruence from an assumed equality.
+
+単位キューブの一意性、直積の二つの射影の計算と対の再構成を検査する。比較中に捨てる成分も含めて対全体のソートを確認する。証明書はキューブの代入で保たれ、有向区間のモデルの各点で妥当となる。仮定した等式の射影に関する合同性は、固定版のソルバーでは導出できない場合がある。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
