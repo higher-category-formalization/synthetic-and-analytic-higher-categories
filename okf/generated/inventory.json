@@ -8351,8 +8351,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 244,
-      "rzk_decl_count": 2124,
+      "rzk_file_count": 245,
+      "rzk_decl_count": 2132,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -10962,6 +10962,20 @@
             "ap-iso-segal-map",
             "iff-square-exact-right-square-exact-segal-map",
             "iff-square-exact-left-square-exact-segal-map"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zpa-rezk-equivalence-criterion.rzk.md",
+          "title": "The equivalence criterion for Rezk types",
+          "decls": [
+            "reflect-composite-identity-on-homs",
+            "reflect-iso-arrow-on-homs",
+            "is-equiv-ap-iso-segal-map-on-homs",
+            "is-emb-rezk-map-on-homs",
+            "equiv-fib-iso-fib-rezk-map",
+            "is-prop-iso-fib-rezk-map-on-homs",
+            "is-equiv-rezk-map-from-homs-and-objects",
+            "iff-equiv-rezk-map-homs-and-objects"
           ]
         },
         {
