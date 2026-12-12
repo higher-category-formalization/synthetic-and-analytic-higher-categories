@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-12T06:50:47+00:00",
+  "as_of": "2026-12-12T07:46:16+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 31,
-      "week": 113
+      "day": 26,
+      "week": 114
     },
     "lean": {
       "ready": 0,
-      "claimed": 3,
+      "claimed": 1,
       "in-review": 2,
       "blocked": 1,
-      "day": 318,
-      "week": 646
+      "day": 312,
+      "week": 656
     },
     "core": {
       "ready": 0,
@@ -64,11 +64,10 @@
     "31": {
       "progress": "No stage checked (0/5)",
       "ready": [],
-      "claimed": [
-        955
-      ],
+      "claimed": [],
       "in-review": [
-        705
+        705,
+        979
       ],
       "blocked": [
         690,
@@ -141,9 +140,7 @@
       "progress": "3/6 migration steps checked",
       "ready": [],
       "claimed": [],
-      "in-review": [
-        951
-      ],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     }
