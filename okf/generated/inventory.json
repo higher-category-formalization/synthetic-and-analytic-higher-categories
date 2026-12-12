@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 121,
-      "lean_decl_count": 1276,
+      "lean_file_count": 123,
+      "lean_decl_count": 1292,
       "rzk_files": [],
       "lean_files": [
         {
@@ -516,6 +516,25 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean",
+          "decls": [
+            "realizationPoint",
+            "realizationPoint_naturality",
+            "realizationPoint_map",
+            "realizationPoint_stdSimplex",
+            "exists_realizationPoint",
+            "exists_nonDegenerate_realizationPoint",
+            "compactSpace_realization",
+            "prodComparison_realizationPoint",
+            "supportPresentation",
+            "supportPresentation_eq",
+            "uniquePreimage",
+            "isIso_prodComparison_stdSimplex",
+            "realizedStandardProductHomeo",
+            "realizedStandardProductHomeo_apply"
           ]
         },
         {
@@ -1737,6 +1756,13 @@
             "diagram",
             "point",
             "extension"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/RealizedStandardProducts.lean",
+          "decls": [
+            "diag",
+            "midpoint"
           ]
         },
         {
