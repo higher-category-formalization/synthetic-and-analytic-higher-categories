@@ -1637,8 +1637,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 474,
-      "lean_decl_count": 4446,
+      "lean_file_count": 475,
+      "lean_decl_count": 4458,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1815,6 +1815,7 @@
             "nervePresheafObjIso",
             "nervePresheafIso",
             "simplicialWeightsYonedaAdjunction",
+            "simplicialWeightsYonedaAdjunction_homEquiv_app",
             "coherentNerveAdjunction",
             "coherentNerveRealizationRepresentableIso"
           ]
@@ -6888,6 +6889,22 @@
             "rightMappingSpaceMap_homEquiv",
             "rightMappingSpaceMap_id",
             "rightMappingSpaceMap_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingTranspose.lean",
+          "decls": [
+            "rightMappingAdjunction_homEquiv_app",
+            "rightMappingAdjunction_counit_generator",
+            "rightMappingRealizationProjection_mate_app",
+            "rightMappingAdjunction_map_homEquiv_counit",
+            "isIso_map_rightMappingAdjunction_homEquiv_iff",
+            "rightMappingComparisonTranspose",
+            "rightMappingComparisonTranspose_app",
+            "rightMappingComparisonTranspose_counit",
+            "isIso_map_rightMappingComparisonTranspose_iff",
+            "rightMappingAdjoint_vertex",
+            "rightMappingComparisonTranspose_nerve_app"
           ]
         },
         {
