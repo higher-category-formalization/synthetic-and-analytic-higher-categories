@@ -1584,8 +1584,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 471,
-      "lean_decl_count": 4406,
+      "lean_file_count": 472,
+      "lean_decl_count": 4423,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3253,6 +3253,28 @@
             "comparison_fst",
             "comparison_snd",
             "comparison_isSmothering"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringEquivalences.lean",
+          "decls": [
+            "mapEquivalence",
+            "EquivalenceLift",
+            "equivalence",
+            "equivalence_hom",
+            "equivalence_inv",
+            "equivalence_unit",
+            "exists_iso",
+            "liftPair",
+            "reflectsEquivalenceData",
+            "createsEquivalenceData",
+            "counit_eq_of_unit_eq",
+            "equivalence_ext",
+            "EquivalenceLift.map_equivalence",
+            "reflectsEquivalence",
+            "createsEquivalence",
+            "exists_fiberedEquivalence",
+            "createsFiberedEquivalence"
           ]
         },
         {
