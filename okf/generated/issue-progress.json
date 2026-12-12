@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-12T10:53:27+00:00",
+  "as_of": "2026-12-12T11:48:42+00:00",
   "lanes": {
     "rzk": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
@@ -10,11 +10,11 @@
       "week": 114
     },
     "lean": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 1,
       "in-review": 3,
       "blocked": 1,
-      "day": 292,
+      "day": 280,
       "week": 691
     },
     "core": {
@@ -53,7 +53,9 @@
     },
     "30": {
       "progress": "No stage checked (0/4)",
-      "ready": [],
+      "ready": [
+        1078
+      ],
       "claimed": [],
       "in-review": [],
       "blocked": [],
