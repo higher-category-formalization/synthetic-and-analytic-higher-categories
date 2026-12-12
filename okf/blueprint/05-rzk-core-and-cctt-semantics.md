@@ -154,6 +154,11 @@ lean_refs:
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
   - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
   - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean::ordinalInclusion_comp
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean::ordinalInclusion_isPullback
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalSelected.lean::ordinalDecode_classify
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalBound.lean::mk_ordinalCodes_le
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalLower.lean::lowerCode_classifies
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalComparison.lean::realizable_of_bisimplex
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean::ordinalCodeEquiv
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean::ordinalGeneric
@@ -429,6 +434,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #100](https://github.com/higher-category-formalization/rzk-lean-core/pull/100) assembles local realizations into a small relative Reedy display. Maps into the codes correspond bijectively to realizable tables and decoding commutes with substitution. Decoding the identity gives a generic projection with an actual pullback for every charted display. For κ ≤ μ the code object is Reedy fibrant exactly when small displays extend with prescribed restriction across the exterior boundary–horn generators. This extension property remains open.
 
 各双単体の実現を貼り合わせて小さな相対 Reedy ファイブレーションを構成する。分類写像と実現可能な表は一対一に対応し、復号は代入と可換である。恒等写像を復号すると、座標付きの各束を引き戻しとして得られる汎用の射影になる。κ ≤ μ のとき、コードの空間が Reedy ファイブラントになる必要十分条件は、境界と角の外部プッシュアウト積に沿って、指定された制限を保ちながら小さな束を延長できることである。この延長の存在は未解決。
+
+[Core #101](https://github.com/higher-category-formalization/rzk-lean-core/pull/101) lifts codes at a common ambient bound μ while preserving the decoded table. The generic projections form a pullback. For infinite κ the number of codes in each bidegree is at most 2^κ, independently of μ. Given 2^κ < ν ≤ μ and the display extension property at κ, the lower classifier has a code at ν. Choosing its charts once gives the same decoded table at all such higher levels. The cardinal estimate does not use the extension property.
+
+共通の上限 μ を固定してコードを持ち上げると、復号した表は変わらず、汎用の射影は引き戻し正方形をなす。無限基数 κ に対し各双次数のコード数は μ によらず 2^κ 以下である。2^κ < ν ≤ μ と κ での束の延長条件を仮定すると、下位の分類空間を ν で分類できる。座標を一度だけ選ぶことで、どの上位レベルで復号しても同じ表を得る。濃度の評価には延長条件を使わない。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 

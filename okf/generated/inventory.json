@@ -12728,8 +12728,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 194,
-      "lean_decl_count": 5389,
+      "lean_file_count": 198,
+      "lean_decl_count": 5445,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12802,6 +12802,20 @@
             "action_comp",
             "action_reindex",
             "OrdinalCharts.action_label"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalBound.lean",
+          "decls": [
+            "Probe",
+            "countable_probe",
+            "Label",
+            "mk_label",
+            "lt_ord_of_lt_cut",
+            "graphSet",
+            "graph_subset",
+            "graphSet_injective",
+            "mk_ordinalCodes_le"
           ]
         },
         {
@@ -12906,6 +12920,66 @@
             "ordinalGeneric",
             "decodeOrdinal_isPullback",
             "OrdinalCharts.classifies"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean",
+          "decls": [
+            "SmallReedyDisplay.raiseBound",
+            "OrdinalChart.raiseBound",
+            "OrdinalCharts.raiseBound",
+            "OrdinalCharts.raiseBound_table",
+            "OrdinalTable.Realizable.mono",
+            "raiseBound",
+            "raiseBound_val",
+            "raiseBound_ofCharts",
+            "raiseBound_id",
+            "raiseBound_comp",
+            "raiseBound_reindex",
+            "raiseBound_injective",
+            "raiseBound_display",
+            "raiseBound_proj",
+            "ordinalInclusion",
+            "ordinalInclusion_apply",
+            "decodeOrdinal_inclusion",
+            "RealizedTable.code_raiseBound",
+            "ordinalInclusion_id",
+            "ordinalInclusion_comp",
+            "decodeOrdinal_inclusion_display",
+            "ordinalInclusion_isPullback"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalLower.lean",
+          "decls": [
+            "lowerDisplay",
+            "resizeChart",
+            "lowerCharts",
+            "lowerTable",
+            "lowerTable_val_eq",
+            "lowerCode",
+            "lowerCode_precomp",
+            "decodeOrdinal_lowerCode",
+            "ordinalTableOf_lowerCode_eq",
+            "lowerCode_classifies",
+            "decodeOrdinal_lowerCode_isPullback"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSelected.lean",
+          "decls": [
+            "RealizedTable.Small",
+            "RealizedTable.small_iff",
+            "RealizedTable.Small.reindex",
+            "RealizedTable.Small.mono",
+            "ordinalDecode",
+            "ordinalDecode_small",
+            "ordinalDecode_precomp",
+            "ordinalDecode_inclusion",
+            "ordinalClassify",
+            "ordinalDecode_classify",
+            "ordinalClassify_decode",
+            "ordinalClassify_reindex"
           ]
         },
         {
@@ -13058,7 +13132,9 @@
             "old",
             "enlarged",
             "charts",
-            "square"
+            "square",
+            "labeled",
+            "ambient"
           ]
         },
         {
