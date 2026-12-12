@@ -1,10 +1,36 @@
-# `synthetic-and-analytic-higher-categories`
+# Synthetic and Analytic Higher Categories
 
-**OKF Knowledge Hub & Bilingual Blueprint** for a multi-repository GitHub Organization formalizing **Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and the **synthetic (Rzk / sHoTT) ↔ analytic (Lean 4 / Mathlib)** bridge.
+**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.** Our long-term goal is to formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
 
-This repository intentionally holds **no Lean or Rzk proof code directly**. All code lives in dedicated Organization repositories mounted as submodules under `external/` so each layer has independent CI, permissions, build times, and Palomar submission units.
+**We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports.
 
-## Project Activity
+## One theorem, two proofs
+
+Every set has exactly one map to a one-point set. These maps commute with every arrow in a diagram, so every diagram of sets has a unique map to the constant one-point diagram.
+
+In higher categories, an object is *final* if the space of maps to it from each object is contractible. This generalizes uniqueness. We have two independent proofs that **the constant functor at a final object is final**.
+
+- [The synthetic proof in Rzk](https://github.com/higher-category-formalization/rzk-formalizations/blob/d171b847b3e968dcc04bd3b42903b78b03f4ca1d/src/categories/01-final-objects.rzk.md#L8) uses contractibility at each object of the diagram.
+- [The analytic proof in Lean 4](https://github.com/higher-category-formalization/lean-formalizations/blob/34ea5784bbd6d211c042c241c427693824027715/LeanFormalizations/Quasicategories/FinalObjects.lean#L347-L422) fills boundaries of simplices in a concrete model of higher categories.
+
+## Why soundness is still open
+
+Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of the revised language, from the source declaration to its interpretation.
+
+## How the two goals fit together
+
+We build on [sHoTT](https://github.com/rzk-lang/sHoTT) for synthetic proofs. Projects such as [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial) prove theorems about quasicategories directly in Lean. To reuse the Rzk proof above, we also need to show that its definition of “final” gives the intended condition in the model.
+
+Our [first tests of proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) are final objects and the [Yoneda lemma in complete Segal spaces](okf/blueprint/05-rzk-core-and-cctt-semantics.md#covariant-yoneda-evaluation-in-complete-segal-spaces). Both transfers are still open.
+
+## Explore the project
+
+This repository [pairs statements and assumptions](okf/blueprint/index.md) across the two approaches. The [proof repositories](okf/org/repository-topology.md) are mounted under `external/`.
+
+[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean)
+
+<details>
+<summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
 
@@ -24,7 +50,10 @@ This repository intentionally holds **no Lean or Rzk proof code directly**. All 
 | Hub integration and automation | Expanded [the progress dashboard’s queue and verification views](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and documented [independent review for Lane C](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/721). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
-## Formalization Progress
+</details>
+
+<details>
+<summary>Progress on selected milestones</summary>
 
 <!-- formalization-progress:start -->
 **Organization roadmap** `█████████▋░░░░░░░░░░` **48.1%** (13 / 27) of selected Blueprint milestones
@@ -32,61 +61,25 @@ This repository intentionally holds **no Lean or Rzk proof code directly**. All 
 [Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md) · [Work queues and research](okf/generated/progress.md#work-queues) · [Rzk evidence and example](okf/generated/progress.md#rzk-verification-evidence)
 <!-- formalization-progress:end -->
 
-## Repository Layout
+</details>
 
-```text
-synthetic-and-analytic-higher-categories/
-├── okf/                                 # Open Knowledge Format bundle (strictly separate from source code)
-│   ├── index.md                         # Root agent/human entry point
-│   ├── log.md                           # Chronological change log
-│   ├── org/                             # Multi-repo GitHub Organization topology, licensing & citation
-│   ├── automation/                      # Parallel LLM workflow, GitHub Issues queue & adversarial review protocol
-│   ├── blueprint/                       # Mathematical-first Bilingual Blueprint (00 Foundations → 04 HA → 05 Bridge)
-│   ├── open-problems/                   # Tracked Path 2 (CCTT) mathematical & metatheoretic open problems
-│   └── references/                      # Optional external Lean 4 / HTT prior-art catalog
-├── external/                            # Mounted GitHub Organization submodules
-│   ├── rzk-shott/                       # Org: consolidated sHoTT + triangulated/diruniv
-│   ├── rzk-formalizations/              # Org: synthetic (∞,1)-categories, fibrations, Quillen A/B, descent & localization
-│   ├── lean-formalizations/             # Org: Analytic Lean 4 (Quasicategories, CSS, HTT, HA)
-│   ├── rzk-lean-core/                   # Org: Mathlib-free RzkCore + Path 2 CCTT Semantics
-│   └── higher-topos-theory/             # Org: Full-book formalization of Lurie's HTT (Lean 4 v4.36.0 + Mathlib)
-├── scripts/
-│   └── check_okf.py                     # Mechanical OKF + Rzk/Lean declaration drift & Palomar hygiene checker
-└── AGENTS.md                            # Instructions for LLM agents navigating this hub
-```
+<details>
+<summary>Check the project locally and contribute</summary>
 
-## Quick Start
+Clone the proof repositories with the hub, then check the documentation and its references to proof declarations.
 
 ```sh
-git clone --recurse-submodules <repo-url>
+git clone --recurse-submodules https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories.git
 cd synthetic-and-analytic-higher-categories
-
-# Verify OKF frontmatter, internal links, and declaration references across mounted submodules
+python scripts/sync_inventory.py
 python scripts/check_okf.py
 ```
 
-Start navigating at [`okf/index.md`](okf/index.md).
+Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
 
-## LLM Orchestration
+[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
 
-This Organization is designed for parallel multi-agent formalization across 4 independent production lanes (`lane:rzk`, `lane:lean`, `lane:core`, `lane:blueprint`) plus a serial hub Integrator (`lane:integrator`), coordinated via GitHub Issues and gated by an independent **Adversarial Statement-Fidelity Reviewer**.
-
-To launch a parallel **Orchestrator** session (Codex, Antigravity, Claude Code, etc.), paste:
-
-```text
-Read AGENTS.md and okf/automation/prompts.md, then act as the Orchestrator for higher-category-formalization.
-```
-
-To launch an **Autonomous End-to-End Formalization Burner** (creates/claims Issues, writes code, dispatches a fresh independent Adversarial Reviewer subagent, merges on `PASS`, syncs the hub, and loops), paste:
-
-```text
-Read AGENTS.md and okf/automation/prompts.md (Section 9), then run as an Autonomous End-to-End Formalization Burner for higher-category-formalization.
-```
-
-- Canonical prompts (Orchestrator, Workers, Adversarial Reviewer, Integrator): [`okf/automation/prompts.md`](okf/automation/prompts.md)
-- Parallel workflow & GitHub Issues claim protocol: [`okf/automation/parallel-workflow.md`](okf/automation/parallel-workflow.md)
-- Adversarial statement review & human escalation policy: [`okf/automation/adversarial-review.md`](okf/automation/adversarial-review.md)
-- Hard invariants & agent entry point: [`AGENTS.md`](AGENTS.md)
+</details>
 
 ## Project Founders
 
@@ -95,5 +88,4 @@ Read AGENTS.md and okf/automation/prompts.md (Section 9), then run as an Autonom
 
 ## Citation & Licensing
 
-- **Citation**: Use [`CITATION.cff`](CITATION.cff) (or [`REFERENCES.bib`](REFERENCES.bib)) and include the exact commit SHA together with the relevant submodule and underlying mathematical sources.
-- This Hub uses the [MIT License](LICENSE). Each project under `external/` has its own terms. See the [per-repository license matrix](okf/org/licensing-and-citation.md) and check the license and source notices at the revision you use.
+Use [`CITATION.cff`](CITATION.cff) or [`REFERENCES.bib`](REFERENCES.bib) and cite the exact commit, relevant submodule and mathematical sources. This hub uses the [MIT License](LICENSE). Check the [license and source notices](okf/org/licensing-and-citation.md) for each proof repository at the revision you use.
