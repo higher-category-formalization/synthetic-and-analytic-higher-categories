@@ -1376,8 +1376,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 421,
-      "lean_decl_count": 3651,
+      "lean_file_count": 422,
+      "lean_decl_count": 3660,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2285,7 +2285,9 @@
             "horizontalColumnPushoutObjObj",
             "categoricalAnodyneExtensions_horizontalColumn_pushoutProduct",
             "categoricalFibrations_relativeMatchingMap_of_isTerminal",
+            "hasLiftingProperty_terminal_of_horizontalColumn",
             "hasLiftingProperty_terminal_coherentNerve_of_horizontalColumn",
+            "hasLiftingProperty_pushoutProduct_verticallyDiscrete_iff_rowZero_pre",
             "hasLiftingProperty_pushoutProduct_verticallyDiscrete_iff_pre_realization",
             "rlp_monomorphisms_pre_coherentNerveRealization_of_horizontalColumn",
             "rlp_monomorphisms_pre_realizedVerticallyDiscreteCounit",
@@ -2539,6 +2541,18 @@
             "rowZero_hasLiftingProperty_of_relativeHorizontalRestriction",
             "rowZero_quasicategoryIsofibrations_of_isReedyFibration",
             "rowZeroOnCompleteSegalSpaces_map_quasicategoryIsofibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RowZeroLocalEquivalence.lean",
+          "decls": [
+            "categoricalFibrations_horizontalRestriction_transpose_of_isCompleteSegalSpaceSpec",
+            "categoricalFibrations_matchingMap_transpose_of_isCompleteSegalSpaceSpec",
+            "hasLiftingProperty_terminal_verticallyDiscreteCounit",
+            "rlp_monomorphisms_rowZero_pre_of_horizontalColumn",
+            "rlp_monomorphisms_rowZero_pre_verticallyDiscreteCounit",
+            "rlp_monomorphisms_rowZeroNative_hom",
+            "rowZeroNative_hom_categoricalEquivalence"
           ]
         },
         {
