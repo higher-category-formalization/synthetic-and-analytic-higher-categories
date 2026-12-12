@@ -11987,8 +11987,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 142,
-      "lean_decl_count": 4059,
+      "lean_file_count": 144,
+      "lean_decl_count": 4108,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13713,6 +13713,15 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/UniverseApplication.lean",
+          "decls": [
+            "aboveUniverse",
+            "Derivable.aboveUniverseAux",
+            "Derivable.piUnivMember_bounds",
+            "FullVerify.reject_sameLevelProduct"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/UniverseBounds.lean",
           "decls": [
             "Level.WellScoped",
@@ -15434,6 +15443,56 @@
             "named",
             "law",
             "history"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/Diagonal.lean",
+          "decls": [
+            "L",
+            "check",
+            "core",
+            "base",
+            "Γ",
+            "u",
+            "one",
+            "formU",
+            "ext",
+            "varType",
+            "P",
+            "PP",
+            "predType",
+            "doubleType",
+            "cx",
+            "Δ",
+            "outer",
+            "outerProof",
+            "outerApp",
+            "applied",
+            "op",
+            "body",
+            "V",
+            "formV",
+            "Γs",
+            "cs",
+            "hs",
+            "attempt",
+            "appGoal",
+            "Γa",
+            "ca",
+            "A",
+            "a",
+            "ha",
+            "R",
+            "hR",
+            "hCode",
+            "forget",
+            "idType",
+            "cmp",
+            "carrier",
+            "endpoint",
+            "target",
+            "compareEnds",
+            "hA"
           ]
         },
         {

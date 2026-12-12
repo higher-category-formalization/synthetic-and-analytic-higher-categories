@@ -48,6 +48,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Verify.lean::Verified.prepared
   - external/rzk-lean-core/RzkCore/FullVerify.lean::project
   - external/rzk-lean-core/RzkCore/FullVerify.lean::closed_sound
+  - external/rzk-lean-core/RzkCore/UniverseApplication.lean::Derivable.piUnivMember_bounds
+  - external/rzk-lean-core/RzkCore/UniverseApplication.lean::FullVerify.reject_sameLevelProduct
   - external/rzk-lean-core/RzkCore/LockedReplay.lean::Safe.formation
   - external/rzk-lean-core/RzkCore/LockedReplay.lean::run_sound
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
@@ -247,6 +249,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #73](https://github.com/higher-category-formalization/rzk-lean-core/pull/73) checks both written pairs at one sum and compares their second components in the left fiber. Both projections now support unchanged-term transport. In particular, the checker can compare second projections when a pair consists of a type and an element of that type. A proof at the wrong fiber still fails.
 
 同じ依存和に属する二つの組について、各組の型を確認し、第2成分同士を左のファイバーで比較する。第1射影と第2射影のどちらを先頭とする型にも項を変えずに移せるので、型とその要素からなる組の第2射影も比較できる。右のファイバーだけで成り立つ等式を左のファイバーで使うことはできない。
+
+[Core #74](https://github.com/higher-category-formalization/rzk-lean-core/pull/74) proves that any product with a universe as its domain or codomain can inhabit only a strictly higher universe. This rules out closed certificates at the same level for both Hurkens arguments, the predicate type and the quantified type itself. The positive controls raise the outer domain or instantiate the quantified function at Unit. In the identity example both types form and the last endpoint requires equality of codes. A checked forgetful map fails there. These checks work on resolved terms.
+
+定義域または値域が宇宙である依存関数型は、それより真に高い宇宙にしか属せない。このため Hurkens の構成で、述語型も量化された型自身も同じレベルの引数としては検査を通らない。外側の定義域のレベルを上げる場合と Unit への適用は通る。等式型の例では両方の型が形成できても、最後の端点で必要なコードの等しさを一方向の忘却写像で代用することはできない。これらは解決済みの項に対する検査である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
