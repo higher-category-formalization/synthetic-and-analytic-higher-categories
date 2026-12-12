@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 119,
-      "lean_decl_count": 1241,
+      "lean_file_count": 121,
+      "lean_decl_count": 1276,
       "rzk_files": [],
       "lean_files": [
         {
@@ -405,6 +405,43 @@
             "mappingCategoryHomEquiv",
             "zeroMap",
             "oneMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/MonotoneCoupling.lean",
+          "decls": [
+            "prefixSum",
+            "prefix_zero",
+            "prefix_succ",
+            "prefix_of_le",
+            "telescope",
+            "prefix_ext",
+            "prefix_mono",
+            "prefix_nonneg",
+            "prefix_le_one",
+            "rectangle",
+            "rectangle_ext",
+            "prefix_map",
+            "rectangle_sum",
+            "nested",
+            "rectangle_eq_min",
+            "rectangle_fst",
+            "rectangle_snd",
+            "weight",
+            "mixed_nonneg",
+            "weight_nonneg",
+            "overlap",
+            "rectangle_weight",
+            "coupling",
+            "coupling_weights",
+            "coupling_fst",
+            "coupling_snd",
+            "no_crossing",
+            "coupling_chain",
+            "eq_coupling",
+            "orderedCoupling_iff",
+            "map_eq_coupling",
+            "existsUnique_coupling"
           ]
         },
         {
@@ -1677,6 +1714,14 @@
           "decls": [
             "finiteCG",
             "segment"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/MonotoneCoupling.lean",
+          "decls": [
+            "s",
+            "t",
+            "crossed"
           ]
         },
         {
