@@ -12507,8 +12507,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 171,
-      "lean_decl_count": 4985,
+      "lean_file_count": 172,
+      "lean_decl_count": 5004,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13386,6 +13386,22 @@
             "execute",
             "run",
             "run_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/MixedAdmission.lean",
+          "decls": [
+            "GuardAdmission",
+            "SourceSplit",
+            "GuardAdmission.Valid",
+            "forgetSharp",
+            "Valid",
+            "Impossible",
+            "Live",
+            "Valid.admitted",
+            "checkAdmission",
+            "verify",
+            "verify_sound"
           ]
         },
         {
@@ -17027,6 +17043,14 @@
             "armAt",
             "ends",
             "mixed",
+            "site",
+            "checkSite",
+            "dead",
+            "i0",
+            "i1",
+            "disjoint",
+            "alternatives",
+            "emptySite",
             "atN",
             "count",
             "recBlock",
