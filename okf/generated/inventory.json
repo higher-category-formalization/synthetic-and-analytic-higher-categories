@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 410,
-      "lean_decl_count": 3485,
+      "lean_file_count": 412,
+      "lean_decl_count": 3537,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1424,6 +1424,32 @@
             "relativeCellDegeneracyToInterior_app",
             "isPushout_relativeBisimplicialSkeletalStage",
             "relativeBisimplicialCellBoundary_zero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/BoundaryMatchingLower.lean",
+          "decls": [
+            "boundarySimplexOfLT",
+            "boundarySimplex_image_len_lt",
+            "matchingEvaluation",
+            "matchingMap_evaluation",
+            "matchingEvaluation_natural",
+            "matchingEvaluation_map",
+            "matchingObject_hom_ext",
+            "LowerDegreeMap",
+            "value",
+            "value_map",
+            "boundaryAt",
+            "toMatching",
+            "toMatching_evaluation",
+            "toMatching_evaluation_of_lt",
+            "toMatching_evaluation_of_factor",
+            "toMatching_face",
+            "toMatching_zero",
+            "toMatching_comp",
+            "toRelativeMatching",
+            "toRelativeMatching_fst",
+            "toRelativeMatching_snd"
           ]
         },
         {
@@ -5529,6 +5555,42 @@
             "terminalFaceVertexIso",
             "terminalFaceVertexIso_hom_ι",
             "rightFibrations_iff_terminalEndpointComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingComparison.lean",
+          "decls": [
+            "SCat",
+            "enrichedFunctorCategory",
+            "objects",
+            "vertices",
+            "homMap",
+            "homMap_id",
+            "homMap_comp",
+            "vertex",
+            "realizedHom",
+            "vertex_map",
+            "realizedHomMap",
+            "realizedHomMap_id",
+            "realizedHomMap_comp",
+            "source",
+            "target",
+            "map_source",
+            "map_target",
+            "rightMappingCoherentWeight",
+            "rightMappingRealization",
+            "rightMappingRealizationStdSimplexIso",
+            "rightMappingMarkedMap",
+            "rightMappingMarkedMap_source",
+            "rightMappingMarkedMap_target",
+            "rightMappingComparisonSimplex",
+            "rightMappingComparisonSimplex_restrict",
+            "rightMappingComparisonSimplex_post",
+            "rightMappingComparisonCocone",
+            "rightMappingComparison",
+            "rightMappingComparison_ι",
+            "rightMappingComparison_generator",
+            "rightMappingComparison_naturality"
           ]
         },
         {
