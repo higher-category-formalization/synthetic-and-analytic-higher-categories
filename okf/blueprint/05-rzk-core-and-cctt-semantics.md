@@ -97,6 +97,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::pathDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::shapeDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Sound.shapeTerms
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.conversions
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::EqAt.subst
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/OrderedShape.lean::bounds_agree
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.pathTerms
   - external/rzk-lean-core/RzkCore/OrderedPaths.lean::Applied.derivable
@@ -293,6 +296,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #80](https://github.com/higher-category-formalization/rzk-lean-core/pull/80) fixes the owner, context, cube and guard of a single Shape declaration. Ordinary matches at a supplied point resolve the family and method against their earlier generic judgments. Every finite level value and the height must agree. The checker uses zero outside the declared level arity, as for ordinary schema instances. Application records both references as proof dependencies and computation records both as conversion dependencies, in order. The ordinary history discharges these premises. Modal names are reserved according to the corrected pin, while modal uses at guarded points remain open.
 
 Shape の宣言を一つ登録し、宣言元、文脈、キューブとガードを固定する。指定した点での通常の照合では、型族とメソッドを先行する一般の判断に照らして検査する。すべての宇宙レベルの値と高さが一致する必要があり、宣言した範囲外の値は通常のスキーマの具体化と同様にゼロとする。型族とメソッドの参照をこの順番で、適用時は証明の依存先、計算時は変換の依存先として記録する。これらの前提は通常の宣言履歴から導く。モーダルな除去規則の名前は修正版に合わせて予約するが、ガード付きの点でのモーダルな照合は未対応である。
+
+[Core #81](https://github.com/higher-category-formalization/rzk-lean-core/pull/81) checks explicit modal conversion traces, including intermediate terms and discarded arguments. Two terms can compute to a common reduct, including under a shared lambda or modal let binder. Congruence checks substitution into a typed body at the binder lock. Both results must have the same syntactic type. The underlying comparison respects admissible substitution. A substituted trace needs a fresh height check. The ordered checker retains this evidence separately from the projection to head steps.
+
+モーダルな変換の各段階で、中間項と計算時に消える引数も検査する。同じ束縛条件を持つラムダ式やモーダルな let の本体でも、両辺が共通の項に簡約されることを確認できる。合同性の検査では束縛変数のロックに従って型付きの本体へ代入する。両辺の型は構文上一致する必要がある。比較の判断は許容される代入で保たれるが、代入後の高さは再検査する。順序付き検査器はこの証拠を一段の簡約への射影とは別に保持する。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
