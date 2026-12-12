@@ -1326,8 +1326,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 415,
-      "lean_decl_count": 3581,
+      "lean_file_count": 416,
+      "lean_decl_count": 3598,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2304,6 +2304,28 @@
             "quasicategoryIsofibrations_relativeTransposeHorizontalRestriction",
             "quasicategory_relativeTransposeHorizontalRestrictionTarget",
             "isReedyTrivialFibration_verticallyDiscreteLeibnizCotensor_of_llp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/ReedyLiftIteration.lean",
+          "decls": [
+            "LowerDegreeLift",
+            "eq_cutoff",
+            "nextApp",
+            "nextApp_of_lt",
+            "nextApp_self",
+            "nextApp_lower",
+            "nextApp_naturality",
+            "extend",
+            "extend_app_of_lt",
+            "extend_app_self",
+            "iterate",
+            "iterate_app",
+            "reedyLift",
+            "reedyLift_source",
+            "reedyLift_target",
+            "hasLiftingProperty_of_relativeLatching_relativeMatching",
+            "hasLiftingProperty_of_categoricalAnodyneExtensions_relativeMatching"
           ]
         },
         {
