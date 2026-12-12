@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 97,
-      "lean_decl_count": 998,
+      "lean_file_count": 100,
+      "lean_decl_count": 1045,
       "rzk_files": [],
       "lean_files": [
         {
@@ -659,6 +659,40 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/StrictOvercategory.lean",
+          "decls": [
+            "compactlyGeneratedSpace_closedSubspace",
+            "IsWeakHausdorff.subspace",
+            "value",
+            "fiberSet",
+            "fiberSet_closed",
+            "fiber",
+            "fiberInclusion",
+            "fiberInclusion_isClosedEmbedding",
+            "fiber_isPullback",
+            "Slice",
+            "fibers",
+            "category",
+            "forget",
+            "forget_isClosedEmbedding",
+            "pair_apply",
+            "mem_range_forget_iff",
+            "point",
+            "point_map",
+            "projection",
+            "cone",
+            "cone_inl",
+            "cone_inr",
+            "cone_mixed",
+            "nerveCone",
+            "map_comp",
+            "nerveCone_inl",
+            "nerveCone_inr",
+            "comparison",
+            "comparison_homEquiv"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalCategories.lean",
           "decls": [
             "cgPoint",
@@ -1277,6 +1311,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/StrictSliceComparison.lean",
+          "decls": [
+            "comparison_projection",
+            "comparison_point_projection",
+            "simplicialComparison",
+            "coneTranspose_homEquiv",
+            "simplicialComparison_homEquiv",
+            "simplicialComparison_projection",
+            "smallSimplicialComparison"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberHomotopy.lean",
           "decls": [
             "simplicialUndercategoryChange_comp",
@@ -1485,6 +1531,22 @@
           "decls": [
             "bothAtSource",
             "distinctEnds"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/StrictOvercategory.lean",
+          "decls": [
+            "CG",
+            "line",
+            "scalar",
+            "mul",
+            "eval_mul",
+            "oneObject",
+            "star",
+            "arrow",
+            "inclusion",
+            "in_range",
+            "leg"
           ]
         }
       ]
