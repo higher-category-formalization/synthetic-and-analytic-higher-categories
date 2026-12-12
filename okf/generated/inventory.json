@@ -1555,8 +1555,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 466,
-      "lean_decl_count": 4319,
+      "lean_file_count": 467,
+      "lean_decl_count": 4336,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3171,6 +3171,28 @@
             "postcompose_id",
             "postcompose_comp",
             "leibnizMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SliceFunctorSpaces.lean",
+          "decls": [
+            "Slice",
+            "mk",
+            "projection",
+            "homMk",
+            "triangle",
+            "toOver",
+            "forget",
+            "isPullback",
+            "point_forget",
+            "point_forget_symm",
+            "forget_vertex",
+            "unit_quasicategory",
+            "functorSpaceQuasicategory",
+            "comparison",
+            "comparison_fst",
+            "comparison_snd",
+            "comparison_isSmothering"
           ]
         },
         {
