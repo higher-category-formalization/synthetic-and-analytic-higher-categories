@@ -117,6 +117,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::EqAt.subst
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::rebox_sub
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::Bounded.safe
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::expandPi_sub
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::expandPi_typed
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::EqAt.typed
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::Bounded.eqAt
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.subst
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.sndPair
@@ -379,6 +383,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #94](https://github.com/higher-category-formalization/rzk-lean-core/pull/94) checks empty elimination under locks. A local sharp hypothesis remains hidden. An outer sharp contradiction can contribute after the appropriate lock. Structural proofs of bottom or direct endpoint clashes rule out points of mixed interval models and nonempty Boolean probes. The target must still be well formed at the declared height. If a hidden bottom precedes a visible clash, Lean follows the corrected pin. The release drops that clash. A model of modal terms remains open.
 
 ロック下での空の除去を検査する。局所的な sharp 仮定は見えないままだが、外側の sharp 付きの矛盾は適切なロックの下で使える。偽または異なる端点の等式から、混合区間モデルの点と空でないブール値のプローブでの矛盾を証明する。結果型には指定した高さでの型形成を要求する。見えない偽が先に来ると旧版は後続の端点の矛盾を見落とすが、Lean は修正版に従う。モーダルな項のモデルは未完。
+
+[Core #95](https://github.com/higher-category-formalization/rzk-lean-core/pull/95) adds explicit η traces for Unit, functions and ordinary dependent pairs under locks. Function expansion lifts the original function under a fresh binder with the same parameter mode. The pair must use both projections of the same term. Admissible substitution preserves the typed equation. Bounded replay checks the height of both endpoints again. One-step comparison is unchanged.
+
+ロック下の単位型、関数型、通常の依存対に明示的な η 変換を追加。関数の展開では、引数のモードを保った新しい束縛子の下に元の関数を移す。対を復元する両方の射影は同じ項から取る。許容される代入で型付きの等式は保たれ、有限の高さでの再検査では両端点を調べ直す。1段の比較規則は変更していない。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
