@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-11T23:46:11+00:00",
+  "as_of": "2026-12-12T00:48:31+00:00",
   "lanes": {
     "rzk": {
       "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 71,
-      "week": 106
+      "day": 66,
+      "week": 107
     },
     "lean": {
       "ready": 5,
-      "claimed": 1,
-      "in-review": 3,
+      "claimed": 2,
+      "in-review": 2,
       "blocked": 1,
-      "day": 378,
-      "week": 563
+      "day": 368,
+      "week": 574
     },
     "core": {
       "ready": 0,
       "claimed": 2,
-      "in-review": 1,
-      "blocked": 25,
-      "day": 32,
-      "week": 33
+      "in-review": 0,
+      "blocked": 22,
+      "day": 39,
+      "week": 40
     },
     "blueprint": {
       "ready": 3,
@@ -68,17 +68,14 @@
       "progress": "No stage checked (0/5)",
       "ready": [],
       "claimed": [
-        691,
-        803
+        688,
+        816,
+        817
       ],
       "in-review": [
-        698,
-        763,
-        800
+        763
       ],
       "blocked": [
-        5,
-        688,
         690,
         692,
         693,
@@ -86,7 +83,6 @@
         695,
         696,
         697,
-        699,
         700,
         701,
         702,
@@ -111,15 +107,10 @@
         667
       ],
       "claimed": [
-        691,
-        803
+        688
       ],
-      "in-review": [
-        698
-      ],
+      "in-review": [],
       "blocked": [
-        5,
-        688,
         690,
         692,
         693,
@@ -127,7 +118,6 @@
         695,
         696,
         697,
-        699,
         700,
         701,
         702,
@@ -145,6 +135,7 @@
         715
       ],
       "discrepancies": [
+        5,
         677,
         678,
         679,
@@ -155,11 +146,14 @@
         684,
         686,
         687,
-        689
+        689,
+        691,
+        698,
+        699
       ]
     },
     "580": {
-      "progress": "2/6 migration steps checked",
+      "progress": "3/6 migration steps checked",
       "ready": [
         13,
         777
@@ -172,11 +166,6 @@
   },
   "astra": [
     [
-      5,
-      7630157278,
-      "Counterexample · The present variable denotation cannot realize two cumulative universe typings"
-    ],
-    [
       688,
       7630403515,
       "Informal proof · Inserting recursive hypotheses requires a projection of each constructor prefix"
@@ -185,11 +174,6 @@
       690,
       7629822957,
       "Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations"
-    ],
-    [
-      691,
-      7629781028,
-      "Conditional proof · Distinct lift and forget paths agree on boundary-constrained codes"
     ],
     [
       692,

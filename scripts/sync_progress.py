@@ -86,7 +86,7 @@ BOOK_ROADMAPS = {
         ("CIS-1", "Ch. 3 · Joyal model structure, equivalences, joins and slices", "Partial", 1),
         ("CIS-2", "Ch. 4–5 · Finality, limits, fibrations and Yoneda", "Partial", 2),
         ("CIS-3", "Ch. 6 · Pointwise Kan extensions and limits", "Open", None),
-        ("CIS-4", "Ch. 7 · Localization and calculus of fractions", "Open", None),
+        ("CIS-4", "Ch. 7 · Localization and calculus of fractions", "Partial", 1),
     )),
     "Riehl–Verity — Elements of ∞-Category Theory": (8, (
         ("RV-1", "∞-Cosmoi and homotopy 2-categories", "Partial", 0),

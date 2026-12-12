@@ -19,8 +19,8 @@ PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
     30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 needs compatible descent maps (#733).",
-    31: "Both cosmological functors, hom recovery, and the coherent-nerve local-equivalence criterion are mounted (#779, #784, #788, #792). The counit is an isomorphism at poset nerves (#795); the general comparison remains open. The CSS finality and Yoneda evaluation targets are mounted (#683, #684); the Rzk comparisons remain in #707 and #706.",
-    530: "Split Reedy comprehension, invariant conversion, dependent validity and the bounded source binding are mounted (#686, #689, #681, #557). Manifest replay (#698), implicit coercions (#691) and faithful section lookup (#803) remain separate from full source-to-model soundness (#712) and corpus replay (#714).",
+    31: "The CSS finality and Yoneda targets are mounted (#683, #684); Rzk comparisons remain in #707 and #706. Boundary lifting detects equivalence of the realized counit (#808), and maps of coherent nerves agreeing on row zero are coherently homotopic (#810). General CSS local equivalence and essential surjectivity are still open.",
+    530: "The initial bounded soundness theorem under explicit model laws is mounted (#5), along with source binding (#699) and unchanged-term invariant conversion (#815). The bounded verifier (#697) still needs inverse-method η comparisons and full declaration replay; concrete Reedy soundness (#703), the full theorem (#712) and both corpora (#714) remain open.",
     580: "Coherent realization and its vertex formula are mounted (#782, #785). The comparison with the Book left mapping space remains the source premise (#777, #725). The ordinary join switch is now mounted (#766); the queue snapshot can lag serial integration. Track finality in #13.",
 }
 
