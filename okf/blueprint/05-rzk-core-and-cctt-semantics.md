@@ -154,6 +154,11 @@ lean_refs:
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
   - external/rzk-lean-core/Semantics/Comprehension.lean::reindex_generic_pair
   - external/rzk-lean-core/Semantics/DecodedUniverses.lean::decode_lift_reindex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalComparison.lean::realizable_of_bisimplex
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean::ordinalCodeEquiv
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean::ordinalGeneric
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean::OrdinalCharts.classifies
+  - external/rzk-lean-core/Bridge/RzkBridge/OrdinalExtension.lean::ordinalCodes_fibrant_iff
   - external/rzk-lean-core/Bridge/RzkBridge/ReedyLocality.lean::smallReedyDisplay_iff_cartesianBisimplex
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalCharts.lean::extend_graph
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalTables.lean::ordinalTablePresheaf
@@ -420,6 +425,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #99](https://github.com/higher-category-formalization/rzk-lean-core/pull/99) tests relative Reedy fibrancy and strict fiber bounds on the pullbacks of a fixed projection to bisimplices. For κ ≤ μ in the universe of the cells, charts label each small fiber by an initial interval in the ordinal of μ. A classifying map recovers the cuts and graphs exactly. An existing cartesian extension over a mono admits charts preserving that map on the old base. Extending the display itself remains open.
 
 固定した射影の相対 Reedy 条件とファイバーの大きさの上限を、各双単体への引き戻しで判定する。セルと同じ宇宙で κ ≤ μ とし、小さなファイバーに μ の順序数の始切片を使って座標を与える。分類写像から切断点と作用のグラフを復元できる。モノ射に沿う束の延長と引き戻し正方形が既にあれば、元の分類写像を保って座標を延長できる。束自体の延長は未解決。
+
+[Core #100](https://github.com/higher-category-formalization/rzk-lean-core/pull/100) assembles local realizations into a small relative Reedy display. Maps into the codes correspond bijectively to realizable tables and decoding commutes with substitution. Decoding the identity gives a generic projection with an actual pullback for every charted display. For κ ≤ μ the code object is Reedy fibrant exactly when small displays extend with prescribed restriction across the exterior boundary–horn generators. This extension property remains open.
+
+各双単体の実現を貼り合わせて小さな相対 Reedy ファイブレーションを構成する。分類写像と実現可能な表は一対一に対応し、復号は代入と可換である。恒等写像を復号すると、座標付きの各束を引き戻しとして得られる汎用の射影になる。κ ≤ μ のとき、コードの空間が Reedy ファイブラントになる必要十分条件は、境界と角の外部プッシュアウト積に沿って、指定された制限を保ちながら小さな束を延長できることである。この延長の存在は未解決。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 

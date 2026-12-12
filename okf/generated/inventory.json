@@ -12692,8 +12692,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 188,
-      "lean_decl_count": 5324,
+      "lean_file_count": 194,
+      "lean_decl_count": 5389,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12744,6 +12744,31 @@
           "decls": []
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalAction.lean",
+          "decls": [
+            "mapCell_id",
+            "mapCell_comp",
+            "OrdinalChart.label_lt",
+            "OrdinalChart.exists_label",
+            "OrdinalTable.Regular",
+            "label_congr",
+            "regular",
+            "Realizable.regular",
+            "Regular.reindex",
+            "bisimplexMap_id_cell",
+            "regular_of_bisimplex_regular",
+            "regular_of_bisimplex",
+            "action",
+            "action_mem",
+            "action_lt",
+            "action_eq_of_mem",
+            "action_id",
+            "action_comp",
+            "action_reindex",
+            "OrdinalCharts.action_label"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalCharts.lean",
           "decls": [
             "OrdinalChart",
@@ -12787,6 +12812,22 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalComparison.lean",
+          "decls": [
+            "OrdinalChart.intervalEquiv",
+            "comparisonEquiv",
+            "comparisonEquiv_natural",
+            "comparison",
+            "comparison_apply",
+            "comparison_isIso",
+            "comparison_isPullback",
+            "Realizable.exists_comparison",
+            "projection_of_bisimplex",
+            "Regular.bounded",
+            "realizable_of_bisimplex"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalDisplays.lean",
           "decls": [
             "OrdinalFiber",
@@ -12804,6 +12845,31 @@
             "ordinalFiber_pullback",
             "ordinalProjection_apply",
             "SmallReedyDisplay.ordinalPresentation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalExtension.lean",
+          "decls": [
+            "ExtendsSmallReedyDisplays",
+            "ordinalCodes_fibrant_iff"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalGeneric.lean",
+          "decls": [
+            "decodeOrdinal",
+            "decodeOrdinal_precomp",
+            "decodeOrdinal_code",
+            "code_decodeOrdinal",
+            "ordinalCodeEquiv",
+            "projection_small",
+            "display",
+            "charts",
+            "ofCharts_display",
+            "display_reindex",
+            "ordinalGeneric",
+            "decodeOrdinal_isPullback",
+            "OrdinalCharts.classifies"
           ]
         },
         {
@@ -12829,6 +12895,23 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalTotal.lean",
+          "decls": [
+            "homOfMapCell",
+            "cell_ext",
+            "diagram",
+            "totalSpace",
+            "mapCell_mk",
+            "proj",
+            "fiberInterval",
+            "charts",
+            "map_label",
+            "charts_table",
+            "reindexMap",
+            "reindex_isPullback"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyClassifiers.lean",
           "decls": [
             "constantSpaceFunctor",
@@ -12846,6 +12929,16 @@
             "pointSectionFiber",
             "pointSectionFiber_injective",
             "noExactRawClassifier"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyLifting.lean",
+          "decls": [
+            "isReedyFibrant_iff_of_isTerminal",
+            "isReedyFibrant_iff_extends",
+            "mono_productUnion",
+            "mono_externalPushoutProduct",
+            "mono_of_reedyGeneratingTrivialCofibrations"
           ]
         },
         {
@@ -12968,7 +13061,9 @@
             "paired",
             "pairedProjection",
             "pairedDisplayLeg",
-            "independentPullback"
+            "independentPullback",
+            "coordinates",
+            "selected"
           ]
         },
         {
