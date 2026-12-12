@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 103,
-      "lean_decl_count": 1059,
+      "lean_file_count": 105,
+      "lean_decl_count": 1073,
       "rzk_files": [],
       "lean_files": [
         {
@@ -242,6 +242,24 @@
             "fromFundamentalGroupoid_obj_mk",
             "fromFundamentalGroupoid_map_homMk",
             "homotopyCategoryIsoFundamentalGroupoid"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyEnrichment.lean",
+          "decls": [
+            "cgContinuousMap",
+            "compactProbe",
+            "cgTensor_components_bijective",
+            "cgTensor_homotopyGroup_bijective",
+            "cgWeakEquivalences",
+            "bijective_of_pointwise",
+            "cgWeakEquivalences_tensor",
+            "GeometricHomotopyCategory",
+            "toGeometricHomotopyCategory",
+            "geometricHomotopyEnrichment",
+            "geometricHomotopyFunctor",
+            "geometricHomotopyFunctor_map",
+            "isIso_geometricHomotopyFunctor_map"
           ]
         },
         {
@@ -1463,6 +1481,12 @@
         {
           "path": "external/higher-topos-theory/tests/CoherentRealizationJoin.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/GeometricHomotopyEnrichment.lean",
+          "decls": [
+            "emptyCG"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/NerveJoin.lean",
