@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 459,
-      "lean_decl_count": 4212,
+      "lean_file_count": 460,
+      "lean_decl_count": 4233,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4222,6 +4222,32 @@
             "enrichment",
             "forget",
             "forget_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedOverNerve.lean",
+          "decls": [
+            "constant",
+            "constant_comp",
+            "coneMap",
+            "cone",
+            "inclLeft_comp_cone",
+            "inclRight_comp_cone",
+            "cone_map_mixed",
+            "coneTranspose",
+            "coneTranspose_app",
+            "coneTranspose_projection",
+            "nervePoint",
+            "yonedaEquiv_nervePoint",
+            "nervePoint_map",
+            "nerveCone",
+            "nerveCone_inl",
+            "nerveCone_inr",
+            "nerveComparison",
+            "nerveComparison_app_right",
+            "nerveComparison_projection",
+            "nerveComparison_point_projection",
+            "simplicialNerveComparison"
           ]
         },
         {
