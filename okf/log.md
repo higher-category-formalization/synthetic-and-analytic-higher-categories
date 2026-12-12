@@ -824,3 +824,4 @@ updated: "2026-12-12"
 - Replayed the 37 bounded judgments of the constant-final-object example with explicit FunExt and checked conversion support. [rzk-lean-core#52](https://github.com/higher-category-formalization/rzk-lean-core/pull/52)
 - Recovered a supplied pullback completion from the normalized loop square, including its commutation witness. [rzk-formalizations#113](https://github.com/higher-category-formalization/rzk-formalizations/pull/113)
 - Proved the simplicial homotopy equivalence from right mapping spaces to strict twisted-arrow fibers. [lean-formalizations#504](https://github.com/higher-category-formalization/lean-formalizations/pull/504)
+- Proved that native cosmological biequivalences create left and right adjoints up to their image 2-isomorphisms, including exact recovery of specified target adjunction data. [lean-formalizations#518](https://github.com/higher-category-formalization/lean-formalizations/pull/518)
