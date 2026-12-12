@@ -1608,8 +1608,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 472,
-      "lean_decl_count": 4423,
+      "lean_file_count": 473,
+      "lean_decl_count": 4434,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3055,6 +3055,22 @@
             "SimplicialCotensor",
             "homIso",
             "unit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedEquivalence.lean",
+          "decls": [
+            "inverseProjectionIso",
+            "counit_over",
+            "unit_over",
+            "isoOver",
+            "equivalenceOfCounitOver",
+            "FiberedInverse",
+            "triangle",
+            "strictEquivalence",
+            "lift",
+            "exists_fiberedInverse_of_adjunction",
+            "reflectsEquivalence"
           ]
         },
         {
