@@ -753,3 +753,4 @@ updated: "2026-12-12"
 - Bind the constant final object to its ordered verification input. [rzk-lean-core#41](https://github.com/higher-category-formalization/rzk-lean-core/pull/41)
 - Characterized the categorical equivalence of the realized vertical counit by boundary lifting on the equivalence cores of actual restriction maps into coherent nerves. [lean-formalizations#471](https://github.com/higher-category-formalization/lean-formalizations/pull/471)
 - Proved that the simplicial join of two quasicategories is a quasicategory, including either empty input (HTT Proposition 1.2.8.3). [lean-formalizations#472](https://github.com/higher-category-formalization/lean-formalizations/pull/472)
+- Proved that Kan replacement localizes simplicial sets at anodyne extensions and verified factorization on the actual coherent Hom maps of the HTT Book. [lean-formalizations#473](https://github.com/higher-category-formalization/lean-formalizations/pull/473)
