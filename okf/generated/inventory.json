@@ -12372,8 +12372,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 167,
-      "lean_decl_count": 4868,
+      "lean_file_count": 169,
+      "lean_decl_count": 4914,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13666,6 +13666,7 @@
             "CheckedAt",
             "WithCubes",
             "OrderedAt",
+            "checkedFamily",
             "modalDependencies",
             "CubeUse",
             "Lookup.cubeUse",
@@ -13823,6 +13824,27 @@
             "law_subst",
             "law_cube",
             "generated"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/PathFamily.lean",
+          "decls": [
+            "Family",
+            "blocks",
+            "signatures",
+            "pathNames",
+            "names",
+            "install",
+            "Installed",
+            "installed",
+            "mem_names",
+            "Installed.reserved",
+            "Interpretation",
+            "interpretation",
+            "applyAll",
+            "AppliedAll",
+            "applyAll_sound",
+            "AppliedAll.witness"
           ]
         },
         {
@@ -17033,6 +17055,27 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/full-verify/PathFamily.lean",
+          "decls": [
+            "L",
+            "initial",
+            "origin",
+            "base",
+            "loop",
+            "join",
+            "turn",
+            "block",
+            "family",
+            "install",
+            "single",
+            "reversed",
+            "renamed",
+            "revised",
+            "earlier",
+            "after"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/full-verify/PathWitness.lean",
           "decls": [
             "origin",
@@ -17117,7 +17160,20 @@
             "stream",
             "rail",
             "mark",
-            "lawRef"
+            "lawRef",
+            "loop",
+            "turn",
+            "pair",
+            "both",
+            "atPath",
+            "rec₀",
+            "rec₁",
+            "ind₀",
+            "ind₁",
+            "changed",
+            "batch",
+            "other",
+            "streamPair"
           ]
         },
         {
