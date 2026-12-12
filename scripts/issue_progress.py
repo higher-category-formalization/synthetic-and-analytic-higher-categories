@@ -17,11 +17,11 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 # A release can restore status:ready while the parent project stays paused.
 PAUSES = {29: 7624932011}
 FOCUS = {
-    29: "Track 04 remains paused. #549 was released; #634 has a separately submitted review, not a resumption decision. W5 covers K-theory specifications.",
+    29: "Track 04 remains paused. The reviewed Rzk pullback recovery (#549) and Lean ordered twisted-arrow fiber comparison (#634) are mounted via #906. Integration of these units does not resume the track or establish general stability. W5 covers K-theory specifications.",
     30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 now has the canonical apex glue comparison for spans (#733); general Giraud descent remains open.",
-    31: "The native zero-row hom maps are local equivalences on all CSS pairs (#875). The actual zero-row and coherent-nerve functors are cosmological biequivalences (#881). Comparison of the induced homotopy 2-categories and Rzk transports (#706, #707) are separate steps.",
-    530: "Initial soundness under model laws (#5), ordered source input (#699), typed η (#816) and generic guarded restriction comparison (#825) are mounted. Checked pattern compilation (#701) and modal methods with active-lock regressions (#702) are mounted. The bounded checker (#697), concrete soundness (#703) and full replay (#714) remain open.",
-    580: "The fixed-toolchain Book upgrades mount the shared join; numbered HTT 1.2.8 is checked. The source audit (#777) and fixed-toolchain import trial (#879) are complete. The trial did not change the published dependency. Specialization to the actual Book endpoints, strong finality (#13), the strict point-fiber comparison (#725), and the CI upgrade gate remain open.",
+    31: "The actual zero-row and coherent-nerve cosmological biequivalences (#881) induce biequivalences on the native homotopy 2-categories (#891, #897). Transport of adjunction data at a fixed pair of 1-cells is mounted (#899, #903). Creation of arbitrary adjoints (#904) and Rzk transports (#706, #707) are separate steps.",
+    530: "The bounded BR-1 run replays the 37 constant-finality declarations at valuation [0] and height three (#697, #906), with FunExt explicit and source capture, elaboration and decoding trusted. This does not give a concrete interpretation or full language coverage. Concrete soundness (#703) and full corpus replay (#714) remain open.",
+    580: "The reviewed right-mapping imports are mounted at the fixed Book toolchain (#895, #898). Ordinary, simplicial and topological nerve comparisons for joins are mounted (#901); they do not add a numbered ledger item. The actual endpoint specialization, strong finality (#13), the strict point-fiber comparison (#725), and the CI upgrade gate remain open.",
 }
 
 

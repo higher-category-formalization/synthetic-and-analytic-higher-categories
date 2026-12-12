@@ -90,7 +90,7 @@ BOOK_ROADMAPS = {
     )),
     "Riehl–Verity — Elements of ∞-Category Theory": (8, (
         ("RV-1", "∞-Cosmoi and homotopy 2-categories", "Partial", 0),
-        ("RV-2", "Adjunctions, limits and comma constructions", "Open", None),
+        ("RV-2", "Adjunctions, limits and comma constructions", "Partial", 0),
         ("RV-3", "Cartesian fibrations and model-independent Yoneda", "Open", None),
         ("RV-4", "Cosmological functors and the CSS–quasicategory comparison", "Partial", 0),
     )),

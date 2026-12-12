@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-12T03:54:44+00:00",
+  "as_of": "2026-12-12T04:49:48+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 0,
+      "claimed": 0,
+      "in-review": 1,
       "blocked": 0,
-      "day": 49,
+      "day": 43,
       "week": 111
     },
     "lean": {
       "ready": 0,
-      "claimed": 3,
+      "claimed": 2,
       "in-review": 3,
       "blocked": 1,
-      "day": 335,
-      "week": 609
+      "day": 331,
+      "week": 622
     },
     "core": {
       "ready": 0,
-      "claimed": 0,
+      "claimed": 1,
       "in-review": 1,
-      "blocked": 15,
+      "blocked": 14,
       "day": 48,
       "week": 49
     },
@@ -46,10 +46,9 @@
     "29": {
       "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
       "ready": [],
-      "claimed": [
-        549
-      ],
+      "claimed": [],
       "in-review": [
+        549,
         634
       ],
       "blocked": [],
@@ -69,11 +68,11 @@
       "progress": "No stage checked (0/5)",
       "ready": [],
       "claimed": [
-        886
+        705
       ],
       "in-review": [
         697,
-        763
+        904
       ],
       "blocked": [
         690,
@@ -81,7 +80,6 @@
         700,
         703,
         704,
-        705,
         706,
         707,
         708,
@@ -97,7 +95,9 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 31/71 child boxes checked",
       "ready": [],
-      "claimed": [],
+      "claimed": [
+        705
+      ],
       "in-review": [
         697
       ],
@@ -107,7 +107,6 @@
         700,
         703,
         704,
-        705,
         706,
         707,
         708,
