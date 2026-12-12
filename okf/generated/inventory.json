@@ -1478,8 +1478,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 451,
-      "lean_decl_count": 4146,
+      "lean_file_count": 452,
+      "lean_decl_count": 4157,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5343,6 +5343,22 @@
             "rightMappingSpace_kanComplex",
             "kanComplex_of_simplicialIso",
             "leftMappingSpace_kanComplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MixedCategoryPushout.lean",
+          "decls": [
+            "Block",
+            "Block.cases",
+            "Presentation",
+            "Collapses",
+            "exists_collapse",
+            "Collapses.desc",
+            "Collapses.hom_ext",
+            "point_map",
+            "point_ext",
+            "Collapses.isPushout",
+            "exists_isPushout"
           ]
         },
         {
