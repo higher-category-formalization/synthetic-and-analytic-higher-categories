@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 476,
-      "lean_decl_count": 4481,
+      "lean_file_count": 477,
+      "lean_decl_count": 4498,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3193,6 +3193,28 @@
             "lift",
             "exists_fiberedInverse_of_adjunction",
             "reflectsEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedTerminal.lean",
+          "decls": [
+            "hom_eq_to_identity",
+            "cell_eq_to_identity",
+            "identity",
+            "toIdentity",
+            "toIdentity_unique",
+            "HasFiberedTerminal",
+            "ofSection",
+            "ofSection_toIdentity",
+            "exists_fiberedTerminal",
+            "isSection",
+            "isIso_fiberedCounit",
+            "ambientAdjunction",
+            "ambientAdjunction_counit",
+            "isIso_ambientCounit",
+            "hasFiberedTerminal_iff",
+            "rowZero_hasFiberedTerminal_iff",
+            "coherentNerve_hasFiberedTerminal_iff"
           ]
         },
         {
