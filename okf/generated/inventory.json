@@ -11891,8 +11891,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 140,
-      "lean_decl_count": 3950,
+      "lean_file_count": 141,
+      "lean_decl_count": 3984,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15099,6 +15099,45 @@
             "request",
             "absurdΓ",
             "impossible"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/Application.lean",
+          "decls": [
+            "L",
+            "check",
+            "core",
+            "conv",
+            "base",
+            "U",
+            "u",
+            "T",
+            "t",
+            "x",
+            "B",
+            "F",
+            "extend",
+            "formed",
+            "Γ",
+            "ctx",
+            "f",
+            "hf",
+            "hx",
+            "funcs",
+            "args",
+            "back",
+            "fibers",
+            "rule",
+            "goal",
+            "proof",
+            "allowed",
+            "decl",
+            "eqF",
+            "eqA",
+            "useOf",
+            "ref",
+            "submit",
+            "compare"
           ]
         },
         {
