@@ -92,6 +92,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::OrderedAt.project
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::modalDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::cubeDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::indexedDependencies
+  - external/rzk-lean-core/RzkCore/IndexedModal.lean::specialize_typed
   - external/rzk-lean-core/RzkCore/CubeFieldReplay.lean::installed
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
@@ -261,13 +263,17 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 
 定義域または値域が宇宙である依存関数型は、それより真に高い宇宙にしか属せない。このため Hurkens の構成で、述語型も量化された型自身も同じレベルの引数としては検査を通らない。外側の定義域のレベルを上げる場合と Unit への適用は通る。等式型の例では両方の型が形成できても、最後の端点で必要なコードの等しさを一方向の忘却写像で代用することはできない。これらは解決済みの項に対する検査である。
 
-[Core #75](https://github.com/higher-category-formalization/rzk-lean-core/pull/75) checks ordinary and modal point matches against a shared declaration prefix. Uses at the same slot of this prefix resolve to the same family. The ordinary match checks its full signature and generated entry. It reports methods in constructor order and computes with the child results in indexed induction. The typed parameters, scrutinee, motive and method implementations are local inputs. Removing ordinary matches preserves the locked derivation, ordered modal lookups, mixed splits and ordinary dependency reports. Indexed modal motives remain open.
+[Core #75](https://github.com/higher-category-formalization/rzk-lean-core/pull/75) checks ordinary and modal point matches against a shared declaration prefix. Uses at the same slot of this prefix resolve to the same family. The ordinary match checks its full signature and generated entry. It reports methods in constructor order and computes with the child results in indexed induction. The typed parameters, scrutinee, motive and method implementations are local inputs. Removing ordinary matches preserves the locked derivation, ordered modal lookups, mixed splits and ordinary dependency reports. The point checker itself has no indexed modal motives.
 
-通常のパターン照合とモーダルな照合で宣言履歴を共有し、同じ時点の同じ位置から同じ型族を参照することを証明した。通常の照合ではシグネチャ全体と生成された除去規則を検査し、コンストラクタ順にメソッドを記録する。添字付き帰納法では各子の計算結果を使う。型付きのパラメータ、照合対象、動機、メソッドの実装はローカルな入力である。通常の照合を取り除いても、ロック付き導出、モーダルな参照順、混合区間の分岐と通常宣言の依存記録が保たれる。添字付きのモーダルな動機は未対応である。
+通常のパターン照合とモーダルな照合で宣言履歴を共有し、同じ時点の同じ位置から同じ型族を参照することを証明した。通常の照合ではシグネチャ全体と生成された除去規則を検査し、コンストラクタ順にメソッドを記録する。添字付き帰納法では各子の計算結果を使う。型付きのパラメータ、照合対象、動機、メソッドの実装はローカルな入力である。通常の照合を取り除いても、ロック付き導出、モーダルな参照順、混合区間の分岐と通常宣言の依存記録が保たれる。点の検査器自体は添字付きのモーダルな動機を扱わない。
 
 [Core #76](https://github.com/higher-category-formalization/rzk-lean-core/pull/76) adds ordered checks for a closed nonrecursive family with one constructor and directed interval fields. Installation fixes the field modalities. Under an opposite match a plain consumer can access the opposite field. A flat match exposes both fields to a flat consumer. Cube and point slots are distinct but share reserved names, including sharp eliminators at the corrected Rzk pin. Cube lookups retain their slot, source, mode and order separately from the point projection.
 
 非再帰的で閉じた型族について、コンストラクタが一つで各フィールドが有向区間に属する場合の検査を追加した。各フィールドのモダリティは登録時に決まる。逆向きの照合では通常の関数が逆向きのフィールドを利用でき、flat の照合では flat の関数が両方を利用できる。点とキューブは別々に位置を数えるが、修正版 Rzk の sharp 除去規則を含め、名前の重複を共通に検査する。キューブの参照は位置、宣言元、モダリティと順序を個別に記録する。
+
+[Core #77](https://github.com/higher-category-formalization/rzk-lean-core/pull/77) checks a fixed parameter instance with one small index and one nullary constructor. The modal motive binds the index and subject. Substitution gives the method type at the constructor and the result type at the actual input. Indexed slots count only indexed declarations and record each lookup with its source, mode and argument in order. Constructor computation in the free one-point family assumes a local interpretation preserving the constructor and motive substitution. General lock semantics and arbitrary parameter instantiation remain open.
+
+パラメータを固定し、小さい型の添字を一つ、引数のないコンストラクタを一つ持つ型族を検査する。モーダルな動機は添字と照合対象を束縛する。代入により、コンストラクタでのメソッドの型と実際の入力での結果型が得られる。添字付き宣言だけで位置を数え、各参照の宣言元、モダリティと引数を順に記録する。自由な一点型族での計算則は、コンストラクタと動機への代入を保つ局所的な解釈を仮定する。一般のロックの意味論と任意のパラメータの具体化は未解決である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
