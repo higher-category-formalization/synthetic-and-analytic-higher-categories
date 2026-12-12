@@ -57,6 +57,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/PathReplay.lean::Ready.independent
   - external/rzk-lean-core/RzkCore/PathReplay.lean::derive
   - external/rzk-lean-core/RzkCore/ShapeReplay.lean::derive
+  - external/rzk-lean-core/RzkCore/BinderReplay.lean::plan
+  - external/rzk-lean-core/RzkCore/FaceReplay.lean::derive
+  - external/rzk-lean-core/RzkCore/FaceReplay.lean::coherent
+  - external/rzk-lean-core/RzkCore/FaceReplay.lean::FaceStep.admitted
+  - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -175,6 +180,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #58](https://github.com/higher-category-formalization/rzk-lean-core/pull/58) checks formation of a specialized path computation type. Both method images must agree with the corresponding section applications by typed conversion. The checker constructs no inhabitant of that type. [Core #59](https://github.com/higher-category-formalization/rzk-lean-core/pull/59) derives guarded beta at a realized Shape point. Recursion requires the generic family to be the weakening of a checked ambient type. Both checks use local presentations fresh for the earlier ordinary names. Neither installs a global family.
 
 パスの計算則について、両端のメソッドの像と切断の適用結果を型付き変換で比較し、計算則の型形成までを検証する。計算則を満たす項はまだ構成していない。Shape の点での計算はガード付きのベータ則から導く。再帰では、変数を追加する前の型を弱化したものと型族が一致することも検査する。どちらも先行する通常宣言と名前が衝突しない局所的な表示を使う。大域的な宣言の登録は残る。
+
+[Core #61](https://github.com/higher-category-formalization/rzk-lean-core/pull/61) reconstructs dependent projections from one checked scrutinee. Its unit and tuple patterns require the corresponding type structure even when unused. [Core #62](https://github.com/higher-category-formalization/rzk-lean-core/pull/62) compiles nonempty ordinary recOR lists to binary cases. Checking each first branch against the remaining case on their overlap gives computation at any active arm and agreement of every pair on its intersection. Each source guard needs a closed witness in the supplied context unless that context is contradictory. Later refinements can exclude previously checked siblings.
+
+依存対の第2射影の型には、検査済みの組の第1射影を代入する。使わない単位型や組のパターンにも型の構造を要求する。通常の recOR は空でない分岐列を二分岐に変換し、各段階で先頭の枝と残りの分岐を共通部分で比較する。これにより、有効な任意の枝での計算と任意の2枝の共通部分での一致が従う。元の文脈が矛盾していなければ、各ガードと元の仮定を満たす閉じた代入も検査する。後で仮定を追加した結果、他の枝が使えなくなることは許す。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
