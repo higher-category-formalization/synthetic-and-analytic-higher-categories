@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 405,
-      "lean_decl_count": 3409,
+      "lean_file_count": 406,
+      "lean_decl_count": 3424,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4361,6 +4361,26 @@
             "hasSimplicialHomotopyInverse_of_rlp_monomorphisms",
             "fibration_pullback_fst_of_fibration",
             "hasSimplicialHomotopyInverse_pullback_snd_of_fibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanReflection.lean",
+          "decls": [
+            "kanHomotopyInclusion",
+            "kanHomotopyInclusion_map_classOf",
+            "bijective_pre_kanReplacementUnit",
+            "kanReflection",
+            "categoricalLocalization_comp_kanReflection",
+            "kanReflection_map",
+            "reflectionUnit",
+            "reflectionUnit_app",
+            "reflectionHomEquiv",
+            "reflectionHomEquiv_apply",
+            "kanReflectionAdjunction",
+            "kanReflectionAdjunction_unit_app",
+            "isIso_kanReflectionAdjunction_unit_app_iff",
+            "kanReflection_isLocalization",
+            "kanReflection_isLocalization_map"
           ]
         },
         {

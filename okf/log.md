@@ -774,3 +774,4 @@ updated: "2026-12-12"
 - Record typed restriction comparison at a generic guarded point. [rzk-lean-core#48](https://github.com/higher-category-formalization/rzk-lean-core/pull/48)
 - Record unindexed path methods and propositional computation types. [rzk-lean-core#49](https://github.com/higher-category-formalization/rzk-lean-core/pull/49)
 - Characterized categorical anodyne extensions by full restriction lifting into quasicategories and proved that the actual transposed coherent-nerve matching maps are categorical fibrations. [lean-formalizations#484](https://github.com/higher-category-formalization/lean-formalizations/pull/484)
+- Constructed the ordinary Kan reflection after categorical localization and identified the unit with the localized Kan replacement map. [lean-formalizations#485](https://github.com/higher-category-formalization/lean-formalizations/pull/485)
