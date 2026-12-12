@@ -53,6 +53,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
+  - external/rzk-lean-core/RzkCore/PathReplay.lean::Ready.independent
+  - external/rzk-lean-core/RzkCore/PathReplay.lean::derive
+  - external/rzk-lean-core/RzkCore/ShapeReplay.lean::derive
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -163,6 +166,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #57](https://github.com/higher-category-formalization/rzk-lean-core/pull/57) checks local splits with mixed interval comparisons. It tests coverage, both branch domains and overlap at the enclosing lock and at a vertex with multiple Boolean factors. Directed coordinates form a chain. Flat binders supply an endpoint choice. Local sharp hypotheses are weakened to truth in a separate pass. This conservative check assumes resolved terms and explicit local equations. Full coverage remains open in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
 
 混合区間の比較を含む分岐では、被覆、各枝の適用条件、重なりでの等式を検査する。1頂点に複数のブール成分を許し、有向区間の全順序と flat 変数の端点条件を区別する。局所的に導入した sharp 仮定を真に弱めても各条件が成立することを確認する。項の解決と局所等式の明示を前提とし、全規則の検証は残る。
+
+[Core #58](https://github.com/higher-category-formalization/rzk-lean-core/pull/58) checks formation of a specialized path computation type. Both method images must agree with the corresponding section applications by typed conversion. The checker constructs no inhabitant of that type. [Core #59](https://github.com/higher-category-formalization/rzk-lean-core/pull/59) derives guarded beta at a realized Shape point. Recursion requires the generic family to be the weakening of a checked ambient type. Both checks use local presentations fresh for the earlier ordinary names. Neither installs a global family.
+
+パスの計算則について、両端のメソッドの像と切断の適用結果を型付き変換で比較し、計算則の型形成までを検証する。計算則を満たす項はまだ構成していない。Shape の点での計算はガード付きのベータ則から導く。再帰では、変数を追加する前の型を弱化したものと型族が一致することも検査する。どちらも先行する通常宣言と名前が衝突しない局所的な表示を使う。大域的な宣言の登録は残る。
 
 The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. The corpus scan reports source-level dependency witnesses and flags missing elaboration and conversion evidence. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Corpus dependency report](https://github.com/higher-category-formalization/rzk-lean-core/tree/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
