@@ -34,7 +34,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 12, 2026 at 22:27 JST*
+*Updated Dec 12, 2026 at 23:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -46,11 +46,10 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Cisinski’s quasicategory foundations | [Detected categorical equivalences on homotopy categories of functor spaces](https://github.com/higher-category-formalization/lean-formalizations/pull/479) and [proved localization at anodyne extensions via Kan replacement](https://github.com/higher-category-formalization/lean-formalizations/pull/473). | [Keima](https://github.com/Yonoha) |
 | Joins of ∞-categories | [Compared coherent realization with joins and exhibited failure of strict commutation](https://github.com/higher-category-formalization/higher-topos-theory/pull/107) and [computed arrows at the two endpoint inclusions](https://github.com/higher-category-formalization/rzk-formalizations/pull/112). | [Keima](https://github.com/Yonoha) |
 | Filtered colimits and presentability | [Ported the small simplicial-set presentability proof to both Mathlib pins via Yoneda density](https://github.com/higher-category-formalization/lean-formalizations/pull/557) and [proved fixed-shape diagonal cofinality](https://github.com/higher-category-formalization/rzk-formalizations/pull/107). | [Keima](https://github.com/Yonoha) |
-| Stable categories and Higher Algebra | [Recovered the supplied pullback completion from the normalized loop square](https://github.com/higher-category-formalization/rzk-formalizations/pull/113) and [constructed the right fibration of zero-based mapping loops](https://github.com/higher-category-formalization/lean-formalizations/pull/385). | [Keima](https://github.com/Yonoha) |
+| Stable categories and Higher Algebra | [Recovered the supplied pullback completion from the normalized loop square](https://github.com/higher-category-formalization/rzk-formalizations/pull/113). | [Keima](https://github.com/Yonoha) |
 | Rzk–Lean model comparison | [Lifted adjunctions along smothering 2-functors with a specified unit or counit](https://github.com/higher-category-formalization/lean-formalizations/pull/552) and [lifted adjoint equivalences and applied the result to slices](https://github.com/higher-category-formalization/lean-formalizations/pull/547). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Transported absolute liftings along compatible isomorphisms](https://github.com/higher-category-formalization/lean-formalizations/pull/567) and [proved that right adjoints preserve limits and left adjoints preserve colimits of specified families](https://github.com/higher-category-formalization/lean-formalizations/pull/566). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Checked dependent second projections at a common ascribed type](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1061) and [added instantiation of earlier ordinary definitions under modal locks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1063). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| sHoTT tooling | [Mounted the verified modal typechecking and formatting fixes](https://github.com/higher-category-formalization/rzk-shott/pull/1). | [Ryoji](https://github.com/kotonagusi) |
 | Hub integration and automation | [Recorded a native postcomposition test for walking adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1035) and [expanded the dashboard’s work queues and verification evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
