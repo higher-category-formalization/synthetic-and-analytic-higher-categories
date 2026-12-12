@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 454,
-      "lean_decl_count": 4187,
+      "lean_file_count": 455,
+      "lean_decl_count": 4188,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4705,6 +4705,12 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerAnodyneVertices.lean",
           "decls": [
             "innerAnodyneExtensions.bijective_app_zero"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/InnerFibrationEdgeRepresentative.lean",
+          "decls": [
+            "exists_edge_representative_of_innerFibration"
           ]
         },
         {
