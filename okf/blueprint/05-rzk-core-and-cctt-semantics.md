@@ -94,6 +94,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::modalDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::cubeDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::indexedDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::pathDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.pathTerms
+  - external/rzk-lean-core/RzkCore/OrderedPaths.lean::Applied.derivable
   - external/rzk-lean-core/RzkCore/IndexedModal.lean::specialize_typed
   - external/rzk-lean-core/RzkCore/CubeFieldReplay.lean::installed
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
@@ -212,9 +215,9 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 
 混合区間の分岐を、生成される宣言、パターン照合、比較とともに検査する。検査結果から通常宣言の履歴と変換後のコマンド列の結果を復元でき、生成名の参照順と重複も保存される。同じガードに変換される式でも、元の式ごとに区間の種別、変数へのアクセス、一様性を検査する。
 
-[Core #58](https://github.com/higher-category-formalization/rzk-lean-core/pull/58) checks formation of a specialized path computation type. Both method images must agree with the corresponding section applications by typed conversion. The checker constructs no inhabitant of that type. [Core #59](https://github.com/higher-category-formalization/rzk-lean-core/pull/59) derives guarded beta at a realized Shape point. Recursion requires the generic family to be the weakening of a checked ambient type. Both checks use local presentations fresh for the earlier ordinary names. Neither installs a global family.
+[Core #58](https://github.com/higher-category-formalization/rzk-lean-core/pull/58) checks formation of a specialized path computation type. Both method images must agree with the corresponding section applications by typed conversion. This formation rule supplies no inhabitant of that type. [Core #59](https://github.com/higher-category-formalization/rzk-lean-core/pull/59) derives guarded beta at a realized Shape point. Recursion requires the generic family to be the weakening of a checked ambient type. Both checks use local presentations fresh for the earlier ordinary names. Neither installs a global family.
 
-パスの計算則について、両端のメソッドの像と切断の適用結果を型付き変換で比較し、計算則の型形成までを検証する。計算則を満たす項はまだ構成していない。Shape の点での計算はガード付きのベータ則から導く。再帰では、変数を追加する前の型を弱化したものと型族が一致することも検査する。どちらも先行する通常宣言と名前が衝突しない局所的な表示を使う。大域的な宣言の登録は残る。
+パスの計算則について、両端のメソッドの像と切断の適用結果を型付き変換で比較し、計算則の型形成までを検証する。この型形成規則自体は証明項を与えない。Shape の点での計算はガード付きのベータ則から導く。再帰では、変数を追加する前の型を弱化したものと型族が一致することも検査する。どちらも先行する通常宣言と名前が衝突しない局所的な表示を使う。この二つの規則自体は大域的な宣言を登録しない。
 
 [Core #61](https://github.com/higher-category-formalization/rzk-lean-core/pull/61) reconstructs dependent projections from one checked scrutinee. Its unit and tuple patterns require the corresponding type structure even when unused. [Core #62](https://github.com/higher-category-formalization/rzk-lean-core/pull/62) compiles nonempty ordinary recOR lists to binary cases. Checking each first branch against the remaining case on their overlap gives computation at any active arm and agreement of every pair on its intersection. Each source guard needs a closed witness in the supplied context unless that context is contradictory. Later refinements can exclude previously checked siblings.
 
@@ -279,6 +282,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #78](https://github.com/higher-category-formalization/rzk-lean-core/pull/78) compares reflexivity proofs and based identity eliminations by invariant conversion. Both results must type at the left result type. For a fixed carrier, base and motive the checker compares methods at reflexivity, endpoints in the carrier and paths at the left endpoint. Ordinary and cube substitution preserve these judgments. The existing evaluation equations suffice for soundness. The test with a motive depending on both binders retains all five conversion references in order.
 
 反射律の証明と基点を固定した恒等型の除去を、不変な型変換のもとで比較する。両辺に左辺の結果型での型付けを要求する。台となる型、基点と動機を固定し、メソッドは反射律での型、終点は台となる型、経路は左辺の終点での型で比較する。通常の代入とキューブ代入はこれらの判断を保ち、既存の評価の等式から健全性が従う。二つの束縛変数に依存する動機の例で、変換に使った五つの参照が順序どおり残ることを検査した。
+
+[Core #79](https://github.com/higher-category-formalization/rzk-lean-core/pull/79) installs an unindexed signature with one path and checks each supplied local witness against its specialized computation type. Resolution uses the slot, whole signature, qualified entry and exact equation. The proof trees can use the ordinary context but cannot reference earlier declarations or postulates. Path lookups retain their source, entry and mode in order. Computation is propositional. A general model and a shared interpretation of the heads across uses remain open.
+
+添字なしでパスを一つ持つ宣言を登録し、各利用箇所で具体化した計算則の型に対して、提出された証明項を検査する。宣言の位置、シグネチャ全体、修飾された名前と計算式の一致を要求する。証明木には通常の文脈を使えるが、先行宣言や公理への参照は許さない。宣言元、計算則の名前とモードを参照順に記録する。計算則は命題的な等式である。一般モデルと利用箇所をまたいだ記号の解釈の統一は未解決である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
