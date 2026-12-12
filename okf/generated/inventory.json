@@ -1814,8 +1814,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 484,
-      "lean_decl_count": 4582,
+      "lean_file_count": 485,
+      "lean_decl_count": 4616,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3512,6 +3512,45 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialCotensorAction.lean",
+          "decls": [
+            "mapHom",
+            "uncurry_mapHom",
+            "uncurry_homIso",
+            "eval_ext",
+            "eval_mapHom",
+            "assoc_app",
+            "vertex_mapHom",
+            "mapHom_id",
+            "mapHom_comp",
+            "diagonal",
+            "diagonal_eq_restrict",
+            "eval_diagonal",
+            "diagonal_naturality",
+            "diagonal_enriched",
+            "enriched",
+            "enriched_map",
+            "action",
+            "action_obj",
+            "action_map",
+            "action_map₂",
+            "action_map₂_edge",
+            "diagonal_map",
+            "adjunction",
+            "adjunction_unit",
+            "adjunction_counit",
+            "baseObj",
+            "baseDiagonal",
+            "baseAction",
+            "base_diagonal_obj",
+            "base_diagonal_map",
+            "whisker_cast",
+            "diagonal_map₂",
+            "diagonal_counit",
+            "diagonal_unit"
           ]
         },
         {
