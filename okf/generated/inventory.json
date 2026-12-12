@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 402,
-      "lean_decl_count": 3378,
+      "lean_file_count": 403,
+      "lean_decl_count": 3389,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3034,6 +3034,22 @@
             "exists_inverse_of_pre_surjective_injective",
             "categoricalEquivalences_iff_exists_inverse",
             "categoricalEquivalences_iff_postcomposition"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean",
+          "decls": [
+            "map_eq_of_functionSpaceIsoClass_eq",
+            "oppositeTest",
+            "inverts_oppositeTest",
+            "isIso_map_iff_categoricalEquivalences",
+            "categoricalLocalization_map_eq_iff",
+            "formalLocalization_map_surjective",
+            "categoricalLocalization_map_surjective",
+            "categoricalLocalizationHomEquiv",
+            "categoricalLocalizationHomEquiv_map",
+            "categoricalLocalizationHomEquiv_pre",
+            "categoricalLocalizationHomEquiv_post"
           ]
         },
         {
