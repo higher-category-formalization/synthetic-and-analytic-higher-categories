@@ -1410,8 +1410,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 442,
-      "lean_decl_count": 4022,
+      "lean_file_count": 443,
+      "lean_decl_count": 4030,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2763,6 +2763,19 @@
             "categoricalEquivalence_unionOfCoherentContraction",
             "categoricalAnodyneExtensions_pushoutProduct_of_coherentContraction",
             "categoricalAnodyneExtensions_coherentSource_pushoutProduct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean",
+          "decls": [
+            "transportRightAdjoint",
+            "transportLeftAdjoint",
+            "RightAdjointLift",
+            "LeftAdjointLift",
+            "RightAdjointLift.recover",
+            "LeftAdjointLift.recover",
+            "createRightAdjoint",
+            "createLeftAdjoint"
           ]
         },
         {
