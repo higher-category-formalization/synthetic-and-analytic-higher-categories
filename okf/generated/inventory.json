@@ -1298,7 +1298,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 395,
-      "lean_decl_count": 3293,
+      "lean_decl_count": 3299,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2529,7 +2529,13 @@
             "ihomCurryIso_naturality",
             "categoricalEquivalences.ihom_map",
             "quasicategory_of_isTerminal",
-            "QCat.categoricalEquivalences_iff_representable"
+            "QCat.categoricalEquivalences_iff_representable",
+            "coherentIsoEvaluation",
+            "comp_coherentIsoEvaluation",
+            "functionSpaceIsoClass_eq_iff_exists_coherentHomotopy",
+            "HasCoherentHomotopyInverse",
+            "categoricalEquivalences_iff_hasCoherentHomotopyInverse",
+            "QCat.hasCoherentHomotopyInverse_iff_representable"
           ]
         },
         {
