@@ -19,9 +19,9 @@ PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
     30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 needs compatible descent maps (#733).",
-    31: "The CSS finality and Yoneda targets are mounted (#683, #684); Rzk comparisons remain in #707 and #706. Boundary lifting detects equivalence of the realized counit (#808), and maps of coherent nerves agreeing on row zero are coherently homotopic (#810). General CSS local equivalence and essential surjectivity are still open.",
-    530: "The initial bounded soundness theorem under explicit model laws is mounted (#5), along with source binding (#699) and unchanged-term invariant conversion (#815). The bounded verifier (#697) still needs inverse-method η comparisons and full declaration replay; concrete Reedy soundness (#703), the full theorem (#712) and both corpora (#714) remain open.",
-    580: "Coherent realization and its vertex formula are mounted (#782, #785). The comparison with the Book left mapping space remains the source premise (#777, #725). The ordinary join switch is now mounted (#766); the queue snapshot can lag serial integration. Track finality in #13.",
+    31: "Coherent nerve is locally an equivalence on quasicategory pairs (#817). The vertical counit is categorical anodyne columnwise (#824), and the transposed coherent-nerve restriction step is mounted (#829). The source-side latching comparison (#836), general CSS comparison and Rzk transports (#706, #707) remain open.",
+    530: "Initial soundness under model laws (#5), ordered source input (#699), typed η (#816) and generic guarded restriction comparison (#825) are mounted. The bounded checker still needs complete replay (#697). Indexed data, guarded shapes and unindexed path methods (#688, #692, #693) enable pattern compilation (#701); concrete soundness (#703) and full replay (#714) remain open.",
+    580: "The Book's fixed-toolchain upgrade (Book PR 100) mounts the actual shared join tensor, unitors and augmented ordinal naturality (#804, #814, #821). HTT 1.2.8.1 is proved and 1.2.8.3 reused. The standard-simplex characterization (1.2.8.2) and the coherent-hom premise (#777, #725) remain open; strong finality is #13.",
 }
 
 

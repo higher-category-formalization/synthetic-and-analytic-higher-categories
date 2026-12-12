@@ -27,9 +27,9 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
             "scripts/compare-rzk-checkers.md#explicit-retraction-law), v0.11.4 passed all 243 modules; "
             "the optimized postfix run checked only through the revised declaration in module 115. "
             "Full optimized acceptance of that separate corpus remains unverified. "
-            f"The later [v0.11.4 typecheck]({ORG}/rzk-formalizations/actions/runs/48905684053/job/150407868152) "
+            f"The later [v0.11.4 typecheck]({ORG}/rzk-formalizations/actions/runs/48909849986/job/150422136607) "
             "passed for the mounted formalizations revision "
-            "`980895d18e73e67abc68795b17ed535ace4659ff`. This is upstream typechecking, not Lean replay."
+            "`0f7972abc74c6284e81bde163c7ac3eaaf9536af`. This is upstream typechecking, not Lean replay."
         )
 
     return [
@@ -46,7 +46,7 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
         f"The corpus also postulates [`rar`]({source}/01-tiny.rzk.md#L43). "
         f"The [pinned source dependency scan]({ORG}/rzk-lean-core/blob/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies/README.md) "
         "traces a possible path from this declaration to `rar`; it does not establish elaborated or conversion dependencies. "
-        f"The full dependency and assumption audit remains open in [#709]({ISSUES}/709).",
+        f"The [reviewed source audit]({ORG}/synthetic-and-analytic-higher-categories/pull/826#issuecomment-7641099903) distinguishes directed univalence, Rezk completeness and reflection; it is not a source-linked Lean replay. The full dependency and assumption audit remains open in [#709]({ISSUES}/709).",
         "",
         "| Stage | Evidence for this declaration |",
         "| --- | --- |",

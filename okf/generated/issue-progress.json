@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-12T00:48:31+00:00",
+  "as_of": "2026-12-12T01:47:44+00:00",
   "lanes": {
     "rzk": {
       "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 66,
-      "week": 107
+      "day": 62,
+      "week": 108
     },
     "lean": {
       "ready": 5,
       "claimed": 2,
       "in-review": 2,
       "blocked": 1,
-      "day": 368,
-      "week": 574
+      "day": 353,
+      "week": 584
     },
     "core": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 2,
       "in-review": 0,
-      "blocked": 22,
-      "day": 39,
-      "week": 40
+      "blocked": 16,
+      "day": 45,
+      "week": 46
     },
     "blueprint": {
-      "ready": 3,
+      "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 5,
-      "week": 9
+      "day": 6,
+      "week": 10
     },
     "integrator": {
       "ready": 0,
@@ -66,25 +66,21 @@
     },
     "31": {
       "progress": "No stage checked (0/5)",
-      "ready": [],
+      "ready": [
+        701
+      ],
       "claimed": [
-        688,
-        816,
-        817
+        694,
+        697
       ],
       "in-review": [
-        763
+        763,
+        836
       ],
       "blocked": [
         690,
-        692,
-        693,
-        694,
-        695,
         696,
-        697,
         700,
-        701,
         702,
         703,
         704,
@@ -102,24 +98,19 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 30/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 31/71 child boxes checked",
       "ready": [
-        667
+        701
       ],
       "claimed": [
-        688
+        694,
+        697
       ],
       "in-review": [],
       "blocked": [
         690,
-        692,
-        693,
-        694,
-        695,
         696,
-        697,
         700,
-        701,
         702,
         703,
         704,
@@ -146,8 +137,12 @@
         684,
         686,
         687,
+        688,
         689,
         691,
+        692,
+        693,
+        695,
         698,
         699
       ]
@@ -166,24 +161,9 @@
   },
   "astra": [
     [
-      688,
-      7630403515,
-      "Informal proof · Inserting recursive hypotheses requires a projection of each constructor prefix"
-    ],
-    [
       690,
       7629822957,
       "Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations"
-    ],
-    [
-      692,
-      7630172266,
-      "Informal proof · The guarded shape display realizes point and dependent elimination"
-    ],
-    [
-      693,
-      7630306793,
-      "Conditional proof · A vertical path over a constructor and a transported-endpoint method have equivalent spaces of witnesses"
     ],
     [
       694,
@@ -191,14 +171,14 @@
       "Partial result · Opposite acts on Reedy displays, while naïve flat can destroy fibrancy"
     ],
     [
-      695,
-      7629945989,
-      "Informal proof · A two-sort model for mixed lattice terms with a sharp finite test"
-    ],
-    [
       696,
       7629775717,
       "Informal proof · The free-standing restriction over a horizontal face is a small Reedy display"
+    ],
+    [
+      697,
+      7641031515,
+      "Conditional proof · Both inverse laws require comparison at a generic point"
     ],
     [
       700,
