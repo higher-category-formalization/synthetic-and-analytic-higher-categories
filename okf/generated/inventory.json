@@ -6969,8 +6969,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 220,
-      "rzk_decl_count": 2018,
+      "rzk_file_count": 221,
+      "rzk_decl_count": 2022,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -9368,6 +9368,16 @@
             "is-final-diagonal-has-final-object",
             "is-weakly-contractible-cocone-has-final-object",
             "is-colimit-iff-restrict-slice-diagonal-cocone-is-colimit"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99xb-pushout-descent-glue.rzk.md",
+          "title": "The glue between the common-apex comparisons",
+          "decls": [
+            "equiv-relative-product-from-homotopy-of-second-map",
+            "compute-relative-product-from-homotopy-of-second-map",
+            "transport-relative-product-along-total-path",
+            "triangle-of-canonical-pushout-descent-apex"
           ]
         },
         {

@@ -790,3 +790,4 @@ updated: "2026-12-12"
 - Record verified modal case analysis and active regression checks. [rzk-lean-core#54](https://github.com/higher-category-formalization/rzk-lean-core/pull/54)
 - Assembled and filled the actual relative latching-to-matching square in one degree and verified the two triangle equations and both sets of simplicial restrictions. [lean-formalizations#492](https://github.com/higher-category-formalization/lean-formalizations/pull/492)
 - Proved that an ambient map of quasicategories induces a simplicial homotopy equivalence on the left mapping space exactly when it does on the right for the same ordered pair. [lean-formalizations#494](https://github.com/higher-category-formalization/lean-formalizations/pull/494)
+- Record the canonical pushout descent glue triangle. [rzk-formalizations#111](https://github.com/higher-category-formalization/rzk-formalizations/pull/111)
