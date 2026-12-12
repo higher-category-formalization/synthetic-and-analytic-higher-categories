@@ -7885,8 +7885,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 243,
-      "rzk_decl_count": 2120,
+      "rzk_file_count": 244,
+      "rzk_decl_count": 2124,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -10155,6 +10155,16 @@
             "is-fully-faithful-endpoint-join-inr",
             "realised-interval-backward-arrow-elim",
             "endpoint-join-backward-arrow-elim"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99ob-cones-under-ambient-equivalences.rzk.md",
+          "title": "Cones and cocones under ambient equivalences",
+          "decls": [
+            "postcompose-cone-with-map",
+            "is-equiv-postcompose-cone-with-map",
+            "is-equiv-postcompose-cocone-with-map",
+            "is-equiv-from-inverse-isos-in-rezk-types"
           ]
         },
         {
