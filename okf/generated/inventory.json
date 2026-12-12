@@ -1380,8 +1380,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 433,
-      "lean_decl_count": 3772,
+      "lean_file_count": 434,
+      "lean_decl_count": 3781,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6912,6 +6912,20 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubcomplexRangePushout.lean",
           "decls": [
             "isPushout_of_range_sup_inf"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean",
+          "decls": [
+            "subdivisionMaximum",
+            "subdivisionLastVertex",
+            "subdivisionLastVertex_apply",
+            "SubdivisionCollapse",
+            "SubdivisionCollapse.restrict",
+            "tail_mem_image",
+            "SubdivisionCollapse.map",
+            "maximum_le_of_tail",
+            "SubdivisionCollapse.lastVertex_eq"
           ]
         },
         {
