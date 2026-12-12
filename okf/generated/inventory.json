@@ -1699,8 +1699,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 475,
-      "lean_decl_count": 4467,
+      "lean_file_count": 476,
+      "lean_decl_count": 4481,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3402,6 +3402,25 @@
             "comparison_fst",
             "comparison_snd",
             "comparison_isSmothering"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SmotheringAdjunctions.lean",
+          "decls": [
+            "unit_eq_of_counit_eq",
+            "adjunctionWithCounit",
+            "adjunctionWithCounit_unit",
+            "adjunctionWithCounit_counit",
+            "map_zigzags",
+            "isIso_zigzags",
+            "exists_map₂",
+            "liftAdjunctionWithUnit",
+            "liftAdjunctionWithCounit",
+            "liftAdjunction",
+            "createsAdjunction",
+            "exists_fiberedAdjunctionWithUnit",
+            "exists_fiberedAdjunctionWithCounit",
+            "exists_fiberedAdjunction"
           ]
         },
         {
