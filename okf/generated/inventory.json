@@ -1635,8 +1635,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 473,
-      "lean_decl_count": 4434,
+      "lean_file_count": 474,
+      "lean_decl_count": 4446,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3152,6 +3152,23 @@
             "quasicategoryIsofibrations_leibnizCotensor_of_positive_boundary",
             "quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration",
             "rlp_monomorphisms_leibnizCotensor_coherentSource_of_categoricalFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MinimalAdjunction.lean",
+          "decls": [
+            "leftIso",
+            "rightIso",
+            "correctedCounit",
+            "unit_leftIso_hom",
+            "unit_leftIso_inv",
+            "left_triangle",
+            "right_triangle",
+            "adjunction",
+            "adjunction_unit",
+            "adjunction_counit",
+            "exists_adjunction_with_unit_iff",
+            "nonempty_adjunction_iff"
           ]
         },
         {
