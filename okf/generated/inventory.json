@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 401,
-      "lean_decl_count": 3372,
+      "lean_file_count": 402,
+      "lean_decl_count": 3378,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1956,6 +1956,17 @@
             "walkingVertex",
             "walkingMappingSpaceObjEquiv",
             "walkingMappingSpace_isContractible_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/HorizontalColumnCounit.lean",
+          "decls": [
+            "rlp_monomorphisms_relativeHorizontalRestriction_transpose",
+            "rlp_monomorphisms_horizontalRestriction_transpose",
+            "horizontalRestrictionStdSimplexArrowIso",
+            "rlp_monomorphisms_horizontalColumn_firstVertex",
+            "horizontalColumn_verticallyDiscreteCounit_comp_vertex",
+            "categoricalAnodyneExtensions_horizontalColumn_verticallyDiscreteCounit"
           ]
         },
         {
