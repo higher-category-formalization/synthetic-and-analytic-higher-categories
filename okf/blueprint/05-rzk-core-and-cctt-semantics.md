@@ -46,6 +46,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Verify.lean::run_sound
   - external/rzk-lean-core/RzkCore/Verify.lean::Verified.support
   - external/rzk-lean-core/RzkCore/Verify.lean::Verified.prepared
+  - external/rzk-lean-core/RzkCore/FullVerify.lean::project
+  - external/rzk-lean-core/RzkCore/FullVerify.lean::closed_sound
+  - external/rzk-lean-core/RzkCore/LockedReplay.lean::Safe.formation
+  - external/rzk-lean-core/RzkCore/LockedReplay.lean::run_sound
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -148,6 +152,10 @@ The pinned release parser and Git adapter supply separate inputs for the formali
 For BR-1, `run_sound` connects executable replay to the prepared judgments and their checked support, including conversion lookups. At valuation `[0]` and height three, all 37 declarations of the pinned constant-final-object slice replay with no external assumptions. The final theorem takes FunExt explicitly. Source capture, finite elaboration including consultation completeness, and CLI decoding remain trusted. Concrete interpretation and analytic transport remain open. [#697](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/697) · [rzk-lean-core#52](https://github.com/higher-category-formalization/rzk-lean-core/pull/52)
 
 定値関手の終対象に関する例では、宇宙レベルの評価 `[0]`、高さ 3 で 37 宣言すべての導出と変換時の参照を検査した。FunExt は定理の引数に残る。ソースの取得、参照の網羅性を含む有限の精緻化、入力の復号を信頼する。具体的モデルでの解釈と解析側への移送は未解決である。
+
+Ordinary certificate replay now discharges earlier proof and conversion dependencies at each declaration’s own valuation and height. Allowed external assumptions still require derivations. A checked ordinary prefix constrains the names of generated point declarations used by subsequent modal matches. The modal checker tests finite formation levels under the actual locks, including intermediate expressions, and checks splits relative to explicit local hypotheses. General interaction between the fragments remains open in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705). [Core #55](https://github.com/higher-category-formalization/rzk-lean-core/pull/55) · [Core #56](https://github.com/higher-category-formalization/rzk-lean-core/pull/56)
+
+通常の証明書では、宣言ごとの宇宙レベル評価と高さで証明・変換の依存を検査する。外部仮定には別途導出が必要である。モダリティ付きの照合では、既存の宣言と生成名の衝突を防ぎ、中間式の型の形成に必要な高さと、局所仮定の下での被覆・重なりを検査する。断片をまたぐ一般の規則は未解決である。
 
 The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. The corpus scan reports source-level dependency witnesses and flags missing elaboration and conversion evidence. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Corpus dependency report](https://github.com/higher-category-formalization/rzk-lean-core/tree/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
