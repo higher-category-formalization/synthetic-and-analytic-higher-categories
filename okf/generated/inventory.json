@@ -1410,8 +1410,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 445,
-      "lean_decl_count": 4070,
+      "lean_file_count": 446,
+      "lean_decl_count": 4085,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2828,6 +2828,26 @@
             "IsBiequivalence.toHomotopyTwoCategory",
             "rowZeroHomotopyTwoFunctor_isBiequivalence",
             "coherentNerveHomotopyTwoFunctor_isBiequivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightInverseAdjunctions.lean",
+          "decls": [
+            "HasRightAdjointRightInverse",
+            "HasLeftAdjointRightInverse",
+            "isIso_map₂_iff",
+            "isIso_mapAdjunction_counit_iff",
+            "isIso_mapAdjunction_unit_iff",
+            "isIso_createRightAdjoint_counit_iff",
+            "isIso_createLeftAdjoint_unit_iff",
+            "createRightAdjointRightInverse",
+            "createLeftAdjointRightInverse",
+            "hasRightAdjointRightInverse_iff",
+            "hasLeftAdjointRightInverse_iff",
+            "rowZero_hasRightAdjointRightInverse_iff",
+            "rowZero_hasLeftAdjointRightInverse_iff",
+            "coherentNerve_hasRightAdjointRightInverse_iff",
+            "coherentNerve_hasLeftAdjointRightInverse_iff"
           ]
         },
         {
