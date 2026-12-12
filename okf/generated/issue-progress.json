@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-12T13:48:29+00:00",
+  "as_of": "2026-12-12T14:54:19+00:00",
   "lanes": {
     "rzk": {
       "ready": 1,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 11,
+      "day": 10,
       "week": 114
     },
     "lean": {
@@ -14,7 +14,7 @@
       "claimed": 1,
       "in-review": 3,
       "blocked": 1,
-      "day": 249,
+      "day": 233,
       "week": 691
     },
     "core": {
@@ -30,7 +30,7 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 8,
+      "day": 7,
       "week": 12
     },
     "integrator": {
