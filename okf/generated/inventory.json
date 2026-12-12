@@ -1326,8 +1326,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 418,
-      "lean_decl_count": 3631,
+      "lean_file_count": 419,
+      "lean_decl_count": 3640,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2227,6 +2227,20 @@
             "horizontalRestrictionNatTrans",
             "matchingMapNatTrans",
             "hasLiftingProperty_app_of_isLimit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RealizedRowZeroCounit.lean",
+          "decls": [
+            "horizontalColumnPushoutObjObj",
+            "categoricalAnodyneExtensions_horizontalColumn_pushoutProduct",
+            "categoricalFibrations_relativeMatchingMap_of_isTerminal",
+            "hasLiftingProperty_terminal_coherentNerve_of_horizontalColumn",
+            "hasLiftingProperty_pushoutProduct_verticallyDiscrete_iff_pre_realization",
+            "rlp_monomorphisms_pre_coherentNerveRealization_of_horizontalColumn",
+            "rlp_monomorphisms_pre_realizedVerticallyDiscreteCounit",
+            "realizedVerticallyDiscreteCounit_categoricalEquivalence",
+            "rowZeroNative_hom_categoricalEquivalence_into_coherentNerve"
           ]
         },
         {
