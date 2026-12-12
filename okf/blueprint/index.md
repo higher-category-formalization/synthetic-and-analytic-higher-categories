@@ -25,7 +25,7 @@ Use the [current queues](../generated/progress.md#work-queues) for assignments a
 | **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Yoneda, covariant closures, `S-is-rezk-II` (`rzk-shott`); cartesian/cocartesian composition, full Quillen B, exponentiability, Segal telescopes & cocartesian Yoneda pullbacks (`rzk-formalizations` `20`–`99o`) | Left and right fibrations. Compare coherent Homs with point fibers (#725). |
 | **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Deeply seeded in `rzk-formalizations` (cocartesian/pushout/sequential descent, flattening, reflective colimits, Artin gluing `99f`–`99n`, marked localization) | Cardinal bounds and simplicial presentability. General presentability remains open. |
 | **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Pointed structures and suspension–loop adjunction | Pointed quasicategories and fiber sequences. Check #29 before resuming. |
-| **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) | Target: `rzk-lean-core` (Path 2) | Soundness into CSS & comparison to Quasicategories |
+| **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) | Stratified Rzk in `rzk-lean-core` | [Standalone Lean 4 compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), soundness into CSS & comparison to quasicategories |
 
 ## Cross-Cutting Links
 

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T17:50:20+00:00",
+  "as_of": "2026-12-12T18:11:27+00:00",
   "lanes": {
     "rzk": {
       "ready": 1,
@@ -14,32 +14,32 @@
       "claimed": 1,
       "in-review": 3,
       "blocked": 3,
-      "day": 197,
+      "day": 191,
       "week": 691
     },
     "core": {
-      "ready": 1,
+      "ready": 2,
       "claimed": 1,
-      "in-review": 2,
-      "blocked": 13,
+      "in-review": 1,
+      "blocked": 16,
       "day": 37,
-      "week": 50
+      "week": 51
     },
     "blueprint": {
       "ready": 2,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 5,
+      "day": 4,
       "week": 12
     },
     "integrator": {
       "ready": 0,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 2,
-      "week": 2
+      "day": 3,
+      "week": 3
     }
   },
   "projects": {
@@ -72,12 +72,10 @@
       ],
       "claimed": [
         690,
-        1075,
-        1081
+        1075
       ],
       "in-review": [
-        705,
-        1082
+        705
       ],
       "blocked": [
         696,
@@ -104,12 +102,10 @@
         1085
       ],
       "claimed": [
-        690,
-        1081
+        690
       ],
       "in-review": [
-        705,
-        1082
+        705
       ],
       "blocked": [
         696,
@@ -143,6 +139,20 @@
         725,
         1086,
         1087
+      ],
+      "discrepancies": []
+    },
+    "1090": {
+      "progress": "0/5 acceptance criteria checked · 0/4 child boxes checked",
+      "ready": [
+        1091
+      ],
+      "claimed": [],
+      "in-review": [],
+      "blocked": [
+        1092,
+        1093,
+        1094
       ],
       "discrepancies": []
     }

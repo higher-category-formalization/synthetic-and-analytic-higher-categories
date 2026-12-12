@@ -81,7 +81,7 @@ Read AGENTS.md, okf/org/repository-topology.md, okf/blueprint/index.md, okf/open
 ## 8. Dot planner for the main Blueprint and cross-lane Issues
 
 ```text
-Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md and okf/automation/issue-planning.md. Review long-term trackers including #29, #30, #31, #530 and #580 and their latest handoffs. Respect explicit pauses even when a released unit still carries status:ready.
+Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md and okf/automation/issue-planning.md. Review long-term trackers including #29, #30, #31, #530, #580 and #1090 and their latest handoffs. Respect explicit pauses even when a released unit still carries status:ready.
 
 For each unfinished milestone in scope, identify the next mathematical result, its consumer and the exact missing premise. Reconcile parent checklists with open and closed Issues, open PRs and pinned declarations. Report stale entries with evidence. Follow links across historical track labels and reuse shared work across trackers.
 
@@ -121,9 +121,9 @@ Start from current Hub main. Verify submodule HEADs against its recorded pins. R
 
 1. Formalization. Check the selected milestones against pinned declarations and source hypotheses. Use Complete for the stated result, Partial for verified components, Specified for a documented target and Open for a remaining deliverable. Preserve the selected scope and arithmetic. Count shared results once. Check BOOK_ROADMAPS against the proposals. Keep book stages and Lean HTT ledger coverage (proved and reused) separate from the organization count.
 
-2. Work queues. Inspect #29, #30, #31, #530 and #580, linked units and latest handoffs. Check explicit pauses, empty queues, blockers and stale checklists. Update the reviewed PAUSES and FOCUS entries in scripts/issue_progress.py when a handoff changes them. Follow shared dependencies across label aliases. Check lane counts and 24-hour and 7-day completions. Report discrepancies for the planner in §8. Link Astra notes as informal research. Neither Issue closure nor an informal proof establishes formal coverage.
+2. Work queues. Inspect #29, #30, #31, #530, #580 and #1090, linked units and latest handoffs. Check explicit pauses, empty queues, blockers and stale checklists. Update the reviewed PAUSES and FOCUS entries in scripts/issue_progress.py when a handoff changes them. Follow shared dependencies across label aliases. Check lane counts and 24-hour and 7-day completions. Report discrepancies for the planner in §8. Link Astra notes as informal research. Neither Issue closure nor an informal proof establishes formal coverage.
 
-3. Verification. Apply #668 to each reported Rzk example. Check evidence independently for upstream typechecking, RSTT diagnostics, source-linked Lean replay and interpretation in a named model. Verify that any end-to-end claim links the same declaration and judgment throughout. Show assumptions and missing or stale evidence. Distinguish first transports (#31) from full source-to-model soundness and replay of both corpora (#530).
+3. Verification. Apply #668 to each reported Rzk example. Check evidence independently for upstream typechecking, RSTT diagnostics, source-linked Lean replay and interpretation in a named model. Verify that any end-to-end claim links the same declaration and judgment throughout. Show assumptions and missing or stale evidence. Report first transports (#31), full source-to-model soundness (#530) and standalone compilation from source (#1090) separately.
 
 Run python scripts/sync_progress.py --refresh-issues with GitHub CLI access. If GitHub data, the pinned ledger or necessary evidence is unavailable, preserve the last verified snapshot and timestamp for that view and report the gap. Regenerate offline with python scripts/sync_progress.py and check that the same inputs give identical output. Verify the README summary matches the dashboard and Project Activity is unchanged. Run python scripts/check_okf.py and inspect the diff. Link evidence for each changed milestone.
 ```

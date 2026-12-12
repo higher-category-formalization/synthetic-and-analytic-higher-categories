@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-12"
+updated: "2026-12-13"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -21,7 +21,7 @@ Parallelization succeeds when every worker owns a disjoint file/branch scope and
 |---|---|---|---|---|
 | **Lane A** (`lane:rzk`) | `external/rzk-formalizations` or `external/rzk-shott` | 1 mathematical topic / new numbered `.rzk.md` file | Many parallel worktrees | `rzk typecheck` |
 | **Lane B** (`lane:lean`) | `external/lean-formalizations` or `external/higher-topos-theory` | 1 independent Lean module / theorem group | Many parallel worktrees | `lake build` + `#print axioms` + 0 `sorry` |
-| **Lane C** (`lane:core`) | `external/rzk-lean-core` | 1 `RzkCore` rule/checker or 1 `Semantics` or `Bridge` component | Parallel (`RzkCore` vs `Semantics`) | `lake build` + Mathlib-free `RzkCore` + 0 axioms |
+| **Lane C** (`lane:core`) | `external/rzk-lean-core` | 1 compiler, `RzkCore`, `Semantics` or `Bridge` component | Parallel (`RzkCore` vs `Semantics`) | `lake build` + Mathlib-free `RzkCore` + 0 axioms |
 | **Lane D** (`lane:blueprint`) | `synthetic-and-analytic-higher-categories` (`okf/` only) | Theorem decomposition, prior-art survey, open-problem breakdown, issue creation | Parallel on disjoint OKF files | `python scripts/check_okf.py` |
 | **Lane E** (`lane:integrator`) | `synthetic-and-analytic-higher-categories` (`.gitmodules`, `external/*` pins, `okf/blueprint/*`, `okf/log.md`) | Sync merged child-repo PRs into hub pointers & OKF refs | **Strictly serial (1 active at a time)** | `python scripts/check_okf.py` |
 
@@ -89,7 +89,7 @@ Every `status:ready` issue must specify:
    - Post a diagnostic summary on the Issue, route genuine open problems to D for drafting and E for integration, and swap label `status:claimed` → `status:blocked` (or `status:ready` if abandoned cleanly).
 4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim.
 
-Lane D delivers a scoped comparison or draft to E. For C read #31 and #530 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
+Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
 ---
 

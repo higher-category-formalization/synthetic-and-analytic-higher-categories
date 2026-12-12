@@ -1,7 +1,7 @@
 ---
 type: blueprint-topic
 title: 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
-description: Architecture and milestones for the dedicated rzk-lean-core repository: Mathlib-free stratified Rzk Core verifier, Path 2 direct CCTT semantics with shapes and restrictions, concrete bisimplicial model, and synthetic-to-analytic theorem transport.
+description: Milestones for the standalone Lean 4 compiler in rzk-lean-core, Mathlib-free stratified Rzk Core verifier, Path 2 direct CCTT semantics with shapes and restrictions, concrete bisimplicial model, and synthetic-to-analytic theorem transport.
 track: metatheory-bridge
 status: in-progress
 tags:
@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
   - tope-certificates
   - transport-bridge
-updated: "2026-12-12"
+updated: "2026-12-13"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
@@ -186,16 +186,19 @@ lean_refs:
 
 ## Purpose & Target Repository
 
-[Full stratified Rzk soundness (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share an initial core. They have distinct completion criteria.
+[Soundness of stratified Rzk (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), the [standalone Lean 4 compiler (#1090)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share a kernel. Each has its own completion criteria.
+
+宇宙階層を備えた Rzk の健全性証明、Lean 4 製の独立したコンパイラ、解析側への定理の移送をそれぞれ目標とする。コンパイラはソースと依存先を自ら読み、構文解析、名前解決、精緻化、型検査を行う。受理したとき、元の宣言に対応する判断が、記録した仮定のもとで導出できることを Lean で証明する。
 
 | Result | Evidence required |
 |---|---|
 | Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) proves the fundamental theorem for the bounded rules under the evaluation and realization laws below. |
+| Standalone compiler | Install a Lean 4 CLI that reads ordinary and literate Rzk projects, resolves imports, elaborates terms and checks the full admitted profile without external parsers, elaborators or prepared certificates. Prove that success on the actual input yields a derivation of the written claim with its checked dependencies and assumptions. Test both pinned projects and report source locations for failures. |
 | First transports | BR-1 checks a bounded derivation and its dependencies. BR-2 supplies the concrete interpretation. BR-3 identifies the checked source judgment with an analytic final-object or Yoneda statement. Each result records its assumptions. |
 | Full language | For every admitted rule in the pinned profile, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
 | Library use | Replay the upstream-dependent formalizations and the organizational sHoTT fork separately. Link each result to its revision, checked imports and assumptions. Export validated HTT and HA statements to downstream Lean consumers. |
 
-Use [the live queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) for dependencies and evidence. As each affected rule lands, replay both the failing example and its valid control. A parser failure or unsupported rule leaves the corresponding soundness test open.
+Track [compiler coverage](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) separately from [model validity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). A replay with trusted source capture or a supplied elaboration plan leaves the corresponding compiler step open. As each affected rule lands, replay both the failing example and its valid control. A parser failure or unsupported rule leaves the corresponding soundness test open.
 
 ## Layered Architecture (`rzk-lean-core`)
 
