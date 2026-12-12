@@ -11632,8 +11632,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 133,
-      "lean_decl_count": 3641,
+      "lean_file_count": 134,
+      "lean_decl_count": 3679,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12917,6 +12917,25 @@
             "atTermVar_substCube",
             "atCubeVar_substTerm",
             "atCubeVar_substCube"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/RestrictedReplay.lean",
+          "decls": [
+            "FaceCell",
+            "Meets",
+            "Evidence",
+            "check",
+            "collect",
+            "grid",
+            "branch",
+            "overlap",
+            "restricted",
+            "RestrictedCase",
+            "RestrictedCase.plan",
+            "Faces.System.common",
+            "CommonCase",
+            "CommonCase.plan"
           ]
         },
         {
@@ -14870,7 +14889,31 @@
             "sectionDecl",
             "atRight",
             "inputs",
-            "history"
+            "history",
+            "site",
+            "points",
+            "keepLeft",
+            "keepRight",
+            "dropRight",
+            "dropLeft",
+            "rows",
+            "arms",
+            "request",
+            "sectionGoal",
+            "sameB",
+            "inputs",
+            "proof",
+            "single",
+            "one",
+            "oneGoal",
+            "off",
+            "here",
+            "localOnly",
+            "localGoal",
+            "common",
+            "leftLaw",
+            "rightLaw",
+            "events"
           ]
         },
         {

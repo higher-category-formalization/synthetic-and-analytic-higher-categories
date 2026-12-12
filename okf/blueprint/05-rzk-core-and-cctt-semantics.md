@@ -66,6 +66,11 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::prescribed
   - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::computeAfter
   - external/rzk-lean-core/RzkCore/BoundaryReplay.lean::BoundaryStep.admitted
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::overlap
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::restricted
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::Faces.System.common
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::RestrictedCase.plan
+  - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::CommonCase.plan
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -193,6 +198,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #63](https://github.com/higher-category-formalization/rzk-lean-core/pull/63) derives the compiled comparisons from the individual pairwise equations. A finite nonempty family of prescriptions gives one restriction on their union. Forming the type or computing an existing section at an active face allows disjoint siblings. Checking a fresh section requires each prescription to meet the supplied site unless that site is contradictory.
 
 [Core #63](https://github.com/higher-category-formalization/rzk-lean-core/pull/63) では各対の等式から二分岐で必要な等式を導く。空でない有限個の境界条件を、それらの和集合上の一つの制限にまとめる。型の形成と既存の切断の計算では、文脈と交わらない別の面があってもよい。新しい切断の検査では、文脈が矛盾していない限り各面がその文脈と交わることを確認する。
+
+[Core #64](https://github.com/higher-category-formalization/rzk-lean-core/pull/64) checks a recOR against a finite restriction. Each branch and prescription pair needs either an equation on the intersection with admission there or a proof of empty intersection. The result retains the full restriction. A common syntactic branch value with ambient typing computes on the joint cover before choosing any guard.
+
+有限個の境界条件を持つ型で recOR を検査する。枝と境界条件の各対について、共通部分での等式とそこでの面の受理証拠、または共通部分が空である証明を求める。結果の型には元の境界条件をすべて残す。全枝の値が構文上同じで元の文脈でも型がつくときは、どの枝が有効かを決める前にその値へ計算できる。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
