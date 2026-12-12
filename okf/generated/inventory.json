@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 406,
-      "lean_decl_count": 3424,
+      "lean_file_count": 407,
+      "lean_decl_count": 3443,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2284,6 +2284,30 @@
             "horizontalWeightedMapTranspose_target",
             "transposeRelativeHorizontalRestriction_hasLiftingProperty",
             "relativeHorizontalRestriction_hasLiftingProperty_iff_transpose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RelativeLatchingDomain.lean",
+          "decls": [
+            "relativeLatchingStage",
+            "relativeLatchingDomain",
+            "relativeLatchingStage_zero",
+            "relativeLatchingDomain_obj",
+            "relativeLatchingStage_succ",
+            "preimage_range_of_split",
+            "preimage_range_σ",
+            "relativeLatchingStage_preimage_σ",
+            "restrictσ",
+            "restrictσ_ι",
+            "step",
+            "step_ι",
+            "attach",
+            "attach_ι",
+            "isPushout",
+            "categoricalAnodyneExtensions_relativeLatchingStage",
+            "categoricalAnodyneExtensions_relativeLatchingDomain",
+            "categoricalAnodyneExtensions_relativeLatchingDomain_transpose",
+            "categoricalAnodyneExtensions_relativeLatchingDomain_verticallyDiscreteCounit"
           ]
         },
         {
