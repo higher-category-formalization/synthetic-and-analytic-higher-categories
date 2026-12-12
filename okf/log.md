@@ -768,3 +768,4 @@ updated: "2026-12-12"
 - Integrate typed product eta and its model assumptions. [rzk-lean-core#46](https://github.com/higher-category-formalization/rzk-lean-core/pull/46)
 - Proved the actual coherent realization–nerve counit is a categorical equivalence on all simplicial sets by a coherent deformation retraction, giving local equivalence of the native coherent nerve on every pair of quasicategories. [lean-formalizations#480](https://github.com/higher-category-formalization/lean-formalizations/pull/480)
 - Record ordinary guarded shape realization. [rzk-lean-core#47](https://github.com/higher-category-formalization/rzk-lean-core/pull/47)
+- Proved horizontal monomorphism lifting for vertical anodyne restrictions of Reedy fibrations and showed the actual vertical counit is categorical anodyne in every horizontal column. [lean-formalizations#481](https://github.com/higher-category-formalization/lean-formalizations/pull/481)
