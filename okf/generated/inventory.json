@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 462,
-      "lean_decl_count": 4244,
+      "lean_file_count": 463,
+      "lean_decl_count": 4245,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6388,6 +6388,12 @@
             "fillEdgeBoundary_of_projection",
             "isFinal_of_rlp_leftJoinExtensionsProjection",
             "isFinal_iff_rlp_leftJoinExtensionsProjection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingSpaceFinality.lean",
+          "decls": [
+            "isFinal_iff_rlp_monomorphisms_rightMappingSpace"
           ]
         },
         {
