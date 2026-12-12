@@ -799,3 +799,4 @@ updated: "2026-12-12"
 - Record strong equivalences of topological categories (HTT 1.1.3.1, #206). [higher-topos-theory#102](https://github.com/higher-category-formalization/higher-topos-theory/pull/102)
 - Record the path-component category and canonical functor (HTT 1.1.3.2, #239). [higher-topos-theory#103](https://github.com/higher-category-formalization/higher-topos-theory/pull/103)
 - Constructed forward arrows of the Rzk endpoint join and computed the four arrow types between included points under explicit Segal and Rezk hypotheses on the interval (partial comparison with HTT §1.2.8, p. 41). [rzk-formalizations#112](https://github.com/higher-category-formalization/rzk-formalizations/pull/112)
+- Characterized categorical fibrations with quasicategory target as quasicategory isofibrations by lifting a vertex in the core of the actual Leibniz cotensor. [lean-formalizations#500](https://github.com/higher-category-formalization/lean-formalizations/pull/500)
