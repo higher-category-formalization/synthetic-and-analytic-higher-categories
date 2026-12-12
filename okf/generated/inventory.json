@@ -1337,8 +1337,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 419,
-      "lean_decl_count": 3640,
+      "lean_file_count": 421,
+      "lean_decl_count": 3651,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3176,6 +3176,7 @@
             "stageDiagram",
             "stageInclusion",
             "stageProjection",
+            "exists_monoSequence_factorization",
             "seqRlp",
             "categoricalEquivalences_colimMap_of_sequence"
           ]
@@ -4295,6 +4296,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationCategoricalFibration.lean",
+          "decls": [
+            "surjective_zero_of_rlp_monomorphisms_equivalenceCoreMap",
+            "hasLiftingProperty_of_surjective_leibnizCotensor_zero",
+            "categoricalAnodyneExtensions.categoricalEquivalence_leibnizCotensor",
+            "quasicategoryIsofibrations.rlp_equivalenceCoreMap_leibnizCotensor",
+            "categoricalFibrations_of_quasicategoryIsofibrations",
+            "categoricalFibrations_iff_quasicategoryIsofibrations"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean",
           "decls": [
             "coherentIso.sourceInclusion",
@@ -4604,6 +4616,15 @@
             "toKanHomotopyCategory_preservesFiniteProducts",
             "kanHomotopyCartesian",
             "kanHomotopyEnrichmentMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanSequentialGluing.lean",
+          "decls": [
+            "inverted_of_homotopyInverse",
+            "inverted_colimMap_of_mono",
+            "isIso_toKanHomotopyCategory_map_colimMap_of_sequence",
+            "isIso_toKanHomotopyCategory_map_of_isColimit_sequence"
           ]
         },
         {
