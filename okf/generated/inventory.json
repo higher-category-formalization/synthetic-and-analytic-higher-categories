@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 477,
-      "lean_decl_count": 4498,
+      "lean_file_count": 478,
+      "lean_decl_count": 4515,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5939,6 +5939,28 @@
             "rightMappingSpace_kanComplex",
             "kanComplex_of_simplicialIso",
             "leftMappingSpace_kanComplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedEnrichedFunctor.lean",
+          "decls": [
+            "MarkedEnrichedFunctor",
+            "id_comp_at",
+            "comp_id_at",
+            "preservesComposition",
+            "diagonal",
+            "extendMap",
+            "extendMap_id",
+            "extendMap_forward",
+            "endo_ext",
+            "transport_id",
+            "ext",
+            "exists_extension",
+            "bijective_homMap",
+            "functorEquiv",
+            "functorEquiv_apply",
+            "rightMappingCoherentFunctorEquiv",
+            "rightMappingCoherentFunctorEquiv_apply"
           ]
         },
         {
