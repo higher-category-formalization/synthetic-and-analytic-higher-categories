@@ -1942,8 +1942,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 491,
-      "lean_decl_count": 4711,
+      "lean_file_count": 492,
+      "lean_decl_count": 4731,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3490,6 +3490,31 @@
             "hasColimitsOfShape_iff_id",
             "hasLimitsOfShape_iff",
             "hasColimitsOfShape_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean",
+          "decls": [
+            "unitAt",
+            "unitAt_naturality",
+            "unitAt_whisker",
+            "cone_twice",
+            "cocone_twice",
+            "diagramUnit",
+            "diagramUnit_hom",
+            "mapCone_twice",
+            "mapCocone_twice",
+            "reverseAdjunction",
+            "isLimit_mapCone_iff",
+            "isColimit_mapCocone_iff",
+            "liftCone",
+            "liftCocone",
+            "IsLimit.changeFamily",
+            "IsColimit.changeFamily",
+            "isLimit_liftCone",
+            "isColimit_liftCocone",
+            "createLimit",
+            "createColimit"
           ]
         },
         {
