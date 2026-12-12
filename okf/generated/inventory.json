@@ -1445,8 +1445,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 448,
-      "lean_decl_count": 4131,
+      "lean_file_count": 449,
+      "lean_decl_count": 4138,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3393,6 +3393,18 @@
             "relativeStage",
             "sequential_relative_hasLiftingProperty",
             "categoricalEquivalences_colimMap_of_categoricalAnodyneStages"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalBrownFactorization.lean",
+          "decls": [
+            "isofibrationTests",
+            "rlp_isofibrationTests",
+            "small_isofibrationTests",
+            "quasicategoryIsofibrations_llp_le_categoricalAnodyneExtensions",
+            "trivial_of_isofibration_of_comp",
+            "categoricalEquivalences.exists_brownFactorization",
+            "categoricalEquivalences_map_under"
           ]
         },
         {
