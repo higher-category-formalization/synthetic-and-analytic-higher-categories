@@ -75,6 +75,8 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::weakenSection
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::invariant
   - external/rzk-lean-core/RzkCore/RestrictedReplay.lean::BoundaryChange.plan
+  - external/rzk-lean-core/RzkCore/AdaptReplay.lean::compile
+  - external/rzk-lean-core/RzkCore/AdaptReplay.lean::plan
   - external/rzk-lean-core/Semantics/Examples/FaceAdmission.lean::Admission.notDisjoint
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
@@ -210,6 +212,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #65](https://github.com/higher-category-formalization/rzk-lean-core/pull/65) compares two finite restrictions at the same underlying type. The source must cover the target prescriptions and agree on every overlap to use a section via an explicit cast. Invariant equality also requires coverage in the other direction.
 
 同じ型に付けた二つの有限な境界指定を比較する。元の指定が移行先の指定を覆い、各共通部分で値が一致すれば、明示的な型変換を通して元の切断を使える。型の等しさを導くときには逆方向の被覆も検査する。
+
+[Core #66](https://github.com/higher-category-formalization/rzk-lean-core/pull/66) checks explicit transformations through ordinary dependent functions and pairs. For functions it transforms an argument of the target domain to one of the source domain and evaluates the source family there. For pairs the new second component uses the transformed first component. The result types the generated term. Erasure of the transformations remains open.
+
+通常の依存関数では、移行先の引数を元の定義域の項に変換し、その値を元の結果の型に代入する。依存対では、変換後の第1成分を使って新しい第2成分の型を検査する。証明したのは変換で生成した項の型付けであり、変換を消去したときの意味の保存は未解決である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
