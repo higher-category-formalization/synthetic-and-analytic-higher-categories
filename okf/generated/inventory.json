@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 409,
-      "lean_decl_count": 3470,
+      "lean_file_count": 410,
+      "lean_decl_count": 3485,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2308,6 +2308,26 @@
             "categoricalAnodyneExtensions_relativeLatchingDomain",
             "categoricalAnodyneExtensions_relativeLatchingDomain_transpose",
             "categoricalAnodyneExtensions_relativeLatchingDomain_verticallyDiscreteCounit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/RelativeLatchingGluing.lean",
+          "decls": [
+            "fromSource",
+            "fromSource_ι",
+            "fromDegeneracy",
+            "fromDegeneracy_ι",
+            "isIso_fromSource_zero",
+            "existsUnique_zero",
+            "hom_ext_zero",
+            "hom_ext",
+            "Compatible",
+            "source_relation",
+            "degeneracy_relation",
+            "agree",
+            "exists_gluing",
+            "existsUnique_iff",
+            "existsUnique_of_lower"
           ]
         },
         {
