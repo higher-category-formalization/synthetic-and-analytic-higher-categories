@@ -1315,8 +1315,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 408,
-      "lean_decl_count": 3450,
+      "lean_file_count": 409,
+      "lean_decl_count": 3470,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5644,6 +5644,31 @@
             "rightMappingSpaceMap_homEquiv",
             "rightMappingSpaceMap_id",
             "rightMappingSpaceMap_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingWeight.lean",
+          "decls": [
+            "rightMappingCone",
+            "rightMappingConeMap",
+            "rightMappingCone_inl_map",
+            "rightMappingConeSource",
+            "rightMappingConeTarget",
+            "rightMappingConeSource_map",
+            "rightMappingConeTarget_map",
+            "rightMappingWeight",
+            "rightMappingWeightSource",
+            "rightMappingWeightTarget",
+            "rightMappingWeightSource_map",
+            "rightMappingWeightTarget_map",
+            "rightMappingConeDescEquiv",
+            "rightMappingConeDescEquiv_inl",
+            "rightMappingSpaceConeEquiv",
+            "rightMappingSpaceConeEquiv_pre",
+            "rightMappingSpaceConeEquiv_post",
+            "rightMappingSpaceSimplexEquiv",
+            "rightMappingSpaceSimplexEquiv_naturality",
+            "rightMappingSpaceSimplexEquiv_map"
           ]
         },
         {
