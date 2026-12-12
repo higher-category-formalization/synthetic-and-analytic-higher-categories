@@ -1846,8 +1846,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 485,
-      "lean_decl_count": 4616,
+      "lean_file_count": 486,
+      "lean_decl_count": 4640,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8173,6 +8173,35 @@
             "initialEdgeFaceComparison_inl",
             "initialEdgeFaceComparison_inr",
             "innerAnodyneExtensions_initialEdgeFaceComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StraighteningFactor.lean",
+          "decls": [
+            "relativeRightCone",
+            "base",
+            "cone",
+            "atBase",
+            "apex",
+            "realization_isPushout",
+            "fiberLift",
+            "fiberLift_join",
+            "fiberLift_marked",
+            "fiberToStraightening",
+            "fiberToStraightening_generator",
+            "sliceProjection",
+            "evaluate",
+            "evaluate_inl",
+            "evaluate_inr",
+            "project",
+            "base_project",
+            "cone_project",
+            "project_atBase",
+            "project_apex",
+            "fiberLift_project",
+            "fromStraightening",
+            "rightMappingComparison_naturality_to",
+            "rightMappingComparison_factor"
           ]
         },
         {
