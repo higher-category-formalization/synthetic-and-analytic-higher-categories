@@ -749,3 +749,4 @@ updated: "2026-12-12"
 - Proved the strict enriched collage endpoint pushout and checked its IsPushout specialization in the HTT Book category. [lean-formalizations#468](https://github.com/higher-category-formalization/lean-formalizations/pull/468)
 - Prove coherence of guarded universe coercions across distinct paths. [rzk-lean-core#39](https://github.com/higher-category-formalization/rzk-lean-core/pull/39)
 - Proved that coherent realization preserves monomorphisms, including the actual vertically discrete counit, and detected categorical anodyneness of that realized map by the native zero-row hom maps into coherent nerves. [lean-formalizations#470](https://github.com/higher-category-formalization/lean-formalizations/pull/470)
+- Identified the identity collage as the strict interval product and checked the limiting binary fan in the HTT Book category. [lean-formalizations#469](https://github.com/higher-category-formalization/lean-formalizations/pull/469)
