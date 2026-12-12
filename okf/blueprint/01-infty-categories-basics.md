@@ -57,6 +57,8 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99r-left-kan-cartesian-comma-squares.rzk.md::equiv-pointwise-left-kan-reflected-comma-pullback
   - external/rzk-formalizations/src/categories/99s-weighted-restriction-counit.rzk.md::equiv-weighted-restriction-counit-of-reflected-values
 lean_refs:
+  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalStrongEquivalence.lean::IsStrongEquivalence
+  - external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalStrongEquivalence.lean::isStrongEquivalence_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_preservesFiniteProducts
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::isIso_toKanHomotopyCategory_map_iff_of_kan
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::kanHomotopyEnrichmentMap
@@ -359,6 +361,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 | Theorem / Concept | Synthetic (Rzk Seed) | Analytic (Lean 4 Target in `lean-formalizations`) | Model | Hypotheses Correspondence |
 |---|---|---|---|---|
+| Strong equivalences (HTT Definition 1.1.3.1) | — | `IsStrongEquivalence`, `isStrongEquivalence_iff` | CG-enriched categories | The given hom maps are homeomorphisms. Each target object is isomorphic to an image in the ordinary category of points. Object universes may differ. [#206](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/206) |
 | Fundamental groupoid (HTT Remark 1.2.3.4) | — | `homotopyCategoryIsoFundamentalGroupoid` | Simplicial sets | For a Kan complex the canonical comparison from its homotopy category to its simplicial fundamental groupoid is an isomorphism of categories that preserves vertices and generating edges in both directions. |
 | Book coherent ordinal thickening and nerves (HTT 1.1.5.1 and 1.1.5.3–5) | — | **Reused**: `SimplicialThickening`, `SimplicialThickening.functor`. **Proved**: `thickeningFunctor_endpointVertex`, `cosimplicialThickening`, `simplicialNerveHomSimplexEquiv_naturality`, `simplicialNerveFunctorIso`, `singularEnrichmentHomIso`, `topologicalNerve` | Book simplicial categories, topological categories and `SSet` | Ordinal thickenings form a cosimplicial simplicial category and their maps preserve the endpoint vertex. Maps from standard simplices into the nerve correspond naturally to enriched functors. The topological nerve uses the actual singular enrichment, whose products and hom comparisons come from the compact Hausdorff test simplices. |
 | Simplicial nerve of a locally Kan simplicial category (HTT Proposition 1.1.5.10) | — | **Reused**: `CategoryTheory.SimplicialNerve.quasicategory` | Shared simplicial categories and `SSet` | Every actual inner horn in the simplicial nerve has a filler when all mapping simplicial sets are Kan. The proof uses the licensed TauCeti rigidified horn comparison and supports independent object and hom universes. |
