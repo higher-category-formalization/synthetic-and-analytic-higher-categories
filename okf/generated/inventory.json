@@ -12307,8 +12307,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 163,
-      "lean_decl_count": 4765,
+      "lean_file_count": 164,
+      "lean_decl_count": 4795,
       "rzk_files": [],
       "lean_files": [
         {
@@ -16477,6 +16477,41 @@
             "bigRight",
             "zeroI",
             "onlyOne",
+            "L",
+            "stream"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalBinders.lean",
+          "decls": [
+            "U",
+            "x",
+            "y",
+            "z",
+            "s",
+            "d",
+            "beta",
+            "extract",
+            "fiber",
+            "locals",
+            "pi",
+            "sigma",
+            "left",
+            "right",
+            "change",
+            "body",
+            "test",
+            "other",
+            "fixed",
+            "wrongMiddle",
+            "constBody",
+            "same",
+            "nested",
+            "closed",
+            "weakened",
+            "high",
+            "detour",
+            "ann",
             "L",
             "stream"
           ]

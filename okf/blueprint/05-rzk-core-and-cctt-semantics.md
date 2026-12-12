@@ -103,6 +103,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.conversions
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::EqAt.subst
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::rebox_sub
+  - external/rzk-lean-core/RzkCore/ModalConversion.lean::Bounded.safe
   - external/rzk-lean-core/RzkCore/ModalConversion.lean::verify_sound
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascribed.subst
   - external/rzk-lean-core/RzkCore/ModalAscription.lean::Ascription.verify_sound
@@ -329,6 +330,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #86](https://github.com/higher-category-formalization/rzk-lean-core/pull/86) checks the use of an ascribed argument by a function. The synthesized type, explicit annotation and inferred domain are compared in two steps under the argument lock. A dependent result must equal the substituted codomain and form independently at its original level. The derived application judgment respects admissible substitution. The ordered checker records the original evidence. Raw synthesis still requires exact domains.
 
 型注釈を付けた引数を関数に渡す際、引数のロックの下で推論型から注釈へ、続いて注釈から関数の定義域へと二段階で比較する。依存する結果型は余域へ引数を代入した式と一致し、元のレベルで独立に整形式である必要がある。導出した適用判断は許容される代入で保たれ、順序付き検査は元の証拠を保持する。基礎の型推論では引き続き定義域の厳密な一致を要求する。
+
+[Core #87](https://github.com/higher-category-formalization/rzk-lean-core/pull/87) compares open codomains of ordinary dependent functions and pairs in the extended context. The mode and domain must be identical and both bodies must have the same universe level. Typed comparison is stable under admissible substitution. Bounded replay checks the locked domain, both endpoints and the inner trace. Transport across a change of domain remains open.
+
+通常の依存関数と依存対について、拡張した文脈で余域を比較する。束縛モードと定義域が同一で、両方の余域が同じ宇宙レベルに属することを要求する。型付きの比較は許容される代入で保たれ、有界検査ではロック下の定義域、両端、内部の比較証跡を確認する。定義域を変えた場合の移送は未対応。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
