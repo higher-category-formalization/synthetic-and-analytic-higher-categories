@@ -1494,7 +1494,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 454,
-      "lean_decl_count": 4184,
+      "lean_decl_count": 4187,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6300,7 +6300,10 @@
             "rightMappingSpace_terminal_rlp",
             "rightMappingSpace_terminal_rlp_of_isFinal",
             "rightMappingSpace_terminal_rlp_of_isInitial",
-            "rlp_leftJoinExtensionsProjection_of_isFinal"
+            "rlp_leftJoinExtensionsProjection_of_isFinal",
+            "fillEdgeBoundary_of_projection",
+            "isFinal_of_rlp_leftJoinExtensionsProjection",
+            "isFinal_iff_rlp_leftJoinExtensionsProjection"
           ]
         },
         {
