@@ -533,6 +533,45 @@ Both Book conclusions use the pinned shared results directly. The shared bifunct
 
 HTT Proposition 2.1.2.5 now holds for the actual Book relative undercategory comparison in both cases. The comparison is a trivial Kan fibration for a right-anodyne restriction over an inner fibration and for a Kan-anodyne restriction over a left fibration. Corollary 2.1.2.2 follows on the Book undercategory by specializing to the empty diagram and the terminal ambient map. The actual projection restricts to the free right join factor, is a left fibration, and has quasicategory domain. The same terminal comparison gives trivial Kan lifting of restrictions along any right-anodyne shape map. [Book #80](https://github.com/higher-category-formalization/higher-topos-theory/pull/80) [Book #79](https://github.com/higher-category-formalization/higher-topos-theory/pull/79) · [HCF #312](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/312)
 
+## From coherent Homs to the strict point fiber (source audit #777)
+
+Fix $q:C\to D$ between quasicategories and **ordered** vertices $a,x$ in $C$. Write $qa,qx$ on the target side. Work in one arbitrary universe $u$ for simplicial sets, enriched objects and hom simplices. [HTT Definition 1.2.10.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=61) requires the maps on Homs of $hq$ to be isomorphisms in the homotopy category of spaces $\mathcal H$. The missing comparison must identify the **induced maps** in the following square.
+
+$$
+\begin{array}{ccc}
+[L_C(a,x)] & \xrightarrow{\alpha_C} & [H_C(a,x)]\\
+\downarrow [L(q)] && \downarrow [H(q)]\\
+[L_D(qa,qx)] & \xrightarrow{\alpha_D} & [H_D(qa,qx)] .
+\end{array}
+$$
+
+- $H_X(a,x)=\operatorname{Map}_{\mathfrak C[X]}(\bar a,\bar x)$, where bars use the inverse object–vertex identification. $H(q)$ is the enriched hom map of `coherentRealization.map q`, transported along naturality of that identification at **both** vertices. This is the right vertical map to which full faithfulness applies.
+- $L(q)$ is `leftMappingSpacePostcomp q a x`. On a probe $T$, postcompose $\Delta^0\star T\to C$ with $q$, keeping the point at $a$ and $T$ constant at $x$ before applying $q$. For $R(q)$ use $T\star\Delta^0$ with $T$ constant at $a$ and tip $x$. The common cylinder $W_X$ represents $\Delta^1\times T\to X$ with $0$ at $a$ and $1$ at $x$. Both comparisons $l_X:L_X\to W_X$ and $r_X:R_X\to W_X$ keep this order. This route needs no reversal of realization.
+
+### Required comparisons
+
+1. Require $W(q)l_C=l_DL(q)$ and $W(q)r_C=r_DR(q)$ for actual postcomposition. The two comparison maps have simplicial homotopy inverses for quasicategories. [#855](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/855) now provides both squares in shared `ac755fb1f28a24a5cfa3955d80186bf4a2d8ddf0`, beyond the Book pin. See `rightMappingSpaceToCylinderFiber_naturality` in `MappingSpaceCylinderOpposite` and `MappingSpaceTransport` for `leftMappingSpaceToCylinderFiber_naturality` and `rightLeftMappingIso_naturality` (the inverse iso goes left to right). At the upgraded pin require `leftMappingSpacePostcomp q a x = leftMappingSpaceMap q a x` by agreement on join probes.
+2. In [§2.2.2](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=94), collapse the base of $\Delta^n\star\{y\}$ to $b$ to obtain $J^n$. Set $Q^n=H_{J^n}(b,y)$ and write $F(K)=|K|_{Q^\bullet}$. Construct $\pi:Q^\bullet\to\Delta^\bullet$ using maximum on nonempty subsets, proving descent through the quotient description of the **actual** weight and compatibility with simplex operators. For all $K$, prove $p_K:F(K)\to K$ is a weak homotopy equivalence (Proposition 2.2.2.7), with $p_{K'}F(f)=fp_K$ for every $f:K\to K'$.
+3. On the generator represented by a marked $j:J^n\to X$, require $c_X:F(R_X)\to H_X$ to act by $H(j)$ on $Q^n$, and $c_D F(R(q))=H(q)c_C$. [Proposition 2.2.4.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=106) adds that $c_X$ is a weak homotopy equivalence for **every quasicategory** $X$. The nerve of a locally Kan category alone cannot supply this quantifier.
+4. In $\mathcal H$ take $\alpha_X=[c_X][p_{R_X}]^{-1}[r_X]^{-1}[l_X]$ (rightmost first). Naturality gives $[L(q)]=\alpha_D^{-1}[H(q)]\alpha_C$. To use the shared Kan model, identify the source localization functor with Kan replacement, in particular prove that source weak homotopy equivalences map to isomorphisms. Localization at anodyne extensions alone leaves that check open. Apply the Kan inverse criterion **only** to $L(q)$ between Kan complexes. For the point reduction, write each map from $\Delta^0$ as the constant at its vertex. Transport the codomain of `simplicialUndercategoryFiberPostcomp` along both `SSet.const_comp` equalities to match `simplicialUndercategoryFiberChange`. The strict point-fiber square and this reduction then give the route to [Lemma 2.4.5.1](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=153) and [#725](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/725). The full comparison and lemma remain open.
+
+### Reuse boundary and next Lane B unit
+
+[Book `4125e86`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4125e8633fc5092cc29c3d6383ffcddcb2a2716d/lake-manifest.json) fixes shared `e67de3eba2cdf5ba3017f5a602ab071ed4d8adde` and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Prefix Book modules below by `HigherToposTheory.` and shared modules by `LeanFormalizations.Quasicategories.`. The same $u$ applies throughout except for the representable formula as indicated.
+
+| Import | Reusable declarations at these pins |
+|---|---|
+| Book `Chapter1.SimplicialNerve` | `cosimplicialThickening`, `thickeningFunctor_endpointVertex`, `simplicialNerveHomSimplexEquiv` (object and hom universes $u,v$, simplices in $\max(u,v)$). |
+| Book `Chapter1.CoherentRealization` | `coherentRealization` is the left Kan extension. `coherentRealizationAdjunction` gives the adjunction to `simplicialNerveFunctor`. `coherentRealizationStdSimplexIso`, `coherentRealizationObjectsIso` and `coherentRealizationObjectsIso_stdSimplex` fix natural labels. |
+| Book `Chapter2.LeftMappingSpaces`, `Chapter2.UndercategoryFiberHomotopy`, `Chapter2.UndercategoryFiberSkeletal` | `simplicialUndercategoryPointFiberIsoLeftMappingSpace_postcomp` compares the actual maps for arbitrary simplicial sets. `simplicialUndercategoryPointFiberChange_hasSimplicialHomotopyInverse_iff_leftMappingSpace` and `hasSimplicialHomotopyInverse_simplicialUndercategoryFiberPostcomp_of_points` use quasicategories. |
+| Shared `RightMappingSpaces`, `CylinderMappingFiber`, `MappingSpaceCylinderComparison` | `rightMappingSpaceMap_homEquiv`, `cylinderMappingFiberHomEquiv`, `leftMappingSpaceHomEquiv`, `leftMappingSpaceToCylinderFiber_computation`, `rightMappingSpaceToCylinderFiber_computation` give the probe and simplex formulas. |
+| Shared `MappingSpacesKan`, `KanFiberEquivalence`, `MappingSpaceCylinderOpposite` | `leftMappingSpace_kanComplex`, `rightMappingSpace_kanComplex`, `hasSimplicialHomotopyInverse_leftMappingSpaceToCylinderFiber`, `hasSimplicialHomotopyInverse_rightMappingSpaceToCylinderFiber` require a quasicategory. |
+| Shared `KanReplacement` | `kanHomotopyEnrichmentMap` applies `toKanHomotopyCategory` to the actual enriched map. `toKanHomotopyCategory_isLocalization_of_le` requires anodyne inclusion and inversion. `isIso_toKanHomotopyCategory_map_iff_of_kan` requires Kan source and target. |
+
+**Next independent unit.** Specialize [#845](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/845) to Book realization. The newer [shared `RightMappingComparison`](https://github.com/higher-category-formalization/lean-formalizations/blob/99a5e12d95157db1616e454456099decf6b232cd/LeanFormalizations/Quasicategories/RightMappingComparison.lean) imports `RightMappingWeight` from #838. Neither module is in the above Book dependency. First verify the dependency upgrade in isolation. In namespace `RightMappingComparison`, instantiate `rightMappingCoherentWeight`, `rightMappingComparison_generator` and `rightMappingComparison_naturality` at the Book functor and vertex iso. Check agreement of its local enriched category instance and `realizedHomMap` with the Book map including endpoint transports. This supplies the generator and square in step 3, leaving the weak equivalence proof separate.
+
+For the inner coface $\delta^1:[1]\to[2]$, the endpoint path $\{0,1\}$ goes to $\{0,2\}$ by direct image (`thickeningFunctor_endpointVertex`). The maximum goes from $1$ to $2$. In particular $Q(\delta^1):Q^1\to Q^2$ goes **forward** on weights, whereas the marked generator $j:J^2\to X$ restricts to $j\circ J(\delta^1)$. Thus $H(j)Q(\delta^1)=H(j\circ J(\delta^1))$. This tests direction without assuming the quotient computation.
+
 ## Dependencies & Related
 
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md), [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md)
