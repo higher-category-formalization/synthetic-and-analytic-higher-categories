@@ -1917,8 +1917,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 489,
-      "lean_decl_count": 4695,
+      "lean_file_count": 490,
+      "lean_decl_count": 4705,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3274,6 +3274,21 @@
             "pasteLeft_unit",
             "leftFactor_pasteLeft",
             "isAbsKan_iff_pasteLeft"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingIso.lean",
+          "decls": [
+            "transportRight",
+            "transportLeft",
+            "rightFactor_transport",
+            "leftFactor_transport",
+            "isAbsKan_transportRight_iff",
+            "isAbsKan_transportLeft_iff",
+            "isLimit_transport_iff",
+            "isColimit_transport_iff",
+            "hasLimit_iff_of_iso",
+            "hasColimit_iff_of_iso"
           ]
         },
         {
