@@ -50,6 +50,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/FullVerify.lean::closed_sound
   - external/rzk-lean-core/RzkCore/LockedReplay.lean::Safe.formation
   - external/rzk-lean-core/RzkCore/LockedReplay.lean::run_sound
+  - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
+  - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
+  - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -156,6 +159,10 @@ For BR-1, `run_sound` connects executable replay to the prepared judgments and t
 Ordinary certificate replay now discharges earlier proof and conversion dependencies at each declaration’s own valuation and height. Allowed external assumptions still require derivations. A checked ordinary prefix constrains the names of generated point declarations used by subsequent modal matches. The modal checker tests finite formation levels under the actual locks, including intermediate expressions, and checks splits relative to explicit local hypotheses. General interaction between the fragments remains open in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705). [Core #55](https://github.com/higher-category-formalization/rzk-lean-core/pull/55) · [Core #56](https://github.com/higher-category-formalization/rzk-lean-core/pull/56)
 
 通常の証明書では、宣言ごとの宇宙レベル評価と高さで証明・変換の依存を検査する。外部仮定には別途導出が必要である。モダリティ付きの照合では、既存の宣言と生成名の衝突を防ぎ、中間式の型の形成に必要な高さと、局所仮定の下での被覆・重なりを検査する。断片をまたぐ一般の規則は未解決である。
+
+[Core #57](https://github.com/higher-category-formalization/rzk-lean-core/pull/57) checks local splits with mixed interval comparisons. It tests coverage, both branch domains and overlap at the enclosing lock and at a vertex with multiple Boolean factors. Directed coordinates form a chain. Flat binders supply an endpoint choice. Local sharp hypotheses are weakened to truth in a separate pass. This conservative check assumes resolved terms and explicit local equations. Full coverage remains open in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
+
+混合区間の比較を含む分岐では、被覆、各枝の適用条件、重なりでの等式を検査する。1頂点に複数のブール成分を許し、有向区間の全順序と flat 変数の端点条件を区別する。局所的に導入した sharp 仮定を真に弱めても各条件が成立することを確認する。項の解決と局所等式の明示を前提とし、全規則の検証は残る。
 
 The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. The corpus scan reports source-level dependency witnesses and flags missing elaboration and conversion evidence. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Corpus dependency report](https://github.com/higher-category-formalization/rzk-lean-core/tree/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
