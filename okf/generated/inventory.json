@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 89,
-      "lean_decl_count": 924,
+      "lean_file_count": 91,
+      "lean_decl_count": 944,
       "rzk_files": [],
       "lean_files": [
         {
@@ -286,6 +286,30 @@
           "decls": [
             "strictSegal_existsUnique_innerHornFiller",
             "existsUnique_innerHornFiller_of_iso_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/NerveJoin.lean",
+          "decls": [
+            "nerveJoinIso",
+            "simplicialNerveJoinIso",
+            "simplicialCategoryJoin",
+            "emptySpace",
+            "isInitialOfIsEmpty",
+            "cgSingularIsInitial",
+            "topologicalNerveMap",
+            "topologicalNerveFunctor",
+            "topologicalJoin",
+            "topologicalJoinInl",
+            "topologicalJoinInr",
+            "topologicalJoinPresentation",
+            "existsUnique_topologicalNerveJoinIso",
+            "topologicalNerveJoinIso",
+            "topologicalNerveJoinIso_inl",
+            "topologicalNerveJoinIso_inr",
+            "topologicalJoinBifunctor",
+            "topologicalJoinMixed",
+            "topologicalNerveJoinIso_naturality"
           ]
         },
         {
@@ -1314,6 +1338,12 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/NerveJoin.lean",
+          "decls": [
+            "indiscreteCG"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/RightMappingComparisonImports.lean",
