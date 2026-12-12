@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 479,
-      "lean_decl_count": 4525,
+      "lean_file_count": 480,
+      "lean_decl_count": 4545,
       "rzk_files": [],
       "lean_files": [
         {
@@ -7156,6 +7156,31 @@
             "hasCardinalLT_simplicialElements_arrows",
             "isCardinalPresentable_of_isKappaSmall",
             "exists_factor_of_isKappaSmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialComponentCategory.lean",
+          "decls": [
+            "π₀ProdEquiv",
+            "π₀ProdEquiv_mk",
+            "π₀ProdEquiv_symm_mk",
+            "ε_π₀Functor_apply",
+            "μ_π₀Functor_mk",
+            "ComponentCategory",
+            "of",
+            "homEquiv",
+            "homMk",
+            "homMk_surjective",
+            "homMk_id",
+            "homMk_comp",
+            "componentFunctor",
+            "componentFunctor_obj",
+            "componentFunctor_map",
+            "componentFunctor_map_homMk",
+            "componentFunctor_id",
+            "componentFunctor_comp",
+            "fullyFaithful_iff",
+            "isEquivalence_iff"
           ]
         },
         {
