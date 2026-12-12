@@ -18,10 +18,10 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 PAUSES = {29: 7624932011}
 FOCUS = {
     29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
-    30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 needs compatible descent maps (#733).",
-    31: "Coherent nerve is locally an equivalence on quasicategory pairs (#817). The vertical counit is categorical anodyne columnwise (#824), and the transposed coherent-nerve restriction step is mounted (#829). The source-side latching comparison (#836), general CSS comparison and Rzk transports (#706, #707) remain open.",
-    530: "Initial soundness under model laws (#5), ordered source input (#699), typed η (#816) and generic guarded restriction comparison (#825) are mounted. The bounded checker still needs complete replay (#697). Indexed data, guarded shapes and unindexed path methods (#688, #692, #693) enable pattern compilation (#701); concrete soundness (#703) and full replay (#714) remain open.",
-    580: "The Book's fixed-toolchain upgrade (Book PR 100) mounts the actual shared join tensor, unitors and augmented ordinal naturality (#804, #814, #821). HTT 1.2.8.1 is proved and 1.2.8.3 reused. The standard-simplex characterization (1.2.8.2) and the coherent-hom premise (#777, #725) remain open; strong finality is #13.",
+    30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 now has the canonical apex glue comparison for spans (#733); general Giraud descent remains open.",
+    31: "Coherent nerve is locally an equivalence on quasicategory pairs (#817). Columnwise anodyneness (#824) and the transposed restriction step (#829) are mounted. The one-degree square (#852) now iterates to an all-degree Reedy lift (#858) under the stated local lifting assumptions. General CSS comparison and Rzk transports (#706, #707) remain open.",
+    530: "Initial soundness under model laws (#5), ordered source input (#699), typed η (#816) and generic guarded restriction comparison (#825) are mounted. Checked pattern compilation (#701) and modal methods with active-lock regressions (#702) are mounted. The bounded checker (#697), concrete soundness (#703) and full replay (#714) remain open.",
+    580: "The fixed-toolchain upgrades (Book PRs 100 and 101) mount the shared join, unitors and augmented ordinal comparisons (#804, #814, #821, #839). HTT 1.2.8.1 is proved and 1.2.8.2–3 reused. Mixed-simplex recognition (#856) is mounted in Lean, not the Book. The CI upgrade gate and the coherent-hom premise (#777, #725) remain open; strong finality is #13.",
 }
 
 

@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-12T01:47:44+00:00",
+  "as_of": "2026-12-12T02:53:43+00:00",
   "lanes": {
     "rzk": {
-      "ready": 2,
+      "ready": 1,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 62,
-      "week": 108
+      "day": 55,
+      "week": 110
     },
     "lean": {
-      "ready": 5,
-      "claimed": 2,
+      "ready": 2,
+      "claimed": 5,
       "in-review": 2,
       "blocked": 1,
-      "day": 353,
-      "week": 584
+      "day": 342,
+      "week": 594
     },
     "core": {
-      "ready": 1,
-      "claimed": 2,
-      "in-review": 0,
-      "blocked": 16,
-      "day": 45,
-      "week": 46
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 1,
+      "blocked": 15,
+      "day": 48,
+      "week": 49
     },
     "blueprint": {
-      "ready": 2,
-      "claimed": 0,
+      "ready": 0,
+      "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 6,
-      "week": 10
+      "day": 7,
+      "week": 11
     },
     "integrator": {
       "ready": 0,
@@ -56,32 +56,27 @@
     },
     "30": {
       "progress": "No stage checked (0/4)",
-      "ready": [
-        733
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [],
       "blocked": [],
-      "discrepancies": []
+      "discrepancies": [
+        733
+      ]
     },
     "31": {
       "progress": "No stage checked (0/5)",
-      "ready": [
-        701
-      ],
-      "claimed": [
-        694,
-        697
-      ],
+      "ready": [],
+      "claimed": [],
       "in-review": [
+        697,
         763,
-        836
+        858
       ],
       "blocked": [
         690,
         696,
         700,
-        702,
         703,
         704,
         705,
@@ -99,19 +94,15 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 31/71 child boxes checked",
-      "ready": [
-        701
-      ],
-      "claimed": [
-        694,
+      "ready": [],
+      "claimed": [],
+      "in-review": [
         697
       ],
-      "in-review": [],
       "blocked": [
         690,
         696,
         700,
-        702,
         703,
         704,
         705,
@@ -142,18 +133,20 @@
         691,
         692,
         693,
+        694,
         695,
         698,
-        699
+        699,
+        701,
+        702
       ]
     },
     "580": {
       "progress": "3/6 migration steps checked",
-      "ready": [
-        13,
+      "ready": [],
+      "claimed": [
         777
       ],
-      "claimed": [],
       "in-review": [],
       "blocked": [],
       "discrepancies": []
@@ -164,11 +157,6 @@
       690,
       7629822957,
       "Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations"
-    ],
-    [
-      694,
-      7630333058,
-      "Partial result · Opposite acts on Reedy displays, while naïve flat can destroy fibrancy"
     ],
     [
       696,
@@ -184,16 +172,6 @@
       700,
       7629829270,
       "Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice"
-    ],
-    [
-      701,
-      7630447677,
-      "Informal proof · Reordering complete branches preserves a dependent match, but reordering their arguments does not"
-    ],
-    [
-      702,
-      7630007055,
-      "Counterexample · A sharp endpoint cover can fail on the generic edge even when both endpoint conversions compute"
     ],
     [
       703,
