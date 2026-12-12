@@ -12027,8 +12027,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 146,
-      "lean_decl_count": 4179,
+      "lean_file_count": 148,
+      "lean_decl_count": 4214,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12368,6 +12368,22 @@
             "CubeTerm.subst_id",
             "CubeTerm.subst_comp",
             "inferCubeType_subst"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/CubeFieldReplay.lean",
+          "decls": [
+            "Block",
+            "Block.names",
+            "Entry",
+            "Prefix",
+            "names",
+            "separate",
+            "ready",
+            "install",
+            "installed",
+            "Applied",
+            "applyAt"
           ]
         },
         {
@@ -13141,10 +13157,18 @@
             "Lookup",
             "lookups",
             "Lookup.modalFamily",
+            "WithCubes",
             "OrderedAt",
             "modalDependencies",
+            "CubeUse",
+            "Lookup.cubeUse",
+            "Command.cubeUse",
+            "cubeDependencies",
+            "WithCubes.project",
+            "WithCubes.splits",
             "OrderedAt.project",
             "OrderedAt.splits",
+            "executeWith",
             "execute",
             "Sound",
             "run",
@@ -15514,6 +15538,26 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/full-verify/CubeFields.lean",
+          "decls": [
+            "L",
+            "name",
+            "cube",
+            "single",
+            "declare",
+            "v",
+            "opUse",
+            "flatUse",
+            "diag",
+            "use",
+            "ordinary",
+            "point",
+            "conflict",
+            "pointUse",
+            "mixed"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/full-verify/Diagonal.lean",
           "decls": [
             "L",
@@ -15788,6 +15832,7 @@
             "switched",
             "otherSource",
             "clash",
+            "cubeS",
             "armAt",
             "ends",
             "mixed",
