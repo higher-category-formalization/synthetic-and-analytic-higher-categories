@@ -1478,8 +1478,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 452,
-      "lean_decl_count": 4157,
+      "lean_file_count": 454,
+      "lean_decl_count": 4184,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3103,6 +3103,43 @@
             "StrictRightAdjointRightInverse.unit_whiskerRight",
             "exists_strictRightAdjointRightInverse",
             "hasRightAdjointRightInverse_iff_strict_of_isofibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictSlice.lean",
+          "decls": [
+            "StrictSlice",
+            "mk",
+            "triangle",
+            "homMk",
+            "hom_ext",
+            "Cell",
+            "cell_ext",
+            "whiskerL",
+            "whisker_cast",
+            "whiskerR",
+            "eqToHom_hom",
+            "liftIso",
+            "forget",
+            "forget_map₂_injective"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictSliceAdjunction.lean",
+          "decls": [
+            "projection",
+            "right",
+            "right_projection",
+            "adjunction",
+            "adjunction_counit",
+            "forget_adjunction",
+            "isofibrationProperty",
+            "IsofibrationSlice",
+            "forgetSlice",
+            "sliceObj",
+            "sliceProjection",
+            "sliceRight",
+            "exists_strictSliceAdjunction"
           ]
         },
         {
