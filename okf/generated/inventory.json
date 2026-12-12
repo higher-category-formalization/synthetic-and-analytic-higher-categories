@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 105,
-      "lean_decl_count": 1073,
+      "lean_file_count": 107,
+      "lean_decl_count": 1090,
       "rzk_files": [],
       "lean_files": [
         {
@@ -260,6 +260,26 @@
             "geometricHomotopyFunctor",
             "geometricHomotopyFunctor_map",
             "isIso_geometricHomotopyFunctor_map"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyPoints.lean",
+          "decls": [
+            "cgPointMap",
+            "cgComponents",
+            "cgWeakEquivalences_iff",
+            "cgWeakEquivalences_invertedBy_components",
+            "intervalGroups",
+            "collapse",
+            "intervalCollapseWeak",
+            "map_endpoints",
+            "localizedPoint_eq_iff",
+            "point_surjective",
+            "localizedPointEquiv",
+            "localizedPointEquiv_mk",
+            "localizedPointEquiv_naturality",
+            "geometricUnitHomEquiv",
+            "geometricUnitHomEquiv_apply"
           ]
         },
         {
@@ -1486,6 +1506,13 @@
           "path": "external/higher-topos-theory/tests/GeometricHomotopyEnrichment.lean",
           "decls": [
             "emptyCG"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/GeometricHomotopyPoints.lean",
+          "decls": [
+            "finiteCG",
+            "segment"
           ]
         },
         {
