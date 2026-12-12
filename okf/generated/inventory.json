@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 115,
-      "lean_decl_count": 1178,
+      "lean_file_count": 117,
+      "lean_decl_count": 1219,
       "rzk_files": [],
       "lean_files": [
         {
@@ -87,6 +87,45 @@
             "verticesIsLeftKanExtension",
             "coherentRealizationObjectsIso",
             "coherentRealizationObjectsIso_stdSimplex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationComponents.lean",
+          "decls": [
+            "simplicialComponentFunctor",
+            "componentProjection",
+            "componentFace",
+            "componentCofork",
+            "cofork_eq",
+            "componentMap",
+            "componentDesc",
+            "componentCoforkIsColimit",
+            "componentCofork_π",
+            "edgeRestriction",
+            "edgePairs",
+            "edgePairsIso",
+            "componentColimitIso",
+            "componentColimitIso_one",
+            "componentFunctorIso",
+            "pathComponent",
+            "thickeningThin",
+            "le_of_component",
+            "thickeningToOrder",
+            "orderToThickening",
+            "orderHomThin",
+            "thickeningComponentsIso",
+            "thickeningComponentsIso_hom_obj",
+            "ordinals",
+            "thickeningComponentsNatIso",
+            "standardNerveIso",
+            "realizedStandardIso",
+            "ordinaryStandardIso",
+            "ordinalExtension",
+            "coherentRealizationComponentsIso",
+            "coherentRealizationComponentsIso_naturality",
+            "coherentRealizationComponentsIso_vertex",
+            "essSurj_iff_of_square",
+            "coherentRealization_isEssentiallySurjective_iff"
           ]
         },
         {
@@ -1578,6 +1617,18 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CoherentRealizationComponents.lean",
+          "decls": [
+            "I",
+            "v",
+            "zero",
+            "readOrder",
+            "pair",
+            "first",
+            "collapse"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/CoherentRealizationJoin.lean",
