@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 480,
-      "lean_decl_count": 4545,
+      "lean_file_count": 481,
+      "lean_decl_count": 4553,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3071,6 +3071,19 @@
             "adjunctionOfAbsoluteLeftLift_unit",
             "unit_iff_isAbsoluteLeftLift",
             "counit_iff_isAbsoluteRightLift"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AbsoluteLiftingRestriction.lean",
+          "decls": [
+            "leftFactor",
+            "rightFactor",
+            "isAbsKan_iff_bijective_leftFactor",
+            "isAbsKan_iff_bijective_rightFactor",
+            "leftFactor_whisker",
+            "rightFactor_whisker",
+            "restrictLeft",
+            "restrictRight"
           ]
         },
         {
