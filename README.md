@@ -57,7 +57,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Progress on selected milestones</summary>
 
 <!-- formalization-progress:start -->
-**Organization roadmap** `█████████▋░░░░░░░░░░` **48.1%** (13 / 27) of selected Blueprint milestones
+**Organization roadmap** `██████████▎░░░░░░░░░` **51.9%** (14 / 27) of selected Blueprint milestones
 
 [Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md) · [Work queues and research](okf/generated/progress.md#work-queues) · [Rzk evidence and example](okf/generated/progress.md#rzk-verification-evidence)
 <!-- formalization-progress:end -->

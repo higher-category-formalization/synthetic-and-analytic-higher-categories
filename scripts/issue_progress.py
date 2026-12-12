@@ -17,11 +17,11 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 # A release can restore status:ready while the parent project stays paused.
 PAUSES = {29: 7624932011}
 FOCUS = {
-    29: "Compare the restored looped square (#549) and right mapping spaces (#634). W5 covers K-theory specifications.",
+    29: "Track 04 remains paused. #549 was released; #634 has a separately submitted review, not a resumption decision. W5 covers K-theory specifications.",
     30: "R1 has the fixed-shape diagonal criterion and final-object case (#734); comparison with cardinal-bounded simplicial filteredness is open. R3 now has the canonical apex glue comparison for spans (#733); general Giraud descent remains open.",
-    31: "Coherent nerve is locally an equivalence on quasicategory pairs (#817). Columnwise anodyneness (#824) and the transposed restriction step (#829) are mounted. The one-degree square (#852) now iterates to an all-degree Reedy lift (#858) under the stated local lifting assumptions. General CSS comparison and Rzk transports (#706, #707) remain open.",
+    31: "The native zero-row hom maps are local equivalences on all CSS pairs (#875). The actual zero-row and coherent-nerve functors are cosmological biequivalences (#881). Comparison of the induced homotopy 2-categories and Rzk transports (#706, #707) are separate steps.",
     530: "Initial soundness under model laws (#5), ordered source input (#699), typed η (#816) and generic guarded restriction comparison (#825) are mounted. Checked pattern compilation (#701) and modal methods with active-lock regressions (#702) are mounted. The bounded checker (#697), concrete soundness (#703) and full replay (#714) remain open.",
-    580: "The fixed-toolchain upgrades (Book PRs 100 and 101) mount the shared join, unitors and augmented ordinal comparisons (#804, #814, #821, #839). HTT 1.2.8.1 is proved and 1.2.8.2–3 reused. Mixed-simplex recognition (#856) is mounted in Lean, not the Book. The CI upgrade gate and the coherent-hom premise (#777, #725) remain open; strong finality is #13.",
+    580: "The fixed-toolchain Book upgrades mount the shared join; numbered HTT 1.2.8 is checked. The source audit (#777) and fixed-toolchain import trial (#879) are complete. The trial did not change the published dependency. Specialization to the actual Book endpoints, strong finality (#13), the strict point-fiber comparison (#725), and the CI upgrade gate remain open.",
 }
 
 

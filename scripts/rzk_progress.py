@@ -27,9 +27,9 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
             "scripts/compare-rzk-checkers.md#explicit-retraction-law), v0.11.4 passed all 243 modules; "
             "the optimized postfix run checked only through the revised declaration in module 115. "
             "Full optimized acceptance of that separate corpus remains unverified. "
-            f"The later [v0.11.4 typecheck]({ORG}/rzk-formalizations/actions/runs/48921332746/job/150461008846) "
+            f"The later [v0.11.4 typecheck]({ORG}/rzk-formalizations/actions/runs/48924595904/job/150471863362) "
             "passed for the mounted formalizations revision "
-            "`4311fc354deb1484033388daee463ca24b3a66fe`. This is upstream typechecking, not Lean replay."
+            "`b850bb7677f002d3e2f15c363e004d7ae6acd8f4`. This is upstream typechecking, not Lean replay."
         )
 
     return [

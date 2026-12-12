@@ -69,7 +69,7 @@ PROJECTS = {
     ),
     "Rzk–Lean model comparison": (
         (0, "Coherent nerve and realization adjunction", "Complete"),
-        (0, "Joyal–Tierney comparison of CSS and quasicategories", "Partial"),
+        (0, "Joyal–Tierney comparison of CSS and quasicategories", "Complete"),
         (5, "End-to-end transport of covariant Yoneda evaluation", "Partial"),
     ),
     "Rzk Core and Path 2 semantics": (
