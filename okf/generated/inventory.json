@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 404,
-      "lean_decl_count": 3400,
+      "lean_file_count": 405,
+      "lean_decl_count": 3409,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1677,7 +1677,10 @@
             "categoricalEquivalences_iff_equivalenceCore_boundary_lifting",
             "coherentNerveRestrictionCoreArrowIso",
             "realizedVerticallyDiscreteCounit_categoricalEquivalence_iff_coreBoundaryLifting",
-            "rowZeroNative_homs_iff_coreBoundaryLifting"
+            "rowZeroNative_homs_iff_coreBoundaryLifting",
+            "coherentNerve_horizontalRestriction_rlp_monomorphisms",
+            "categoricalFibrations_horizontalRestriction_transpose_coherentNerve",
+            "categoricalFibrations_matchingMap_transpose_coherentNerve"
           ]
         },
         {
@@ -2952,6 +2955,18 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodynePushouts.lean",
           "decls": [
             "categoricalAnodyneExtensions_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalAnodyneRestriction.lean",
+          "decls": [
+            "extends_of_mono_categoricalEquivalence",
+            "quasicategory_iff_categoricalFibrations_terminal_from",
+            "categoricalAnodyneExtensions_pushoutObjObjι",
+            "categoricalAnodyneExtensions.rlp_pullbackObjObjπ",
+            "categoricalAnodyneExtensions.rlp_pre",
+            "categoricalEquivalences_iff_rlp_monomorphisms_pre",
+            "mono_of_rlp_pre_self"
           ]
         },
         {
@@ -5048,7 +5063,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointUndercategoryEquivalence.lean",
           "decls": [
-            "extends_of_mono_categoricalEquivalence",
             "extends_across_categoricalEquivalence_relative",
             "point",
             "fat",
