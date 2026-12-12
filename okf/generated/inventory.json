@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 399,
-      "lean_decl_count": 3356,
+      "lean_file_count": 400,
+      "lean_decl_count": 3360,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2544,6 +2544,15 @@
             "homotopyCategoryEquivalenceOfCoherentInverse",
             "isEquivalence_hoFunctor_map_of_categoricalEquivalences",
             "kanComplex_iff_of_categoricalEquivalences"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean",
+          "decls": [
+            "CategoryTheory.isomorphismClasses.bijective_map_of_isEquivalence",
+            "categoricalEquivalences_iff_isEquivalence_hoFunctor_pre",
+            "categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom",
+            "QCat.categoricalEquivalences_iff_hoRepresentable"
           ]
         },
         {
