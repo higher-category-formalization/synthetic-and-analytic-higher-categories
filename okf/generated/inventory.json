@@ -6654,8 +6654,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 218,
-      "rzk_decl_count": 1981,
+      "rzk_file_count": 219,
+      "rzk_decl_count": 1996,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -8183,6 +8183,27 @@
             "endpoint-join-cross-path-elim",
             "equiv-endpoint-join-family-start",
             "equiv-endpoint-join-family-end"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/81d-endpoint-join-units.rzk.md",
+          "title": "Empty unit laws for endpoint joins",
+          "decls": [
+            "endpoint-join-empty",
+            "endpoint-join-inl-empty",
+            "endpoint-join-inr-empty",
+            "endpoint-join-map",
+            "endpoint-join-inl-empty-naturality",
+            "endpoint-join-inr-empty-naturality",
+            "endpoint-join-start-condition",
+            "endpoint-join-end-condition",
+            "endpoint-join-start-from-section",
+            "endpoint-join-end-from-section",
+            "recover-total-point-from-path-evaluation",
+            "is-equiv-endpoint-join-inl-empty",
+            "is-equiv-endpoint-join-inr-empty",
+            "iff-endpoint-join-right-unit",
+            "iff-endpoint-join-left-unit"
           ]
         },
         {
