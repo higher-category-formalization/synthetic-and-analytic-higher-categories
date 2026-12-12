@@ -1445,8 +1445,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 447,
-      "lean_decl_count": 4125,
+      "lean_file_count": 448,
+      "lean_decl_count": 4131,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2921,6 +2921,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean",
+          "decls": [
+            "homMk_comp_eqToHom",
+            "quasicategoryIsofibrations.exists_liftIso",
+            "homFunctor_obj_bijective",
+            "exists_liftIso_of_isofibration"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean",
           "decls": [
             "pushoutProductRangeIso",
@@ -4246,6 +4255,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredCategoricalEquivalence.lean",
           "decls": [
+            "homMk_eq_of_toEdgeHomotopyCategory",
+            "exists_coherentIso_representing_iso",
             "exists_coherentIso_of_isomorphic_vertices",
             "exists_extension_of_functionSpaceIsoClass_eq",
             "mono_rightConeInclusion",
