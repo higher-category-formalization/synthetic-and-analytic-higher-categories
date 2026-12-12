@@ -6577,8 +6577,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 217,
-      "rzk_decl_count": 1967,
+      "rzk_file_count": 218,
+      "rzk_decl_count": 1981,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -8086,6 +8086,26 @@
             "is-equiv-restrict-realised-interval-sections-at-endpoint",
             "is-initial-functor-realised-interval-start",
             "is-final-functor-realised-interval-end"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/81c-segal-endpoint-join.rzk.md",
+          "title": "Segal preservation by endpoint data over the realised interval",
+          "decls": [
+            "endpoint-join-left-paths",
+            "endpoint-join-right-paths",
+            "endpoint-join-family",
+            "endpoint-join",
+            "endpoint-join-preserves-segal",
+            "endpoint-join-conditions",
+            "is-segal-endpoint-join",
+            "is-segal-interval-from-endpoint-join",
+            "endpoint-join-conditions-from-preservation",
+            "iff-endpoint-join-preserves-segal",
+            "endpoint-join-loop-is-prop",
+            "endpoint-join-cross-path-elim",
+            "equiv-endpoint-join-family-start",
+            "equiv-endpoint-join-family-end"
           ]
         },
         {
