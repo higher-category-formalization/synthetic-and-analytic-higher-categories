@@ -1917,8 +1917,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 490,
-      "lean_decl_count": 4705,
+      "lean_file_count": 491,
+      "lean_decl_count": 4711,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8330,6 +8330,17 @@
             "fromStraightening",
             "rightMappingComparison_naturality_to",
             "rightMappingComparison_factor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StraighteningInitialPushout.lean",
+          "decls": [
+            "initialArrows",
+            "identities",
+            "glued",
+            "exists_arrows",
+            "bijective",
+            "pointConeCollapse_bijective"
           ]
         },
         {
