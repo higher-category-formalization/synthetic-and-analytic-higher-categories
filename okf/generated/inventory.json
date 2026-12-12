@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 396,
-      "lean_decl_count": 3330,
+      "lean_file_count": 397,
+      "lean_decl_count": 3337,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2532,6 +2532,18 @@
             "SSet.eComp_eq_monoidalClosed_comp",
             "sHomFunctorIso",
             "preservesLimit_sHomFunctor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean",
+          "decls": [
+            "homotopyCategoryFunctionSpaceComparison",
+            "homotopyCategoryFunctionSpaceComparison_eval",
+            "coherentIntervalIso",
+            "hoFunctorMapIsoOfCoherentHomotopy",
+            "homotopyCategoryEquivalenceOfCoherentInverse",
+            "isEquivalence_hoFunctor_map_of_categoricalEquivalences",
+            "kanComplex_iff_of_categoricalEquivalences"
           ]
         },
         {
