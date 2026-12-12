@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 394,
-      "lean_decl_count": 3255,
+      "lean_file_count": 395,
+      "lean_decl_count": 3285,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4055,6 +4055,7 @@
             "coords_eqToHom_val",
             "cutTensorEq",
             "joinCutObject",
+            "joinCutObject_eq_mk",
             "joinCutObject_left",
             "joinIndexCut",
             "joinIndexCut_spec",
@@ -5662,6 +5663,40 @@
             "simplicialJoinRight_preservesConnectedColimits",
             "simplicialJoinLeft_preservesPushouts",
             "simplicialJoinRight_preservesPushouts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialJoinQuasicategory.lean",
+          "decls": [
+            "point",
+            "color",
+            "endpoint",
+            "inl_color",
+            "inr_color",
+            "mono_inl",
+            "mono_inr",
+            "splice",
+            "splice_left",
+            "splice_right",
+            "representable_generator",
+            "splice_generator",
+            "sameCut_induction",
+            "sameColor_induction",
+            "pre_endpoint",
+            "endpoints_ne",
+            "factor_of_simplices",
+            "pure_simplex",
+            "pure_left",
+            "pure_right",
+            "color_ext",
+            "block_cases",
+            "through_block",
+            "blocks_in_horn",
+            "color_point",
+            "splice_color",
+            "fill_mixed",
+            "fill_over_interval",
+            "quasicategory_simplicialJoin"
           ]
         },
         {
