@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 91,
-      "lean_decl_count": 944,
+      "lean_file_count": 93,
+      "lean_decl_count": 970,
       "rzk_files": [],
       "lean_files": [
         {
@@ -87,6 +87,37 @@
             "verticesIsLeftKanExtension",
             "coherentRealizationObjectsIso",
             "coherentRealizationObjectsIso_stdSimplex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationJoin.lean",
+          "decls": [
+            "simplicialCategoryJoinInl",
+            "simplicialCategoryJoinInr",
+            "simplicialCategoryJoinBifunctor",
+            "existsUnique_coherentRealizationJoinExtension",
+            "existsUnique_coherentRealizationJoinComparison",
+            "coherentRealizationJoinComparison",
+            "coherentRealizationJoinComparison_inl",
+            "coherentRealizationJoinComparison_inr",
+            "coherentRealizationJoinComparison_obj_inl",
+            "coherentRealizationJoinComparison_obj_inr",
+            "coherentRealizationJoinBackward",
+            "existsUnique_coherentRealizationJoinDouble",
+            "coherentRealizationJoinObjectEquiv",
+            "coherentRealizationJoinObjectEquiv_inl",
+            "coherentRealizationJoinObjectEquiv_inr",
+            "coherentRealizationJoinObjectEquiv_symm",
+            "coherentRealizationJoinFull",
+            "coherentRealizationJoinComparison_naturality",
+            "homsSubterminal",
+            "homsSubterminal_of_iso",
+            "homsSubterminal_join",
+            "homsSubterminal_edge",
+            "homsSubterminal_point",
+            "not_homsSubterminal_triangle",
+            "coherentRealizationJoin_not_nonempty_iso",
+            "coherentRealizationJoinComparison_not_isIso"
           ]
         },
         {
@@ -1337,6 +1368,10 @@
         },
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CoherentRealizationJoin.lean",
           "decls": []
         },
         {
