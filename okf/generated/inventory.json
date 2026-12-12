@@ -1891,8 +1891,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 488,
-      "lean_decl_count": 4672,
+      "lean_file_count": 489,
+      "lean_decl_count": 4695,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8289,6 +8289,34 @@
             "fromStraightening",
             "rightMappingComparison_naturality_to",
             "rightMappingComparison_factor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StraighteningTriangle.lean",
+          "decls": [
+            "relativeRightConeMap",
+            "cone_map",
+            "base_map",
+            "relativeRightConeMap_id",
+            "relativeRightConeMap_comp",
+            "map_atBase",
+            "map_apex",
+            "straighteningValueMap",
+            "straighteningValueMap_id",
+            "straighteningValueMap_comp",
+            "pointMap",
+            "identityInclusion",
+            "identityInclusion_rightAnodyne",
+            "identityInclusion_evaluate",
+            "pointConeCollapse",
+            "base_pointConeCollapse",
+            "cone_pointConeCollapse",
+            "pointConeCollapse_atBase",
+            "pointConeCollapse_apex",
+            "identityInclusion_project",
+            "pointToSliceStraightening",
+            "pointToRealizedHom",
+            "straighteningTriangle"
           ]
         },
         {
