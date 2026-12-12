@@ -11553,8 +11553,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 120,
-      "lean_decl_count": 3310,
+      "lean_file_count": 122,
+      "lean_decl_count": 3343,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12331,11 +12331,27 @@
             "Uniform",
             "uniform",
             "Valid",
+            "finish",
             "verify",
             "verify_sound",
             "Valid.covered",
             "Valid.overlap",
             "Valid.vertexOverlap"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/MixedReplay.lean",
+          "decls": [
+            "Command",
+            "Command.lower",
+            "Command.dependency",
+            "splitAt",
+            "dependencies",
+            "completeOne",
+            "complete",
+            "Checked",
+            "run",
+            "run_sound"
           ]
         },
         {
@@ -14589,6 +14605,33 @@
             "recover",
             "useFace",
             "agreeFace"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/MixedProgram.lean",
+          "decls": [
+            "L",
+            "name",
+            "unitDecl",
+            "first",
+            "ordinary",
+            "result",
+            "choice",
+            "single",
+            "choose",
+            "sharpUse",
+            "arm",
+            "ends",
+            "joinZero",
+            "overlap",
+            "program",
+            "good",
+            "inputs",
+            "diagnostic",
+            "noVertex",
+            "noLocal",
+            "wrongZero",
+            "illSorted"
           ]
         },
         {

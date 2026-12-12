@@ -53,6 +53,7 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Formula.exact
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
+  - external/rzk-lean-core/RzkCore/MixedReplay.lean::run_sound
   - external/rzk-lean-core/RzkCore/PathReplay.lean::Ready.independent
   - external/rzk-lean-core/RzkCore/PathReplay.lean::derive
   - external/rzk-lean-core/RzkCore/ShapeReplay.lean::derive
@@ -166,6 +167,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #57](https://github.com/higher-category-formalization/rzk-lean-core/pull/57) checks local splits with mixed interval comparisons. It tests coverage, both branch domains and overlap at the enclosing lock and at a vertex with multiple Boolean factors. Directed coordinates form a chain. Flat binders supply an endpoint choice. Local sharp hypotheses are weakened to truth in a separate pass. This conservative check assumes resolved terms and explicit local equations. Full coverage remains open in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
 
 混合区間の比較を含む分岐では、被覆、各枝の適用条件、重なりでの等式を検査する。1頂点に複数のブール成分を許し、有向区間の全順序と flat 変数の端点条件を区別する。局所的に導入した sharp 仮定を真に弱めても各条件が成立することを確認する。項の解決と局所等式の明示を前提とし、全規則の検証は残る。
+
+[Core #60](https://github.com/higher-category-formalization/rzk-lean-core/pull/60) checks those mixed splits alongside generated declarations, matches and comparisons. It recovers the same ordinary history and the same lowered command result. The order of generated lookups includes repetitions. Even when two source formulas produce the same guard, each must pass its own sort, access and uniformity checks.
+
+混合区間の分岐を、生成される宣言、パターン照合、比較とともに検査する。検査結果から通常宣言の履歴と変換後のコマンド列の結果を復元でき、生成名の参照順と重複も保存される。同じガードに変換される式でも、元の式ごとに区間の種別、変数へのアクセス、一様性を検査する。
 
 [Core #58](https://github.com/higher-category-formalization/rzk-lean-core/pull/58) checks formation of a specialized path computation type. Both method images must agree with the corresponding section applications by typed conversion. The checker constructs no inhabitant of that type. [Core #59](https://github.com/higher-category-formalization/rzk-lean-core/pull/59) derives guarded beta at a realized Shape point. Recursion requires the generic family to be the weakening of a checked ambient type. Both checks use local presentations fresh for the earlier ordinary names. Neither installs a global family.
 
