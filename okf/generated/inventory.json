@@ -1700,7 +1700,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 475,
-      "lean_decl_count": 4458,
+      "lean_decl_count": 4467,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5936,6 +5936,11 @@
           "decls": [
             "Identification",
             "lineEquiv",
+            "MarkedShape",
+            "Description",
+            "parallel_endo",
+            "shapeOfIso",
+            "describeIsPushout",
             "ofIsPushout",
             "Identification.exists_mixed",
             "Identification.naturality"
@@ -6714,6 +6719,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingCoherentWeightIso.lean",
           "decls": [
+            "EnrichedMarkedShape",
+            "EnrichedMarkedShape.endo_eq",
             "ordinals",
             "ev",
             "cat",
@@ -6747,6 +6754,7 @@
             "mark_vertex",
             "point_obj",
             "tip_obj",
+            "describe",
             "identify",
             "Q",
             "component",
@@ -6755,6 +6763,7 @@
             "simplexIso",
             "coneLeg_obj_pt",
             "coneLeg_obj_tip",
+            "rightMappingCoherentMarkedShape",
             "rightMappingCoherentWeightIso",
             "rightMappingCoherentWeightIso_mixed"
           ]
