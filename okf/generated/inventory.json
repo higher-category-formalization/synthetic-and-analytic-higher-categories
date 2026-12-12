@@ -12692,10 +12692,32 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 182,
-      "lean_decl_count": 5236,
+      "lean_file_count": 188,
+      "lean_decl_count": 5324,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplexRestriction.lean",
+          "decls": [
+            "bisimplexMap_natural",
+            "bisimplexMap_bisimplexId",
+            "bisimplexArrow",
+            "bisimplexMap_mapCell",
+            "bisimplexArrow_id",
+            "bisimplexArrow_comp",
+            "bisimplexIndex",
+            "bisimplexRestriction",
+            "bisimplexRestriction_mapCell",
+            "mapCell_id_left",
+            "mapCell_id_right",
+            "classify",
+            "classify_apply",
+            "classify_natural",
+            "classify_bisimplexId",
+            "classify_bisimplex",
+            "classify_eq_iff"
+          ]
+        },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplicialPullback.lean",
           "decls": [
@@ -12722,6 +12744,49 @@
           "decls": []
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalCharts.lean",
+          "decls": [
+            "OrdinalChart",
+            "OrdinalChart.comap",
+            "OrdinalChart.ofEquiv",
+            "OrdinalCharts",
+            "SmallReedyDisplay.ordinalCharts",
+            "extendFamily",
+            "extendFamily_apply",
+            "graph",
+            "mem_graph",
+            "label_transport",
+            "graph_eq",
+            "restrict",
+            "restrict_cut",
+            "restrict_label",
+            "restrict_graph",
+            "extend",
+            "extend_chart",
+            "extend_cut",
+            "extend_label",
+            "restrict_extend",
+            "extend_graph"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalCodes.lean",
+          "decls": [
+            "ordinalCodes",
+            "RealizedTable.code",
+            "RealizedTable.code_apply",
+            "RealizedTable.code_reindex",
+            "ordinalTableOf",
+            "ordinalTableOf_comp",
+            "RealizedTable.ordinalTableOf_code",
+            "RealizedTable.code_injective",
+            "ordinalTableOf_bisimplex",
+            "ordinalTableOf_locally_realizable",
+            "RealizedTable.code_eq_iff",
+            "RealizedTable.code_extend"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalDisplays.lean",
           "decls": [
             "OrdinalFiber",
@@ -12742,6 +12807,28 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalTables.lean",
+          "decls": [
+            "OrdinalTable",
+            "OrdinalTable.reindex",
+            "OrdinalTable.reindex_id",
+            "OrdinalTable.reindex_comp",
+            "table",
+            "restrict_table",
+            "extend_table",
+            "OrdinalTable.Realizable",
+            "OrdinalTable.Realizable.reindex",
+            "RealizedTable",
+            "reindex",
+            "reindex_id",
+            "reindex_comp",
+            "ofCharts",
+            "ofCharts_reindex",
+            "ofCharts_extend",
+            "ordinalTablePresheaf"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyClassifiers.lean",
           "decls": [
             "constantSpaceFunctor",
@@ -12759,6 +12846,24 @@
             "pointSectionFiber",
             "pointSectionFiber_injective",
             "noExactRawClassifier"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyLocality.lean",
+          "decls": [
+            "bisimplex",
+            "lifting_of_pullbacks",
+            "isReedyFibration_iff_bisimplex",
+            "bisimplexId",
+            "bisimplexEquiv",
+            "bisimplexMap",
+            "bisimplexMap_id",
+            "bisimplexEquiv_apply",
+            "HasSmallFibers",
+            "hasSmallFibers_iff_bisimplexId",
+            "hasSmallFibers_iff_bisimplex",
+            "smallReedyDisplay_iff_bisimplex",
+            "smallReedyDisplay_iff_cartesianBisimplex"
           ]
         },
         {
@@ -12812,6 +12917,19 @@
             "squareSpace",
             "degreeZero",
             "fibers"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalCodes.lean",
+          "decls": [
+            "small",
+            "le",
+            "discrete",
+            "endpoint",
+            "old",
+            "enlarged",
+            "charts",
+            "square"
           ]
         },
         {
