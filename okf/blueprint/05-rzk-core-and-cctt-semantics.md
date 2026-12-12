@@ -43,6 +43,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/Declarations.lean::checkDeclarations_sound
   - external/rzk-lean-core/RzkCore/Certificate.lean::boundedCertifyingChecker
   - external/rzk-lean-core/RzkCore/Certificate.lean::boundedDeclarationVerifier
+  - external/rzk-lean-core/RzkCore/Verify.lean::run_sound
+  - external/rzk-lean-core/RzkCore/Verify.lean::Verified.support
+  - external/rzk-lean-core/RzkCore/Verify.lean::Verified.prepared
   - external/rzk-lean-core/Semantics/CCTT.lean::SplitComprehensionCat
   - external/rzk-lean-core/Semantics/CCTT.lean::CCTTWithShapes
   - external/rzk-lean-core/Semantics/CCTT.lean::UniverseStack
@@ -142,7 +145,9 @@ For named locals, transparent nullary imports and dependent applications, the so
 
 The pinned release parser and Git adapter supply separate inputs for the formalizations project with vendored sHoTT (243 modules) and organizational sHoTT (33 modules). Lean checks the ordered import digests, scopes, generated slots and absence of reported holes. It links an open application fragment to the bounded replay above. Parsing, hashing, annotation elaboration and section generalization remain external or open. [rzk-lean-core#38](https://github.com/higher-category-formalization/rzk-lean-core/pull/38)
 
-The constant-final-object example now supplies the closed BR-1 input with an explicit FunExt argument. The pinned slice comprises 37 ordinary declarations and the expanded interval schema. The structural audit checks the earlier judgments and support including reduction lookups at height three. It trusts the finite extraction and elaboration plan. [#697](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/697) still requires a typed replay, including conversion. [rzk-lean-core#41](https://github.com/higher-category-formalization/rzk-lean-core/pull/41)
+For BR-1, `run_sound` connects executable replay to the prepared judgments and their checked support, including conversion lookups. At valuation `[0]` and height three, all 37 declarations of the pinned constant-final-object slice replay with no external assumptions. The final theorem takes FunExt explicitly. Source capture, finite elaboration including consultation completeness, and CLI decoding remain trusted. Concrete interpretation and analytic transport remain open. [#697](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/697) · [rzk-lean-core#52](https://github.com/higher-category-formalization/rzk-lean-core/pull/52)
+
+定値関手の終対象に関する例では、宇宙レベルの評価 `[0]`、高さ 3 で 37 宣言すべての導出と変換時の参照を検査した。FunExt は定理の引数に残る。ソースの取得、参照の網羅性を含む有限の精緻化、入力の復号を信頼する。具体的モデルでの解釈と解析側への移送は未解決である。
 
 The profile records the pinned grammar, flags, trust boundaries, and rule-by-rule coverage. The corpus scan reports source-level dependency witnesses and flags missing elaboration and conversion evidence. [Source profile and evidence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/532#issuecomment-7626460266) · [Corpus dependency report](https://github.com/higher-category-formalization/rzk-lean-core/tree/15ff2f44910044e6a7ca574e09cc7041dbaee979/tools/corpus/dependencies) · [Ordered dependency and assumption checks](https://github.com/higher-category-formalization/rzk-lean-core/pull/10)
 
