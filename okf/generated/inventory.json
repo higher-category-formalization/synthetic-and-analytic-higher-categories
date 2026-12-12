@@ -1493,8 +1493,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 457,
-      "lean_decl_count": 4207,
+      "lean_file_count": 459,
+      "lean_decl_count": 4212,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4634,6 +4634,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryEdges.lean",
+          "decls": [
+            "exists_edge_of_homotopyCategory_hom"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyGroupoidCriterion.lean",
           "decls": [
             "terminal_oneSidedFibrations_of_kanComplex",
@@ -4642,6 +4648,15 @@
             "leftFibrations_terminal_iff_kanComplex",
             "toEdgeHomotopyCategory",
             "kanComplex_iff_quasicategory_and_isGroupoid"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyPullbackFullness.lean",
+          "decls": [
+            "homMk_ofEq",
+            "pullback_vertex_eq",
+            "exists_edge_of_isPullback",
+            "exists_hom_of_isPullback_of_innerFibration"
           ]
         },
         {
