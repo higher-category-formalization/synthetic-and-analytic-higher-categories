@@ -95,6 +95,9 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::cubeDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::indexedDependencies
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::pathDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::shapeDependencies
+  - external/rzk-lean-core/RzkCore/OrderedReplay.lean::Sound.shapeTerms
+  - external/rzk-lean-core/RzkCore/OrderedShape.lean::bounds_agree
   - external/rzk-lean-core/RzkCore/OrderedReplay.lean::CheckedAt.pathTerms
   - external/rzk-lean-core/RzkCore/OrderedPaths.lean::Applied.derivable
   - external/rzk-lean-core/RzkCore/IndexedModal.lean::specialize_typed
@@ -286,6 +289,10 @@ Ordinary certificate replay now discharges earlier proof and conversion dependen
 [Core #79](https://github.com/higher-category-formalization/rzk-lean-core/pull/79) installs an unindexed signature with one path and checks each supplied local witness against its specialized computation type. Resolution uses the slot, whole signature, qualified entry and exact equation. The proof trees can use the ordinary context but cannot reference earlier declarations or postulates. Path lookups retain their source, entry and mode in order. Computation is propositional. A general model and a shared interpretation of the heads across uses remain open.
 
 添字なしでパスを一つ持つ宣言を登録し、各利用箇所で具体化した計算則の型に対して、提出された証明項を検査する。宣言の位置、シグネチャ全体、修飾された名前と計算式の一致を要求する。証明木には通常の文脈を使えるが、先行宣言や公理への参照は許さない。宣言元、計算則の名前とモードを参照順に記録する。計算則は命題的な等式である。一般モデルと利用箇所をまたいだ記号の解釈の統一は未解決である。
+
+[Core #80](https://github.com/higher-category-formalization/rzk-lean-core/pull/80) fixes the owner, context, cube and guard of a single Shape declaration. Ordinary matches at a supplied point resolve the family and method against their earlier generic judgments. Every finite level value and the height must agree. The checker uses zero outside the declared level arity, as for ordinary schema instances. Application records both references as proof dependencies and computation records both as conversion dependencies, in order. The ordinary history discharges these premises. Modal names are reserved according to the corrected pin, while modal uses at guarded points remain open.
+
+Shape の宣言を一つ登録し、宣言元、文脈、キューブとガードを固定する。指定した点での通常の照合では、型族とメソッドを先行する一般の判断に照らして検査する。すべての宇宙レベルの値と高さが一致する必要があり、宣言した範囲外の値は通常のスキーマの具体化と同様にゼロとする。型族とメソッドの参照をこの順番で、適用時は証明の依存先、計算時は変換の依存先として記録する。これらの前提は通常の宣言履歴から導く。モーダルな除去規則の名前は修正版に合わせて予約するが、ガード付きの点でのモーダルな照合は未対応である。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
