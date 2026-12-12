@@ -1571,8 +1571,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 467,
-      "lean_decl_count": 4336,
+      "lean_file_count": 468,
+      "lean_decl_count": 4345,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6533,6 +6533,20 @@
             "rightMappingComparison_ι",
             "rightMappingComparison_generator",
             "rightMappingComparison_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightMappingRealizationProjection.lean",
+          "decls": [
+            "rightMappingCoherentWeightProjection",
+            "rightMappingCoherentWeightProjection_mixed",
+            "rightMappingCoherentWeightProjection_subdivision",
+            "rightMappingRealizationProjection",
+            "rightMappingRealizationProjection_generator",
+            "isIso_map_rightMappingRealizationProjection",
+            "rightMappingRealizationKanIso",
+            "isIso_map_rightMappingRealization_iff",
+            "preservesMonomorphisms_rightMappingRealization"
           ]
         },
         {
