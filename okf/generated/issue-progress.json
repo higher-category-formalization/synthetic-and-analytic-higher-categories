@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-12T04:49:48+00:00",
+  "as_of": "2026-12-12T05:51:19+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 0,
       "blocked": 0,
-      "day": 43,
-      "week": 111
+      "day": 38,
+      "week": 113
     },
     "lean": {
-      "ready": 0,
-      "claimed": 2,
-      "in-review": 3,
+      "ready": 1,
+      "claimed": 1,
+      "in-review": 2,
       "blocked": 1,
-      "day": 331,
-      "week": 622
+      "day": 324,
+      "week": 634
     },
     "core": {
       "ready": 0,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 1,
       "blocked": 14,
-      "day": 48,
-      "week": 49
+      "day": 49,
+      "week": 50
     },
     "blueprint": {
       "ready": 0,
@@ -47,10 +47,7 @@
       "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
       "ready": [],
       "claimed": [],
-      "in-review": [
-        549,
-        634
-      ],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     },
@@ -67,12 +64,10 @@
     "31": {
       "progress": "No stage checked (0/5)",
       "ready": [],
-      "claimed": [
-        705
-      ],
+      "claimed": [],
       "in-review": [
-        697,
-        904
+        705,
+        927
       ],
       "blocked": [
         690,
@@ -95,11 +90,9 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 31/71 child boxes checked",
       "ready": [],
-      "claimed": [
-        705
-      ],
+      "claimed": [],
       "in-review": [
-        697
+        705
       ],
       "blocked": [
         690,
@@ -136,6 +129,7 @@
         693,
         694,
         695,
+        697,
         698,
         699,
         701,
@@ -161,11 +155,6 @@
       696,
       7629775717,
       "Informal proof · The free-standing restriction over a horizontal face is a small Reedy display"
-    ],
-    [
-      697,
-      7641031515,
-      "Conditional proof · Both inverse laws require comparison at a generic point"
     ],
     [
       700,
