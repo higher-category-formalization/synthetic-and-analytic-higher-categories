@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 395,
-      "lean_decl_count": 3299,
+      "lean_file_count": 396,
+      "lean_decl_count": 3330,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1489,6 +1489,42 @@
             "coherentNerve_isReedyFibrant_of_categoricalFibrant",
             "coherentNerve_isSegalSpace_of_categoricalFibrant",
             "coherentNerve_coherentSourceRestriction_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveHomotopy.lean",
+          "decls": [
+            "ordinalGroupoidInterpolation",
+            "ordinalGroupoidInterpolation_source",
+            "ordinalGroupoidInterpolation_target",
+            "ordinalGroupoidInterpolation_natural",
+            "nerveColumns",
+            "powerColumns",
+            "columnComparison",
+            "columnMap",
+            "weight",
+            "columnAction",
+            "columnAction_natural",
+            "columnAction_const",
+            "columnInput",
+            "columnInput_natural",
+            "columnInput_source",
+            "columnInput_target",
+            "columnFamily",
+            "columnFamily_natural",
+            "columnFamily_source",
+            "columnFamily_target",
+            "powerHomotopy",
+            "powerHomotopy_apply",
+            "columnHomotopy",
+            "verticallyDiscreteCylinderEndpoint",
+            "coherentNerveHomotopy",
+            "endpoint_column",
+            "endpoint_homotopy_column",
+            "columns_ext",
+            "coherentNerveHomotopy_source",
+            "coherentNerveHomotopy_target",
+            "coherentNerveHomotopy_source_rowZero"
           ]
         },
         {
