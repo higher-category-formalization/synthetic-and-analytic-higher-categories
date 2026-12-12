@@ -1297,8 +1297,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 400,
-      "lean_decl_count": 3360,
+      "lean_file_count": 401,
+      "lean_decl_count": 3372,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1460,6 +1460,22 @@
             "coherentNerveEnrichedUnderlying_map",
             "coherentNerveEnrichedUnderlyingIso",
             "coherentNerveCosmologicalFunctor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/CoherentNerveCounitDeformation.lean",
+          "decls": [
+            "unitHomotopy_source",
+            "realization_endpoint",
+            "coherentNerveCounitDeformation",
+            "deformation_endpoint",
+            "coherentNerveCounitDeformation_source",
+            "coherentNerveCounitDeformation_target",
+            "counitAndSection_equivalences",
+            "coherentNerveCounit_categoricalEquivalence",
+            "coherentNerveCounitSection_categoricalEquivalence",
+            "coherentNerveNative_hom_categoricalEquivalence",
+            "rowZeroNative_hom_categoricalEquivalence_on_coherentNerves"
           ]
         },
         {
@@ -2369,6 +2385,7 @@
             "verticallyDiscreteRealizationIso_hom_mate_comp",
             "recoveryAdjunct",
             "coherentNerveCounitSection",
+            "coherentNerveCounitSection_app",
             "coherentNerveCounitSection_comp_counit"
           ]
         },
