@@ -1359,8 +1359,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 420,
-      "lean_decl_count": 3645,
+      "lean_file_count": 421,
+      "lean_decl_count": 3651,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4318,6 +4318,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationCategoricalFibration.lean",
+          "decls": [
+            "surjective_zero_of_rlp_monomorphisms_equivalenceCoreMap",
+            "hasLiftingProperty_of_surjective_leibnizCotensor_zero",
+            "categoricalAnodyneExtensions.categoricalEquivalence_leibnizCotensor",
+            "quasicategoryIsofibrations.rlp_equivalenceCoreMap_leibnizCotensor",
+            "categoricalFibrations_of_quasicategoryIsofibrations",
+            "categoricalFibrations_iff_quasicategoryIsofibrations"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean",
           "decls": [
             "coherentIso.sourceInclusion",
@@ -7110,8 +7121,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 221,
-      "rzk_decl_count": 2022,
+      "rzk_file_count": 222,
+      "rzk_decl_count": 2036,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -9360,6 +9371,26 @@
             "pullback-on-sections-square",
             "is-equiv-gap-on-sections-from-pointwise-pullback",
             "is-equiv-gap-on-family-maps-of-cocartesian-yoneda-restrictions"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99oa-endpoint-join-arrows.rzk.md",
+          "title": "Arrows at the two inclusions of the endpoint join",
+          "decls": [
+            "endpoint-join-inl",
+            "endpoint-join-inr",
+            "equiv-endpoint-join-shape-sections",
+            "is-contr-dhom-endpoint-join",
+            "endpoint-join-forward-arrow",
+            "is-contr-discrete-hom-from-point-comma",
+            "is-initial-realised-interval-start",
+            "is-final-realised-interval-end",
+            "is-contr-hom-endpoint-join-forward",
+            "is-fully-faithful-fiber-at-contr-endomorphisms",
+            "is-fully-faithful-endpoint-join-inl",
+            "is-fully-faithful-endpoint-join-inr",
+            "realised-interval-backward-arrow-elim",
+            "endpoint-join-backward-arrow-elim"
           ]
         },
         {
