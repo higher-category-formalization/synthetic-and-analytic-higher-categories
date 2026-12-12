@@ -60,6 +60,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.covered
   - external/rzk-lean-core/RzkCore/MixedGuards.lean::Valid.vertexOverlap
   - external/rzk-lean-core/RzkCore/MixedReplay.lean::run_sound
+  - external/rzk-lean-core/RzkCore/MixedCover.lean::Valid.bounded
+  - external/rzk-lean-core/RzkCore/MixedCover.lean::Valid.reachable
+  - external/rzk-lean-core/RzkCore/MixedCover.lean::Valid.vertexCovered
+  - external/rzk-lean-core/RzkCore/MixedCover.lean::Valid.localCovered
   - external/rzk-lean-core/RzkCore/PathReplay.lean::Ready.independent
   - external/rzk-lean-core/RzkCore/PathReplay.lean::derive
   - external/rzk-lean-core/RzkCore/ShapeReplay.lean::derive
@@ -334,6 +338,10 @@ Shape の宣言を一つ登録し、宣言元、文脈、キューブとガー�
 [Core #87](https://github.com/higher-category-formalization/rzk-lean-core/pull/87) compares open codomains of ordinary dependent functions and pairs in the extended context. The mode and domain must be identical and both bodies must have the same universe level. Typed comparison is stable under admissible substitution. Bounded replay checks the locked domain, both endpoints and the inner trace. Transport across a change of domain remains open.
 
 通常の依存関数と依存対について、拡張した文脈で余域を比較する。束縛モードと定義域が同一で、両方の余域が同じ宇宙レベルに属することを要求する。型付きの比較は許容される代入で保たれ、有界検査ではロック下の定義域、両端、内部の比較証跡を確認する。定義域を変えた場合の移送は未対応。
+
+[Core #88](https://github.com/higher-category-formalization/rzk-lean-core/pull/88) checks nonempty finite mixed covers. Each arm has a point meeting its face and the premise, a domain proof throughout that restriction, and a bounded comparison with a common representative under the lock. The original ordered evidence retains the arms. Coverage is checked under the lock, at vertices and with local assumptions. This sufficient condition excludes comparisons valid only on overlaps.
+
+混合区間上の空でない有限被覆を検査する。各枝には前提と面の両方を満たす点、その制限全体での定義域の証明、ロック下での共通の代表項との有界な比較が必要となる。順序付き検査は元の各枝の証拠を保持し、ロック下、頂点、局所仮定の各場合に被覆を確認する。重なりの上だけで成立する比較には未対応。
 
 [Rzk #115](https://github.com/higher-category-formalization/rzk-formalizations/pull/115) passes the witnesses for cofinality and square exactness directly to their schematic parameters. The [regressions](https://github.com/higher-category-formalization/rzk-formalizations/tree/34dc6e2677b2b473c32b411e5eefb3f2948f40e9/scripts/regressions) distinguish six eliminated prefix warnings from four intentional restrictions in upstream sHoTT. The simplex order cuts out the designated horn faces, and each restricted leg selects the common corner.
 
