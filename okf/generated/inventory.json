@@ -12475,8 +12475,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 170,
-      "lean_decl_count": 4956,
+      "lean_file_count": 171,
+      "lean_decl_count": 4985,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13477,6 +13477,7 @@
             "Ascribed.formed",
             "Ascribed.subst",
             "Ascribed.convert",
+            "Ascribed.sndPair",
             "TypedAt",
             "TypedAt.sound",
             "Ascription",
@@ -16922,6 +16923,39 @@
             "stream",
             "constant",
             "bodyCheck"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ModalProjection.lean",
+          "decls": [
+            "q",
+            "eqU",
+            "atOne",
+            "anchor",
+            "family",
+            "inputs",
+            "first",
+            "second",
+            "result",
+            "proofC",
+            "pairC",
+            "projected",
+            "stored",
+            "constant",
+            "product",
+            "acceptsPair",
+            "projects",
+            "trapped",
+            "opPair",
+            "hidden",
+            "left",
+            "right",
+            "types",
+            "change",
+            "reduce",
+            "expand",
+            "L",
+            "stream"
           ]
         },
         {
