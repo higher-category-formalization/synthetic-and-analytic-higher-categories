@@ -1729,8 +1729,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 481,
-      "lean_decl_count": 4553,
+      "lean_file_count": 482,
+      "lean_decl_count": 4564,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5989,6 +5989,22 @@
             "functorEquiv_apply",
             "rightMappingCoherentFunctorEquiv",
             "rightMappingCoherentFunctorEquiv_apply"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/MarkedRealizationAdjunction.lean",
+          "decls": [
+            "P",
+            "point_eq",
+            "point_ext",
+            "evalPoint",
+            "bijective_counit_vertex",
+            "simplicialAdjunctionVertexEquiv",
+            "simplicialAdjunctionVertexEquiv_apply",
+            "simplicialAdjunctionVertexEquiv_naturality",
+            "simplicialAdjunction_mark_iff",
+            "markedRealizationAdjunctionEquiv",
+            "markedRealizationAdjunctionEquiv_apply"
           ]
         },
         {
