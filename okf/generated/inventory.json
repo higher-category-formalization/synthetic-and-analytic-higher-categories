@@ -1763,8 +1763,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 483,
-      "lean_decl_count": 4574,
+      "lean_file_count": 484,
+      "lean_decl_count": 4582,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6204,6 +6204,19 @@
             "nerveJoinIso_inl",
             "nerveJoinIso_inr",
             "nerveJoinIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean",
+          "decls": [
+            "nerveRightMappingSimplexEquiv",
+            "nerveRightMappingSimplexEquiv_apply",
+            "isIso_rightMappingComparisonTranspose_nerve",
+            "nerveRightMappingIso",
+            "nerveRightMappingIso_hom",
+            "nerveRightMappingIso_naturality",
+            "nerveRightMappingIsoOfObjects",
+            "isIso_map_rightMappingComparison_counit"
           ]
         },
         {

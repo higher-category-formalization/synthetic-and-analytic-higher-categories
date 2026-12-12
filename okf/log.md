@@ -917,3 +917,4 @@ updated: "2026-12-12"
 - Reviewed TauCeti postcomposition and tested the two generating cells on a native coherent-nerve example for [#968](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/968).
 - Checked unit and product computation for directed cubes in [Core #89](https://github.com/higher-category-formalization/rzk-lean-core/pull/89) for [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
 - Checked the intermediate evaluation point in the proof of HTT 2.2.4.1 against the 2017 edition for [#1037](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1037).
+- Identified right mapping spaces of simplicial nerves naturally with Q-singular Homs via the transpose of the comparison followed by the enriched counit. [lean-formalizations#561](https://github.com/higher-category-formalization/lean-formalizations/pull/561)
