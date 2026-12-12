@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 95,
-      "lean_decl_count": 993,
+      "lean_file_count": 97,
+      "lean_decl_count": 998,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1240,6 +1240,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SliceEquivalences.lean",
+          "decls": [
+            "simplicialOvercategoryIsoShared_postcomp",
+            "categoricalEquivalences_simplicialOvercategoryPostcomp",
+            "categoricalEquivalences_simplicialUndercategoryChange"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/StandardHornBoundaryJoin.lean",
           "decls": [
             "joinLeftCofaceOrdinalIso",
@@ -1470,6 +1478,13 @@
             "right_restriction",
             "lift",
             "extracted"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SliceEquivalences.lean",
+          "decls": [
+            "bothAtSource",
+            "distinctEnds"
           ]
         }
       ]
