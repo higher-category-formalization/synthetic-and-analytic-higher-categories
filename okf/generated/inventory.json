@@ -2914,8 +2914,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 561,
-      "lean_decl_count": 5571,
+      "lean_file_count": 565,
+      "lean_decl_count": 5591,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4361,6 +4361,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedTransport.lean",
+          "decls": [
+            "postcomp_isEquivalence",
+            "whiskerRight_eqToHom_of_comp",
+            "counit_pasting_eq",
+            "arrowFiberedTransport_isSmothering",
+            "arrowFiberedTransport"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedUniqueness.lean",
           "decls": [
             "nonempty_iso_id_of_arrowPasting",
@@ -5042,6 +5052,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PullbackWeakUniversalProperty.lean",
+          "decls": [
+            "pullback_oneCellInduction",
+            "representable_isPullback",
+            "postcomp_arrow",
+            "pullback_twoCellInduction",
+            "pullback_twoCellConservativity"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean",
           "decls": [
             "hasConicalLimitOfCreated",
@@ -5160,6 +5180,16 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RepresentableEquivalenceOfInverse.lean",
+          "decls": [
+            "postcomposition_vertex",
+            "postcomposition_isoClass_eq",
+            "postcomposition_inverse_classes",
+            "isRepresentableEquivalence_of_inverse",
+            "isRepresentableEquivalence_iff_exists_inverse"
           ]
         },
         {
@@ -7035,6 +7065,16 @@
             "nerveComparison_projection",
             "nerveComparison_point_projection",
             "simplicialNerveComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedWalkingArrowAttachment.lean",
+          "decls": [
+            "enrichedWordQuotientPushoutIso",
+            "enrichedWordQuotientPushoutIso_inl",
+            "enrichedWordQuotientPushoutIso_inr",
+            "enrichedWordQuotientPushout_inr_obj_bijective",
+            "anodyneExtensions_enrichedWordQuotientPushout_inr_map"
           ]
         },
         {
