@@ -12915,10 +12915,19 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 208,
-      "lean_decl_count": 5582,
+      "lean_file_count": 210,
+      "lean_decl_count": 5602,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplexLiftBound.lean",
+          "decls": [
+            "finite_product_lt",
+            "factor_simplex",
+            "ext_of_rectangle",
+            "finite_rectangle"
+          ]
+        },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplexRestriction.lean",
           "decls": [
@@ -13342,6 +13351,27 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BisimplexLiftBound.lean",
+          "decls": [
+            "discrete",
+            "square",
+            "projection",
+            "base",
+            "boolFibersSmall",
+            "boolLift",
+            "generator",
+            "generator_mem",
+            "display",
+            "y",
+            "emptySpace",
+            "emptyIsInitial",
+            "emptyInclusion",
+            "emptyProjection",
+            "emptyFibersSmall",
+            "emptyLiftCount"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/tests/Fibers.lean",
