@@ -949,3 +949,7 @@ updated: "2026-12-13"
 
 - Preserved the original domain when widening bounded tope families in [Core #103](https://github.com/higher-category-formalization/rzk-lean-core/pull/103) for [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705).
 - Automated digest checks and extraction of the two constant-finality replay inputs without executing them in [Core #104](https://github.com/higher-category-formalization/rzk-lean-core/pull/104) for [#1082](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1082).
+
+## 2026-12-13 — Quasicategory cofinality
+
+- Proved Quillen’s Theorem A and its dual, including preservation and reflection of colimit cocones and limit cones under the corresponding restrictions in [Lean #509](https://github.com/higher-category-formalization/lean-formalizations/pull/509) for [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2).
