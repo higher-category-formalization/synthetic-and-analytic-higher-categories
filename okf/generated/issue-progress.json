@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T05:54:52+00:00",
+  "as_of": "2026-12-13T06:48:15+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -11,22 +11,22 @@
     },
     "lean": {
       "ready": 3,
-      "claimed": 2,
+      "claimed": 1,
       "in-review": 1,
       "blocked": 3,
-      "day": 75,
-      "week": 710
+      "day": 73,
+      "week": 717
     },
     "core": {
-      "ready": 3,
-      "claimed": 0,
-      "in-review": 0,
-      "blocked": 18,
+      "ready": 0,
+      "claimed": 1,
+      "in-review": 2,
+      "blocked": 19,
       "day": 2,
       "week": 52
     },
     "blueprint": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 2,
       "in-review": 0,
       "blocked": 3,
@@ -63,16 +63,16 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1130,
-        1133,
-        1136
-      ],
+      "ready": [],
       "claimed": [
         1083,
-        1150
+        1136
       ],
-      "in-review": [],
+      "in-review": [
+        1130,
+        1133,
+        1166
+      ],
       "blocked": [
         696,
         700,
@@ -87,22 +87,23 @@
         712,
         714,
         715,
-        1131
+        1131,
+        1164
       ],
       "discrepancies": []
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 56/71 child boxes checked",
-      "ready": [
-        1130,
-        1133,
-        1136
-      ],
+      "ready": [],
       "claimed": [
         1083,
-        1100
+        1100,
+        1136
       ],
-      "in-review": [],
+      "in-review": [
+        1130,
+        1133
+      ],
       "blocked": [
         696,
         700,
@@ -119,7 +120,8 @@
         715,
         1101,
         1102,
-        1131
+        1131,
+        1164
       ],
       "discrepancies": []
     },
@@ -128,7 +130,8 @@
       "ready": [
         1076,
         1080,
-        1097
+        1097,
+        1161
       ],
       "claimed": [],
       "in-review": [],
@@ -211,8 +214,7 @@
     ]
   ],
   "unmatched": [
-    1147,
-    1148
+    1167
   ],
   "paused_ready": []
 }
