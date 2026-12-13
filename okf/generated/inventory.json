@@ -1982,8 +1982,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 499,
-      "lean_decl_count": 4837,
+      "lean_file_count": 500,
+      "lean_decl_count": 4845,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8556,6 +8556,19 @@
             "exists_arrows",
             "bijective",
             "pointConeCollapse_bijective"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StraighteningInnerAnodyne.lean",
+          "decls": [
+            "rightConeJoinPushout",
+            "rightConeJoinComparison",
+            "innerAnodyneExtensions_rightConeJoinComparison",
+            "rightConeJoinToRelativeCone",
+            "isPushout_relativeRightConeMap",
+            "innerAnodyneExtensions_relativeRightConeMap",
+            "innerAnodyneExtensions_identityInclusionRelativeRightConeMap",
+            "categoricalEquivalence_identityInclusionRelativeRightConeMap"
           ]
         },
         {
