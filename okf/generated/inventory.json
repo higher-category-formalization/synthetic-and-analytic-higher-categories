@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 135,
-      "lean_decl_count": 1442,
+      "lean_decl_count": 1449,
       "rzk_files": [],
       "lean_files": [
         {
@@ -979,8 +979,15 @@
             "simplicialCubeHomeo_mem_face_zero",
             "simplicialCubeHomeo_boundary_covered",
             "toTop_const_apply",
+            "homEquiv_constEvaluation",
             "singularEvaluationCounit_genLoop_surjective",
-            "singularEvaluationCounit_homotopyGroupMap_surjective"
+            "singularEvaluationCounit_homotopyGroupMap_surjective",
+            "prismHomeo",
+            "prismHomeo_apply",
+            "prismEndpoint",
+            "prismHomeo_endpoint",
+            "prismHomeo_naturality",
+            "singularEvaluationCounit_represented_kernel"
           ]
         },
         {
