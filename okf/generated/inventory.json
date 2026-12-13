@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 155,
-      "lean_decl_count": 1886,
+      "lean_file_count": 156,
+      "lean_decl_count": 1906,
       "rzk_files": [],
       "lean_files": [
         {
@@ -911,6 +911,31 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/Quasicategories.lean",
           "decls": [
             "quasicategory_iff_innerHornFilling"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizationCompactlyGenerated.lean",
+          "decls": [
+            "outsideOnChart",
+            "isOpen_outsideOnChart",
+            "outsideOnChart_map",
+            "OpenTruth",
+            "trueLocus",
+            "openTruthSpace",
+            "isOpen_trueLocus",
+            "chartDetector",
+            "singularOutside",
+            "realizedOutside",
+            "realizedOutside_realizationPoint",
+            "support_nonempty",
+            "range_of_not_outsideOnChart",
+            "isClosed_range_realization_subcomplex",
+            "compactlyGenerated_realization",
+            "realizationDiagonal",
+            "realizationDiagonal_comp",
+            "isClosed_range_realizationDiagonal",
+            "isClosed_eq_realization_compactProbe",
+            "isWeakHausdorff_realization"
           ]
         },
         {
