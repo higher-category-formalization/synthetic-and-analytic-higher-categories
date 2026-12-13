@@ -8,7 +8,7 @@ tags:
   - verification
   - ci
   - palomar
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 # Mechanical Verification Gates
@@ -50,7 +50,9 @@ lake build
 - **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../open-problems/normalization-and-tope-conversion.md)).
 - Verify `#print axioms` on soundness theorems (`verifyTopeCert_sound`, future `verify_sound`, `IsSoundModel` instances).
 
-For [compiler changes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), derive valid and invalid inputs from the adopted rules. Check the intended judgment or reason for rejection. Do not compare results or diagnostics with the legacy compiler. Once the CLI exists, exercise its exit status and diagnostics on real files without an external parser or precomputed capture. State which parts of source correspondence the proof covers.
+For [compiler changes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), run the changed path on a real input and a focused failure case. Check the actual judgment or reason for rejection. Once the CLI exists, check exit status and diagnostics on files without external parsers or prepared captures. Give the runnable command, supported fragment, trusted steps and exact theorem or remaining proof obligation. Keep provisional results distinguishable from verified claims.
+
+Use the [deferred cases](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) once the affected feature works. Exercise relevant cases before claiming rule coverage. An unsupported input or unrelated parse error gives no evidence for a typing rule. Full historical replay and legacy behavior matching are outside the merge gate. Preserve the build, purity, axiom and [independent review](adversarial-review.md#4-lane-c-repository-review) requirements for every affected change.
 
 For Bridge changes build both the root and downstream Bridge package with their respective locks.
 
