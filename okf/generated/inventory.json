@@ -11168,8 +11168,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 248,
-      "rzk_decl_count": 2148,
+      "rzk_file_count": 250,
+      "rzk_decl_count": 2162,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -13644,6 +13644,21 @@
           ]
         },
         {
+          "path": "external/rzk-formalizations/src/categories/99xg-finite-diagonals.rzk.md",
+          "title": "Finality of finite diagonals",
+          "decls": [
+            "positive-finite-power",
+            "positive-finite-diagonal",
+            "is-final-functor-comp",
+            "is-final-positive-finite-diagonal",
+            "is-colimit-iff-restrict-positive-finite-diagonal",
+            "is-final-nullary-diagonal-from-inhabited-final-diagonal",
+            "is-final-binary-diagonal-empty",
+            "final-nullary-diagonal-empty-gives-point",
+            "is-final-ternary-diagonal-realised-interval"
+          ]
+        },
+        {
           "path": "external/rzk-formalizations/src/categories/99y-stable-structures.rzk.md",
           "title": "Stable structures with chosen fibers and cofibers",
           "decls": [
@@ -13749,6 +13764,17 @@
           "decls": [
             "restrict-to-binary-coproduct-legs",
             "coproduct-to-product-comparison"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99zja-binary-coproduct-diagonal.rzk.md",
+          "title": "Binary coproducts and the finality of the diagonal",
+          "decls": [
+            "is-transposing-adj-binary-coproduct-diagonal",
+            "binary-coproduct-unit-components",
+            "is-final-binary-diagonal-from-coproducts",
+            "restrict-to-diagonal-unit-is-transposition",
+            "has-binary-coproduct-from-diagonal-unit"
           ]
         },
         {
