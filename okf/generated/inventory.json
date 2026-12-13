@@ -2126,8 +2126,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 507,
-      "lean_decl_count": 4921,
+      "lean_file_count": 508,
+      "lean_decl_count": 4938,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4017,6 +4017,28 @@
             "exampleStage",
             "exampleTransition",
             "exampleTower"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialBinaryProduct.lean",
+          "decls": [
+            "hasConicalBinaryProducts",
+            "hasBinaryProducts",
+            "homIsLimit",
+            "mapHom",
+            "mapHom_fst",
+            "mapHom_snd",
+            "comp_projection_app",
+            "mapHom_comp",
+            "mapHom_comp_app",
+            "whiskerRight_vertex",
+            "whiskerLeft_vertex",
+            "vertex_mapHom",
+            "mapHom_id",
+            "fixedRight",
+            "fixedLeft",
+            "fixedRight_map",
+            "fixedLeft_map"
           ]
         },
         {
