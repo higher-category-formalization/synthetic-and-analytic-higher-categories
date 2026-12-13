@@ -1071,3 +1071,7 @@ updated: "2026-12-14"
 ## 2026-12-13 — Relative Reedy lifting along horizontal faces
 
 - Mounted `34f2ed2` for relative Reedy lifting and the inherited strict fiber bound on the actual typed restriction along a horizontal face. [Core #132](https://github.com/higher-category-formalization/rzk-lean-core/pull/132) · [#1328](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1328)
+
+## 2026-12-13 — Point-base straightening
+
+- Identified the original point-base straightening functor with actual Q-realization, including its marked generator comparison. [Book #162](https://github.com/higher-category-formalization/higher-topos-theory/pull/162) · [#1320](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1320)
