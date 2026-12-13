@@ -470,6 +470,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalLimitIsofibrationTower
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::categoricalEquivalences.ihom_map
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::QCat.categoricalEquivalences_iff_representable
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedUniqueness.lean::arrowFiberedUniqueness
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean::genericArrowPasting_isSmothering
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isLimit_of_mapCone
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isColimit_of_mapCocone
@@ -688,7 +689,7 @@ For vertically discrete models, `SSet.fibration_of_const` proves that maps betwe
 
 For a cartesian closed ∞-cosmos, enriched transposition descends to the homotopy 2-category with simultaneous 2-naturality. Quasicategories realize the exponentials by cotensors and preserve coherent isofibrations at fixed exponent. For internally indexed diagrams, fully faithful functors reflect limits and colimits via absolute liftings ([Elements 2.4.7](https://github.com/higher-category-formalization/lean-formalizations/pull/615)).
 
-The interval cotensor represents arrows in the weak sense of Elements 3.2.5. The generic arrow induces a smothering pasting functor, so each transformation admits a representative and prescribed squares lift ([Lean #627](https://github.com/higher-category-formalization/lean-formalizations/pull/627)). The comparison with complete Segal spaces and transfer of Rzk proofs remain separate goals.
+The interval cotensor represents arrows in the weak sense of Elements 3.2.5. The generic arrow induces a smothering pasting functor, so each transformation admits a representative and prescribed squares lift ([Lean #627](https://github.com/higher-category-formalization/lean-formalizations/pull/627)). Transformations correspond to fiberwise isomorphism classes of representatives. When both ordered endpoint projections are isofibrations and both pasting functors are smothering at every test object, the weak arrow objects are equivalent in the homotopy 2-category of the enriched slice over the endpoint product ([Elements 3.2.10 converse and Exercise 3.2.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/635)). The comparison with complete Segal spaces and transfer of Rzk proofs remain separate goals.
 
 ## Downstream & External Prior Art
 
