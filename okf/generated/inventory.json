@@ -2523,8 +2523,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 522,
-      "lean_decl_count": 5155,
+      "lean_file_count": 523,
+      "lean_decl_count": 5167,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5849,6 +5849,23 @@
             "mem_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary_range"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenation.lean",
+          "decls": [
+            "wordOfLengthSlot",
+            "concatEnrichedWord",
+            "concatEnrichedWord_zero_right",
+            "concatEnrichedWord_zero_zero",
+            "concatEnrichedWord_app_append",
+            "appendSlotIso_app_surjective",
+            "wordOfLengthSlot_append_castSucc_app",
+            "wordOfLengthSlot_append_last_app",
+            "wordOfLengthSlot_concat_left_app",
+            "wordOfLengthSlot_concat_right_app",
+            "concatEnrichedWord_slot_left",
+            "concatEnrichedWord_slot_right"
           ]
         },
         {
