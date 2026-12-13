@@ -14842,8 +14842,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 256,
-      "lean_decl_count": 6426,
+      "lean_file_count": 260,
+      "lean_decl_count": 6494,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15341,6 +15341,25 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSigma.lean",
+          "decls": [
+            "labels",
+            "pairEquiv",
+            "enumerate",
+            "sigmaCharts",
+            "sigma",
+            "sigmaComparison",
+            "sigmaComparison_isIso",
+            "sigmaComparison_pullback",
+            "sigma_small",
+            "sigma_reindex",
+            "bound_regular",
+            "sigmaName",
+            "decode_sigmaName",
+            "subst_sigmaName"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSplit.lean",
           "decls": [
             "RealizedTable.Hom",
@@ -15406,6 +15425,25 @@
             "pointSectionFiber",
             "pointSectionFiber_injective",
             "noExactRawClassifier"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyClosure.lean",
+          "decls": [
+            "sigmaFiber",
+            "mapPair",
+            "sigmaFiber_natural",
+            "sigma_small",
+            "sigma",
+            "sigmaBaseChange",
+            "Over",
+            "precompose",
+            "sigmaSections",
+            "pair",
+            "projections_pair",
+            "pair_projections",
+            "pair_precompose",
+            "projections_precompose"
           ]
         },
         {
@@ -15768,6 +15806,34 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalSigma.lean",
+          "decls": [
+            "boolProjection",
+            "boolFiber",
+            "boolDisplay",
+            "boolOver",
+            "boolCharts",
+            "boolTable",
+            "boolTableFiber",
+            "first",
+            "second",
+            "pair",
+            "boolTableSmallThree",
+            "pairSmall",
+            "pairFiberCard",
+            "truePoint",
+            "tower",
+            "atLevel",
+            "largeFirst",
+            "largeSecond",
+            "firstSmall",
+            "secondSmall",
+            "outerReg",
+            "innerReg",
+            "named"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/ReedyClassifiers.lean",
           "decls": [
             "small",
@@ -15777,6 +15843,28 @@
             "projection",
             "ordinalFalse",
             "ordinalTrue"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/ReedyClosure.lean",
+          "decls": [
+            "boolProjection",
+            "boolFiber",
+            "boolDisplay",
+            "pullbackDisplay",
+            "boolOver",
+            "boolOverFiber",
+            "boolOverBool",
+            "boolPair",
+            "boolPairCard",
+            "truePoint",
+            "boolOverPair",
+            "firstChange",
+            "secondChange",
+            "pairChange",
+            "firstTerm",
+            "secondTerm",
+            "diagonal"
           ]
         },
         {
