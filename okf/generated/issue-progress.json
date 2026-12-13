@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T10:46:42+00:00",
+  "as_of": "2026-12-13T11:49:19+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,17 +10,17 @@
       "week": 117
     },
     "lean": {
-      "ready": 4,
-      "claimed": 1,
-      "in-review": 2,
+      "ready": 2,
+      "claimed": 0,
+      "in-review": 7,
       "blocked": 3,
-      "day": 49,
-      "week": 739
+      "day": 54,
+      "week": 745
     },
     "core": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 3,
+      "in-review": 5,
       "blocked": 19,
       "day": 2,
       "week": 52
@@ -66,9 +66,7 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1183
-      ],
+      "ready": [],
       "claimed": [
         1083
       ],
@@ -76,7 +74,12 @@
         1130,
         1133,
         1136,
-        1166
+        1166,
+        1183,
+        1219,
+        1224,
+        1228,
+        1229
       ],
       "blocked": [
         696,
@@ -107,7 +110,9 @@
       "in-review": [
         1130,
         1133,
-        1136
+        1136,
+        1219,
+        1228
       ],
       "blocked": [
         696,
@@ -134,12 +139,13 @@
       "progress": "4/6 migration steps checked",
       "ready": [
         1076,
-        1080,
         1097,
         1161
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1080
+      ],
       "blocked": [
         725,
         1087,
@@ -219,8 +225,8 @@
     ]
   ],
   "unmatched": [
-    1211,
-    1213
+    1225,
+    1227
   ],
   "paused_ready": []
 }
