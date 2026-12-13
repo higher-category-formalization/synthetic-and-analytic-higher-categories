@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 142,
-      "lean_decl_count": 1593,
+      "lean_file_count": 143,
+      "lean_decl_count": 1606,
       "rzk_files": [],
       "lean_files": [
         {
@@ -458,6 +458,21 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingLifts.lean",
+          "decls": [
+            "rightAdjoint",
+            "resolutionAdjunction",
+            "bottomMate",
+            "rightDiagram",
+            "latchingAdjunction",
+            "bounded_lift",
+            "relative_latching",
+            "boundary_latching_llp",
+            "mappingCylinder_latching_llp",
+            "mappingCylinder_latching_deformationRetract"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingMonos.lean",
           "decls": [
             "CylinderTime",
@@ -768,7 +783,10 @@
             "realizedPrismBoundary_desc",
             "RealizedDeformationRetract.extensionPropertiesForSubcomplex",
             "RealizedDeformationRetract.extensionProperties",
-            "realizedLiftingTests_iff_deformationRetract"
+            "realizedLiftingTests_iff_deformationRetract",
+            "extendRealizedPrism_into_contractible",
+            "subcomplex_llp_of_contractible",
+            "realizedLiftingTests_llp_of_contractible"
           ]
         },
         {
