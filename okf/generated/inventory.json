@@ -9444,8 +9444,8 @@
     },
     {
       "name": "rzk-formalizations",
-      "rzk_file_count": 245,
-      "rzk_decl_count": 2132,
+      "rzk_file_count": 248,
+      "rzk_decl_count": 2148,
       "lean_file_count": 0,
       "lean_decl_count": 0,
       "rzk_files": [
@@ -11883,6 +11883,40 @@
             "compute-relative-product-from-homotopy-of-second-map",
             "transport-relative-product-along-total-path",
             "triangle-of-canonical-pushout-descent-apex"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99xc-diagonal-fubini-colimit.rzk.md",
+          "title": "Iterated colimits along a final diagonal",
+          "decls": [
+            "diagonal-fubini-colimit",
+            "diagonal-fubini-colimit-apex",
+            "diagonal-fubini-colimit-leg",
+            "paired-fubini-diagram",
+            "pointwise-binary-colimit",
+            "pointwise-binary-colimit-leg"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99xd-nullary-product-colimit.rzk.md",
+          "title": "Constant diagrams over weakly contractible types",
+          "decls": [
+            "is-final-to-unit-is-weakly-contractible",
+            "colimit-constant-unit",
+            "colimit-constant-is-weakly-contractible",
+            "nullary-product-colimit",
+            "colimit-constant-realised-inner-horn-leg",
+            "empty-index-colimit-gives-arrow"
+          ]
+        },
+        {
+          "path": "external/rzk-formalizations/src/categories/99xe-final-binary-diagonal.rzk.md",
+          "title": "Weak contractibility from a final binary diagonal",
+          "decls": [
+            "is-weakly-contractible-from-inhabited-final-diagonal",
+            "is-final-binary-diagonal-from-final-point",
+            "is-weakly-contractible-Unit-via-diagonal",
+            "is-weakly-contractible-realised-interval-via-diagonal"
           ]
         },
         {
