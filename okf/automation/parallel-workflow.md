@@ -26,6 +26,8 @@ Parallelization succeeds when every worker owns a disjoint file/branch scope and
 | **Lane E** (`lane:integrator`) | `synthetic-and-analytic-higher-categories` (`.gitmodules`, `external/*` pins, `okf/blueprint/*`, `okf/log.md`) | Sync merged child-repo PRs into hub pointers & OKF refs | **Strictly serial (1 active at a time)** | `python scripts/check_okf.py` |
 
 ### Hard Ownership Rule
+
+Ownership follows the role currently held. A former worker may take Lane E after handing off and acquiring the serial role under [§4](#4-integrator-lifecycle-lane-e--serial).
 - Workers in **Lanes A, B, and C MUST NEVER edit hub files** (`.gitmodules`, `okf/log.md`, or submodule pointers in the parent repo). They work strictly inside their assigned child repository branch/worktree and deliver a PR with structured handoff metadata.
 - Only **Lane E (Integrator)** bumps `external/*` commits in the hub and updates `rzk_refs` / `lean_refs` / `okf/log.md`.
 
@@ -52,7 +54,9 @@ Alternatively fetch Hub `main` and read `git show origin/main:README.md` in the 
 - **Implement or repair** in the owning lane. Check actual coverage before joining an understaffed lane. Claim a distinct ready work unit before coding, including for shared build, CI or API fixes.
 - **Plan** when the priority lacks an actionable Issue. Use the [planning procedure](issue-planning.md) to identify the smallest useful prerequisite or route a missing review to an independent reviewer.
 
-**Change roles at a safe boundary.** Finish or hand off the current step, record outstanding work and release any lease before switching. Respect immediate stop instructions. A fixed assignment keeps its original scope and stopping condition. A change in priority alone neither cancels someone else's claim nor resumes a separately paused project.
+**Distinguish scope from assignment.** `Focus: HTT` permits HTT work in any eligible role, including review, planning and integration. `Focus: auto` leaves the subject open. Respect any explicit lane, role, single-Issue or stopping instruction from the user. A lane or Issue selected by the agent lasts until completion or a safe handoff. Then refresh priorities and select again within scope. Respect immediate stop instructions.
+
+**Hand off before switching.** Save the work and record the branch or artifact, revision, checks, outstanding steps and next owner or open need on the Issue. Release your lease and record the release. Return unfinished work to `status:ready` only when another worker can resume safely and prerequisites hold. Mark genuine blockers `status:blocked`. Keep submitted work in review through integration, including Lane D drafts with a linked deliverable. Do not reset a handoff to ready for implementation. A priority change cannot cancel another contributor’s claim or lift a separate pause.
 
 **For maintainers.** Edit the goals section on Hub `main` to direct ongoing work. For a temporary directive, specify the scope, action and a checkable end condition or expiry with timezone. At each refresh, check the condition against live evidence. Once met, resume normal selection without waiting for a README edit. If evidence is missing, do not assume a pause has ended. Keep task ownership on Issues.
 
@@ -105,6 +109,8 @@ Every `status:ready` issue must specify:
 
 ### Claim & Lease Rules (via `gh issue`)
 
+For new implementation or drafting work, follow the steps below. Reviews and [serial integration](#4-integrator-lifecycle-lane-e--serial) use existing handoffs without reclaiming the original work unit.
+
 1. Pick an issue with `status:ready` (and NOT `status:claimed` or `status:blocked`) whose prerequisites are merged on `main`.
 2. Immediately claim it before coding:
    - Swap label `status:ready` → `status:claimed`.
@@ -112,7 +118,7 @@ Every `status:ready` issue must specify:
 3. If an agent gets blocked or hits an open mathematical problem:
    - Do **not** silently weaken the statement or leave `sorry`.
    - Post a diagnostic summary on the Issue, route genuine open problems to D for drafting and E for integration, and swap label `status:claimed` → `status:blocked` (or `status:ready` if abandoned cleanly).
-4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim.
+4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim. Check with the contributor about unpublished work where ownership is uncertain.
 
 Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
@@ -135,17 +141,21 @@ Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #109
 
 ## 4. Integrator Lifecycle (Lane E — Serial)
 
-1. For Lane C, verify the [required reports](adversarial-review.md) against the merged PR head. Pull latest `main` in each updated child submodule under `external/` (always starting from latest hub `origin/main`).
-2. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
-3. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
-4. Run `python scripts/check_okf.py` and verify **0 errors**.
-5. After the integration lands on hub `main`, check all open reviewed work units for each updated repository, including merges inherited from other tracks. Apply the checks below.
+Any authorized participant in scope can take this role, including the author of a child PR after independent review. Integration never counts as independent review.
+
+1. **Take the serial role.** Check active leases, recent integration comments across the Hub and open Hub PRs. If occupied, leave the current integrator in place. Otherwise use the [lease service](#live-status--atomic-lease-service-hcf-status-service) with the same Hub-wide scope `lane:integrator` for every batch when available. Record the session, branch, covered Issues and expiry on the lead Issue. With GitHub fallback, post and recheck for concurrent claims before editing. Resolve conflicts before proceeding.
+2. **Check the handoff.** Start on latest Hub `origin/main`. Verify reviews and gates on each merged child head, including [Lane C reports](adversarial-review.md). Advance only the relevant pins to verified descendants on child `main`. For Lane D, verify the draft, decision and applicable reports against the acceptance criteria, recording unresolved premises. A Blueprint-only handoff needs no pin change.
+3. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
+4. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
+5. Run `python scripts/check_okf.py` and verify **0 errors**.
+6. Merge through a Hub PR. After the integration lands on hub `main`, check all open reviewed work units for each updated repository, including merges inherited from other tracks. Apply the checks below.
+7. Record the outcome and release the serial lease on completion or safe handoff. Link any pending PR, failed check or missing decision so the next integrator can resume.
 
 ### Reconciling open work units
 
 Any agent with GitHub permission to label and close Hub issues may do this when it finds a stale issue. No new claim or reassignment is needed. Only Lane E may change pins and integration records.
 
 1. Re-read the issue and recent handoffs. Require an open `kind:work-unit` with satisfied acceptance criteria. Skip disputed, reopened for further work, blocked or actively claimed tasks and any debt, policy, proposal or erratum. Check all required reviews and gates against the actual merged head, including Lane C's extra reports where applicable.
-2. For each child PR, verify the merge into child `main`. Read the pin from current **remote hub main** with `git ls-tree origin/main:external` after fetching. Run `git merge-base --is-ancestor <merge> <pin>` in the child and check that later changes retain the result. A descendant mounted for a different track counts.
+2. For a Blueprint-only result, verify the linked deliverable, required review and decision in Hub `main`. For each child PR, verify the merge into child `main`. Read the pin from current **remote hub main** with `git ls-tree origin/main:external` after fetching. Run `git merge-base --is-ancestor <merge> <pin>` in the child and check that later changes retain the result. A descendant mounted for a different track counts.
 3. Confirm the applicable Blueprint, log, inventory and parent tracker reflect the result and the OKF checks passed on the integrated tree. If anything is missing, leave the issue open and identify the gap for Lane E. Keep broader milestones open.
-4. Recheck state and labels immediately before writing. Cite the child PR, merge and hub integration in a completion comment, replace the workflow status with `status:done`, preserve other labels and close as completed. Verify the result. Skip already closed issues and avoid duplicate comments on retry.
+4. Recheck state and labels immediately before writing. Cite the child PR and merge or the Blueprint handoff, plus the Hub integration in a completion comment, replace the workflow status with `status:done`, preserve other labels and close as completed. Verify the result. Skip already closed issues and avoid duplicate comments on retry.
