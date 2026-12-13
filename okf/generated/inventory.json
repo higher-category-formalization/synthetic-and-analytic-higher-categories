@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 144,
-      "lean_decl_count": 1628,
+      "lean_file_count": 145,
+      "lean_decl_count": 1644,
       "rzk_files": [],
       "lean_files": [
         {
@@ -555,6 +555,27 @@
             "mappingCylinderHomotopyEquiv",
             "stdSimplexContractible",
             "mappingCylinderRepresentableContractible"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveSupport.lean",
+          "decls": [
+            "WeightSpace",
+            "simplexWeights",
+            "singularLabelWeights",
+            "realizedWeightMap",
+            "labelWeights",
+            "toTopHomeo_symm_apply",
+            "labelWeights_realizationPoint",
+            "labelWeights_naturality",
+            "realizedVertex_realizationPoint",
+            "labelWeights_vertex",
+            "positiveLabelLocus",
+            "isOpen_positiveLabelLocus",
+            "mem_positiveLabelLocus_iff_support",
+            "iUnion_positiveLabelLocus",
+            "mem_positiveLabelLocus_realizationPoint",
+            "mem_positiveLabelLocus_vertex"
           ]
         },
         {
