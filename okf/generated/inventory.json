@@ -2126,8 +2126,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 506,
-      "lean_decl_count": 4916,
+      "lean_file_count": 507,
+      "lean_decl_count": 4921,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4855,6 +4855,16 @@
             "ordinalGroupoidOneIso_forwardEdge",
             "anodyneExtensions_coherentIso_forwardEdge",
             "nonempty_invStruct_iff_exists_coherentIso_extension"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean",
+          "decls": [
+            "smallCoherentNerve",
+            "innerFibration_smallCoherentNerve_map",
+            "hasLiftingProperty_coherentRealization_innerAnodyne",
+            "bijective_obj_coherentRealization_innerAnodyne",
+            "coherentRealization_innerHornPushout"
           ]
         },
         {
