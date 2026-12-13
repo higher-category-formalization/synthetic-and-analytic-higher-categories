@@ -958,3 +958,4 @@ updated: "2026-12-13"
 
 - Proved product stability of geometric simplicial weak equivalences and constructed the H-enriched action of simplicial functors in [Book #125](https://github.com/higher-category-formalization/higher-topos-theory/pull/125) for [#1072](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1072).
 - Identified straightening of a point with the realized Hom and reduced inversion of the second comparison factor to the map induced by the identity of the slice. [lean-formalizations#570](https://github.com/higher-category-formalization/lean-formalizations/pull/570)
+- Proved composition and cancellation for initial and final maps using restriction of diagram families in an ∞-cosmos (Riehl–Verity 2.4.5 and 2.4.v). [lean-formalizations#571](https://github.com/higher-category-formalization/lean-formalizations/pull/571)
