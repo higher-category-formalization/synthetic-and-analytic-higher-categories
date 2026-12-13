@@ -14626,7 +14626,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 236,
-      "lean_decl_count": 6013,
+      "lean_decl_count": 6046,
       "rzk_files": [],
       "lean_files": [
         {
@@ -16844,6 +16844,12 @@
             "Lookup.shapeUse",
             "Command.shapeUse",
             "shapeDependencies",
+            "CheckedAt.replayed",
+            "PointAudit",
+            "Lookup.pointAudit",
+            "Command.pointRequest",
+            "pointAuditAt",
+            "CheckedAt.pointDependencies",
             "CheckedAt.namedTerms",
             "CheckedAt.shapeTerms",
             "CheckedAt.pathTerms",
@@ -16870,6 +16876,9 @@
             "Sound.namedTerms",
             "Sound.topeTerms",
             "Sound.shapePointTerms",
+            "Sound.shapePointEquality",
+            "Sound.replayPointEquality",
+            "Sound.replayPointTerms",
             "Sound.shapeTerms"
           ]
         },
@@ -20924,14 +20933,22 @@
             "used",
             "base",
             "context",
+            "functionProof",
             "typed",
             "formation",
+            "fiberConversion",
             "converted",
             "formed",
             "accepts",
             "direct",
             "both",
-            "valid"
+            "valid",
+            "submit",
+            "history",
+            "diagnostic",
+            "namedFunction",
+            "fiberOnly",
+            "namedFiber"
           ]
         },
         {
@@ -20956,6 +20973,8 @@
             "functionProof",
             "forward",
             "backward",
+            "restrictionEquality",
+            "overlapRefl",
             "fiberProof",
             "declaration",
             "useOf",
@@ -20975,6 +20994,7 @@
             "request",
             "check",
             "ledgers",
+            "accepted",
             "valid",
             "firstFunctionSlot",
             "withoutClaimedConversion",
@@ -20983,7 +21003,20 @@
             "reverseFiber",
             "closed",
             "emptyRequest",
-            "constant"
+            "constant",
+            "diagnostic",
+            "misclassified",
+            "carrier",
+            "auditInputs",
+            "repeatedConversion",
+            "audited",
+            "pointId",
+            "point",
+            "pointUse",
+            "program",
+            "runSingle",
+            "orderedRun",
+            "orderedComparison"
           ]
         },
         {
