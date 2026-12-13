@@ -2330,8 +2330,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 517,
-      "lean_decl_count": 5105,
+      "lean_file_count": 518,
+      "lean_decl_count": 5122,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5680,6 +5680,28 @@
             "reduceTwiceAt_comm_last",
             "reduceTwiceAt_comm",
             "reduceEnrichedWordSlot_comm"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordNormalForm.lean",
+          "decls": [
+            "EnrichedWordAt",
+            "wordReduction",
+            "wordIrreducible",
+            "wordReduction_length",
+            "wordIrreducible_zero",
+            "wordIrreducible_succ_iff",
+            "wordReduction_ordered_diamond",
+            "wordReduction_diamond",
+            "wordReduction_existsUnique_irreducible",
+            "wordNormalForm",
+            "wordNormalForm_spec",
+            "wordNormalForm_eq_of_irreducible",
+            "wordNormalForm_eq_of_reduction",
+            "wordReduction_eqvGen_iff_normalForm_eq",
+            "EnrichedWordQuotientAt",
+            "oldHomIntoWordQuotient",
+            "oldHomIntoWordQuotient_injective"
           ]
         },
         {
