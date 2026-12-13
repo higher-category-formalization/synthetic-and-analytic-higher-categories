@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 156,
-      "lean_decl_count": 1906,
+      "lean_file_count": 157,
+      "lean_decl_count": 1921,
       "rzk_files": [],
       "lean_files": [
         {
@@ -48,6 +48,26 @@
             "factor_right_vertex",
             "cutLength_eq_of_factor",
             "augmentedOrdinalCutFactorization"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CGGeometricRealization.lean",
+          "decls": [
+            "cgGeometricRealization",
+            "cgGeometricRealizationForgetIso",
+            "forgetRealizationHomEquiv",
+            "realizationHomEquiv",
+            "cgGeometricRealizationAdjunction",
+            "cgGeometricRealization_unit_toSSet",
+            "cgGeometricRealization_counit_toTop",
+            "cgGeometricRealization_unit_weakEquivalence",
+            "cgGeometricRealization_counit_weakEquivalence",
+            "cgGeometricRealization_weakEquivalence_iff",
+            "cgRealizationPair",
+            "cgRealizationProductFan",
+            "cgRealizationProductFanIsLimit",
+            "cgRealizationZeroIsTerminal",
+            "cgGeometricRealization_preservesFiniteProducts"
           ]
         },
         {
