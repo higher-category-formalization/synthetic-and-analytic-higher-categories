@@ -14692,8 +14692,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 240,
-      "lean_decl_count": 6081,
+      "lean_file_count": 243,
+      "lean_decl_count": 6120,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14932,6 +14932,15 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/LowerCoherence.lean",
+          "decls": [
+            "decode_injective",
+            "lift_lower",
+            "coherentLower",
+            "reindex_lift_lower"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalAction.lean",
@@ -15532,6 +15541,16 @@
             "lastStep",
             "pulled",
             "pulled_eq"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/LowerCoherence.lean",
+          "decls": [
+            "ambient",
+            "tower",
+            "three",
+            "low",
+            "high"
           ]
         },
         {
@@ -18382,7 +18401,24 @@
             "tall",
             "short",
             "substituted",
-            "highFormation"
+            "highFormation",
+            "canonical",
+            "canonical_le",
+            "canonical_idem",
+            "lowerName",
+            "canonical_lowerName",
+            "duplicateUniverses",
+            "duplicateDecoded",
+            "tall",
+            "fits",
+            "short",
+            "direct",
+            "lifted",
+            "family",
+            "substitute",
+            "distinct",
+            "repairedDirect",
+            "repairedLifted"
           ]
         },
         {
@@ -18506,6 +18542,24 @@
             "Family.ext_id",
             "Denotes",
             "source_coherent"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/LowerCoherence.lean",
+          "decls": [
+            "CoherentLower",
+            "nextIndex",
+            "viaSuccessor",
+            "viaSuccessor_immediate",
+            "decode_viaSuccessor",
+            "reindex_viaSuccessor",
+            "lift_viaSuccessor",
+            "normalizeLower",
+            "normalizeLower_coherent",
+            "coherentLower_iff",
+            "CoherentLower.prefix",
+            "normalizeLower_prefix",
+            "CoherentLower.subst"
           ]
         },
         {
