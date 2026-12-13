@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 143,
-      "lean_decl_count": 1606,
+      "lean_file_count": 144,
+      "lean_decl_count": 1628,
       "rzk_files": [],
       "lean_files": [
         {
@@ -455,6 +455,33 @@
             "zeroHornIsInitial",
             "kanComplex_and_vertex_iff_all_hornFilling",
             "emptySimplicialSet"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionBasedSection.lean",
+          "decls": [
+            "V",
+            "point",
+            "zeroLift",
+            "collapsePrism",
+            "collapseTop",
+            "collapsePrism_face",
+            "collapse_compatible",
+            "collapsePointCylinder",
+            "collapsePointCylinder_bottom",
+            "collapsePointCylinder_top",
+            "vertexInclusion",
+            "vertexInclusion_point",
+            "vertexInclusion_realizedPoint",
+            "vertexInclusion_realizedLift",
+            "attachPointCylinder",
+            "attachPointCylinder_compatible",
+            "latchingSourceLift",
+            "latchingSourceLift_inl",
+            "latchingSourceLift_inr",
+            "latchingSourceLift_projection",
+            "exists_basedSection",
+            "exists_basedCubeLift"
           ]
         },
         {
