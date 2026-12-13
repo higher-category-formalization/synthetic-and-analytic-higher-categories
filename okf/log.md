@@ -1089,6 +1089,10 @@ updated: "2026-12-14"
 
 - Mounted `b620c78` for selected restriction tables and level codes that commute with substitution, using the range of the surviving ambient labels. [Core #135](https://github.com/higher-category-formalization/rzk-lean-core/pull/135) · [#1342](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1342)
 
+## 2026-12-14 — Reviewed BR-5a and BR-2 handoffs
+
+- Lean `9cdddbc` records pullback invariance and comma objects (#1323, #1329, #1333, #1340, #1343, #1352). Core `2169967` records selected restriction terms and the inaccessible dependent-product bound (#1347, #1350).
+
 ## 2026-12-14 — Realized inner-horn attachment
 
 - Proves ordinary anodyneness of the actual old enriched Hom maps in one realized generating inner-horn cobase change. [lean-formalizations#641](https://github.com/higher-category-formalization/lean-formalizations/pull/641)
