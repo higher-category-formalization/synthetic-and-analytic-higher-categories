@@ -2587,8 +2587,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 524,
-      "lean_decl_count": 5180,
+      "lean_file_count": 526,
+      "lean_decl_count": 5210,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4436,6 +4436,29 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryExponentials.lean",
+          "decls": [
+            "quasicategoryProductIso",
+            "quasicategoryProductIso_hom_fst",
+            "quasicategoryProductIso_hom_snd",
+            "quasicategoryEval",
+            "nativeWhiskerLeft",
+            "nativeWhiskerRight",
+            "quasicategoryComparisonDomainIso",
+            "uncurry_fixedRight",
+            "uncurry_quasicategoryComparison",
+            "quasicategory",
+            "quasicategory_obj",
+            "quasicategory_eval_hom",
+            "quasicategory_comparison_uncurry",
+            "quasicategory_homEquiv_symm_eval",
+            "quasicategoryProductIso_natural",
+            "quasicategory_fixedExponent_map",
+            "quasicategory_fixedExponent_map_hom",
+            "quasicategory_fixedExponent_map_isIsofibration"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCategories.lean",
           "decls": [
             "homotopyCategoryFunctionSpaceComparison",
@@ -5950,6 +5973,22 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationRightReduction.lean",
+          "decls": [
+            "postcomposeWord_app_append",
+            "appendWord_app_surjective",
+            "concatEnrichedWord_postcompose_right_app",
+            "concatRestrictedRightWord",
+            "concatRestrictedRightWord_ι",
+            "appendWord_slot_last_app",
+            "appendWord_slot_earlier_app",
+            "reduceAt_equalIndex",
+            "reduceConcatRight_last_app",
+            "reduceEnrichedWordSlot_concat_right_app",
+            "reduceEnrichedWordSlot_concat_right"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean",
           "decls": [
             "twoRestrictedSlots",
@@ -5965,6 +6004,7 @@
             "reduceAt_append_earlier",
             "reduceEnrichedWordSlot_app_append_castSucc",
             "reduceAt_append_last",
+            "reduceEnrichedWordSlot_app_append_last",
             "reduceAt_congr",
             "reduceTwiceAt",
             "reduceTwiceAt_append_earlier",
