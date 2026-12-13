@@ -2030,8 +2030,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 501,
-      "lean_decl_count": 4862,
+      "lean_file_count": 502,
+      "lean_decl_count": 4875,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3626,6 +3626,24 @@
             "IsFinal.comp",
             "IsInitial.of_comp",
             "IsFinal.of_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestrictionAdjunction.lean",
+          "decls": [
+            "toUnit_twoCell_subsingleton",
+            "weight",
+            "restrictTwoCell",
+            "mapTwoCell_whisker_toUnit",
+            "pointComparison",
+            "constant_factor",
+            "constant_restrictTwoCell",
+            "constant_restriction_comp",
+            "restrictionAdjunction",
+            "restrictionAdjunction_unit",
+            "restrictionAdjunction_counit",
+            "constant_restrictionAdjunction_unit",
+            "constant_restrictionAdjunction_counit"
           ]
         },
         {
