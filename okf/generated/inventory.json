@@ -2149,8 +2149,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 511,
-      "lean_decl_count": 4998,
+      "lean_file_count": 513,
+      "lean_decl_count": 5040,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3777,6 +3777,34 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EnrichedExponentialTransposition.lean",
+          "decls": [
+            "id_comp_app",
+            "comp_id_app",
+            "fixedExponent",
+            "fixedTarget",
+            "fixedExponent_map",
+            "fixedTarget_map",
+            "transpose",
+            "transposeLeft",
+            "transposeComparison",
+            "transpose_comp_comparison",
+            "mapUncurried",
+            "mapCurried",
+            "product_factor_app",
+            "uncurry_naturality_app",
+            "pre_comp_app",
+            "middle_comp_app",
+            "mapUncurried_braiding",
+            "uncurryLeft_naturality_app",
+            "iso_hom_inv_app",
+            "iso_inv_hom_app",
+            "transpose_naturality_app",
+            "transposeLeft_naturality_app",
+            "transposeComparison_naturality_app"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EquivalenceCreatesLimits.lean",
           "decls": [
             "unitAt",
@@ -4908,6 +4936,29 @@
             "coherentIso.categoricalEquivalence_cylinder_endpoint",
             "coherentIso.sourceContraction",
             "coherentIso.sourceContraction_equations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornAttachment.lean",
+          "decls": [
+            "simplicialHomAttachment",
+            "homMap_markedCell",
+            "markedCellComp",
+            "classify_markedCell_comp",
+            "innerHornExtremeHom",
+            "ordinalExtremeHom",
+            "innerHornExtremeHomInclusion",
+            "innerHornAttachment",
+            "ordinalAttachment",
+            "simplicialHomAttachment_naturality",
+            "innerHornAttachment_comm",
+            "exists_innerHornAttachment_desc",
+            "innerHornAttachment_hom_ext",
+            "isPushout_innerHornThickeningAttachment",
+            "realizedInnerHornAttachment",
+            "realizedOrdinalAttachment",
+            "isPushout_realizedInnerHornAttachment",
+            "isPushout_realizedInnerHornHomAttachment"
           ]
         },
         {
@@ -8532,6 +8583,7 @@
             "eComp_extMap",
             "extension",
             "extension_ι",
+            "exists_extension_of_extremeMap",
             "exists_extension",
             "map_eq_of_eq",
             "exists_extension_over",
