@@ -2626,8 +2626,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 526,
-      "lean_decl_count": 5210,
+      "lean_file_count": 528,
+      "lean_decl_count": 5230,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4046,6 +4046,23 @@
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/Basic.lean",
           "decls": [
             "InfinityCosmos"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CartesianClosed.lean",
+          "decls": [
+            "evalOfHomIso",
+            "exponentialComparison_evalOfHomIso",
+            "ofHomIso",
+            "ofHomIso_homIso",
+            "evalOfHomIso_homIso",
+            "CartesianClosed",
+            "fixedExponent",
+            "transpose",
+            "transposeLeft",
+            "transpose_naturality_app",
+            "transposeLeft_naturality_app",
+            "quasicategory"
           ]
         },
         {
@@ -6086,6 +6103,19 @@
             "reduce_last_postcompose",
             "reduce_prefix_postcompose",
             "reduceEnrichedWordSlot_postcompose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientComposition.lean",
+          "decls": [
+            "concatWordClass",
+            "wordOfLengthToSimplicialQuotient_eqToHom",
+            "concatWordClass_reduction_left",
+            "concatWordClass_reduction_right",
+            "concatWordQuotientAt",
+            "enrichedWordSimplicialQuotientComp",
+            "enrichedWordSimplicialQuotientComp_words",
+            "enrichedWordSimplicialQuotientComp_old"
           ]
         },
         {
