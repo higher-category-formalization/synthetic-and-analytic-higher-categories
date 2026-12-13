@@ -2008,8 +2008,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 500,
-      "lean_decl_count": 4845,
+      "lean_file_count": 501,
+      "lean_decl_count": 4862,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3667,6 +3667,28 @@
             "hasFiberedTerminal_iff",
             "rowZero_hasFiberedTerminal_iff",
             "coherentNerve_hasFiberedTerminal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean",
+          "decls": [
+            "monoidal_map_braiding",
+            "opOneCell",
+            "opTwoCell",
+            "twoCellEquiv_opTwoCell",
+            "opTwoCell_id",
+            "opTwoCell_comp",
+            "opTwoCell_eqToHom",
+            "baseObj",
+            "opBaseObj",
+            "op_eComp",
+            "op_hComp",
+            "opTwoCell_hComp",
+            "opTwoCell_whiskerLeft",
+            "opTwoCell_whiskerRight",
+            "opAdjunction",
+            "opAdjunction_unit",
+            "opAdjunction_counit"
           ]
         },
         {
