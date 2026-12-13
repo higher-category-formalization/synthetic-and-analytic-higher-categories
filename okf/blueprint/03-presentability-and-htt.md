@@ -10,7 +10,7 @@ tags:
   - infty-topoi
   - giraud-axioms
   - localization
-updated: "2026-12-11"
+updated: "2026-12-13"
 rzk_refs:
   - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::is-homotopy-cartesian-classified-family-comparison
   - external/rzk-formalizations/src/categories/34-descent-of-classifying-maps.rzk.md::descend-classified-cocartesian-family
@@ -30,6 +30,9 @@ rzk_refs:
   - external/rzk-formalizations/src/categories/99m-locality-of-reflective-sequential-colimits.rzk.md::realised-reflective-sequential-colimit-has-reflection-property
   - external/rzk-formalizations/src/categories/99xa-diagonal-cofinality.rzk.md::is-final-diagonal-iff-weakly-contractible-cocones
   - external/rzk-formalizations/src/categories/99xa-diagonal-cofinality.rzk.md::is-colimit-iff-restrict-slice-diagonal-cocone-is-colimit
+  - external/rzk-formalizations/src/categories/99xc-diagonal-fubini-colimit.rzk.md::diagonal-fubini-colimit-leg
+  - external/rzk-formalizations/src/categories/99xd-nullary-product-colimit.rzk.md::nullary-product-colimit
+  - external/rzk-formalizations/src/categories/99xe-final-binary-diagonal.rzk.md::is-weakly-contractible-from-inhabited-final-diagonal
 lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CardinalSmallness.lean::isKappaSmall_aleph0_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CardinalSmallness.lean::IsKappaSmall.vertexRange
@@ -141,6 +144,7 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 | **HTT-2** | Strict κ-filtered colimits (HTT Proposition 5.3.1.19, step from (2) to (1) after replacement) | The regular cardinal κ shares the simplicial universe. The ordinary κ-filtered index is essentially small in that universe and can have independent object and hom universes. Each stage is a κ-filtered quasicategory. | The colimit is a κ-filtered quasicategory. The stage cone maps along the actual cocone leg with exact restriction to the original diagram. A specified categorical equivalence to the colimit also gives κ-filteredness of an arbitrary simplicial source. |
 | **HTT-2** | Filteredness of small-diagram undercategories (HTT Lem. 5.3.1.21) | The base diagram is $\kappa$-small in a $\kappa$-filtered quasicategory. | The actual simplicial undercategory is a quasicategory and its $\kappa$-small diagrams admit right-cone extensions. It is $\kappa$-filtered at the same cardinal. |
 | **HTT-2** | Fixed-shape diagonal cofinality (synthetic form of the diagonal condition in HTT Proposition 5.3.1.22) | An indexing type `I` and a Segal type `C` in `U`, with explicit `FunExt` and `ExtExt`. The final-object case for diagonal finality uses only `FunExt`. | The actual constant-diagram functor is final exactly when each cocone type is weakly contractible. A final object makes the diagonal final. In a slice the identity supplies that object, and restricting the cocone along the diagonal preserves and reflects its colimit property at the same apex. |
+| **HTT-R1** | Synthetic steps toward HTT 5.5.8.6–7 and 5.5.8.11 | With `FunExt`, a point and a final binary diagonal give weak contractibility against discrete targets. The colimit results use `ExtExt` and a Segal target. | Over a weakly contractible index the constant final object computes the nullary product colimit. For a supplied final diagonal, inner constant family, cocartesian lifts and chosen base and fiber colimits, restriction keeps the iterated apex and composes the two legs at each diagonal point. [Binary product preservation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088) still needs separate preservation hypotheses. |
 | **HTT-2** | Boundary diagrams in filtered quasicategories (HTT Lemma 5.3.1.14, forward implication) | The target is `κ`-filtered. | Every standard boundary diagram extends over the actual last outer horn of the next simplex with equality on its base boundary. This includes the empty boundary. |
 | **HTT-2** | Filteredness from a final object (HTT Remark 5.3.1.17) | A quasicategory has a specified final vertex and $\kappa$ is regular. | Every diagram extends over its actual right cone with the specified apex. The quasicategory is $\kappa$-filtered at every regular cardinal. |
 | **HTT-2** | $\kappa$-right exact functors (HTT Def. 5.3.2.1 and Prop. 5.3.2.4) | Functors between quasicategories and a regular $\kappa$. | The predicate tests the actual pullback along each right fibration with $\kappa$-filtered domain. It is closed under composition and holds for simplicial isomorphisms. |
