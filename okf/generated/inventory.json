@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 145,
-      "lean_decl_count": 1644,
+      "lean_file_count": 146,
+      "lean_decl_count": 1674,
       "rzk_files": [],
       "lean_files": [
         {
@@ -558,6 +558,39 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveFaces.lean",
+          "decls": [
+            "labelOrdinal",
+            "orderedLabels",
+            "labelSubsetMap",
+            "orderedLabels_subsetMap",
+            "mono_labelSubsetMap",
+            "labelSubsetMap_comp",
+            "labelSubsetMap_imageFace",
+            "positiveLabelIntersection",
+            "mem_positiveLabelIntersection",
+            "isOpen_positiveLabelIntersection",
+            "labels_subset_of_realizationPoint",
+            "pointAdjoinedTopology",
+            "FaceTarget",
+            "chartFace",
+            "chartFace_of_mem",
+            "chartFace_of_notMem",
+            "continuous_chartFace",
+            "chartFace_map",
+            "singularFaceRecord",
+            "realizedFaceRecord",
+            "realizedFaceRecord_realizationPoint",
+            "realizedFaceRecord_isSome",
+            "positiveFaceValue",
+            "some_positiveFaceValue",
+            "positiveFaceRecord",
+            "positiveFaceRecord_realizationPoint",
+            "positiveLabelIntersection_antitone",
+            "positiveFaceRecord_subset"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionPositiveSupport.lean",
           "decls": [
             "WeightSpace",
@@ -863,6 +896,8 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean",
           "decls": [
             "realizationPoint",
+            "continuous_realizationPoint",
+            "realizationPoint_homEquiv_apply",
             "realizationPoint_naturality",
             "realizationPoint_map",
             "realizationPoint_stdSimplex",
