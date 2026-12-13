@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 157,
-      "lean_decl_count": 1921,
+      "lean_file_count": 158,
+      "lean_decl_count": 1931,
       "rzk_files": [],
       "lean_files": [
         {
@@ -351,6 +351,21 @@
             "postcomp_geometricEquivalence_iff",
             "precomp_geometricEquivalence_iff",
             "postcomp_geometricEquivalence_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricHomotopyComparison.lean",
+          "decls": [
+            "cgRealizationOnHomotopyCategory",
+            "cgSingularOnHomotopyCategory",
+            "cgRealizationLocalizationIso",
+            "cgSingularLocalizationIso",
+            "geometricHomotopyCategoryAdjunction",
+            "geometricHomotopyCategory_unit_app",
+            "geometricHomotopyCategory_counit_app",
+            "geometricHomotopyCategoryEquivalence",
+            "isIso_localizedMap_iff_realization",
+            "isIso_localizedMap_iff_singular"
           ]
         },
         {
