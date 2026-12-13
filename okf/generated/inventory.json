@@ -2133,8 +2133,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 508,
-      "lean_decl_count": 4938,
+      "lean_file_count": 509,
+      "lean_decl_count": 4964,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4102,6 +4102,37 @@
             "postcompose_id",
             "postcompose_comp",
             "leibnizMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponential.lean",
+          "decls": [
+            "exponentialComparison",
+            "SimplicialExponential",
+            "homIso",
+            "comparison_naturality",
+            "homIso_naturality",
+            "inverse_naturality",
+            "homIso_inv_naturality",
+            "mapHom_braiding",
+            "fixedLeft_braiding",
+            "evalLeft",
+            "precomposeIso",
+            "homIsoLeft",
+            "homIsoLeft_hom",
+            "homIsoLeft_naturality",
+            "homIsoLeft_inv_naturality",
+            "vertexEquiv",
+            "homEquiv",
+            "homEquivLeft",
+            "evaluation_vertex",
+            "homEquiv_apply",
+            "homEquivLeft_apply",
+            "eq_homEquiv_symm_iff",
+            "eq_homEquivLeft_symm_iff",
+            "projection_comparison",
+            "ofTerminal",
+            "ofTerminal_homIso_hom"
           ]
         },
         {
