@@ -34,7 +34,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 13, 2026 at 22:34 JST*
+*Updated Dec 13, 2026 at 23:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -43,9 +43,9 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Enriched equivalences in Rzk | [Characterized equivalences of Rezk types by hom maps and isomorphism fibers](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Joins and inner-anodyne maps | [Mounted the inner-anodyne theorem for relative cone maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1117). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | [Restricted an iterated colimit along a final diagonal](https://github.com/higher-category-formalization/rzk-formalizations/pull/119). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Constructed vertical transport along Reedy boundary–horn generators](https://github.com/higher-category-formalization/rzk-lean-core/pull/111) and [mounted the checked CSS transport targets](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1109). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Mounted finite ordinal Reedy classifiers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1262) and [constructed vertical transport along the actual boundary–horn generators](https://github.com/higher-category-formalization/rzk-lean-core/pull/111). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Constructed constant internal diagrams by restriction from the terminal index](https://github.com/higher-category-formalization/lean-formalizations/pull/608) and [recorded initial and final adjoints for simplicial shapes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1138). | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Checked guarded application at locally equal cube points](https://github.com/higher-category-formalization/rzk-lean-core/pull/105) and [mounted bounded tope families and pinned replay-input preparation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1089). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Rzk Core and semantics | [Added guarded point comparison replay at the checked declaration prefix](https://github.com/higher-category-formalization/rzk-lean-core/pull/119) and [mounted bounded tope families and replay inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1089). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Hub integration and automation | [Refreshed the work queues after diagonal-colimit integration and the Lane C split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1137). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
