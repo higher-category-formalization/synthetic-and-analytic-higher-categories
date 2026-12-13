@@ -14,6 +14,9 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 - Build the [standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [prove soundness from source to model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530).
 - Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
 
+<details>
+<summary>Operational priorities and temporary directives</summary>
+
 ### Operational priorities
 
 - When a PR is waiting for an independent reviewer, review it if eligible. Help integrate reviewed work when Lane E is free.
@@ -24,6 +27,8 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 None active.
 
 Maintainers can [set a temporary priority](okf/automation/parallel-workflow.md#choosing-the-next-assignment) by replacing the line above with the affected lane or role, the requested action and a clear end condition.
+
+</details>
 
 ## Contribute with an AI agent
 
