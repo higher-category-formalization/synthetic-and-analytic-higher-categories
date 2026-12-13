@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 159,
-      "lean_decl_count": 1968,
+      "lean_file_count": 161,
+      "lean_decl_count": 1985,
       "rzk_files": [],
       "lean_files": [
         {
@@ -509,7 +509,11 @@
             "homotopyGroupEquivOfPath",
             "homotopyGroupMap_equivOfPath",
             "homotopyGroupMap_surjective_iff_of_path",
-            "homotopyGroupMap_injective_iff_of_path"
+            "homotopyGroupMap_injective_iff_of_path",
+            "homotopyPointPath",
+            "homotopyGroupMap_homotopy",
+            "weakHomotopyEquivalence_iff_of_homotopy",
+            "isWeakHomotopyEquivalence_of_homotopyInverse"
           ]
         },
         {
@@ -1130,6 +1134,15 @@
             "intervalHomeomorph_apply",
             "intervalHomeomorph_first",
             "intervalHomeomorph_last"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedKanComparison.lean",
+          "decls": [
+            "face_comp_braiding",
+            "realizeHomotopy",
+            "simplicialGeometricWeakEquivalences_of_homotopyInverse",
+            "simplicialGeometricWeakEquivalences_of_isIso_toKanHomotopyCategory_map"
           ]
         },
         {
@@ -2265,6 +2278,20 @@
             "rightMappingComparison",
             "rightMappingComparison_generator",
             "rightMappingComparison_naturality"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean",
+          "decls": [
+            "qOrdinals",
+            "qPreserves",
+            "coherentRightMappingWeightIso",
+            "coherentRightMappingProjection",
+            "coherentRightMappingProjection_generator",
+            "coherentRightMappingProjection_geometricWeakEquivalence",
+            "coherentRightMappingAdjunction",
+            "coherentRightMappingCounit_generator",
+            "coherentRightMappingCounit_geometricWeakEquivalence"
           ]
         },
         {
