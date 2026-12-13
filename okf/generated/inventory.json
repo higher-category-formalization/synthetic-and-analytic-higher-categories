@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 132,
-      "lean_decl_count": 1371,
+      "lean_file_count": 133,
+      "lean_decl_count": 1391,
       "rzk_files": [],
       "lean_files": [
         {
@@ -895,6 +895,31 @@
             "singularEvaluationCounit_surjective",
             "singularEvaluationCounit_components",
             "singularEvaluationCounit_components_bijective"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitCubes.lean",
+          "decls": [
+            "simplicialCube",
+            "cubeCons",
+            "intervalHomeo",
+            "simplicialCubeHomeo",
+            "simplicialCubeHomeo_succ",
+            "endpoint",
+            "endpointInclusion",
+            "endpointMap",
+            "intervalHomeo_endpointMap",
+            "cubeFace",
+            "cubeFace_zero",
+            "cubeFace_succ",
+            "simplicialCubeHomeo_face_zero",
+            "simplicialCubeHomeo_face_succ",
+            "simplicialCubeHomeo_face_boundary",
+            "simplicialCubeHomeo_mem_face_zero",
+            "simplicialCubeHomeo_boundary_covered",
+            "toTop_const_apply",
+            "singularEvaluationCounit_genLoop_surjective",
+            "singularEvaluationCounit_homotopyGroupMap_surjective"
           ]
         },
         {
