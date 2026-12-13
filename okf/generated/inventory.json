@@ -15010,8 +15010,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 270,
-      "lean_decl_count": 6617,
+      "lean_file_count": 272,
+      "lean_decl_count": 6652,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15064,6 +15064,24 @@
             "SmallReedyDisplay",
             "CartesianDisplay",
             "SmallReedyDisplay.baseChange"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BoundaryBaseChange.lean",
+          "decls": [
+            "pull",
+            "pull_val",
+            "pull_agrees_iff",
+            "value_of_comparison",
+            "factored_agrees",
+            "toOld",
+            "pullMap",
+            "pullMap_forget",
+            "factor",
+            "pull_forget_cartesian",
+            "pull_cartesian",
+            "pull_boundary",
+            "horizontalBaseChange"
           ]
         },
         {
@@ -15868,6 +15886,33 @@
             "emptyProjection",
             "emptyFibersSmall",
             "emptyLiftCount"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BoundaryBaseChange.lean",
+          "decls": [
+            "discrete",
+            "S",
+            "Γ",
+            "E",
+            "zero",
+            "truePoint",
+            "falsePoint",
+            "swap",
+            "first",
+            "swapFirst",
+            "j",
+            "j'",
+            "k",
+            "σ",
+            "q",
+            "e",
+            "face",
+            "ambient",
+            "boundary",
+            "wrong",
+            "pulled",
+            "fiberAtFalse"
           ]
         },
         {
