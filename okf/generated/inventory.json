@@ -2914,8 +2914,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 569,
-      "lean_decl_count": 5622,
+      "lean_file_count": 570,
+      "lean_decl_count": 5624,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10344,6 +10344,13 @@
             "comparisonEquivalence_coproduct",
             "comparisonEquivalence_skeleton",
             "categoricalEquivalences_simplicialPullbackComparison_iff_simplex_tests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean",
+          "decls": [
+            "siftedSimplicialColim_prodComparison_ι",
+            "siftedSimplicialColim_terminalComparison_ι"
           ]
         },
         {

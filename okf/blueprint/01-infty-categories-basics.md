@@ -824,6 +824,8 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean::leftJoinExtensionsArrow
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean::simplicialJoinUnderLeftAdjunction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean::simplicialJoinUnderRightAdjunction
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_prodComparison_ι
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_terminalComparison_ι
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1080,6 +1082,10 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Pointwise Kan extensions, weighted counit & composition coherence | `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence`, `equiv-pointwise-left-kan-reflected-comma-pullback`, `equiv-weighted-restriction-counit-of-reflected-values` (`04`, `06`, `08`, `12`, `14`, `99q`–`99s`) | Planned (HTT §4.3) | Quasicategory / CSS | Comma limits/colimits; binary & triple comparison natural isomorphisms; pullback/weighted counit comparisons |
 | Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`) | Planned | Quasicategory / CSS | Cartesian/cocartesian families; horizontal & vertical pasting coherence |
 | Fubini for Grothendieck constructions & total-type (co)limits | `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`) | Planned | Quasicategory / CSS | Iterated (co)limits over cartesian/cocartesian families & base change |
+
+## Finite products of sifted simplicial colimits
+
+For a small sifted category `J`, the usual colimit functor on `J`-diagrams of simplicial sets preserves finite Cartesian products. At each stage the canonical binary comparison carries the pointwise product leg to the product of the original legs. The terminal comparison composed with each leg of the constant unit diagram is the identity. [Lean #644](https://github.com/higher-category-formalization/lean-formalizations/pull/644) supplies this input for [#1355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1355). Constructing fixed-object enriched colimits and proving their universal property remain separate steps toward [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 
