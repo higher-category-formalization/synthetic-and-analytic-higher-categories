@@ -2378,8 +2378,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 519,
-      "lean_decl_count": 5130,
+      "lean_file_count": 520,
+      "lean_decl_count": 5139,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5763,6 +5763,20 @@
             "reduce_last_postcompose",
             "reduce_prefix_postcompose",
             "reduceEnrichedWordSlot_postcompose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientFiltration.lean",
+          "decls": [
+            "enrichedWordQuotientStage",
+            "mem_enrichedWordQuotientStage_iff",
+            "monotone_enrichedWordQuotientStage",
+            "iSup_enrichedWordQuotientStage",
+            "wordReduction_length_le_of_reflTransGen",
+            "wordClass_mem_stage_iff",
+            "enrichedWordQuotientStage_zero",
+            "oldHomIsoWordQuotientStageZero",
+            "oldHomIsoWordQuotientStageZero_hom_ι"
           ]
         },
         {
