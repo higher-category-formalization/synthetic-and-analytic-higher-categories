@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 139,
-      "lean_decl_count": 1509,
+      "lean_file_count": 140,
+      "lean_decl_count": 1539,
       "rzk_files": [],
       "lean_files": [
         {
@@ -455,6 +455,41 @@
             "zeroHornIsInitial",
             "kanComplex_and_vertex_iff_all_hornFilling",
             "emptySimplicialSet"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionRepresentables.lean",
+          "decls": [
+            "LabeledVertex",
+            "le_iff",
+            "label_mono",
+            "destination_mono",
+            "eq_of_le_of_label_eq",
+            "labeledChain",
+            "representableNerveMap",
+            "representableNerveMap_app_obj",
+            "representableNerveMap_app_injective",
+            "representableNerveMap_app_surjective",
+            "representableNerveIso",
+            "nervePrism",
+            "orderHomPrism",
+            "endpointInclusion_app_vertex",
+            "nervePrism_endpoint",
+            "realizedOrderPrism",
+            "realizedOrderPrism_endpoint",
+            "realizedOrderHomotopy",
+            "labelShift",
+            "firstLabeledVertex",
+            "le_labelShift",
+            "firstLabeledVertex_le_labelShift",
+            "nerveMap_orderHom_id",
+            "nerveMap_orderHom_const",
+            "realizedConstant",
+            "labeledNerveContraction",
+            "representableNerveIso_hom",
+            "representableNerveMap_vertex_zero",
+            "representableContraction",
+            "representableContractible"
           ]
         },
         {
