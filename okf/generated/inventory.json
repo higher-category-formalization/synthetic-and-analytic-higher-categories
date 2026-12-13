@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 141,
-      "lean_decl_count": 1569,
+      "lean_file_count": 142,
+      "lean_decl_count": 1593,
       "rzk_files": [],
       "lean_files": [
         {
@@ -458,6 +458,31 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionLatchingMonos.lean",
+          "decls": [
+            "CylinderTime",
+            "CylinderSimplex",
+            "degreePushout",
+            "cylinderPrismSimplex",
+            "cylinderPrismSimplex_upper",
+            "simplexCocone",
+            "simplexCoconeIsColimit",
+            "cylinderSimplexEquiv",
+            "cylinderSimplexEquiv_prism",
+            "cylinderSimplexEquiv_top",
+            "lowerTime",
+            "cylinderSimplexEquiv_bottom",
+            "cylinderSimplexMap",
+            "counit_naturality_apply",
+            "cylinderSimplexEquiv_map",
+            "mappingCylinderBottom_degree_isPullback",
+            "mappingCylinderBottom_isPullback",
+            "latchingDiagram",
+            "latchingEdge",
+            "mappingCylinder_latching_mono"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionMappingCylinder.lean",
           "decls": [
             "resolutionPrism",
@@ -468,6 +493,7 @@
             "mappingCylinderTop",
             "mappingCylinder_isPushout",
             "mappingCylinderBottom",
+            "mappingCylinderBottom_app",
             "mappingCylinderProjection",
             "mappingCylinderPrism_projection",
             "mappingCylinderTop_projection",
@@ -759,6 +785,9 @@
             "face",
             "face_snd",
             "face_naturality",
+            "endpointSimplex",
+            "face_app",
+            "endpointSimplex_ne",
             "homeo_face",
             "homeo_naturality",
             "homeo_endpointInclusion_whiskerRight"
