@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-11"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -470,6 +470,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryConicalLimits.lean::hasConicalLimitIsofibrationTower
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::categoricalEquivalences.ihom_map
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::QCat.categoricalEquivalences_iff_representable
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean::genericArrowPasting_isSmothering
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isLimit_of_mapCone
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isColimit_of_mapCocone
   - external/lean-formalizations/LeanFormalizations/Quasicategories/BoundaryFactorization.lean::boundary_rlp_llp_eq_monomorphisms
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalTrivialFibrations.lean::categoricalFibrations_inf_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean::coherentIso.homEquivVertices
@@ -680,6 +683,12 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 | Representable equivalences of quasicategories | — | `QCat.categoricalEquivalences_iff_representable` | Mathlib quasicategories | A map passes the project's categorical-equivalence test exactly when each native simplicial representable sends it to a categorical equivalence. Internal currying gives preservation for all simplicial sources, and the point detects equivalences. [Riehl–Verity 1.2.2 and 1.2.10, Lean PR #77](https://github.com/higher-category-formalization/lean-formalizations/pull/77) |
 
 For vertically discrete models, `SSet.fibration_of_const` proves that maps between constant simplicial sets are Kan fibrations. Horn evaluation at the vertex shared by the included faces supplies the lifts. This applies to matching maps between discrete levels. [Lean PR #30](https://github.com/higher-category-formalization/lean-formalizations/pull/30)
+
+### Internal diagrams and weak arrow objects (BR-5a)
+
+For a cartesian closed ∞-cosmos, enriched transposition descends to the homotopy 2-category with simultaneous 2-naturality. Quasicategories realize the exponentials by cotensors and preserve coherent isofibrations at fixed exponent. For internally indexed diagrams, fully faithful functors reflect limits and colimits via absolute liftings ([Elements 2.4.7](https://github.com/higher-category-formalization/lean-formalizations/pull/615)).
+
+The interval cotensor represents arrows in the weak sense of Elements 3.2.5. The generic arrow induces a smothering pasting functor, so each transformation admits a representative and prescribed squares lift ([Lean #627](https://github.com/higher-category-formalization/lean-formalizations/pull/627)). The comparison with complete Segal spaces and transfer of Rzk proofs remain separate goals.
 
 ## Downstream & External Prior Art
 

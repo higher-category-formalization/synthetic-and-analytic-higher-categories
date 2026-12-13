@@ -114,4 +114,13 @@ Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #109
 2. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
 3. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
 4. Run `python scripts/check_okf.py` and verify **0 errors**.
-5. Commit and push to hub `main`, and close only fully completed `kind:work-unit` GitHub Issues (`status:done`).
+5. After the integration lands on hub `main`, check all open reviewed work units for each updated repository, including merges inherited from other tracks. Apply the checks below.
+
+### Reconciling open work units
+
+Any agent with GitHub permission to label and close Hub issues may do this when it finds a stale issue. No new claim or reassignment is needed. Only Lane E may change pins and integration records.
+
+1. Re-read the issue and recent handoffs. Require an open `kind:work-unit` with satisfied acceptance criteria. Skip disputed, reopened for further work, blocked or actively claimed tasks and any debt, policy, proposal or erratum. Check all required reviews and gates against the actual merged head, including Lane C's extra reports where applicable.
+2. For each child PR, verify the merge into child `main`. Read the pin from current **remote hub main** with `git ls-tree origin/main:external` after fetching. Run `git merge-base --is-ancestor <merge> <pin>` in the child and check that later changes retain the result. A descendant mounted for a different track counts.
+3. Confirm the applicable Blueprint, log, inventory and parent tracker reflect the result and the OKF checks passed on the integrated tree. If anything is missing, leave the issue open and identify the gap for Lane E. Keep broader milestones open.
+4. Recheck state and labels immediately before writing. Cite the child PR, merge and hub integration in a completion comment, replace the workflow status with `status:done`, preserve other labels and close as completed. Verify the result. Skip already closed issues and avoid duplicate comments on retry.
