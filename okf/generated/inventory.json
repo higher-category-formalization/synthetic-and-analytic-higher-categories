@@ -2863,8 +2863,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 555,
-      "lean_decl_count": 5524,
+      "lean_file_count": 561,
+      "lean_decl_count": 5571,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4280,6 +4280,58 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowClassification.lean",
+          "decls": [
+            "ArrowFiberedIso",
+            "arrowFiberedIso_iff_genericArrowPasting_obj_eq",
+            "arrowFiberedIsoSetoid",
+            "arrowClassification",
+            "arrowClassification_mk"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowEndpointPair.lean",
+          "decls": [
+            "boundaryVertex",
+            "boundaryEndpoint",
+            "restrict_boundaryEndpoint",
+            "boundaryFace_eq_const",
+            "boundaryEndpoint_homEquiv",
+            "zeroToUnit",
+            "boundaryEndpoint_eq_iff",
+            "boundaryCotensorIsLimit",
+            "boundaryCotensorIsoProd",
+            "boundaryCotensorIsoProd_hom_fst",
+            "boundaryCotensorIsoProd_hom_snd",
+            "restrict_boundaryCotensorIsoProd_hom",
+            "isofibration_intervalEndpointPair",
+            "isofibration_intervalEndpointPair_of_cosmos",
+            "isofibration_intervalEndpoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedUniqueness.lean",
+          "decls": [
+            "nonempty_iso_id_of_arrowPasting",
+            "arrowFiberedUniqueness",
+            "arrowFiberedUniqueness_intervalCotensor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowPastingFactorization.lean",
+          "decls": [
+            "arrowPasting",
+            "arrowPasting_obj",
+            "arrowPasting_map_left",
+            "arrowPasting_map_right",
+            "arrowPasting_congr",
+            "arrowPasting_whiskerLeft",
+            "arrowPasting_factorization",
+            "arrowPasting_genericArrow",
+            "genericArrowPasting_factorization"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean",
           "decls": [
             "mapArrow_obj_injective",
@@ -4425,6 +4477,13 @@
             "SimplicialCotensor",
             "homIso",
             "unit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorRestrictionIsofibration.lean",
+          "decls": [
+            "isTerminal_cotensor",
+            "isofibration_cotensor_restrict"
           ]
         },
         {
@@ -6712,6 +6771,24 @@
             "enrichedWordQuotientGenerator_homMap",
             "enrichedWordQuotientAttachingSquare",
             "enrichedWordQuotientAttachingCocone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientPushout.lean",
+          "decls": [
+            "enrichedWordQuotientCoconeDesc",
+            "enrichedWordQuotientCoconeDesc_inr",
+            "enrichedWordQuotientCoconeDesc_inl",
+            "wordClass_append",
+            "restrictOld",
+            "restrictGenerator",
+            "quotientMap_evaluateRepresentative",
+            "inducedCocone",
+            "inducedCocone_generator",
+            "desc_inducedCocone",
+            "inducedCocone_eq",
+            "enrichedWordQuotientCoconeDesc_unique",
+            "enrichedWordQuotientAttachingCoconeIsColimit"
           ]
         },
         {
