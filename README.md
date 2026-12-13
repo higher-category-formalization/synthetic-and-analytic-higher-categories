@@ -34,21 +34,19 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 13, 2026 at 17:33 JST*
+*Updated Dec 13, 2026 at 18:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Higher Topos Theory in Lean | [Integrated the contraction of the labeled resolution of standard simplices](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1180) and [extended singular evaluation surjectivity to all realized basepoints in positive degrees](https://github.com/higher-category-formalization/higher-topos-theory/pull/132). | [Keima](https://github.com/Yonoha) |
-| Shared Lean foundations for HTT | [Proved the marked two-object shape of realized right mapping cones](https://github.com/higher-category-formalization/lean-formalizations/pull/551). | [Keima](https://github.com/Yonoha) |
-| Right mapping spaces and coherent realization | [Constructed elementary slot reduction for enriched Hom words](https://github.com/higher-category-formalization/lean-formalizations/pull/589) and [integrated ordinary anodyneness for realized inner-horn Hom maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1145). | [Keima](https://github.com/Yonoha) |
+| Right mapping spaces and coherent realization | [Integrated commuting reductions at two restricted slots of enriched Hom words](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1188) and [mounted ordinary anodyneness for realized inner-horn Hom maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1145). | [Keima](https://github.com/Yonoha) |
 | Enriched equivalences in Rzk | [Characterized equivalences of Rezk types by hom maps and isomorphism fibers](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Joins and inner-anodyne maps | [Mounted the inner-anodyne theorem for relative cone maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1117). | [Keima](https://github.com/Yonoha) |
-| Filtered colimits and presentability | [Ported the small simplicial-set presentability proof to both Mathlib pins via Yoneda density](https://github.com/higher-category-formalization/lean-formalizations/pull/557). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | [Restricted an iterated colimit along a final diagonal](https://github.com/higher-category-formalization/rzk-formalizations/pull/119). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Checked that the Bridge can import both complete Segal space transport targets](https://github.com/higher-category-formalization/rzk-lean-core/pull/106) and [lifted adjunctions through smothering 2-functors](https://github.com/higher-category-formalization/lean-formalizations/pull/552). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Checked that the Bridge can import both complete Segal space transport targets](https://github.com/higher-category-formalization/rzk-lean-core/pull/106) and [mounted the checked targets in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1109). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Constructed the joint simplicial action of binary products](https://github.com/higher-category-formalization/lean-formalizations/pull/582) and [recorded initial and final adjoints for simplicial shapes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1138). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Checked guarded application at locally equal cube points](https://github.com/higher-category-formalization/rzk-lean-core/pull/105) and [mounted bounded tope families and pinned replay-input preparation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1089). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Hub integration and automation | [Refreshed the work queues after diagonal-colimit integration and the Lane C split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1137) and [recorded a native postcomposition test for walking adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1035). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the work queues after diagonal-colimit integration and the Lane C split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1137). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
