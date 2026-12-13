@@ -1079,3 +1079,4 @@ updated: "2026-12-14"
 ## 2026-12-13 — Typed boundary gluing on covered unions
 
 - Mounted `eeddc14` for unique gluing on the covered union of two compatible typed boundary values, with section correspondence stable under precomposition. [Core #133](https://github.com/higher-category-formalization/rzk-lean-core/pull/133) · [#1332](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1332)
+- Transfers the old-object bijection and ordinary-anodyne actual Hom inclusions from the strict word construction to every pushout of its original marked subcomplex attachment. [lean-formalizations#638](https://github.com/higher-category-formalization/lean-formalizations/pull/638)
