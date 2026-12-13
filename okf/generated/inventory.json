@@ -14468,8 +14468,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 210,
-      "lean_decl_count": 5602,
+      "lean_file_count": 236,
+      "lean_decl_count": 5995,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14522,6 +14522,180 @@
             "SmallReedyDisplay",
             "CartesianDisplay",
             "SmallReedyDisplay.baseChange"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DisplayGluing.lean",
+          "decls": [
+            "Pair",
+            "comparePullbacks",
+            "comparePullbacks_fst",
+            "comparePullbacks_snd",
+            "pullbackMap",
+            "pullbackMap_fst",
+            "pullbackMap_snd",
+            "restrict",
+            "restrict_a",
+            "restrict_b",
+            "eq_of_comp",
+            "restrict_id",
+            "restrict_comp",
+            "presheaf",
+            "total",
+            "mapCell_total",
+            "forget_natural",
+            "forget",
+            "forget_apply",
+            "bisimplexMap_forget_apply",
+            "ofOld",
+            "restrict_ofOld",
+            "includeOld",
+            "includeOld_apply",
+            "includeOld_forget"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/Endpoints.lean",
+          "decls": [
+            "verticalInterval",
+            "verticalEndpoint",
+            "verticalEndpoint_zero_app",
+            "verticalEndpoint_one_app",
+            "verticalEndpoint_fst",
+            "verticalEndpoint_whiskerRight"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GeneratorExtension.lean",
+          "decls": [
+            "glued_reedy",
+            "gluedDisplay",
+            "glued_isPullback",
+            "extendsSmallReedyDisplays",
+            "ordinalCodes_fibrant"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GeneratorGluing.lean",
+          "decls": [
+            "recover",
+            "ofOld_injective",
+            "ofOld_eq",
+            "exists_old",
+            "isPullback",
+            "SmallReedyDisplay.exists_generatorGluing"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GeneratorHomotopy.lean",
+          "decls": [
+            "exterior",
+            "hConst",
+            "vConst",
+            "exteriorVerticalHomotopy",
+            "exteriorVerticalHomotopy_app_apply",
+            "exteriorHomotopy_horiz",
+            "exteriorHomotopy_precomp",
+            "exteriorHomotopy_postcomp",
+            "exteriorHomotopy_zero",
+            "exteriorHomotopy_one",
+            "cylinderPushout",
+            "exteriorHomotopy_compat",
+            "restrictExteriorHomotopy",
+            "restrictExteriorHomotopy_ι",
+            "restrictExteriorHomotopy_zero",
+            "restrictExteriorHomotopy_one",
+            "GeneratorHomotopy",
+            "boundaryHornPushout",
+            "mono_boundaryHornPushout",
+            "generatorHomotopy",
+            "generatorHomotopy_reset_ι",
+            "generatorHomotopy_first_ι",
+            "generatorHomotopy_second_ι",
+            "exists_generatorHomotopy"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GeneratorTransport.lean",
+          "decls": [
+            "GeneratorTransport",
+            "liftFromEndpoint",
+            "GeneratorHomotopy.transport",
+            "endpoint",
+            "endpoint_proj",
+            "comparison",
+            "comparison_fst",
+            "comparison_snd",
+            "GeneratorHomotopy.preliminary",
+            "exists_generatorTransport",
+            "SmallReedyDisplay.exists_preliminaryTransport"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GluingBound.lean",
+          "decls": [
+            "Pair.oldLift",
+            "Pair.eq_of_oldLift_eq",
+            "fiberEmbedding",
+            "fiberEmbedding_fst_val",
+            "hasSmallFibers",
+            "GeneratorTransport.glued_small",
+            "SmallReedyDisplay.exists_boundedGeneratorGluing"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GluingLifting.lean",
+          "decls": [
+            "isReedyFibration"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GluingSquare.lean",
+          "decls": [
+            "existsUnique_map"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GluingUniversal.lean",
+          "decls": [
+            "classify_forget",
+            "restrict_fst",
+            "classify_old",
+            "pairFromHom",
+            "pairFromHom_old",
+            "pairFromHom_classify",
+            "pairFromHom_natural",
+            "classify_pairFromHom",
+            "pairEquiv",
+            "pairEquiv_toFun",
+            "pairEquiv_forget",
+            "pairEquiv_old",
+            "pairEquiv_natural",
+            "pairEquiv_unique"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HornHomotopy.lean",
+          "decls": [
+            "fromIndex",
+            "hornReset",
+            "hornReset_ι",
+            "hornReset_app_apply",
+            "simplexHornHomotopyH",
+            "simplexHornHomotopyK",
+            "simplexHornHomotopyH_app_apply",
+            "simplexHornHomotopyK_app_apply",
+            "horn_preserved",
+            "hornHomotopyH",
+            "hornHomotopyK",
+            "hornHomotopyH_ι",
+            "hornHomotopyK_ι",
+            "simplexHornHomotopyH_zero",
+            "simplexHornHomotopyK_zero",
+            "simplexHornHomotopy_one",
+            "hornHomotopyH_zero",
+            "hornHomotopyK_zero",
+            "hornHomotopy_one"
           ]
         },
         {
@@ -14675,8 +14849,13 @@
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalHierarchy.lean",
           "decls": [
             "OrdinalHierarchy",
+            "ofBounds",
+            "bound",
+            "bound_gap",
+            "standard",
             "le",
             "mono",
+            "classifier",
             "family",
             "Code",
             "decode",
@@ -14688,6 +14867,7 @@
             "read_lift",
             "read_subst",
             "decode_name",
+            "lower_isPullback",
             "decode_lower",
             "subst_lower",
             "lift_id",
@@ -14867,6 +15047,12 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/RelativeUnion.lean",
+          "decls": [
+            "exists_relativeUnion"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
           "decls": [
             "NamedDisplay",
@@ -14902,6 +15088,59 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/TransportCorrection.lean",
+          "decls": [
+            "RelativeVerticalPath.inPullback",
+            "exists_correction"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/VerticalComparison.lean",
+          "decls": [
+            "RelativeVerticalPath",
+            "sidePushout",
+            "sideCylinderPushout",
+            "side_cases",
+            "compare_vertical_lifts"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/VerticalLifting.lean",
+          "decls": [
+            "hConst",
+            "vConst",
+            "verticalTensor",
+            "verticalCotensor",
+            "verticalAdjunction",
+            "verticalLifting_iff",
+            "vConstProductIso",
+            "externalAssoc",
+            "isReedyTrivialFibration_verticalCotensor",
+            "hasLiftingProperty_verticalPushoutProduct",
+            "verticalFace",
+            "anodyneEndpoint",
+            "hasLiftingProperty_verticalEndpointPushoutProduct",
+            "liftFaces",
+            "exists_relativeVerticalHomotopyLift"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/VerticalSides.lean",
+          "decls": [
+            "verticalSides",
+            "verticalSidesInclusion",
+            "verticalSide",
+            "verticalSide_inclusion",
+            "verticalSide_fst",
+            "verticalSide_whiskerRight",
+            "verticalSide_hom_ext",
+            "verticalSideCylinder",
+            "verticalSideCylinder_zero",
+            "verticalSideCylinder_one",
+            "verticalSideCylinder_hom_ext"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge.lean",
           "decls": []
         },
@@ -14927,6 +15166,32 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/DisplayGluing.lean",
+          "decls": [
+            "discrete",
+            "zero",
+            "X",
+            "Y",
+            "E",
+            "F",
+            "j",
+            "p",
+            "q",
+            "c",
+            "square",
+            "T",
+            "aBad",
+            "aBase",
+            "aBad_base",
+            "testPoint",
+            "back",
+            "back_proj",
+            "aBad_incompatible",
+            "generator",
+            "A"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/Fibers.lean",
           "decls": [
             "constSpace",
@@ -14938,6 +15203,93 @@
             "squareSpace",
             "degreeZero",
             "fibers"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/GeneratorExtension.lean",
+          "decls": [
+            "κ",
+            "μ",
+            "ambientBound",
+            "generator",
+            "j",
+            "X",
+            "Y",
+            "hj",
+            "walkingIso",
+            "p",
+            "productFiber",
+            "fiberVertices",
+            "display",
+            "oldSection",
+            "oldSection_proj",
+            "walkingIsoExtension",
+            "rejectsIdentity",
+            "table",
+            "walkingIsoCode"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/GeneratorTransport.lean",
+          "decls": [
+            "square",
+            "J",
+            "horizontal",
+            "resetY",
+            "moves",
+            "identityReedy",
+            "zigzag",
+            "reset_moves",
+            "interval",
+            "fiber",
+            "fibrant",
+            "base",
+            "p"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/GluingBound.lean",
+          "decls": [
+            "generator",
+            "identity",
+            "A",
+            "discrete",
+            "twoPoints",
+            "j",
+            "p",
+            "q",
+            "c",
+            "square",
+            "glued",
+            "finiteFibersSmall",
+            "retained"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/GluingUniversal.lean",
+          "decls": [
+            "discrete",
+            "zero",
+            "Point",
+            "T",
+            "constant",
+            "j",
+            "p",
+            "q",
+            "c",
+            "square",
+            "oldLift",
+            "oldLift_p",
+            "testPair",
+            "oldPoint",
+            "oldPoint_fst",
+            "oldPoint_snd",
+            "testPair_restrict",
+            "equivAt",
+            "imageAtOld",
+            "imageAtOld_include",
+            "wrongOld",
+            "distinctImages"
           ]
         },
         {
@@ -14958,15 +15310,24 @@
         {
           "path": "external/rzk-lean-core/Bridge/tests/OrdinalHierarchy.lean",
           "decls": [
-            "nextBound",
-            "upper",
             "ambient",
-            "size",
-            "gap",
             "stack",
             "lt",
             "small",
-            "unitTable"
+            "unitTable",
+            "boolProjection",
+            "boolFiberCard",
+            "boolDisplay",
+            "boolCharts",
+            "boolTable",
+            "boolType",
+            "boolType_small",
+            "boolCode",
+            "liftMap",
+            "bool_classifies",
+            "lift_classifies",
+            "lower",
+            "lowerProjection"
           ]
         },
         {
@@ -15011,8 +15372,51 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/TransportCorrection.lean",
+          "decls": [
+            "generator",
+            "X",
+            "g",
+            "B",
+            "i",
+            "x",
+            "horizontal",
+            "boundaryVertex",
+            "reset_moves",
+            "proposed",
+            "proposed_fails"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/TransportTargets.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/VerticalLifting.lean",
+          "decls": [
+            "discrete",
+            "twoPoints",
+            "onePoint",
+            "emptySpace",
+            "zero",
+            "emptyIsInitial",
+            "emptyInclusion",
+            "oneInclusion",
+            "groupoidInterval",
+            "fiber",
+            "fiberReedy",
+            "total",
+            "projection",
+            "projectionReedy",
+            "fiberPathAtZero",
+            "fiberPath",
+            "basePath",
+            "prescribed",
+            "endpointValue",
+            "vertexValue",
+            "endpointVertex",
+            "liftConcrete"
+          ]
         },
         {
           "path": "external/rzk-lean-core/RzkCore/AdaptReplay.lean",
@@ -16631,15 +17035,51 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/ShapePointReplay.lean",
+          "decls": [
+            "Request",
+            "limits",
+            "emptyFootprint",
+            "append",
+            "combine",
+            "FiberValid",
+            "replayFiber",
+            "replayComparison",
+            "checkSlots",
+            "ledger",
+            "ledger_inj",
+            "atBounds",
+            "checkLedger",
+            "run",
+            "ledger_checked",
+            "run_exact",
+            "run_supported",
+            "checkSlots_sound",
+            "limits_atKey",
+            "run_sound",
+            "closed",
+            "closed_combine",
+            "closed_replay",
+            "closed_fiber",
+            "closed_comparison",
+            "run_closed_iff"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/ShapePoints.lean",
           "decls": [
             "Comparison",
             "functionType",
+            "termEqJudgment",
             "checkFiber",
             "verify",
             "Valid",
             "verify_sound",
-            "Valid.typed"
+            "Valid.typed",
+            "Valid.checkedContext",
+            "Valid.leftMap",
+            "Valid.rightMap",
+            "Valid.termEq_of_samePoint"
           ]
         },
         {
@@ -20308,6 +20748,82 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/full-verify/ShapePointParameters.lean",
+          "decls": [
+            "i",
+            "j",
+            "F",
+            "Γ",
+            "parameter",
+            "c",
+            "L",
+            "empty",
+            "used",
+            "base",
+            "context",
+            "typed",
+            "formation",
+            "converted",
+            "formed",
+            "accepts",
+            "direct",
+            "both",
+            "valid"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ShapePointReplay.lean",
+          "decls": [
+            "L",
+            "core",
+            "conversion",
+            "base",
+            "unitType",
+            "unit",
+            "i",
+            "j",
+            "diagonal",
+            "moving",
+            "face",
+            "fiber",
+            "product",
+            "Γ",
+            "formFiber",
+            "context",
+            "functionProof",
+            "forward",
+            "backward",
+            "fiberProof",
+            "declaration",
+            "useOf",
+            "ref",
+            "submit",
+            "function",
+            "overlap",
+            "functionOnly",
+            "inputs",
+            "optionGuard",
+            "inputsAccepted",
+            "prior",
+            "beforeOverlap",
+            "checked",
+            "comparison",
+            "fiberGoal",
+            "request",
+            "check",
+            "ledgers",
+            "valid",
+            "firstFunctionSlot",
+            "withoutClaimedConversion",
+            "inline",
+            "omitted",
+            "reverseFiber",
+            "closed",
+            "emptyRequest",
+            "constant"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/full-verify/ShapePoints.lean",
           "decls": [
             "L",
@@ -20325,6 +20841,13 @@
             "ordered",
             "endpoint",
             "pointEquation",
+            "diagonalValid",
+            "diagonalPointsDiffer",
+            "samePoint",
+            "congrAtLeft",
+            "constantLambda",
+            "betaAt",
+            "constantEquality",
             "face",
             "fiber",
             "hT",
