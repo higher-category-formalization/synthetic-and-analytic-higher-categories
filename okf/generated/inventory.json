@@ -2715,8 +2715,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 533,
-      "lean_decl_count": 5300,
+      "lean_file_count": 536,
+      "lean_decl_count": 5348,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4593,6 +4593,56 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalConeRestriction.lean",
+          "decls": [
+            "constant_eq",
+            "restrictedFamily_id",
+            "restrictedFamily_comp",
+            "restrictCone",
+            "restrictCocone",
+            "restrictCone_id",
+            "restrictCocone_id",
+            "restrictCone_comp",
+            "restrictCocone_comp",
+            "IsLimit",
+            "IsColimit",
+            "IsInitial",
+            "IsFinal",
+            "isLimit_family_iso",
+            "isColimit_family_iso",
+            "isInitial_id",
+            "isFinal_id",
+            "isLimit_restrictCone_comp_iff",
+            "isColimit_restrictCocone_comp_iff",
+            "IsInitial.comp",
+            "IsFinal.comp",
+            "IsInitial.of_comp",
+            "IsFinal.of_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalDiagramRestriction.lean",
+          "decls": [
+            "diagrams",
+            "restriction",
+            "homEquiv_comp",
+            "restriction_evaluate",
+            "restriction_id",
+            "restriction_comp",
+            "terminalIso",
+            "terminalIso_hom",
+            "terminalIso_inv",
+            "constant",
+            "constant_evaluate",
+            "constant_restriction",
+            "restriction₂",
+            "powerFunctor_obj_restriction",
+            "constant₂",
+            "constant_restriction₂",
+            "restrictedBase₂"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean",
           "decls": [
             "pushoutProductRangeIso",
@@ -6277,6 +6327,19 @@
             "quotientWordClass",
             "quotientComp_wordClass",
             "enrichedWordSimplicialQuotientComp_assoc"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientCategory.lean",
+          "decls": [
+            "enrichedWordQuotientCategory",
+            "enrichedWordQuotientCategory_hom",
+            "enrichedWordQuotientCategory_id",
+            "enrichedWordQuotientCategory_comp",
+            "oldEnrichedHomToWordQuotientCategory",
+            "oldEnrichedHomToWordQuotientCategory_obj",
+            "oldEnrichedHomToWordQuotientCategory_map",
+            "mono_oldEnrichedHomToWordQuotientCategory_map"
           ]
         },
         {
