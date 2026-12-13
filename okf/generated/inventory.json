@@ -2040,8 +2040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 504,
-      "lean_decl_count": 4899,
+      "lean_file_count": 505,
+      "lean_decl_count": 4906,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5726,6 +5726,18 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryEdges.lean",
           "decls": [
             "exists_edge_of_homotopyCategory_hom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryProducts.lean",
+          "decls": [
+            "projectionFunctor",
+            "projectionFunctor_obj_apply",
+            "projectionFunctor_map_apply",
+            "simplex_bijective",
+            "projectionFunctor_obj_bijective",
+            "compStruct_id_of_homMk_eq",
+            "projectionFunctor_map_bijective"
           ]
         },
         {
