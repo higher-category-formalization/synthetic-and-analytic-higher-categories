@@ -2548,8 +2548,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 523,
-      "lean_decl_count": 5167,
+      "lean_file_count": 524,
+      "lean_decl_count": 5180,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5894,6 +5894,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordConcatenationLeftReduction.lean",
+          "decls": [
+            "concatLeftIndex",
+            "concatLeftIndex_succ",
+            "wordLengthTransport",
+            "wordLengthTransport_slot",
+            "wordLengthTransport_append",
+            "concatPositiveLeftWord",
+            "concatPositiveLeftWord_slot",
+            "concatPositiveLeftWord_app_append",
+            "concatRestrictedLeftWord",
+            "concatRestrictedLeftWord_ι",
+            "reduceEnrichedWordSlot_concat_left_app",
+            "reduceEnrichedWordSlot_concat_left"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean",
           "decls": [
             "twoRestrictedSlots",
@@ -5907,6 +5924,7 @@
             "appendAt_last_mem",
             "split_appendAt",
             "reduceAt_append_earlier",
+            "reduceEnrichedWordSlot_app_append_castSucc",
             "reduceAt_append_last",
             "reduceAt_congr",
             "reduceTwiceAt",
