@@ -14741,8 +14741,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 247,
-      "lean_decl_count": 6179,
+      "lean_file_count": 252,
+      "lean_decl_count": 6297,
       "rzk_files": [],
       "lean_files": [
         {
@@ -16082,6 +16082,15 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/FixedGuards.lean",
+          "decls": [
+            "shapeDeclaration_guard",
+            "shapePoint_guard",
+            "shapeMatch_guard",
+            "pathLaw_guard"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/FullVerify.lean",
           "decls": [
             "Rule",
@@ -16442,6 +16451,30 @@
             "project_typed",
             "directed_replay",
             "directed_cover"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/LevelTrace.lean",
+          "decls": [
+            "Visit",
+            "Report",
+            "Report.levels",
+            "Report.height",
+            "observe",
+            "children",
+            "audit",
+            "Traversal",
+            "Forest",
+            "replay_traversal",
+            "premises_forest",
+            "checked",
+            "traversal_checked",
+            "audit_isSome",
+            "exact_replay",
+            "derive",
+            "allows",
+            "Report.height_le_iff",
+            "height_le"
           ]
         },
         {
@@ -17379,6 +17412,25 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/RuleGuards.lean",
+          "decls": [
+            "localLevels",
+            "guards",
+            "childGuards",
+            "inspect",
+            "conversion_checks",
+            "core_checks",
+            "checkLevel_iff",
+            "plan_checks",
+            "Traversal.guard_checks",
+            "inspect_isSome",
+            "inspect_exact",
+            "inspect_allows",
+            "inspect_height_le",
+            "inspect_height_iff"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/Scope.lean",
           "decls": [
             "Expr.checkScope",
@@ -17858,6 +17910,7 @@
             "weakenClosed",
             "binary",
             "compile",
+            "binary_levels",
             "Step",
             "Fact",
             "Failure",
@@ -20007,6 +20060,50 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/full-verify/LevelTrace.lean",
+          "decls": [
+            "Γ",
+            "limits",
+            "one",
+            "higher",
+            "U₀",
+            "coercion",
+            "castGoal",
+            "subGoal",
+            "formGoal",
+            "argGoal",
+            "comparisonGoal",
+            "castRule",
+            "core",
+            "base",
+            "form",
+            "argumentProof",
+            "reflType",
+            "subtype",
+            "inlineSubtype",
+            "decl",
+            "useOf",
+            "ref",
+            "submit",
+            "argument",
+            "formation",
+            "prior",
+            "inlineAudit",
+            "inlineReport",
+            "inlineLevels",
+            "client",
+            "checkCast",
+            "repeatedAudit",
+            "hyp",
+            "hypRef",
+            "clientOfHyp",
+            "hypComparison",
+            "unitGoal",
+            "unitIntro",
+            "unitAudit"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/full-verify/Locked.lean",
           "decls": [
             "L",
@@ -21089,6 +21186,51 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/full-verify/RuleGuards.lean",
+          "decls": [
+            "Γ",
+            "limits",
+            "core",
+            "base",
+            "unitGoal",
+            "unitIntro",
+            "unitForm",
+            "unitReport",
+            "etaGoal",
+            "eta",
+            "etaReport",
+            "namedUnit",
+            "unitUse",
+            "cited",
+            "withPrior",
+            "citedReport",
+            "symbolic",
+            "a",
+            "b",
+            "l",
+            "k",
+            "result",
+            "A",
+            "B",
+            "formA",
+            "extend",
+            "formB",
+            "inputs",
+            "piGoal",
+            "sigmaGoal",
+            "piProof",
+            "sigmaProof",
+            "symbolicGuards",
+            "binaryLevels",
+            "T",
+            "encoded",
+            "raisedMember",
+            "decoded",
+            "raisedType",
+            "lifted"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/full-verify/Shape.lean",
           "decls": [
             "Γ",
@@ -21126,7 +21268,8 @@
             "inner",
             "underGuard",
             "nested",
-            "low"
+            "low",
+            "cutProof"
           ]
         },
         {
