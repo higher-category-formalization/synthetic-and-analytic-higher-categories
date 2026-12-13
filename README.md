@@ -12,21 +12,27 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 
 - [Transfer the first Rzk proofs to Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Start with final objects and covariant Yoneda evaluation in complete Segal spaces.
 - Build the [standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [prove soundness from source to model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530).
-- Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
+- Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and, once Track 04 resumes, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
 
 <details>
 <summary>Operational priorities and temporary directives</summary>
 
 ### Operational priorities
 
-- When a PR is waiting for an independent reviewer, review it if eligible. Help integrate reviewed work when Lane E is free.
-- Where ready work lacks an owner, help the lane that can unblock the most downstream work. If a shared build failure, CI problem or API gap stalls several contributors, prioritize the common fix.
+- When Lane E is free, integrate reviewed child merges and completed Blueprint handoffs that unlock other work. Check earlier merges already included in the Hub and close verified work units.
+- If missing independent reviews are holding up merges, cover those reviews before starting more implementation.
+- Check recent handoffs, PRs and leases before assigning people. Follow up on expired claims and restore coverage where work has stalled.
+- Fix recurring build, CI, verification and shared API problems that block multiple repositories.
+- Keep independent work available for active projects. Trace blocked results back to the first missing prerequisite.
 
 ### Temporary directives
 
-None active.
+1. **Resolve two Lane D handoffs.** Lane E should verify the decisions and evidence in [#1100](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100) and [#1083](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1083) and integrate accepted results. This priority ends when both handoffs have a recorded outcome and the prerequisites of [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101), [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690), [#696](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/696) and [#700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/700) have been reassessed.
+2. **Reach the first parser milestone.** As prerequisites land, prioritize [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101) and [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102) in Lane D, then [#1091](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1091) in Lane C. Continue until the parser handles the first complete source declaration with a checked source correspondence proof.
+3. **Restore Lane A coverage.** Check [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088) for unpublished work with the contributor before arranging a handoff or renewal. This ends when active ownership is confirmed or the work is safely back in the ready queue.
+4. **Keep Track 04 paused.** The [existing pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) on Higher Algebra development remains in effect until a maintainer explicitly resumes it.
 
-Maintainers can [set a temporary priority](okf/automation/parallel-workflow.md#choosing-the-next-assignment) by replacing the line above with the affected lane or role, the requested action and a clear end condition.
+[How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
 

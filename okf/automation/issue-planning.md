@@ -1,7 +1,7 @@
 ---
 type: workflow
 title: Planning the Main Blueprint and Cross-Lane Issues
-description: How Dot selects a mathematical goal, identifies missing prerequisites, and issues work across mathematics, type theory, and proof checking.
+description: How a planner selects a mathematical goal, identifies missing prerequisites, and issues work across mathematics, type theory, and proof checking.
 tags:
   - automation
   - blueprint
@@ -17,7 +17,7 @@ Apply [the current Hub priorities](parallel-workflow.md#choosing-the-next-assign
 
 Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
 
-| What Dot finds | What Dot drafts on the Hub | Who carries it forward |
+| What the planner finds | What the planner drafts on the Hub | Who carries it forward |
 |---|---|---|
 | A project goal lacks a milestone with a checkable conclusion, or a cross-track dependency is unclear | A `kind:work-unit` / `lane:blueprint` Issue under the relevant track. Name the target OKF section and include a draft conclusion, source, model and hypotheses, immediate dependencies, consuming tracks and evidence that would establish completion. Identify the specific question if a field is unresolved. | D checks the sources and declarations and drafts the capstone or model/hypotheses change. E integrates the Hub update. |
 | An existing milestone already specifies the result | One Issue per missing, independently reviewable result in its owning repository. Link the milestone, prerequisites and the downstream proof step. Mark a unit ready when its direct prerequisites are available. | A owns synthetic Rzk proofs, B owns analytic Lean mathematics, C owns core judgments, checking and semantics. Independent branches can proceed together. |
@@ -50,7 +50,9 @@ These are planning examples from the five proposal bodies. Re-read the live prop
 | [#9 Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9), CIS-1 through CIS-4 | Inner anodyne maps, joins/slices, cofinality, fibrations, Kan extensions and localization in quasicategories. | Route the common Theorem A statement through [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2). Identify the precise extra result before issuing work on Cisinski's proof route or calculus of fractions. |
 | [#10 Martini–Wolf / Weinberger](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/10), MW-1 through MW-4 | Synthetic Yoneda, cartesian and two-sided fibrations, pointwise Kan extensions, universes and presentability. | Internal Yoneda requires a specified ambient ∞-topos and the appropriate change-of-base behavior. MW-4 requires an interpretation in that setting. A single external CSS model supplies a different conclusion. |
 
-## Decision procedure for Dot
+## Decision procedure for planners
+
+Any participant working as a planner can use this procedure, including scheduled Dot runs. Check the current priorities again at handoff before selecting the next assignment.
 
 1. **Select a consumer.** Start with an active Blueprint milestone, an explicitly requested target, or a milestone of an accepted proposal. Record its link, theorem or rule, model and intended use. Review other proposals for consumers of the same result. A starter prompt and an open proposal are evidence of interest; use a recorded decision or an explicit instruction as evidence of adoption. A shared dependency can already be justified by an active Blueprint milestone.
 2. **Choose a proof route.** Work backwards from the intended conclusion. For each immediate prerequisite write “the proof uses X to establish Y” with a source section, theorem or declaration. Distinguish required premises, alternative proofs and optional applications. Split model-specific statements when they need different hypotheses. If the chain is circular, expose the missing independent basis or compare routes as a Lane D task.

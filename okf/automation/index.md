@@ -23,7 +23,7 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 
 ## Documents
 
-- [Planning the Main Blueprint and Cross-Lane Issues](issue-planning.md) — Dot's rules for drafting milestones, assigning prerequisites across lanes, and tracking shared book and paper dependencies.
+- [Planning the Main Blueprint and Cross-Lane Issues](issue-planning.md) — The planner’s rules for drafting milestones, assigning prerequisites across lanes, and tracking shared book and paper dependencies.
 - [Copy-Paste LLM Prompts (Issue Worker, Reviewer, Integrator, Intake & Scout)](prompts.md) — Canonical English prompt templates for launching agents, human-to-issue intake, and literature scouting.
 - [Parallel Multi-Lane Workflow & GitHub Issues Protocol](parallel-workflow.md) — Lanes A–E, issue labels, claim/lease rules, worktree isolation, and the 6-step Work Unit lifecycle.
 - [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) — Independent reviewer persona, 5 adversarial attack vectors, non-trivial witness checks, verdicts, and human escalation criteria.

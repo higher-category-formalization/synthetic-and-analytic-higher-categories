@@ -24,7 +24,7 @@ For autonomous Issue creation, use [Planning the Main Blueprint and Cross-Lane I
 
 ## Ongoing participation
 
-Use the [Hub README launcher](../../README.md#contribute-with-an-ai-agent) for ongoing work. All roles follow [assignment selection](parallel-workflow.md#choosing-the-next-assignment). Read the latest remote Hub goals at startup, before each assignment, after completion or handoff and during prolonged blocks. Keep user-specified parameters fixed. With automatic scope, choose the role and lane that best serve current priorities.
+Use the [Hub README launcher](../../README.md#contribute-with-an-ai-agent) for ongoing work. All roles follow [assignment selection](parallel-workflow.md#choosing-the-next-assignment). Read the latest remote Hub goals at startup, before each assignment, after completion or handoff and during prolonged blocks. Keep user-specified parameters fixed. Choose roles within your subject focus. Only explicit user limits or the scope of a standalone or scheduled run fix the assignment beyond a handoff.
 
 Use §1 for implementation and engineering, §4 for a fresh independent review, §5 for serial integration and §8 for planning. After a role's handoff, return to assignment selection if running continuously. Standalone prompts and scheduled runs keep their own scope and stopping conditions. Preserve the maintainer-written goals during routine README updates.
 
@@ -33,10 +33,10 @@ Use §1 for implementation and engineering, §4 for a fresh independent review, 
 Use this launcher for any production lane. Optionally supply a Hub issue number or lane. Sections 4 and 5 are separate responsibilities. Sections 6 and 7 are on demand. Keep the existing Dot section numbers for scheduled runs.
 
 ```text
-Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise and stop. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
+Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Lane E and planning. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
 ```
 
-For a PR-only assignment stop at review handoff. For repeated runs, recheck the live queue after each unit. Route missing work to the [planner](issue-planning.md). Never infer approval to resume a paused project from a ready label.
+For a PR-only assignment stop at review handoff. For repeated runs, recheck the live queue and priorities after each unit or safe handoff. Release your lease before changing roles. Route missing work to the [planner](issue-planning.md). Never infer approval to resume a paused project from a ready label.
 
 ---
 
@@ -53,7 +53,7 @@ Read okf/automation/adversarial-review.md and okf/automation/verification-gates.
 ## 5. Lane E Integrator (Serial Hub Sync)
 
 ```text
-Read AGENTS.md and okf/automation/parallel-workflow.md (Section 4: Integrator Lifecycle). Verify the Lane C reports required by adversarial-review.md §4 on each merged Lane C PR head. Pull latest hub `origin/main` first, then check all mounted submodules under `external/` against their remote `main` branches and fast-forward merged child-repo work. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (do not hand-copy individual lemmas into OKF). Update `okf/blueprint/*.md` only for capstone theorems, milestone status changes, or Model/Hypotheses correspondence diffs, append a 1-line milestone entry to `okf/log.md`, verify `python scripts/check_okf.py` passes with zero errors, commit and push hub `main`, and close the corresponding completed `kind:work-unit` GitHub Issues (`status:done`).
+Read AGENTS.md and follow okf/automation/parallel-workflow.md §4. Acquire the Hub-wide serial integration role for eligible handoffs. Check independent reviews, including Lane C §4 reports. Start from latest Hub main, integrate reviewed merges or Blueprint decisions, refresh inventory, verify OKF and merge through a Hub PR. Reconcile completed work units, reassess direct dependents and release the lease. Return to assignment selection in continuous mode.
 ```
 
 ---
@@ -86,6 +86,8 @@ Read AGENTS.md, okf/org/repository-topology.md, okf/blueprint/index.md, okf/open
 
 ## 8. Dot planner for the main Blueprint and cross-lane Issues
 
+Any agent assigned to planning may use this prompt.
+
 ```text
 Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md and okf/automation/issue-planning.md. Review long-term trackers including #29, #30, #31, #530, #580 and #1090 and their latest handoffs. Respect explicit pauses even when a released unit still carries status:ready.
 
@@ -93,7 +95,7 @@ For each unfinished milestone in scope, identify the next mathematical result, i
 
 Where an active milestone has an executable next step but no matching work, open a non-overlapping unit with verified prerequisites on the target base. Use Lane D for a bounded source or model question, A (Rzk), B (analytic Lean) or C (core and semantics) for formalization and E for serial integration. Report the evidence, Issues created or reused, and remaining blockers. Zero new Issues is valid.
 
-Keep section-by-section coverage of adopted sources, including results outside capstone chains. Stop at the Issue handoff.
+Keep section-by-section coverage of adopted sources, including results outside capstone chains. End a standalone or scheduled planning run at the Issue handoff. For continuous participation, return to assignment selection.
 ```
 
 ---
