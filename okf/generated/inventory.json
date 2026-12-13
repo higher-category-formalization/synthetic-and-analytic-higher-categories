@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 135,
-      "lean_decl_count": 1449,
+      "lean_file_count": 137,
+      "lean_decl_count": 1455,
       "rzk_files": [],
       "lean_files": [
         {
@@ -605,6 +605,32 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedHomotopyExtension.lean",
+          "decls": [
+            "zero_anodyne",
+            "realized_prism_extension",
+            "homeo_zero",
+            "realized_mono_hep",
+            "extend_into_contractible"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedPrism.lean",
+          "decls": [
+            "intervalHomeo",
+            "endpoint",
+            "endpointInclusion",
+            "endpointMap",
+            "intervalHomeo_endpointMap",
+            "homeo",
+            "homeo_apply",
+            "face",
+            "homeo_face",
+            "homeo_naturality",
+            "homeo_endpointInclusion_whiskerRight"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedStandardProducts.lean",
           "decls": [
             "realizationPoint",
@@ -963,13 +989,8 @@
           "decls": [
             "simplicialCube",
             "cubeCons",
-            "intervalHomeo",
             "simplicialCubeHomeo",
             "simplicialCubeHomeo_succ",
-            "endpoint",
-            "endpointInclusion",
-            "endpointMap",
-            "intervalHomeo_endpointMap",
             "cubeFace",
             "cubeFace_zero",
             "cubeFace_succ",
@@ -982,11 +1003,6 @@
             "homEquiv_constEvaluation",
             "singularEvaluationCounit_genLoop_surjective",
             "singularEvaluationCounit_homotopyGroupMap_surjective",
-            "prismHomeo",
-            "prismHomeo_apply",
-            "prismEndpoint",
-            "prismHomeo_endpoint",
-            "prismHomeo_naturality",
             "singularEvaluationCounit_represented_kernel"
           ]
         },
