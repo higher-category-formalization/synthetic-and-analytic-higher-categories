@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 162,
-      "lean_decl_count": 2012,
+      "lean_decl_count": 2014,
       "rzk_files": [],
       "lean_files": [
         {
@@ -510,6 +510,7 @@
             "homotopyGroupMap_equivOfPath",
             "homotopyGroupMap_surjective_iff_of_path",
             "homotopyGroupMap_injective_iff_of_path",
+            "IsWeakHomotopyEquivalence.comp_right_iff",
             "homotopyPointPath",
             "homotopyGroupMap_homotopy",
             "weakHomotopyEquivalence_iff_of_homotopy",
@@ -1910,7 +1911,8 @@
             "coherentNerveRightMappingIso_hom",
             "coherentNerveRightMappingIso_naturality",
             "coherentNerveRightMappingIsoOfObjects",
-            "coherentNerveRightMappingComposite_geometricWeakEquivalence"
+            "coherentNerveRightMappingComposite_geometricWeakEquivalence",
+            "coherentNerveCounit_geometricWeakEquivalence_iff_rightMappingComparison"
           ]
         },
         {
