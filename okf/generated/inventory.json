@@ -2833,8 +2833,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 551,
-      "lean_decl_count": 5501,
+      "lean_file_count": 555,
+      "lean_decl_count": 5524,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4250,6 +4250,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean",
+          "decls": [
+            "mapArrow_obj_injective",
+            "genericArrowPasting_isSmothering",
+            "exists_genericArrowPasting_obj",
+            "exists_genericArrowPasting_lift",
+            "isIso_of_genericArrowPasting_endpoints"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/Basic.lean",
           "decls": [
             "InfinityCosmos"
@@ -4597,6 +4607,22 @@
             "twoCellEquiv_whiskerLeft_genericArrow",
             "genericArrow",
             "twoCellEquiv_whiskerLeft_genericArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/GenericArrowComparison.lean",
+          "decls": [
+            "genericArrowPasting",
+            "genericArrowPasting_obj",
+            "genericArrowPasting_map_left",
+            "genericArrowPasting_map_right",
+            "homIso_hom_comp_arrowEndpoint",
+            "evaluatedEdge_edge_eq_familyEdge_edge",
+            "arrow_mk_homMk_eq_of_edge_eq",
+            "standardComparison_obj",
+            "postcomp_comp_homFunctor_eq_endpoint",
+            "genericArrowPasting_comp_mapArrow",
+            "genericArrowPasting_comp_mapArrow"
           ]
         },
         {
@@ -6524,6 +6550,14 @@
             "enrichedWordCoconeGenerator_target",
             "enrichedWordCoconeGenerator",
             "enrichedWordCoconeGenerator_attaching"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationComposition.lean",
+          "decls": [
+            "evaluateEnrichedWord_concat",
+            "evaluateEnrichedWordSimplicialQuotient_comp",
+            "evaluateEnrichedWordCoconeQuotient_comp"
           ]
         },
         {
@@ -10161,6 +10195,15 @@
             "smoothMaps_terminal_from",
             "smoothMaps_prod_snd",
             "smoothMaps_prod_fst"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmotheringFibers.lean",
+          "decls": [
+            "fiber_nonempty",
+            "fiber_isGroupoid",
+            "fiber_nonempty_iso",
+            "fiber_isConnected"
           ]
         },
         {
