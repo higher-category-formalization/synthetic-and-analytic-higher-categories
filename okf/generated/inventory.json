@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 125,
-      "lean_decl_count": 1307,
+      "lean_file_count": 127,
+      "lean_decl_count": 1318,
       "rzk_files": [],
       "lean_files": [
         {
@@ -628,6 +628,22 @@
             "IsFullyFaithful",
             "isFullyFaithful_iff",
             "IsFullyFaithful.bijective_mapπ₀"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEnrichment.lean",
+          "decls": [
+            "bijective_of_pointwise",
+            "components_tensor",
+            "realizedTensor_homotopyGroup_bijective",
+            "bijective_of_projections",
+            "simplicialGeometricWeakEquivalences_tensor",
+            "SimplicialGeometricHomotopyCategory",
+            "toSimplicialGeometricHomotopyCategory",
+            "simplicialGeometricHomotopyEnrichment",
+            "simplicialGeometricHomotopyFunctor",
+            "simplicialGeometricHomotopyFunctor_map",
+            "SimplicialFunctor.isFullyFaithful_iff_geometric"
           ]
         },
         {
@@ -1811,6 +1827,10 @@
             "label",
             "collapse"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimplicialGeometricEnrichment.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/SimplicialJoin.lean",

@@ -953,3 +953,7 @@ updated: "2026-12-13"
 ## 2026-12-13 — Quasicategory cofinality
 
 - Proved Quillen’s Theorem A and its dual, including preservation and reflection of colimit cocones and limit cones under the corresponding restrictions in [Lean #509](https://github.com/higher-category-formalization/lean-formalizations/pull/509) for [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2).
+
+## 2026-12-13 — Geometric simplicial enrichment
+
+- Proved product stability of geometric simplicial weak equivalences and constructed the H-enriched action of simplicial functors in [Book #125](https://github.com/higher-category-formalization/higher-topos-theory/pull/125) for [#1072](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1072).
