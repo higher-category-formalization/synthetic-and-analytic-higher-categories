@@ -2831,8 +2831,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 547,
-      "lean_decl_count": 5472,
+      "lean_file_count": 551,
+      "lean_decl_count": 5501,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4579,6 +4579,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/GenericArrow.lean",
+          "decls": [
+            "intervalEndpoint",
+            "homEquiv_id_eq_eval",
+            "eHomEquiv_comp_eq",
+            "eval_app_interval_vertex",
+            "homEquiv_app_interval_vertex",
+            "genericArrowEdge",
+            "genericArrowEdge_edge",
+            "familyEdge",
+            "familyEdge_edge",
+            "genericArrow",
+            "twoCellEquiv_genericArrow",
+            "twoCellEquiv_whiskerLeft_genericArrow",
+            "genericArrow",
+            "twoCellEquiv_whiskerLeft_genericArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean",
           "decls": [
             "monoidal_map_braiding",
@@ -5273,6 +5292,13 @@
             "unitHomEquiv_curry'_evaluatedEdge",
             "exists_edge_of_comparison_hom",
             "comparison_full"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ArrowHomotopySmothering.lean",
+          "decls": [
+            "comparison_reflectsIsomorphisms",
+            "comparison_isSmothering"
           ]
         },
         {
@@ -6581,6 +6607,16 @@
             "enrichedWordSimplicialQuotientComp",
             "enrichedWordSimplicialQuotientComp_words",
             "enrichedWordSimplicialQuotientComp_old"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientEvaluation.lean",
+          "decls": [
+            "evaluateEnrichedWordSimplicialQuotient",
+            "wordOfLengthToSimplicialQuotient_evaluate",
+            "oldHomToSimplicialWordQuotient_evaluate",
+            "enrichedWordQuotientGeneratorMap_evaluate",
+            "evaluateEnrichedWordCoconeQuotient"
           ]
         },
         {
@@ -8697,6 +8733,19 @@
             "prismCorner_fst",
             "exists_extension_preserving_vertex_fillers",
             "exists_extension"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointwiseIsomorphisms.lean",
+          "decls": [
+            "evaluation",
+            "restrict_uncurry",
+            "invStruct_of_isIso_homMk",
+            "exists_horn_extension",
+            "firstOuterHornInitialEdge_zero",
+            "exists_leftInverseTriangle",
+            "isIso_homMk_iff",
+            "isIso_iff"
           ]
         },
         {
