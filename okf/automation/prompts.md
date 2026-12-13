@@ -9,7 +9,7 @@ tags:
   - orchestrator
   - adversarial-review
   - book-proposals
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 # Copy-Paste LLM Prompts
@@ -21,6 +21,12 @@ See also: [Parallel Multi-Lane Workflow](parallel-workflow.md) · [Adversarial S
 For autonomous Issue creation, use [Planning the Main Blueprint and Cross-Lane Issues](issue-planning.md). Apply it whenever a prompt below calls for new Issues. Suggested batch sizes describe possible output when enough distinct, justified tasks exist.
 
 ---
+
+## Ongoing participation
+
+Use the [Hub README launcher](../../README.md#contribute-with-an-ai-agent) for ongoing work. All roles follow [assignment selection](parallel-workflow.md#choosing-the-next-assignment). Read the latest remote Hub goals at startup, before each assignment, after completion or handoff and during prolonged blocks. Keep user-specified parameters fixed. With automatic scope, choose the role and lane that best serve current priorities.
+
+Use §1 for implementation and engineering, §4 for a fresh independent review, §5 for serial integration and §8 for planning. After a role's handoff, return to assignment selection if running continuously. Standalone prompts and scheduled runs keep their own scope and stopping conditions. Preserve the maintainer-written goals during routine README updates.
 
 ## 1. Worker — Run one Hub Issue
 
