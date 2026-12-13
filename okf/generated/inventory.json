@@ -2772,8 +2772,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 540,
-      "lean_decl_count": 5384,
+      "lean_file_count": 544,
+      "lean_decl_count": 5452,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4729,6 +4729,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean",
+          "decls": [
+            "squareImageBase",
+            "rightFactor_square",
+            "leftFactor_square",
+            "reflectRightOfFullyFaithfulSquare",
+            "reflectLeftOfFullyFaithfulSquare",
+            "powerMap",
+            "powerMap₂",
+            "constant_powerMap",
+            "constant_powerMap₂",
+            "imageBase",
+            "mapCone",
+            "mapCocone",
+            "isLimit_of_mapCone",
+            "isColimit_of_mapCocone"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalPowerFullyFaithful.lean",
           "decls": [
             "map_postcompose",
@@ -5168,6 +5187,23 @@
             "sliceProjection",
             "sliceRight",
             "exists_strictSliceAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ArrowHomotopyComparison.lean",
+          "decls": [
+            "intervalEdge",
+            "evaluatedEdge",
+            "evaluatedEdge_edge",
+            "evaluatedEdge_edge_uncurry",
+            "square",
+            "evaluatedEdge_naturality",
+            "comparison",
+            "comparison_obj_mk",
+            "comparison_map_left",
+            "comparison_map_right",
+            "arrow_mk_homMk_eq_of_edge_eq",
+            "comparison_obj_surjective"
           ]
         },
         {
@@ -6378,6 +6414,19 @@
             "reduceTwiceAt_comm_last",
             "reduceTwiceAt_comm",
             "reduceEnrichedWordSlot_comm"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluation.lean",
+          "decls": [
+            "evaluateEnrichedWord",
+            "evaluateEnrichedWord_zero",
+            "evaluateEnrichedWord_append",
+            "evaluateEnrichedWord_app_generator",
+            "enrichedWordCoconeGenerator_source",
+            "enrichedWordCoconeGenerator_target",
+            "enrichedWordCoconeGenerator",
+            "enrichedWordCoconeGenerator_attaching"
           ]
         },
         {
@@ -9867,6 +9916,45 @@
             "comparisonEquivalence_coproduct",
             "comparisonEquivalence_skeleton",
             "categoricalEquivalences_simplicialPullbackComparison_iff_simplex_tests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSquareGluing.lean",
+          "decls": [
+            "triangle10",
+            "triangle01",
+            "diagonal",
+            "δ₁_triangle10",
+            "δ₁_triangle01",
+            "vertexSum",
+            "coordinates",
+            "sumSimplex",
+            "triangle10_app_apply",
+            "triangle01_app_apply",
+            "vertexSum_coordinates",
+            "coordinates_of_vertexSum",
+            "coordinates_ordered",
+            "comparable",
+            "triangle10_sumSimplex",
+            "triangle01_sumSimplex",
+            "range_sup",
+            "range_inf",
+            "triangle10_mono",
+            "triangle01_mono",
+            "isPushout",
+            "glue",
+            "triangle10_glue",
+            "triangle01_glue",
+            "glue_unique",
+            "diagonal_glue",
+            "δ₂_triangle10",
+            "δ₀_triangle01",
+            "δ₂_triangle01",
+            "δ₀_triangle10",
+            "horizontal0_glue",
+            "horizontal1_glue",
+            "vertical0_glue",
+            "vertical1_glue"
           ]
         },
         {
