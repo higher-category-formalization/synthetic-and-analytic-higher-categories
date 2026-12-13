@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T12:48:23+00:00",
+  "as_of": "2026-12-13T13:54:41+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,28 +10,28 @@
       "week": 117
     },
     "lean": {
-      "ready": 2,
-      "claimed": 1,
-      "in-review": 10,
+      "ready": 1,
+      "claimed": 2,
+      "in-review": 15,
       "blocked": 3,
-      "day": 61,
-      "week": 752
+      "day": 67,
+      "week": 758
     },
     "core": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 9,
-      "blocked": 19,
-      "day": 2,
-      "week": 52
+      "claimed": 0,
+      "in-review": 1,
+      "blocked": 18,
+      "day": 12,
+      "week": 62
     },
     "blueprint": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 2,
       "in-review": 0,
       "blocked": 3,
-      "day": 1,
-      "week": 13
+      "day": 2,
+      "week": 14
     },
     "integrator": {
       "ready": 0,
@@ -69,27 +69,24 @@
       "ready": [],
       "claimed": [
         1083,
-        1250,
-        1251
+        1267
       ],
       "in-review": [
-        1130,
-        1133,
-        1136,
+        1164,
         1166,
         1183,
-        1219,
         1224,
-        1228,
         1229,
-        1231,
         1232,
-        1236,
         1237,
-        1239,
         1243,
-        1245,
-        1246
+        1246,
+        1251,
+        1253,
+        1257,
+        1258,
+        1260,
+        1264
       ],
       "blocked": [
         696,
@@ -105,8 +102,7 @@
         712,
         714,
         715,
-        1131,
-        1164
+        1131
       ],
       "discrepancies": []
     },
@@ -115,19 +111,10 @@
       "ready": [],
       "claimed": [
         1083,
-        1100,
-        1250
+        1100
       ],
       "in-review": [
-        1130,
-        1133,
-        1136,
-        1219,
-        1228,
-        1231,
-        1236,
-        1239,
-        1245
+        1164
       ],
       "blocked": [
         696,
@@ -145,19 +132,18 @@
         715,
         1101,
         1102,
-        1131,
-        1164
+        1131
       ],
       "discrepancies": []
     },
     "580": {
       "progress": "4/6 migration steps checked",
       "ready": [
-        1076,
-        1097,
-        1161
+        1076
       ],
-      "claimed": [],
+      "claimed": [
+        1268
+      ],
       "in-review": [],
       "blocked": [
         725,
@@ -238,8 +224,7 @@
     ]
   ],
   "unmatched": [
-    1247,
-    1249
+    1263
   ],
   "paused_ready": []
 }
