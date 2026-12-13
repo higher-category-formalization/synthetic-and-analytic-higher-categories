@@ -4,6 +4,30 @@
 
 **We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
 
+## Contribute with an AI agent
+
+Open this repository in your AI coding agent and paste the following prompt.
+
+```text
+Model: auto
+Effort: auto
+Subagents: auto
+Focus: auto
+
+Follow the Worker instructions in okf/automation/prompts.md. Use GitHub Issues as the source of tasks, priorities and dependencies. When Focus is auto, prioritize the greatest mathematical benefit to the project as a whole. Continue autonomously through verification, independent review and integration until instructed to stop.
+```
+
+To customize the model, reasoning effort, subagents or mathematical focus, replace the first four lines with your preferences. For example:
+
+```text
+Model: GPT-6.2 Sol by default. Use GPT-6.3 Astra only for persistent mathematical blockers or source/model discrepancies.
+Effort: High by default. Use Ultra only for critical unresolved blockers. Standard speed only.
+Subagents: auto
+Focus: HTT
+```
+
+[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Worker instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
+
 ## One theorem, two proofs
 
 Every set has exactly one map to a one-point set. These maps commute with every arrow in a diagram, so every diagram of sets has a unique map to the constant one-point diagram.

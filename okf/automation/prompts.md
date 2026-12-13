@@ -22,7 +22,7 @@ For autonomous Issue creation, use [Planning the Main Blueprint and Cross-Lane I
 
 ---
 
-## 1. Run one Hub Issue
+## 1. Worker — Run one Hub Issue
 
 Use this launcher for any production lane. Optionally supply a Hub issue number or lane. Sections 4 and 5 are separate responsibilities. Sections 6 and 7 are on demand. Keep the existing Dot section numbers for scheduled runs.
 
