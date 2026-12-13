@@ -1084,3 +1084,7 @@ updated: "2026-12-14"
 ## 2026-12-13 — Cartesian base change of typed restrictions
 
 - Mounted `f43a669` for cartesian base change of the actual typed restriction, its forgetful inclusion and its prescribed boundary value. [Core #134](https://github.com/higher-category-formalization/rzk-lean-core/pull/134) · [#1335](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1335)
+
+## 2026-12-13 — Selected ordinal tables for typed restrictions
+
+- Mounted `b620c78` for selected restriction tables and level codes that commute with substitution, using the range of the surviving ambient labels. [Core #135](https://github.com/higher-category-formalization/rzk-lean-core/pull/135) · [#1342](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1342)

@@ -15010,8 +15010,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 272,
-      "lean_decl_count": 6652,
+      "lean_file_count": 275,
+      "lean_decl_count": 6696,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15549,6 +15549,25 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalRestriction.lean",
+          "decls": [
+            "oldLabel",
+            "restrictionCharts",
+            "restriction",
+            "restrictionComparison",
+            "restrictionComparison_isIso",
+            "restriction_pullback",
+            "restriction_small",
+            "oldLabel_pull",
+            "restrictionCharts_reindex",
+            "restriction_reindex",
+            "restrictionName",
+            "decode_restrictionName",
+            "subst_restrictionName",
+            "subst_horizontalRestrictionName"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSections.lean",
           "decls": [
             "OrdinalFamily",
@@ -15649,6 +15668,15 @@
           "decls": [
             "pairSections_map",
             "reindex_of_map"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/RangeChart.lean",
+          "decls": [
+            "enumerate",
+            "ofRange",
+            "enumerate_comap_eq",
+            "ofRange_comap"
           ]
         },
         {
@@ -16173,6 +16201,37 @@
             "recoveredSecond",
             "recoveredSecond_comparison",
             "alternateFirst"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalRestriction.lean",
+          "decls": [
+            "S",
+            "Γ",
+            "vertex",
+            "endpoint",
+            "j",
+            "horizontalFace",
+            "boolProjection",
+            "boolFiber",
+            "boolDisplay",
+            "bools",
+            "A",
+            "ambientFiber",
+            "ambientSmall",
+            "liftLabel",
+            "a",
+            "ha",
+            "face",
+            "b",
+            "hb",
+            "restricted",
+            "substituted",
+            "selectedTrueFiber",
+            "agreesAtFalse",
+            "liftOutside",
+            "liftOutside_label",
+            "selected_reindex"
           ]
         },
         {
