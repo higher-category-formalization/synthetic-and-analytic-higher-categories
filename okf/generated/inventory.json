@@ -2030,8 +2030,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 503,
-      "lean_decl_count": 4893,
+      "lean_file_count": 504,
+      "lean_decl_count": 4899,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3415,6 +3415,17 @@
             "rightFactor_whisker",
             "restrictLeft",
             "restrictRight"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionInitialFinal.lean",
+          "decls": [
+            "restrict_pasteRight",
+            "restrict_pasteLeft",
+            "isAbsKan_iff_restrictRight",
+            "isAbsKan_iff_restrictLeft",
+            "isInitial_of_leftAdjoint",
+            "isFinal_of_rightAdjoint"
           ]
         },
         {
