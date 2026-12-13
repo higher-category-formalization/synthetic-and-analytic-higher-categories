@@ -2030,8 +2030,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 502,
-      "lean_decl_count": 4875,
+      "lean_file_count": 503,
+      "lean_decl_count": 4893,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4689,6 +4689,29 @@
             "coherentIso.categoricalEquivalence_cylinder_endpoint",
             "coherentIso.sourceContraction",
             "coherentIso.sourceContraction_equations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornRealization.lean",
+          "decls": [
+            "innerHornThickening",
+            "innerHornThickeningFace",
+            "innerHornThickeningInclusion",
+            "mono_innerHornThickeningInclusion",
+            "innerHornThickeningFace_comp_inclusion",
+            "innerHornThickeningFaces_compatible",
+            "innerHornFaceIndex",
+            "innerHornFaceDiagram",
+            "innerHornFaceCocone",
+            "realizedInnerHornFace",
+            "realizedInnerHornFaces_compatible",
+            "realizedInnerHornIsColimit",
+            "realizedInnerHorn_hom_ext",
+            "exists_realizedInnerHornDesc",
+            "exists_innerHornRealizationIso",
+            "innerHornRealizationIso",
+            "realizedInnerHornFace_comp_innerHornRealizationIso",
+            "innerHornRealizationIso_comp_inclusion"
           ]
         },
         {
