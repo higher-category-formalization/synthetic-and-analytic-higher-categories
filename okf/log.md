@@ -1067,3 +1067,7 @@ updated: "2026-12-14"
 ## 2026-12-13 — Dependent pair terms and typed boundary restrictions
 
 - Mounted `a96700f` for dependent pair term laws and selected level decoding in ordinal comprehension, and for representation and fiber smallness of typed boundary restrictions. [Core #130](https://github.com/higher-category-formalization/rzk-lean-core/pull/130) · [Core #131](https://github.com/higher-category-formalization/rzk-lean-core/pull/131) · [#1321](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1321) · [#1324](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1324)
+
+## 2026-12-13 — Relative Reedy lifting along horizontal faces
+
+- Mounted `34f2ed2` for relative Reedy lifting and the inherited strict fiber bound on the actual typed restriction along a horizontal face. [Core #132](https://github.com/higher-category-formalization/rzk-lean-core/pull/132) · [#1328](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1328)

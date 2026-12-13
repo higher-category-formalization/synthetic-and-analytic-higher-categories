@@ -14919,8 +14919,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 265,
-      "lean_decl_count": 6557,
+      "lean_file_count": 268,
+      "lean_decl_count": 6586,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15130,6 +15130,27 @@
           "decls": [
             "«prefix»",
             "decoded_prefix"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HorizontalFace.lean",
+          "decls": [
+            "ReflectsVertical",
+            "ReflectsVertical.of_verticallyDiscrete",
+            "ReflectsVertical.of_isPullback",
+            "ReflectsVertical.horizontal",
+            "mono_horizontal"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HorizontalRestriction.lean",
+          "decls": [
+            "inside",
+            "generator",
+            "agrees_of_domain",
+            "reedy",
+            "horizontal_reedy",
+            "horizontalDisplay"
           ]
         },
         {
@@ -15876,6 +15897,29 @@
             "lastStep",
             "pulled",
             "pulled_eq"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/HorizontalRestriction.lean",
+          "decls": [
+            "zero",
+            "one",
+            "vertex",
+            "edge",
+            "edge_not_in_vertex",
+            "S",
+            "Γ",
+            "j",
+            "square",
+            "boolProjection",
+            "boolReedy",
+            "boolFiber",
+            "toPoint",
+            "display",
+            "falseChoice",
+            "boundary",
+            "constHorizontal",
+            "j"
           ]
         },
         {
