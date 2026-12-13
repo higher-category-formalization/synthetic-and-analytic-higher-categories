@@ -2357,8 +2357,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 518,
-      "lean_decl_count": 5122,
+      "lean_file_count": 519,
+      "lean_decl_count": 5130,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5772,6 +5772,19 @@
             "reducePrefixSlot_castSucc",
             "restrictedPrefix_ι",
             "reduceEnrichedWordSlot_slot"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordSimplicialQuotient.lean",
+          "decls": [
+            "enrichedWordAtMap",
+            "wordReduction_map",
+            "enrichedWordSimplicialQuotient",
+            "wordOfLengthToSimplicialQuotient",
+            "enrichedWordSimplicialQuotient_map_word",
+            "wordOfLengthToSimplicialQuotient_reduction",
+            "oldHomToSimplicialWordQuotient",
+            "mono_oldHomToSimplicialWordQuotient"
           ]
         },
         {
