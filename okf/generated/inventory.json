@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 131,
-      "lean_decl_count": 1366,
+      "lean_file_count": 132,
+      "lean_decl_count": 1371,
       "rzk_files": [],
       "lean_files": [
         {
@@ -886,6 +886,15 @@
             "simplicialUndercategoryHomEquiv",
             "simplicialUndercategoryHomEquiv_naturality",
             "simplicialUndercategoryHomEquiv_stdSimplex_right"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounit.lean",
+          "decls": [
+            "singularEvaluationCounit_realizedVertex",
+            "singularEvaluationCounit_surjective",
+            "singularEvaluationCounit_components",
+            "singularEvaluationCounit_components_bijective"
           ]
         },
         {
@@ -1887,6 +1896,7 @@
           "decls": [
             "two",
             "label",
+            "twoPoints",
             "collapse"
           ]
         },
