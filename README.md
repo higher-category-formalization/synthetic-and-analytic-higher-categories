@@ -28,8 +28,7 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 ### Temporary directives
 
 1. **Reach the first parser milestone.** Lane D should first specify universe inference and annotations ([#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101)), then the source grammar ([#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)). After both decisions are reviewed and integrated, prioritize Lane C’s [#1091](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1091). This priority ends when the parser reads a complete identity declaration and its source correspondence is proved.
-2. **Restore Lane A coverage.** The claim on [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088) has expired. Check with the contributor for unpublished work before reassigning it. This priority ends when active ownership is confirmed or the work is safely back in the ready queue.
-3. **Keep Track 04 paused.** The [existing pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) on Higher Algebra development remains in effect until a maintainer explicitly resumes it.
+2. **Keep Track 04 paused.** The [existing pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) on Higher Algebra development remains in effect until a maintainer explicitly resumes it.
 
 [How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
 
