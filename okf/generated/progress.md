@@ -44,17 +44,17 @@ Source: [HTT ledger at `534bbb2`](https://github.com/higher-category-formalizati
 
 ## Work queues
 
-Hub snapshot **2026-12-13 11:52 JST**. Each work unit counts once in its lane. The last two columns count completed issues with `status:done` in rolling windows. Lane E also integrates changes without opening a work unit. Ready labels include released work on paused projects.
+Hub snapshot **2026-12-13 12:45 JST**. Each work unit counts once in its lane. The last two columns count completed issues with `status:done` in rolling windows. Lane E also integrates changes without opening a work unit. Ready labels include released work on paused projects.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 3 | 0 | 0 | 1 | 4 | 114 |
-| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 3 | 1 | 3 | 3 | 97 | 691 |
+| [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 3 | 0 | 0 | 1 | 3 | 114 |
+| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 3 | 1 | 2 | 3 | 85 | 692 |
 | [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 1 | 1 | 1 | 17 | 2 | 51 |
-| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 3 | 0 | 0 | 3 | 1 | 12 |
-| [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 0 | 1 | 3 |
+| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 3 | 0 | 0 | 3 | 0 | 12 |
+| [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 1 | 0 | 0 | 0 | 1 | 3 |
 
-**Outside the tracked projects** [#2](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2)
+**Outside the tracked projects** [#1106](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1106)
 
 ### Long-term projects
 

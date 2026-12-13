@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-13T02:52:17+00:00",
+  "as_of": "2026-12-13T03:45:11+00:00",
   "lanes": {
     "rzk": {
       "ready": 3,
       "claimed": 0,
       "in-review": 0,
       "blocked": 1,
-      "day": 4,
+      "day": 3,
       "week": 114
     },
     "lean": {
       "ready": 3,
       "claimed": 1,
-      "in-review": 3,
+      "in-review": 2,
       "blocked": 3,
-      "day": 97,
-      "week": 691
+      "day": 85,
+      "week": 692
     },
     "core": {
       "ready": 1,
@@ -30,11 +30,11 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 3,
-      "day": 1,
+      "day": 0,
       "week": 12
     },
     "integrator": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
@@ -225,7 +225,7 @@
     ]
   ],
   "unmatched": [
-    2
+    1106
   ],
   "paused_ready": []
 }
