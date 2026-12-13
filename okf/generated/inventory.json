@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 138,
-      "lean_decl_count": 1480,
+      "lean_file_count": 139,
+      "lean_decl_count": 1509,
       "rzk_files": [],
       "lean_files": [
         {
@@ -455,6 +455,40 @@
             "zeroHornIsInitial",
             "kanComplex_and_vertex_iff_all_hornFilling",
             "emptySimplicialSet"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledSimplicialResolution.lean",
+          "decls": [
+            "Labeling",
+            "restrict",
+            "constant",
+            "labels",
+            "mem_labels",
+            "labels_constant",
+            "shape",
+            "shape_constant",
+            "shape_of_injective",
+            "card_labels",
+            "ordered",
+            "projection",
+            "ordered_projection",
+            "labels_restrict_subset",
+            "imageFace",
+            "ordered_imageFace",
+            "restrict_id",
+            "restrict_comp",
+            "imageFace_id",
+            "imageFace_comp",
+            "projection_naturality",
+            "simplicial",
+            "functor",
+            "counit",
+            "vertex",
+            "counit_vertex",
+            "map_vertex",
+            "fiberCocone",
+            "preservesColimit_evaluation"
           ]
         },
         {
