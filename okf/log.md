@@ -1088,3 +1088,7 @@ updated: "2026-12-14"
 ## 2026-12-13 — Selected ordinal tables for typed restrictions
 
 - Mounted `b620c78` for selected restriction tables and level codes that commute with substitution, using the range of the surviving ambient labels. [Core #135](https://github.com/higher-category-formalization/rzk-lean-core/pull/135) · [#1342](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1342)
+
+## 2026-12-14 — Realized inner-horn attachment
+
+- Proves ordinary anodyneness of the actual old enriched Hom maps in one realized generating inner-horn cobase change. [lean-formalizations#641](https://github.com/higher-category-formalization/lean-formalizations/pull/641)
