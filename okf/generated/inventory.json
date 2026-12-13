@@ -2283,8 +2283,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 516,
-      "lean_decl_count": 5086,
+      "lean_file_count": 517,
+      "lean_decl_count": 5105,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5609,6 +5609,30 @@
             "mem_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary_range"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordDoubleReduction.lean",
+          "decls": [
+            "twoRestrictedSlots",
+            "reduceIntoRestrictedSlot",
+            "slotMember",
+            "reduceAt",
+            "reduced_slotMember",
+            "appendAt",
+            "appendAt_surjective",
+            "appendAt_earlier_mem",
+            "appendAt_last_mem",
+            "split_appendAt",
+            "reduceAt_append_earlier",
+            "reduceAt_append_last",
+            "reduceAt_congr",
+            "reduceTwiceAt",
+            "reduceTwiceAt_append_earlier",
+            "reduceTwiceAt_append_last",
+            "reduceTwiceAt_comm_last",
+            "reduceTwiceAt_comm",
+            "reduceEnrichedWordSlot_comm"
           ]
         },
         {
