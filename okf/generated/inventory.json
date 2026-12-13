@@ -1962,8 +1962,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 497,
-      "lean_decl_count": 4799,
+      "lean_file_count": 498,
+      "lean_decl_count": 4823,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3510,6 +3510,35 @@
             "hasColimitsOfShape_iff_id",
             "hasLimitsOfShape_iff",
             "hasColimitsOfShape_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/DiagramRestriction.lean",
+          "decls": [
+            "restriction",
+            "constant_restriction",
+            "restriction_id",
+            "restriction_comp",
+            "restrictedBase",
+            "restrictedFamily_comp",
+            "restrictedFamily_id",
+            "whiskerRight_transport",
+            "restrictCone",
+            "restrictCocone",
+            "restrictCone_id",
+            "restrictCocone_id",
+            "restrictCone_comp",
+            "restrictCocone_comp",
+            "IsInitial",
+            "IsFinal",
+            "isInitial_id",
+            "isFinal_id",
+            "isLimit_restrictCone_comp_iff",
+            "isColimit_restrictCocone_comp_iff",
+            "IsInitial.comp",
+            "IsFinal.comp",
+            "IsInitial.of_comp",
+            "IsFinal.of_comp"
           ]
         },
         {
