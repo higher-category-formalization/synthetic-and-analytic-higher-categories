@@ -2695,8 +2695,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 531,
-      "lean_decl_count": 5257,
+      "lean_file_count": 533,
+      "lean_decl_count": 5300,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4530,6 +4530,49 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryTransposition.lean",
+          "decls": [
+            "nativeCompositionFunctor",
+            "nativeCompositionFunctor_obj",
+            "nativeCompositionFunctor_map",
+            "nativeCompositionFunctor_comp_homFunctor",
+            "nativeCompositionFunctor_eq_binarySimplicialHomFunctor",
+            "InducedBy",
+            "InducedBy.binary",
+            "InducedBy.comp",
+            "InducedBy.iso",
+            "InducedBy.eq",
+            "powerFunctor",
+            "powerFunctor_comp_homFunctor",
+            "powerFunctor_obj",
+            "TranspositionInputs",
+            "firstInput",
+            "secondInput",
+            "uncurriedInput",
+            "targetInput",
+            "uncurriedCompositeFunctor",
+            "curriedCompositeFunctor",
+            "curriedLeftCompositeFunctor",
+            "homotopyPair",
+            "homotopyPair_fst",
+            "homotopyPair_snd",
+            "TranspositionParameter",
+            "firstProjection",
+            "secondProjection",
+            "uncurriedProjection",
+            "targetProjection",
+            "transpositionParameterFunctor",
+            "inducedBy_firstInput",
+            "inducedBy_secondInput",
+            "inducedBy_uncurriedInput",
+            "inducedBy_targetInput",
+            "uncurriedCompositeMap",
+            "inducedBy_uncurriedComposite",
+            "transpose_naturality",
+            "transposeLeft_naturality"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeibnizCotensor.lean",
           "decls": [
             "pushoutProductRangeIso",
@@ -6241,6 +6284,16 @@
             "enrichedWordQuotientStage_zero",
             "oldHomIsoWordQuotientStageZero",
             "oldHomIsoWordQuotientStageZero_hom_ι"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientUnits.lean",
+          "decls": [
+            "concatEnrichedWordAt_app_leftUnit",
+            "concatEnrichedWord_app_rightUnit",
+            "enrichedWordSimplicialQuotientId",
+            "enrichedWordSimplicialQuotientComp_id_comp",
+            "enrichedWordSimplicialQuotientComp_comp_id"
           ]
         },
         {
