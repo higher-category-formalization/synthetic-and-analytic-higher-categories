@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 162,
-      "lean_decl_count": 2014,
+      "lean_file_count": 163,
+      "lean_decl_count": 2026,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1814,6 +1814,7 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/TopologicalNerveQuasicategory.lean",
           "decls": [
+            "singularEnrichmentHom_kanComplex",
             "topologicalNerve_quasicategory"
           ]
         },
@@ -2451,6 +2452,22 @@
           "decls": [
             "isFinal_iff_trivialKanFibrations_simplicialOvercategoryProjection",
             "trivialKanFibrations_simplicialOvercategoryProjection_iff_rightMappingSpace"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/TopologicalNerveCounit.lean",
+          "decls": [
+            "cgRealizationEnrichmentFunctor",
+            "cgSingularEnrichmentFunctor",
+            "cgEnrichmentCounit",
+            "cgEnrichmentAdjunction",
+            "topologicalCoherentRealization",
+            "topologicalCoherentRealizationAdjunction",
+            "topologicalCoherentRealizationCounit_app",
+            "topologicalNerveVertexEquiv",
+            "topologicalCoherentRealizationCounit_obj",
+            "topologicalCoherentRealizationCounit_map",
+            "topologicalCoherentRealizationCounit_weakEquivalence_iff_rightMappingComparison"
           ]
         },
         {
