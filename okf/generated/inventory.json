@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 161,
-      "lean_decl_count": 1985,
+      "lean_file_count": 162,
+      "lean_decl_count": 2012,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1883,6 +1883,37 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentNerveRightMapping.lean",
+          "decls": [
+            "P",
+            "point_eq",
+            "point_ext",
+            "evalPoint",
+            "bijective_counit_vertex",
+            "simplicialAdjunctionVertexEquiv",
+            "simplicialAdjunctionVertexEquiv_apply",
+            "simplicialAdjunctionVertexEquiv_naturality",
+            "simplicialAdjunction_mark_iff",
+            "markedRealizationAdjunctionEquiv",
+            "nerveRightMappingSimplexEquiv",
+            "nerveRightMappingSimplexEquiv_apply",
+            "isIso_rightMappingComparisonTranspose_nerve",
+            "nerveRightMappingIso",
+            "nerveRightMappingIso_hom",
+            "nerveRightMappingIso_naturality",
+            "coherentNerveVertexEquiv",
+            "coherentNerveVertexEquiv_apply",
+            "coherentNerveVertexEquiv_naturality",
+            "coherentNerveVertexEquiv_eval",
+            "coherentNerveRightMappingComposite",
+            "coherentNerveRightMappingIso",
+            "coherentNerveRightMappingIso_hom",
+            "coherentNerveRightMappingIso_naturality",
+            "coherentNerveRightMappingIsoOfObjects",
+            "coherentNerveRightMappingComposite_geometricWeakEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FirstOuterHornEquivalences.lean",
           "decls": [
             "firstOuterHornJoinPushout",
@@ -2276,6 +2307,7 @@
             "rightMappingMarkedMap_target",
             "rightMappingMarkedMap_restrict",
             "rightMappingComparison",
+            "rightMappingComparison_eq_shared",
             "rightMappingComparison_generator",
             "rightMappingComparison_naturality"
           ]
@@ -2284,7 +2316,7 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightMappingGeometricCounit.lean",
           "decls": [
             "qOrdinals",
-            "qPreserves",
+            "coherentRightMapping_preserves",
             "coherentRightMappingWeightIso",
             "coherentRightMappingProjection",
             "coherentRightMappingProjection_generator",
