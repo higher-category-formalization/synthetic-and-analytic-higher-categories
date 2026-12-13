@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T17:46:12+00:00",
+  "as_of": "2026-12-13T18:50:53+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -12,33 +12,33 @@
     "lean": {
       "ready": 2,
       "claimed": 0,
-      "in-review": 7,
+      "in-review": 0,
       "blocked": 3,
-      "day": 107,
-      "week": 798
+      "day": 114,
+      "week": 805
     },
     "core": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 2,
+      "in-review": 0,
       "blocked": 18,
-      "day": 30,
-      "week": 80
+      "day": 31,
+      "week": 82
     },
     "blueprint": {
-      "ready": 0,
-      "claimed": 2,
+      "ready": 1,
+      "claimed": 0,
       "in-review": 0,
-      "blocked": 3,
-      "day": 2,
-      "week": 14
+      "blocked": 2,
+      "day": 4,
+      "week": 16
     },
     "integrator": {
       "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 2,
+      "day": 1,
       "week": 4
     }
   },
@@ -64,19 +64,8 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [],
-      "claimed": [
-        1083
-      ],
-      "in-review": [
-        1323,
-        1329,
-        1333,
-        1340,
-        1343,
-        1347,
-        1350,
-        1352
-      ],
+      "claimed": [],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -97,15 +86,11 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 56/71 child boxes checked",
-      "ready": [],
-      "claimed": [
-        1083,
-        1100
+      "ready": [
+        1101
       ],
-      "in-review": [
-        1347,
-        1350
-      ],
+      "claimed": [],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -120,7 +105,6 @@
         712,
         714,
         715,
-        1101,
         1102,
         1131
       ],
@@ -143,21 +127,22 @@
     },
     "1090": {
       "progress": "0/5 acceptance criteria checked · 0/8 child boxes checked",
-      "ready": [],
-      "claimed": [
-        1100
+      "ready": [
+        1101
       ],
+      "claimed": [],
       "in-review": [],
       "blocked": [
         1091,
         1092,
         1093,
         1094,
-        1101,
         1102,
         1103
       ],
-      "discrepancies": []
+      "discrepancies": [
+        1100
+      ]
     }
   },
   "astra": [
@@ -212,8 +197,6 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [
-    1355
-  ],
+  "unmatched": [],
   "paused_ready": []
 }
