@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T13:54:41+00:00",
+  "as_of": "2026-12-13T14:53:18+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -11,19 +11,19 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 2,
-      "in-review": 15,
+      "claimed": 1,
+      "in-review": 21,
       "blocked": 3,
-      "day": 67,
-      "week": 758
+      "day": 71,
+      "week": 762
     },
     "core": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 2,
       "blocked": 18,
-      "day": 12,
-      "week": 62
+      "day": 16,
+      "week": 66
     },
     "blueprint": {
       "ready": 0,
@@ -69,10 +69,9 @@
       "ready": [],
       "claimed": [
         1083,
-        1267
+        1291
       ],
       "in-review": [
-        1164,
         1166,
         1183,
         1224,
@@ -86,7 +85,14 @@
         1257,
         1258,
         1260,
-        1264
+        1264,
+        1267,
+        1273,
+        1276,
+        1281,
+        1284,
+        1285,
+        1290
       ],
       "blocked": [
         696,
@@ -114,7 +120,8 @@
         1100
       ],
       "in-review": [
-        1164
+        1284,
+        1290
       ],
       "blocked": [
         696,
@@ -141,10 +148,10 @@
       "ready": [
         1076
       ],
-      "claimed": [
-        1268
+      "claimed": [],
+      "in-review": [
+        1287
       ],
-      "in-review": [],
       "blocked": [
         725,
         1087,
@@ -224,7 +231,7 @@
     ]
   ],
   "unmatched": [
-    1263
+    1283
   ],
   "paused_ready": []
 }
