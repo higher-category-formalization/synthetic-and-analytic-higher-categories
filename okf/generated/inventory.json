@@ -2066,7 +2066,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 505,
-      "lean_decl_count": 4906,
+      "lean_decl_count": 4909,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4757,7 +4757,10 @@
             "exists_innerHornRealizationIso",
             "innerHornRealizationIso",
             "realizedInnerHornFace_comp_innerHornRealizationIso",
-            "innerHornRealizationIso_comp_inclusion"
+            "innerHornRealizationIso_comp_inclusion",
+            "isIso_homMap_iso",
+            "anodyneExtensions_realizedInnerHornHom",
+            "anodyneExtensions_realizedInnerHornHomMap"
           ]
         },
         {
