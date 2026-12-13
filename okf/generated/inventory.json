@@ -2467,8 +2467,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 521,
-      "lean_decl_count": 5149,
+      "lean_file_count": 522,
+      "lean_decl_count": 5155,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5924,6 +5924,17 @@
             "injOn_enrichedWordToSuccStage_compl_boundary",
             "isPushout_enrichedWordQuotientStage_succ",
             "anodyneExtensions_enrichedWordQuotientStageSucc"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordTransfiniteFiltration.lean",
+          "decls": [
+            "enrichedWordFiltrationDiagram",
+            "enrichedWordFiltrationDiagram_map_succ",
+            "enrichedWordFiltrationColimitCocone",
+            "enrichedWordFiltrationIsColimit",
+            "enrichedWordFiltrationTransfiniteComposition",
+            "anodyneExtensions_oldHomToSimplicialWordQuotient"
           ]
         },
         {
