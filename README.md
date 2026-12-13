@@ -6,6 +6,9 @@
 
 ## Current project goals
 
+<details>
+<summary>Mathematical priorities, operational priorities and temporary directives</summary>
+
 Maintainers can redirect ongoing work by editing this section on the Hub’s `main` branch. Before taking another assignment, check [the latest priorities](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/README.md#current-project-goals) and the [live queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues). Active temporary directives take precedence, followed by operational and then mathematical priorities.
 
 ### Mathematical priorities
@@ -13,9 +16,6 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 - [Transfer the first Rzk proofs to Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Start with final objects and covariant Yoneda evaluation in complete Segal spaces.
 - Build the [standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [prove soundness from source to model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530).
 - Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and, once Track 04 resumes, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
-
-<details>
-<summary>Operational priorities and temporary directives</summary>
 
 ### Operational priorities
 
