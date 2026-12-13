@@ -14919,8 +14919,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 260,
-      "lean_decl_count": 6494,
+      "lean_file_count": 265,
+      "lean_decl_count": 6557,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15389,6 +15389,18 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalPairs.lean",
+          "decls": [
+            "map_cell",
+            "sigmaComparison_reindex",
+            "selectedSections",
+            "sigmaSections",
+            "sigmaSections_reindex",
+            "ordinalDependentSums",
+            "OrdinalHierarchy.decode_pair_form"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSections.lean",
           "decls": [
             "OrdinalFamily",
@@ -15482,6 +15494,13 @@
             "charts_table",
             "reindexMap",
             "reindex_isPullback"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/PairSubstitution.lean",
+          "decls": [
+            "pairSections_map",
+            "reindex_of_map"
           ]
         },
         {
@@ -15623,6 +15642,31 @@
           "decls": [
             "RelativeVerticalPath.inPullback",
             "exists_correction"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/TypedBoundary.lean",
+          "decls": [
+            "TypedBoundary",
+            "Agrees",
+            "agrees_iff",
+            "Agrees.precomp",
+            "total",
+            "forget",
+            "proj",
+            "small",
+            "comm",
+            "boundary",
+            "boundary_forget",
+            "cartesian",
+            "compute",
+            "underlying",
+            "underlying_agrees",
+            "exists_over",
+            "sections",
+            "sections_val",
+            "sections_precompose",
+            "extend_precompose"
           ]
         },
         {
@@ -15883,6 +15927,34 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalPairs.lean",
+          "decls": [
+            "discrete",
+            "endpoint",
+            "boolDisplay",
+            "bools",
+            "M",
+            "P",
+            "Γ",
+            "A",
+            "B",
+            "σ",
+            "first",
+            "secondOver",
+            "inputs",
+            "A'",
+            "B'",
+            "sums",
+            "paired",
+            "afterSubstitution",
+            "afterSubstitution_components",
+            "recoveredFirst_comparison",
+            "recoveredSecond",
+            "recoveredSecond_comparison",
+            "alternateFirst"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/OrdinalSigma.lean",
           "decls": [
             "boolProjection",
@@ -16019,6 +16091,22 @@
         {
           "path": "external/rzk-lean-core/Bridge/tests/TransportTargets.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/TypedBoundary.lean",
+          "decls": [
+            "discrete",
+            "zero",
+            "S",
+            "Γ",
+            "E",
+            "j",
+            "q",
+            "back",
+            "boundary",
+            "sectionWith",
+            "agrees"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/tests/VerticalLifting.lean",
