@@ -6,7 +6,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 159,
-      "lean_decl_count": 1964,
+      "lean_decl_count": 1968,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1160,9 +1160,13 @@
             "RealizedDeformationRetract.extensionPropertiesForSubcomplex",
             "RealizedDeformationRetract.extensionProperties",
             "realizedLiftingTests_iff_deformationRetract",
-            "extendRealizedPrism_into_contractible",
+            "extendRealizedPrism",
             "subcomplex_llp_of_contractible",
-            "realizedLiftingTests_llp_of_contractible"
+            "realizedLiftingTests_llp_of_contractible",
+            "extendRealized_of_anodyne",
+            "realizedDeformationRetract_of_anodyneExtensions",
+            "RealizedDeformationRetract.isWeakHomotopyEquivalence",
+            "simplicialGeometricWeakEquivalences_of_anodyneExtensions"
           ]
         },
         {
