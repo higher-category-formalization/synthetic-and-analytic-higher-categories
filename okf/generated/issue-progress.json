@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-13T06:48:15+00:00",
+  "as_of": "2026-12-13T07:53:49+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
       "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 4,
+      "day": 3,
       "week": 117
     },
     "lean": {
       "ready": 3,
-      "claimed": 1,
-      "in-review": 1,
+      "claimed": 0,
+      "in-review": 3,
       "blocked": 3,
-      "day": 73,
-      "week": 717
+      "day": 64,
+      "week": 722
     },
     "core": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 2,
+      "claimed": 0,
+      "in-review": 3,
       "blocked": 19,
       "day": 2,
       "week": 52
@@ -65,12 +65,12 @@
       "progress": "BR-1 checked (1/5)",
       "ready": [],
       "claimed": [
-        1083,
-        1136
+        1083
       ],
       "in-review": [
         1130,
         1133,
+        1136,
         1166
       ],
       "blocked": [
@@ -97,12 +97,12 @@
       "ready": [],
       "claimed": [
         1083,
-        1100,
-        1136
+        1100
       ],
       "in-review": [
         1130,
-        1133
+        1133,
+        1136
       ],
       "blocked": [
         696,
@@ -134,7 +134,9 @@
         1161
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1178
+      ],
       "blocked": [
         725,
         1087,
@@ -214,7 +216,7 @@
     ]
   ],
   "unmatched": [
-    1167
+    1176
   ],
   "paused_ready": []
 }
