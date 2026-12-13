@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 150,
-      "lean_decl_count": 1828,
+      "lean_file_count": 152,
+      "lean_decl_count": 1857,
       "rzk_files": [],
       "lean_files": [
         {
@@ -455,6 +455,37 @@
             "zeroHornIsInitial",
             "kanComplex_and_vertex_iff_all_hornFilling",
             "emptySimplicialSet"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionApproximation.lean",
+          "decls": [
+            "labelNonempty",
+            "chartPos",
+            "chartRecord",
+            "chartRecord_eq",
+            "chartLabels_subset",
+            "chartLabelInclusion",
+            "projection_comp_subsetMap",
+            "gridProjection_label_natural",
+            "chartPos_map_val",
+            "chartRecord_map",
+            "approximationSimplex",
+            "approximationSimplex_map",
+            "approximationMap",
+            "chartWeights",
+            "chartWeights_map",
+            "chartHomotopy",
+            "chartHomotopy_map",
+            "pathSpace",
+            "singularApproximationHomotopy",
+            "realizedApproximationHomotopy",
+            "realizedApproximationHomotopy_realizationPoint",
+            "realizedApproximationHomotopy_zero",
+            "realizedApproximationHomotopy_one",
+            "realizedApproximationHomotopy_boundary",
+            "exists_labeledRepresentative",
+            "exists_simplicialRepresentative"
           ]
         },
         {
@@ -1405,6 +1436,14 @@
             "simplicialUndercategoryHomEquiv",
             "simplicialUndercategoryHomEquiv_naturality",
             "simplicialUndercategoryHomEquiv_stdSimplex_right"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationComparison.lean",
+          "decls": [
+            "singularEvaluationCounit_homotopyGroupMap_injective",
+            "singularEvaluationCounit_homotopyGroupMap_injective_at",
+            "singularEvaluationCounit_isWeakHomotopyEquivalence"
           ]
         },
         {
