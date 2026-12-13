@@ -2065,8 +2065,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 505,
-      "lean_decl_count": 4909,
+      "lean_file_count": 506,
+      "lean_decl_count": 4916,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3810,6 +3810,18 @@
             "quasicategoryIsofibrations.exists_liftIso",
             "homFunctor_obj_bijective",
             "exists_liftIso_of_isofibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryProducts.lean",
+          "decls": [
+            "productProjectionFunctor",
+            "productProjectionFunctor_obj_apply",
+            "productProjectionFunctor_map_apply",
+            "productProjectionFunctor_obj_bijective",
+            "productProjectionFunctor_map_bijective",
+            "terminalHomUnique",
+            "terminalTwoCellUnique"
           ]
         },
         {
