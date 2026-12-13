@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T23:49:42+00:00",
+  "as_of": "2026-12-13T00:22:30+00:00",
   "lanes": {
     "rzk": {
       "ready": 3,
@@ -14,22 +14,22 @@
       "claimed": 1,
       "in-review": 3,
       "blocked": 3,
-      "day": 127,
+      "day": 120,
       "week": 691
     },
     "core": {
-      "ready": 2,
+      "ready": 1,
       "claimed": 1,
       "in-review": 1,
-      "blocked": 16,
-      "day": 18,
+      "blocked": 17,
+      "day": 14,
       "week": 51
     },
     "blueprint": {
-      "ready": 2,
+      "ready": 3,
       "claimed": 0,
       "in-review": 0,
-      "blocked": 0,
+      "blocked": 3,
       "day": 3,
       "week": 12
     },
@@ -101,7 +101,8 @@
       "ready": [
         1083,
         1084,
-        1085
+        1085,
+        1100
       ],
       "claimed": [
         690
@@ -122,7 +123,9 @@
         711,
         712,
         714,
-        715
+        715,
+        1101,
+        1102
       ],
       "discrepancies": []
     },
@@ -146,16 +149,20 @@
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 0/4 child boxes checked",
+      "progress": "0/5 acceptance criteria checked · 0/8 child boxes checked",
       "ready": [
-        1091
+        1100
       ],
       "claimed": [],
       "in-review": [],
       "blocked": [
+        1091,
         1092,
         1093,
-        1094
+        1094,
+        1101,
+        1102,
+        1103
       ],
       "discrepancies": []
     }
