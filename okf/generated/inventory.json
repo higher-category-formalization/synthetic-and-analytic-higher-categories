@@ -2730,8 +2730,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 536,
-      "lean_decl_count": 5348,
+      "lean_file_count": 540,
+      "lean_decl_count": 5384,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4466,6 +4466,18 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FullyFaithfulLifting.lean",
+          "decls": [
+            "identityRightLift",
+            "identityLeftLift",
+            "rightFactor_identityRightLift",
+            "leftFactor_identityLeftLift",
+            "isAbsKan_identityRightLift_iff_fullyFaithful",
+            "isAbsKan_identityLeftLift_iff_fullyFaithful",
+            "isAbsKan_identityRightLift_iff_identityLeftLift"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyOppositeAdjunction.lean",
           "decls": [
             "monoidal_map_braiding",
@@ -4608,6 +4620,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalAdjunctionInitialFinal.lean",
+          "decls": [
+            "powerAction",
+            "restrictTwoCell",
+            "mapTwoCell_whisker_terminal",
+            "constant_restrictTwoCell",
+            "constant_restriction_comp",
+            "restrictionAdjunction",
+            "restrictionAdjunction_unit",
+            "restrictionAdjunction_counit",
+            "constant_restrictionAdjunction_unit",
+            "constant_restrictionAdjunction_counit",
+            "isInitial_of_leftAdjoint",
+            "isFinal_of_rightAdjoint"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalConeRestriction.lean",
           "decls": [
             "constant_eq",
@@ -4655,6 +4684,18 @@
             "constant₂",
             "constant_restriction₂",
             "restrictedBase₂"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalPowerFullyFaithful.lean",
+          "decls": [
+            "map_postcompose",
+            "uncurry_postcompose",
+            "transpose_postcompose",
+            "postcomp_transposeIso",
+            "fullyFaithful_fixedExponent",
+            "isAbsKan_identityRightLift_fixedExponent",
+            "isAbsKan_identityLeftLift_fixedExponent"
           ]
         },
         {
@@ -6382,6 +6423,21 @@
             "enrichedWordQuotientStage_zero",
             "oldHomIsoWordQuotientStageZero",
             "oldHomIsoWordQuotientStageZero_hom_ι"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientGenerator.lean",
+          "decls": [
+            "enrichedWordQuotientGeneratorMap",
+            "enrichedWordQuotientGeneratorMap_app",
+            "enrichedWordQuotientGeneratorMap_attaching",
+            "enrichedWordQuotientAttaching",
+            "enrichedWordQuotientGenerator",
+            "enrichedWordQuotientGenerator_source",
+            "enrichedWordQuotientGenerator_target",
+            "enrichedWordQuotientGenerator_homMap",
+            "enrichedWordQuotientAttachingSquare",
+            "enrichedWordQuotientAttachingCocone"
           ]
         },
         {
