@@ -4,6 +4,27 @@
 
 **We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
 
+## Current project goals
+
+Maintainers can redirect ongoing work by editing this section on the Hub’s `main` branch. Before taking another assignment, check [the latest priorities](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/README.md#current-project-goals) and the [live queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues). Active temporary directives take precedence, followed by operational and then mathematical priorities.
+
+### Mathematical priorities
+
+- [Transfer the first Rzk proofs to Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Start with final objects and covariant Yoneda evaluation in complete Segal spaces.
+- Build the [standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [prove soundness from source to model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530).
+- Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
+
+### Operational priorities
+
+- When a PR is waiting for an independent reviewer, review it if eligible. Help integrate reviewed work when Lane E is free.
+- Where ready work lacks an owner, help the lane that can unblock the most downstream work. If a shared build failure, CI problem or API gap stalls several contributors, prioritize the common fix.
+
+### Temporary directives
+
+None active.
+
+Maintainers can [set a temporary priority](okf/automation/parallel-workflow.md#choosing-the-next-assignment) by replacing the line above with the affected lane or role, the requested action and a clear end condition.
+
 ## Contribute with an AI agent
 
 Open this repository in your AI coding agent and paste the following prompt.
@@ -14,7 +35,13 @@ Effort: auto
 Subagents: auto
 Focus: auto
 
-Follow the Worker instructions in okf/automation/prompts.md. Use GitHub Issues as the source of tasks, priorities and dependencies. When Focus is auto, prioritize the greatest mathematical benefit to the project as a whole. Continue autonomously through verification, independent review and integration until instructed to stop.
+Follow AGENTS.md and the role instructions in okf/automation/prompts.md.
+
+Before each assignment, read "Current project goals" in the latest remote main README of higher-category-formalization/synthetic-and-analytic-higher-categories. Check GitHub Issues and PRs for tasks, dependencies and active assignments.
+
+Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
+
+Continue autonomously until instructed to stop.
 ```
 
 To customize the model, reasoning effort, subagents or mathematical focus, replace the first four lines with your preferences. For example:
@@ -26,7 +53,7 @@ Subagents: auto
 Focus: HTT
 ```
 
-[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Worker instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
+[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
 
 ## One theorem, two proofs
 

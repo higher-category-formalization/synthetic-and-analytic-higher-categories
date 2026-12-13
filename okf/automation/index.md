@@ -8,7 +8,7 @@ tags:
   - parallel-workflow
   - adversarial-review
   - index
-updated: "2026-12-12"
+updated: "2026-12-14"
 ---
 
 # Parallel LLM Automation Playbook
@@ -29,7 +29,7 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 - [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md) — Independent reviewer persona, 5 adversarial attack vectors, non-trivial witness checks, verdicts, and human escalation criteria.
 - [Mechanical Verification Gates & Prior-Art Audit](verification-gates.md) — Per-lane automated checks (`rzk typecheck`, `lake build`, `#print axioms`, `check_okf.py`) and external reuse audit rules.
 
-Start with [one Hub Issue](prompts.md#1-worker--run-one-hub-issue). Before dispatch, check the [contributor inbox](parallel-workflow.md#contributor-inbox) and outstanding integrations.
+For ongoing work, [choose the next assignment](parallel-workflow.md#choosing-the-next-assignment) using the latest Hub priorities. For a single implementation task, start with [one Hub Issue](prompts.md#1-worker--run-one-hub-issue). Before dispatch, check the [contributor inbox](parallel-workflow.md#contributor-inbox) and outstanding integrations.
 
 ## Cycle Logs
 
