@@ -22,9 +22,9 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Colimits of pointwise products (#1088)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Reedy classifiers (#690) and model soundness (#703)",
+    530: "Dependent product sections (#1371) and model soundness (#703)",
     580: "Reuse Lean foundations in HTT straightening (#1111)",
-    1090: "From the grammar (#1102) to the first parser (#1091)",
+    1090: "From file input (#1091) to a real declaration (#1373)",
 }
 
 

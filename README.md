@@ -13,12 +13,14 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 
 ### Mathematical priorities
 
-- [Transfer the first Rzk proofs to Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Start with final objects and covariant Yoneda evaluation in complete Segal spaces.
-- Build the [standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [prove soundness from source to model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530).
+- Start with [constant finality](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707), then [covariant Yoneda evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706). Work backwards from the theorem in Lean to the source declarations, checked judgments and model operations it needs. Track both [transfers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31).
+- Build the [standalone Rzk compiler in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) alongside the [soundness proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). Use the same executable functions and judgments in both. Report what runs, what is proved and which assumptions remain.
 - Advance [Higher Topos Theory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and, once Track 04 resumes, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Prefer shared foundations that unlock results in several libraries.
 
 ### Operational priorities
 
+- Keep a runnable example and a mathematical proof moving in parallel. For each missing step, name the source input or theorem it unlocks. A working fragment can land before its full proof if the remaining obligations are explicit.
+- Keep historical counterexamples in the [shared inventory](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705). Exercise them once the relevant feature accepts a real example. Fix or isolate known unsound acceptance in working code immediately.
 - When Lane E is free, integrate reviewed child merges and completed Blueprint handoffs that unlock other work. Check earlier merges already included in the Hub and close verified work units.
 - If missing independent reviews are holding up merges, cover those reviews before starting more implementation.
 - Check recent handoffs, PRs and leases before assigning people. Follow up on expired claims and restore coverage where work has stalled.
@@ -27,8 +29,9 @@ Maintainers can redirect ongoing work by editing this section on the Hub’s `ma
 
 ### Temporary directives
 
-1. **Reach the first parser milestone.** Lane D should first specify universe inference and annotations ([#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101)), then the source grammar ([#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)). After both decisions are reviewed and integrated, prioritize Lane C’s [#1091](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1091). This priority ends when the parser reads a complete identity declaration and its source correspondence is proved.
-2. **Keep Track 04 paused.** The [existing pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) on Higher Algebra development remains in effect until a maintainer explicitly resumes it.
+1. **Run the first real declaration.** Lane C should take the annotated identity from [file input](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1091) through [kernel checking](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1092), an [installed CLI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1093) and [ordered imports](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1094). Continue until the CLI checks [a dependency of constant finality](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1373) directly from files. Lane D can settle levels ([#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101)) and grammar ([#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)) in parallel. Use explicit annotations in the meantime. Prove [source correspondence](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374) against the running checker.
+2. **Advance the first transfer in parallel.** Prioritize [dependent product sections](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1371) and [the section of the checked finality proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1372) in separate modules. Follow their remaining mathematical premises through [the concrete model](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703) until the checked proof yields [constant finality in complete Segal spaces](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707). Keep FunExt and the source trust boundary visible.
+3. **Keep Track 04 paused.** The [existing pause](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) on Higher Algebra development remains in effect until a maintainer explicitly resumes it.
 
 [How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
 
@@ -49,6 +52,8 @@ Follow AGENTS.md and the role instructions in okf/automation/prompts.md.
 Before each assignment, read "Current project goals" in the latest remote main README of higher-category-formalization/synthetic-and-analytic-higher-categories. Check GitHub Issues and PRs for tasks, dependencies and active assignments.
 
 Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
+
+For Track 05, choose the next working Lean implementation or proof needed by a named theorem. Share executable definitions with their proofs and track unresolved obligations.
 
 Continue autonomously until instructed to stop.
 ```

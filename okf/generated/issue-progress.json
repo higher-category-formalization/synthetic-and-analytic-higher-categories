@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-13T18:50:53+00:00",
+  "as_of": "2026-12-13T19:38:25+00:00",
   "lanes": {
     "rzk": {
-      "ready": 0,
-      "claimed": 1,
+      "ready": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
       "day": 5,
@@ -18,10 +18,10 @@
       "week": 805
     },
     "core": {
-      "ready": 0,
+      "ready": 3,
       "claimed": 0,
       "in-review": 0,
-      "blocked": 18,
+      "blocked": 19,
       "day": 31,
       "week": 82
     },
@@ -53,17 +53,20 @@
     },
     "30": {
       "progress": "No stage checked (0/4)",
-      "ready": [],
-      "claimed": [
+      "ready": [
         1088
       ],
+      "claimed": [],
       "in-review": [],
       "blocked": [],
       "discrepancies": []
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [],
+      "ready": [
+        1371,
+        1372
+      ],
       "claimed": [],
       "in-review": [],
       "blocked": [
@@ -80,14 +83,17 @@
         712,
         714,
         715,
-        1131
+        1131,
+        1373
       ],
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 56/71 child boxes checked",
+      "progress": "0/6 acceptance criteria checked · 56/74 child boxes checked",
       "ready": [
-        1101
+        1101,
+        1371,
+        1372
       ],
       "claimed": [],
       "in-review": [],
@@ -106,7 +112,8 @@
         714,
         715,
         1102,
-        1131
+        1131,
+        1374
       ],
       "discrepancies": []
     },
@@ -126,23 +133,23 @@
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 0/8 child boxes checked",
+      "progress": "0/5 acceptance criteria checked · 1/10 child boxes checked",
       "ready": [
+        1091,
         1101
       ],
       "claimed": [],
       "in-review": [],
       "blocked": [
-        1091,
         1092,
         1093,
         1094,
         1102,
-        1103
+        1103,
+        1373,
+        1374
       ],
-      "discrepancies": [
-        1100
-      ]
+      "discrepancies": []
     }
   },
   "astra": [

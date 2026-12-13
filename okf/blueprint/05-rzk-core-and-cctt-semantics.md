@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
   - tope-certificates
   - transport-bridge
-updated: "2026-12-13"
+updated: "2026-12-14"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
@@ -284,7 +284,7 @@ lean_refs:
 
 宇宙階層を備えた Rzk の健全性証明、Lean 4 製の独立したコンパイラ、解析側への定理の移送をそれぞれ目標とする。コンパイラはソースと依存先を自ら読み、構文解析、名前解決、精緻化、型検査を行う。受理したとき、元の宣言に対応する判断が、記録した仮定のもとで導出できることを Lean で証明する。
 
-The reviewed specification defines the language. The J0.1 decision below fixes the roles of level, schematic and object binders. Universe inference and annotations come next in #1101, followed by the first grammar and its elaboration examples in #1102. Existing checker and model proofs can proceed independently. [#1100](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100) · [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101) · [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)
+The reviewed specification defines the language. The J0.1 decision below fixes the roles of level, schematic and object binders. Lane C can implement the explicit J0.1 example while Lane D settles level inference (#1101) and the reviewed grammar (#1102). The correspondence proof must address the same running checker and the adopted syntax. Model construction proceeds independently. [#1100](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100) · [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101) · [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)
 
 新言語の正しさは、採用した仕様と健全性証明で判断する。旧コンパイラとの構文、受理判定、推論、警告の一致は求めない。既存の証明は命題、仮定、宇宙の一般性を保ちながら、少ない修正で移せるかを代表例で調べる（[#1103](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1103)）。変更量を減らすために型規則を緩めない。
 
@@ -296,7 +296,7 @@ The reviewed specification defines the language. The J0.1 decision below fixes t
 | Full language | For every admitted rule of the versioned new language, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
 | Library use | Check the mathematical ports of the two libraries separately. Trace each result to its original and ported revisions, checked imports and assumptions. Record corrections and outstanding gaps. Export validated HTT and HA statements to downstream Lean consumers. |
 
-Track [compiler coverage](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) separately from [model validity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). A replay with trusted source capture or a supplied elaboration plan leaves the corresponding compiler step open. As each affected rule lands, replay both the failing example and its valid control. A parser failure or unsupported rule leaves the corresponding soundness test open.
+Track [compiler coverage](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) separately from [model validity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). A replay with trusted source capture or a supplied elaboration plan leaves the corresponding compiler step open. Once a feature runs on a valid input, replay the relevant historical cases before claiming coverage of that rule. A parser failure or unsupported rule leaves the corresponding soundness test open.
 
 ### J0.1 source claims and binder roles
 
@@ -306,7 +306,7 @@ In `E ; Δ ; P ⊢ Ξ | Φ | Γ ⊢ J`, `E` is the earlier checked environment a
 
 The first parser target is a single complete annotated definition ending at end of input. The identity has one level parameter `i`, an empty schematic prefix, and ordinary `A : Uᵢ` and `x : A`. Its type is `Π (A : Uᵢ). Π (x : A). A` and its body is `λ (A : Uᵢ). λ (x : A). x`. A renamed copy resolves to the same expressions. A body changed to `A` resolves to a term of `Uᵢ`, where `A` was required. The reviewed manual replays succeed at `(i, height) = (0, 2)` and `(1, 3)`, and the latter level fails at height two. The structural self-classification control passes the instance check, while rule replay rejects the proposed `Uᵢ : Uᵢ` because universe formation gives `Uᵢ` a type at `i+1`. In the marking example, the outer `Σ (W : Uᵢ)` of the marking type is object quantification and raises the result to `i+1` under the stated hom formation assumptions. These examples fix abstract inputs and expected judgments. [Worked judgments and independent controls](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100#issuecomment-7666320238) · [Pinned marking source](https://github.com/higher-category-formalization/rzk-formalizations/blob/f09b66e0d50d26ce458480f6d4edd0762a268089/src/categories/34-descent-of-classifying-maps.rzk.md#L19-L26)
 
-J0.1 supplies the binder prerequisite for #1101. That decision must settle level inference, generalization and written annotations before #1102 can specify the grammar for #1091. `FullVerify.same` still requires an exact level vector and height across the dependency keys it checks. Uses with a different vector or height need checked specialization or reindexing. Restrictions, coercions, modalities, data and paths remain in the language obligations with their own rules and soundness evidence. [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101) · [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102) · [Exact dependency checks](https://github.com/higher-category-formalization/rzk-lean-core/blob/b620c78815243fd4aa3d08a6dfcfe324623f0172/RzkCore/FullVerify.lean#L239-L266)
+J0.1 supplies the binder prerequisite for #1101. That decision supplies the level rules for #1102. The parser (#1091) can start with a documented spelling of explicit annotations. Reconcile the implementation with the adopted grammar for the proof in #1374. `FullVerify.same` still requires an exact level vector and height across the dependency keys it checks. Uses with a different vector or height need checked specialization or reindexing. Restrictions, coercions, modalities, data and paths remain in the language obligations with their own rules and soundness evidence. [#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101) · [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102) · [Exact dependency checks](https://github.com/higher-category-formalization/rzk-lean-core/blob/b620c78815243fd4aa3d08a6dfcfe324623f0172/RzkCore/FullVerify.lean#L239-L266)
 
 ## Layered Architecture (`rzk-lean-core`)
 

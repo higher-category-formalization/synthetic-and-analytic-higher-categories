@@ -33,7 +33,7 @@ Use §1 for implementation and engineering, §4 for a fresh independent review, 
 Use this launcher for any production lane. Optionally supply a Hub issue number or lane. Sections 4 and 5 are separate responsibilities. Sections 6 and 7 are on demand. Keep the existing Dot section numbers for scheduled runs.
 
 ```text
-Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Lane E and planning. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
+Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Lane E and planning. For Track 05 work on the next executable step or mathematical proof for a named result. State the exact link between the working code and its proof, including any gap. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
 ```
 
 For a PR-only assignment stop at review handoff. For repeated runs, recheck the live queue and priorities after each unit or safe handoff. Release your lease before changing roles. Route missing work to the [planner](issue-planning.md). Never infer approval to resume a paused project from a ready label.
@@ -94,6 +94,8 @@ Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md
 For each unfinished milestone in scope, identify the next mathematical result, its consumer and the exact missing premise. Reconcile parent checklists with open and closed Issues, open PRs and pinned declarations. Report stale entries with evidence. Follow links across historical track labels and reuse shared work across trackers.
 
 Where an active milestone has an executable next step but no matching work, open a non-overlapping unit with verified prerequisites on the target base. Use Lane D for a bounded source or model question, A (Rzk), B (analytic Lean) or C (core and semantics) for formalization and E for serial integration. Report the evidence, Issues created or reused, and remaining blockers. Zero new Issues is valid.
+
+For Track 05 read the implementation and proof section of issue-planning.md. Keep implementation and proof work available in parallel. Collect historical failures under #705, then exercise them on working features. Avoid scheduling a standalone test for each upstream report.
 
 Keep section-by-section coverage of adopted sources, including results outside capstone chains. End a standalone or scheduled planning run at the Issue handoff. For continuous participation, return to assignment selection.
 ```
