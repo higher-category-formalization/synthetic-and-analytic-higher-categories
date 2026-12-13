@@ -14743,8 +14743,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 252,
-      "lean_decl_count": 6297,
+      "lean_file_count": 253,
+      "lean_decl_count": 6339,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15835,6 +15835,31 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/ClosureInventory.lean",
+          "decls": [
+            "Row",
+            "collect",
+            "audit",
+            "Aligned",
+            "collect_exact",
+            "audit_isSome",
+            "Aligned.entries",
+            "exact_run",
+            "selected",
+            "height",
+            "selected_entries",
+            "covers",
+            "height_le_iff",
+            "Aligned.levels",
+            "mem_rows",
+            "submitted_le_height",
+            "allows",
+            "height_le_recorded",
+            "height_checks_iff",
+            "derive"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/Conversion.lean",
           "decls": [
             "Derivable.equalityFormation",
@@ -15966,6 +15991,10 @@
             "checkDeclarations",
             "checkFrom_sound",
             "checkDeclarations_sound",
+            "CheckedSubmissions",
+            "checkOne_submission",
+            "checkFrom_submissions",
+            "checkDeclarations_submissions",
             "UsesResolved.parents_mem",
             "ReportsValid",
             "CheckedEntryValid.reports",
@@ -16116,6 +16145,7 @@
             "Valid",
             "entry",
             "verifier",
+            "verifier_replay",
             "run",
             "atKey",
             "matching",
@@ -19965,7 +19995,24 @@
             "downstream",
             "downstreamInputs",
             "wrongHeight",
-            "inlined"
+            "inlined",
+            "closureRoot",
+            "closureInputs",
+            "closureReport",
+            "rowHeight",
+            "closureKeys",
+            "closureHeights",
+            "namedUnit",
+            "formation",
+            "proofHyp",
+            "schemaHyp",
+            "conversionHyp",
+            "schemaClient",
+            "supportedTree",
+            "schemaInputs",
+            "supportedInputs",
+            "support",
+            "schemaRow"
           ]
         },
         {
