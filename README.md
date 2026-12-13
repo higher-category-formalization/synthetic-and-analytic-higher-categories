@@ -96,7 +96,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 14, 2026 at 02:25 JST*
+*Updated Dec 14, 2026 at 03:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Colimits in Rzk | [Obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Rzk–Lean model comparison | [Mounted cartesian base change for actual typed restrictions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1345) and [mounted finite ordinal Reedy classifiers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1262). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Proved pullback invariance under equivalences of cospans in an ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/642) and [constructed constant internal diagrams by restriction from the terminal index](https://github.com/higher-category-formalization/lean-formalizations/pull/608). | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Added guarded point comparison replay at the checked declaration prefix](https://github.com/higher-category-formalization/rzk-lean-core/pull/119) and [mounted bounded tope families and replay inputs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1089). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Rzk Core and semantics | [Replayed guarded comparisons at the checked ordinary prefix](https://github.com/higher-category-formalization/rzk-lean-core/pull/119) and [checked a guarded function at two locally equal cube points](https://github.com/higher-category-formalization/rzk-lean-core/pull/105). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the work queues after diagonal-colimit integration and the Lane C split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1137). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
