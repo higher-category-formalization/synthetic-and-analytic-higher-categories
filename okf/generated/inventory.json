@@ -2248,8 +2248,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 515,
-      "lean_decl_count": 5078,
+      "lean_file_count": 516,
+      "lean_decl_count": 5086,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5574,6 +5574,19 @@
             "mem_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary",
             "anodyneExtensions_enrichedWordBoundary_range"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordPostcomposition.lean",
+          "decls": [
+            "postcomposeRestrictedWord",
+            "postcomposeRestrictedWord_ι",
+            "oldComp_assoc_app",
+            "postcomposeWord_assoc_app",
+            "reduce_last_postcompose_app",
+            "reduce_last_postcompose",
+            "reduce_prefix_postcompose",
+            "reduceEnrichedWordSlot_postcompose"
           ]
         },
         {
