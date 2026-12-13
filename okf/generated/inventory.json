@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 148,
-      "lean_decl_count": 1774,
+      "lean_file_count": 149,
+      "lean_decl_count": 1794,
       "rzk_files": [],
       "lean_files": [
         {
@@ -882,6 +882,30 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedCubicalGrid.lean",
+          "decls": [
+            "cubicalGrid",
+            "gridProjection",
+            "gridProjection_zero",
+            "gridProjection_succ",
+            "gridCoordinate",
+            "gridCoordinate_succ",
+            "gridCoordinate_bijective",
+            "cubicalHomeomorph",
+            "cubicalHomeomorph_apply",
+            "cubicalHomeomorph_succ",
+            "endpointNode",
+            "intervalCoordinate_endpoint",
+            "gridFace",
+            "gridFace_first",
+            "gridFace_succ",
+            "cubicalHomeomorph_face_first",
+            "cubicalHomeomorph_face",
+            "gridBoundary",
+            "range_realization_gridBoundary"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedHomotopyExtension.lean",
           "decls": [
             "zero_anodyne",
@@ -930,6 +954,7 @@
             "intervalCoordinate_chart_odd",
             "nodeVertex",
             "realizedNode",
+            "realization_const_nodeVertex",
             "intervalCoordinate_node",
             "chart_at_source",
             "chart_at_target",
