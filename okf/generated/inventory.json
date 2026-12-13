@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 163,
-      "lean_decl_count": 2026,
+      "lean_file_count": 164,
+      "lean_decl_count": 2034,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2283,6 +2283,19 @@
             "reverseEdge_map",
             "isIso_homMk_of_isRightFibration",
             "exists_equivalence_lift_at_source_of_isRightFibration"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/RightFibrationSimplexFiber.lean",
+          "decls": [
+            "simplexFirstVertex",
+            "firstSimplexFiberInclusion",
+            "firstSimplexFiberInclusion_isPullback",
+            "rightAnodyneExtensions_terminalCoface",
+            "whiskerLeft_terminalCoface",
+            "exists_firstSimplexFiber_deformationRetraction",
+            "firstSimplexFiberInclusion_geometricWeakEquivalence",
+            "rightMappingRealization_map_firstSimplexFiberInclusion_geometricWeakEquivalence"
           ]
         },
         {
