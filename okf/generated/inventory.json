@@ -2179,8 +2179,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 513,
-      "lean_decl_count": 5040,
+      "lean_file_count": 514,
+      "lean_decl_count": 5053,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5487,6 +5487,24 @@
             "of_fullyFaithful_essSurj",
             "isEquivalence_iff",
             "IsEquivalence.forget"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordBoundary.lean",
+          "decls": [
+            "middleWord",
+            "middleWordSlot",
+            "middleWordBoundary",
+            "mem_middleWordBoundary",
+            "isPushout_middleWordBoundary",
+            "anodyneExtensions_top_prod",
+            "anodyneExtensions_prod_top",
+            "enrichedWord",
+            "enrichedWordSlot",
+            "enrichedWordBoundary",
+            "mem_enrichedWordBoundary",
+            "anodyneExtensions_enrichedWordBoundary",
+            "anodyneExtensions_enrichedWordBoundary_range"
           ]
         },
         {
