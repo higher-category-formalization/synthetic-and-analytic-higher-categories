@@ -2670,8 +2670,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 528,
-      "lean_decl_count": 5230,
+      "lean_file_count": 531,
+      "lean_decl_count": 5257,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4437,10 +4437,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryBinaryProduct.lean",
+          "decls": [
+            "binarySimplicialHomFunctor",
+            "binarySimplicialHomFunctor_comp_homFunctor",
+            "precomp_comp_homFunctor",
+            "homFunctor_comp_injective",
+            "binaryProductFunctor",
+            "binaryProductFunctor_comp_homFunctor",
+            "binaryProductFunctor_obj",
+            "binaryProductFunctor_fst",
+            "binaryProductFunctor_snd"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean",
           "decls": [
             "ofHom",
             "homFunctor",
+            "homFunctor_obj_bijective",
             "postcomposition",
             "postcomposition_obj",
             "postcomposition_map",
@@ -4454,11 +4469,26 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryExponentials.lean",
+          "decls": [
+            "homFunctorIso",
+            "homFunctorIso_hom",
+            "homIsoOfSimplicialIso",
+            "homIsoOfSimplicialIso_hom_comp_homFunctor",
+            "homIsoOfSimplicialIso_hom_obj",
+            "transposeIso",
+            "transposeLeftIso",
+            "transposeIso_hom_comp_homFunctor",
+            "transposeLeftIso_hom_comp_homFunctor",
+            "transposeIso_hom_obj",
+            "transposeLeftIso_hom_obj"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryIsofibration.lean",
           "decls": [
             "homMk_comp_eqToHom",
             "quasicategoryIsofibrations.exists_liftIso",
-            "homFunctor_obj_bijective",
             "exists_liftIso_of_isofibration"
           ]
         },
@@ -6147,6 +6177,18 @@
             "reduce_last_postcompose",
             "reduce_prefix_postcompose",
             "reduceEnrichedWordSlot_postcompose"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordQuotientAssociativity.lean",
+          "decls": [
+            "concatWordAt",
+            "appendWordAt",
+            "concatWordAt_append",
+            "concatWordAt_assoc",
+            "quotientWordClass",
+            "quotientComp_wordClass",
+            "enrichedWordSimplicialQuotientComp_assoc"
           ]
         },
         {
