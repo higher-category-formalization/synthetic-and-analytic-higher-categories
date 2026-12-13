@@ -12866,8 +12866,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 204,
-      "lean_decl_count": 5531,
+      "lean_file_count": 208,
+      "lean_decl_count": 5582,
       "rzk_files": [],
       "lean_files": [
         {
@@ -13377,6 +13377,10 @@
             "coordinates",
             "selected"
           ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/TransportTargets.lean",
+          "decls": []
         },
         {
           "path": "external/rzk-lean-core/RzkCore/AdaptReplay.lean",
@@ -14657,6 +14661,7 @@
             "CheckedAt.discretes",
             "CheckedAt.transports",
             "CheckedAt.topeFamilies",
+            "CheckedAt.shapePointChecks",
             "CheckedAt.conversions",
             "CheckedAt.splits",
             "WithCubes.project",
@@ -14671,6 +14676,7 @@
             "run_sound",
             "Sound.namedTerms",
             "Sound.topeTerms",
+            "Sound.shapePointTerms",
             "Sound.shapeTerms"
           ]
         },
@@ -14990,6 +14996,18 @@
             "checkTelescope_substCube",
             "Context.checkScope_substCube",
             "nestedShapeTerm"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/ShapePoints.lean",
+          "decls": [
+            "Comparison",
+            "functionType",
+            "checkFiber",
+            "verify",
+            "Valid",
+            "verify_sound",
+            "Valid.typed"
           ]
         },
         {
@@ -16267,6 +16285,14 @@
             "InterpretedTelescope.baseObject",
             "ShapeRealization",
             "ShapeRealization.valid_context_base"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/ShapePoints.lean",
+          "decls": [
+            "guardedTerm_eq",
+            "applyAt_congr",
+            "shapePoints_applyAt"
           ]
         },
         {
@@ -18647,6 +18673,50 @@
             "instanceAt",
             "finite",
             "atBounds"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ShapePoints.lean",
+          "decls": [
+            "L",
+            "core",
+            "cmp",
+            "base",
+            "i",
+            "j",
+            "eq",
+            "Ξ",
+            "square",
+            "U",
+            "diagonal",
+            "wrong",
+            "ordered",
+            "endpoint",
+            "pointEquation",
+            "face",
+            "fiber",
+            "hT",
+            "hu",
+            "hB",
+            "moving",
+            "F",
+            "under",
+            "ctx",
+            "forward",
+            "backward",
+            "change",
+            "dependent",
+            "unavailable",
+            "valid",
+            "D",
+            "test",
+            "J",
+            "ρ",
+            "xlaws",
+            "record",
+            "body",
+            "sectionAt",
+            "program"
           ]
         },
         {
