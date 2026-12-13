@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 152,
-      "lean_decl_count": 1857,
+      "lean_file_count": 155,
+      "lean_decl_count": 1886,
       "rzk_files": [],
       "lean_files": [
         {
@@ -262,6 +262,25 @@
             "addOne",
             "linearHomotopy",
             "quadraticHomotopy"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/FullSubcategory.lean",
+          "decls": [
+            "fullSubcategory",
+            "mem_fullSubcategory_obj",
+            "mem_fullSubcategory_obj_zero",
+            "fullSubcategoryNerveInclusion",
+            "fullSubcategoryPullback",
+            "nerveAdjunction_unit_vertex",
+            "nerveAdjunction_unit_obj_vertex",
+            "fullSubcategoryNerveInclusion_app_injective",
+            "fullSubcategoryNerveLift",
+            "fullSubcategoryNerveLift_comm",
+            "fullSubcategory_isPullback",
+            "fullSubcategoryPullbackIso",
+            "fullSubcategoryPullbackIso_hom_fst",
+            "quasicategoryFullSubcategoryPullbackIso"
           ]
         },
         {
@@ -1538,6 +1557,15 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularWeakEquivalences.lean",
+          "decls": [
+            "simplicialGeometricWeakEquivalences_unit",
+            "singular_map_weakEquivalence_iff",
+            "isWeakHomotopyEquivalence_of_isIso",
+            "cgSingular_weakEquivalence_iff"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SliceNerve.lean",
           "decls": [
             "splitLast",
@@ -1731,7 +1759,12 @@
             "homotopyGroupMap_id",
             "IsWeakHomotopyEquivalence",
             "IsWeakHomotopyEquivalence.groupIso",
-            "isWeakHomotopyEquivalence_id"
+            "isWeakHomotopyEquivalence_id",
+            "zerothHomotopyMap_comp",
+            "homotopyGroupMap_comp",
+            "IsWeakHomotopyEquivalence.comp",
+            "IsWeakHomotopyEquivalence.comp_left_iff",
+            "IsWeakHomotopyEquivalence.comp_right_iff_of_surjective"
           ]
         },
         {
@@ -2412,6 +2445,17 @@
         {
           "path": "external/higher-topos-theory/tests/CoherentRealizationJoin.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/FullSubcategory.lean",
+          "decls": [
+            "triangle",
+            "endpoints",
+            "mem_edge_iff",
+            "long_edge_mem",
+            "finalPredicate",
+            "fullSubcategory_finalPredicate"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/GeometricHomotopyEnrichment.lean",
