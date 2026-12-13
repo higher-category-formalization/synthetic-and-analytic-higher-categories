@@ -2799,8 +2799,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 544,
-      "lean_decl_count": 5452,
+      "lean_file_count": 547,
+      "lean_decl_count": 5472,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5234,6 +5234,16 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ArrowHomotopyFull.lean",
+          "decls": [
+            "compStruct_of_homMk_comp_eq",
+            "horizontal_curry",
+            "unitHomEquiv_curry'_evaluatedEdge",
+            "exists_edge_of_comparison_hom",
+            "comparison_full"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AugmentedJoinReversal.lean",
           "decls": [
             "reversePair",
@@ -6454,6 +6464,18 @@
             "enrichedWordCoconeGenerator_target",
             "enrichedWordCoconeGenerator",
             "enrichedWordCoconeGenerator_attaching"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordEvaluationReduction.lean",
+          "decls": [
+            "evaluateEnrichedWord_app_append",
+            "append_postcompose_app",
+            "targetComp_assoc_app",
+            "evaluateEnrichedWord_postcompose",
+            "evaluateEnrichedWord_reduction_last_app",
+            "evaluateEnrichedWord_reduction",
+            "evaluateEnrichedWord_cocone_reduction"
           ]
         },
         {
@@ -8630,6 +8652,19 @@
             "underPointCofan_inj_coproductMap",
             "mono_from_point",
             "categoricalEquivalences_underPointCoproductMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PointwiseFirstOuterHorn.lean",
+          "decls": [
+            "atVertex",
+            "vertices",
+            "verticesInclusion",
+            "verticesInclusion_mono",
+            "assembleFillers",
+            "prismCorner_fst",
+            "exists_extension_preserving_vertex_fillers",
+            "exists_extension"
           ]
         },
         {
