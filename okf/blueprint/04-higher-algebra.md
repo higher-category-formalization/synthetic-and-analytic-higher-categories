@@ -10,7 +10,7 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-12"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
@@ -879,9 +879,7 @@ For HA-W2, `represented-action-on-actual-looped-square-path` computes the repres
 
 For HA-W2, `equiv-based-loops-of-original-pullback-classifier` identifies based loops of the source of an actual pullback classifier with based loops of the full normalized zero cone. Its projections are computed by actual postcomposition and the canonical inverse zero-absorption paths. Cnossen, Definitions 1.3.13 and 4.1.6 and Theorem 4.2.2. [Hub #528](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/528) · [rzk-formalizations#104](https://github.com/higher-category-formalization/rzk-formalizations/pull/104)
 
-For HA-W2, in the specified Rezk model with extensionality, zero, chosen fibers and an equivalence on objects given by the loop operation, the normalized supplied loop square agrees with the chosen one, including the commutation path corrected at both endpoints. Reflection recovers the entire supplied pullback completion of the fixed span. This proves the recovery step of Cnossen, Theorem 4.2.2, p. 112. [Hub #549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549) · [rzk-formalizations#113](https://github.com/higher-category-formalization/rzk-formalizations/pull/113)
-
-指定した仮定の下で、両端の補正を用いてループ化した正方形の可換性の証明まで同定し、固定したスパンに与えられた引き戻しのデータ全体を復元した。安定性の判定条件全体は未証明である。
+For HA-W2, in the specified Rezk model with extensionality, zero, chosen fibers and an equivalence on objects given by the loop operation, the normalized supplied loop square agrees with the chosen one, including the commutation path corrected at both endpoints. Reflection recovers the entire supplied pullback completion of the fixed span. This proves the recovery step of Cnossen, Theorem 4.2.2, p. 112. The full stability criterion remains open. [Hub #549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/549) · [rzk-formalizations#113](https://github.com/higher-category-formalization/rzk-formalizations/pull/113)
 
 For HA-W4, `simplicialJoinLeft_preservesPushouts` and `simplicialJoinRight_preservesPushouts` prove that join with either fixed factor preserves pushouts in same-universe simplicial sets. Together with Mathlib’s `SSet.horn₂₀.isPushout` and `SSet.horn₂₂.isPushout`, verified in [Hub #110](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/110), they give the two pushout presentations needed to compare the join squares. Lurie HTT, Definition 1.2.8.1 and Remark 1.2.8.2. Cnossen, Convention 1.7.15 and Definition 1.7.16. [lean-formalizations#61](https://github.com/higher-category-formalization/lean-formalizations/pull/61)
 
@@ -1049,8 +1047,6 @@ For HA-W4, `representedMappingDiagramsIsoOfCommonBasedLoop` compares two supplie
 
 For an index arrow in a diagram of pointed simplicial sets, `basedLoopDiagram_map_onCylinder` identifies the map on based loops with postcomposition on cylinders under the canonical object isomorphisms. Both endpoints remain at the target basepoint for every simplicial probe. This computation requires no Kan hypothesis.
 
-基点付き単体的集合の図式で、添字圏の射が基点付きループに誘導する写像は、各対象の標準同型を通して見ると円筒の写像への後合成になる。任意の単体的集合をパラメータとして、両端点は移行先の基点に固定される。この計算に Kan 条件は要らない。
-
 For HA-W4, `rlp_monomorphisms_zeroFactorizationTrianglesEndpoints` proves that the actual endpoint projection of the simplicial set of triangles with constant middle vertex at a given zero lifts against every simplicial monomorphism in any quasicategory. Both endpoint diagrams can vary, and the relative lift retains the entire given triangle. The section theorem chooses coherent zero triangles over all pairs of endpoints, with the long edge computed from the actual triangle and the same two endpoints. This supplies the zero basepoint data for the varying mapping-space diagrams. Lurie HA Definition 1.1.1.1 and Remark 1.1.2.8, and HTT Lemma 2.1.3.4 and Proposition 4.2.1.5. [Hub #603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/603) · [lean-formalizations#368](https://github.com/higher-category-formalization/lean-formalizations/pull/368)
 
 For HA-W4, `leftFibrations_fiberwiseBasedLoopsProjection` constructs a left fibration of actual vertical based loops from any left fibration of simplicial sets with a specified simplicial section. The base is arbitrary, the base path is constant, and both endpoints are the actual section. `fiberwiseBasedLoopsVertexFiberIso` identifies every strict vertex fiber with the strict cylinder loop space of the original vertex fiber at the section value. The computation theorem retains the entire vertical path. This supplies the based loop family for the varying mapping spaces. Lurie HA Remark 1.1.2.8 and HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/608) · [lean-formalizations#373](https://github.com/higher-category-formalization/lean-formalizations/pull/373)
@@ -1061,9 +1057,7 @@ For HA-W4, `exists_twistedArrowZeroSection` constructs a simplicial section of t
 
 For HA-W4, `exists_twistedArrowZeroBasedLoops` constructs the right fibration of vertical loops on the twisted-arrow endpoint family of a quasicategory with a specified zero vertex. Both endpoints use the coherent zero section over the two varying endpoints. The strict fiber is the cylinder loop space of the original strict twisted-arrow fiber at the selected zero arrow. The isomorphism preserves the entire vertical path. The construction applies to arbitrary right fibrations with sections via `rightFibrations_fiberwiseBasedLoopsProjection`. Lurie HA Remark 1.1.2.8, Construction 5.2.1.1 and Proposition 5.2.1.3, and the right-fibration dual of HTT Corollaries 2.1.2.7 and 2.1.2.9. [Hub #629](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/629) · [lean-formalizations#385](https://github.com/higher-category-formalization/lean-formalizations/pull/385)
 
-For HA-W4, collapsing the entire reversed target block gives a fixed-target comparison over the source. For a quasicategory the induced map from the right mapping space to the ordered strict twisted-arrow fiber preserves the underlying edge on vertices and admits a simplicial homotopy inverse. Lurie HA, pp. 808–810, 812. [Hub #634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634) · [lean-formalizations#504](https://github.com/higher-category-formalization/lean-formalizations/pull/504)
-
-準圏の右写像空間から twisted-arrow の順序付き厳密ファイバーへの比較写像は、頂点で元の辺を保ち、単体的ホモトピー逆を持つ。米田埋め込みによる分類は別の課題である。
+For HA-W4, collapsing the entire reversed target block gives a fixed-target comparison over the source. For a quasicategory the induced map from the right mapping space to the ordered strict twisted-arrow fiber preserves the underlying edge on vertices and admits a simplicial homotopy inverse. Classification via the Yoneda embedding is a separate problem. Lurie HA, pp. 808–810, 812. [Hub #634](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/634) · [lean-formalizations#504](https://github.com/higher-category-formalization/lean-formalizations/pull/504)
 
 ## Exact categories and Waldhausen K-theory (HA-W5)
 

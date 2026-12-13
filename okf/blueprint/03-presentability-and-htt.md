@@ -163,8 +163,6 @@ Target large-scale formalization track for both Analytic Lean (`lean-formalizati
 
 For HTT Proposition 5.3.1.19, [Lean #557](https://github.com/higher-category-formalization/lean-formalizations/pull/557) uses Yoneda density to present a simplicial set as a colimit of standard simplices. Reindexing along the equivalence from the opposite category of elements preserves the bound on arrows in the indexing category. The same proof checks with the foundation and Book dependency versions.
 
-HTT 命題 5.3.1.19 では米田埋め込みの稠密性により、単体的集合を標準単体の余極限として表す。要素の圏の反対圏からの同値に沿って添字を取り直すことで、添字圏の射の総数について既に示した上界を使える。共有ライブラリと Book の両方の依存バージョンでこの証明を検査した。
-
 ## Dependencies
 
 - **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md)

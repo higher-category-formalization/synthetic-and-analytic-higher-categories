@@ -10,7 +10,7 @@ tags:
   - straightening-unstraightening
   - directed-univalence
   - amazing-covariance
-updated: "2026-12-12"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/08-covariant.rzk.md::is-covariant
   - external/rzk-shott/src/simplicial-hott/09-yoneda.rzk.md::yoneda-lemma
@@ -594,8 +594,6 @@ $$
 
 For [#1037](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1037), use $(\mathrm{St}_S S_{/y})(x)$ between $f'$ and $f''$ in the proof of Proposition 2.2.4.1. Apply [Proposition 2.2.3.15](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=105) to the right fibration $S_{/y}\to S$ at $s=x$. Its fiber is the right mapping space from $x$ to $y$. The [April 9, 2017 edition, p. 88](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=106) uses $x$ in both maps and the triangle. In the [pinned TeX](https://github.com/mjdonovan/HTT/blob/38bec533b6c3f80180a4d33425dd329e21602a67/chap2sec2-equivalence.tex#L835-L846), line 841 instead ends at $y$, which does not match the domain on line 837 for general $x,y$. The proposition itself is unchanged.
 
-命題 2.2.4.1 の証明で $f'$ と $f''$ の間に入るのは $(\mathrm{St}_S S_{/y})(x)$ である。右ファイブレーション $S_{/y}\to S$ の $x$ 上のファイバーに命題 2.2.3.15 を適用するため、評価点は $x$ となる。2017年4月9日版の88頁では両写像と三角図式が一致する。固定した TeX の841行目の $y$ は837行目の定義域と一般には一致しない。命題の主張は変わらない。
-
 ### Reuse boundary and Book specialization
 
 [Book `d7fadb5`](https://github.com/higher-category-formalization/higher-topos-theory/blob/d7fadb5169ea426afd99e3993af591c7260a05ed/lake-manifest.json) fixes shared `4b705cc53fbc54097a383a3d16ab191866d7d42d` and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Prefix Book modules below by `HigherToposTheory.` and shared modules by `LeanFormalizations.Quasicategories.`. The same $u$ applies throughout except for the representable formula as indicated.
@@ -612,8 +610,6 @@ For [#1037](https://github.com/higher-category-formalization/synthetic-and-analy
 **Book dependency ([#895](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/895)).** The [import check](https://github.com/higher-category-formalization/higher-topos-theory/blob/bc3d80be6da5ee778b3695b6a157561188008cd3/tests/RightMappingComparisonImports.lean) exercises the shared weight, generator and naturality square alongside the Book realization and right mapping spaces. That import check used an arbitrary realization.
 
 **Book specialization ([#912](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/912)).** [Book #108](https://github.com/higher-category-formalization/higher-topos-theory/pull/108) identifies the strict right mapping fiber with the shared model by fixed-leg join probes. For any simplicial set, the Q-realization comparison now uses the Book coherent realization and its vertex isomorphism. Each generator acts by the enriched map of its marked simplex with both endpoints transported. The square commutes with ambient postcomposition. The weak equivalences in steps 2–3 remain open.
-
-Book の右写像空間と共通ライブラリの模型を、両側の制限を固定した結合からの写像で同一視した。任意の単体集合について、Book の実現関手と頂点の同型を使い、両端点の移送を含む生成元の式と後合成に関する自然性を証明した。弱同値性は未証明である。
 
 For the inner coface $\delta^1:[1]\to[2]$, the endpoint path $\{0,1\}$ goes to $\{0,2\}$ by direct image (`thickeningFunctor_endpointVertex`). The maximum goes from $1$ to $2$. In particular $Q(\delta^1):Q^1\to Q^2$ goes **forward** on weights, whereas the marked generator $j:J^2\to X$ restricts to $j\circ J(\delta^1)$. Thus $H(j)Q(\delta^1)=H(j\circ J(\delta^1))$. This tests direction without assuming the quotient computation.
 
