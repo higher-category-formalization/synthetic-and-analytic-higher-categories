@@ -1,45 +1,45 @@
 {
-  "as_of": "2026-12-13T04:47:54+00:00",
+  "as_of": "2026-12-13T05:18:39+00:00",
   "lanes": {
     "rzk": {
-      "ready": 3,
-      "claimed": 0,
+      "ready": 0,
+      "claimed": 1,
       "in-review": 0,
-      "blocked": 1,
-      "day": 3,
-      "week": 114
+      "blocked": 0,
+      "day": 5,
+      "week": 117
     },
     "lean": {
       "ready": 3,
-      "claimed": 1,
-      "in-review": 1,
+      "claimed": 0,
+      "in-review": 3,
       "blocked": 3,
-      "day": 79,
-      "week": 700
+      "day": 75,
+      "week": 703
     },
     "core": {
-      "ready": 2,
-      "claimed": 0,
-      "in-review": 0,
-      "blocked": 17,
-      "day": 3,
-      "week": 52
-    },
-    "blueprint": {
       "ready": 3,
       "claimed": 0,
       "in-review": 0,
+      "blocked": 18,
+      "day": 2,
+      "week": 52
+    },
+    "blueprint": {
+      "ready": 0,
+      "claimed": 2,
+      "in-review": 0,
       "blocked": 3,
-      "day": 0,
-      "week": 12
+      "day": 1,
+      "week": 13
     },
     "integrator": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 1,
-      "week": 3
+      "day": 2,
+      "week": 4
     }
   },
   "projects": {
@@ -53,29 +53,26 @@
     },
     "30": {
       "progress": "No stage checked (0/4)",
-      "ready": [
-        1078,
-        1098,
-        1099
-      ],
-      "claimed": [],
-      "in-review": [],
-      "blocked": [
+      "ready": [],
+      "claimed": [
         1088
       ],
+      "in-review": [],
+      "blocked": [],
       "discrepancies": []
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        690,
-        705,
-        1083,
-        1085
+        1130,
+        1133,
+        1136
       ],
-      "claimed": [],
+      "claimed": [
+        1083
+      ],
       "in-review": [
-        1119
+        1132
       ],
       "blocked": [
         696,
@@ -90,20 +87,22 @@
         711,
         712,
         714,
-        715
+        715,
+        1131
       ],
       "discrepancies": []
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 56/71 child boxes checked",
       "ready": [
-        690,
-        705,
+        1130,
+        1133,
+        1136
+      ],
+      "claimed": [
         1083,
-        1085,
         1100
       ],
-      "claimed": [],
       "in-review": [],
       "blocked": [
         696,
@@ -120,7 +119,8 @@
         714,
         715,
         1101,
-        1102
+        1102,
+        1131
       ],
       "discrepancies": []
     },
@@ -131,10 +131,11 @@
         1080,
         1097
       ],
-      "claimed": [
-        1121
+      "claimed": [],
+      "in-review": [
+        1121,
+        1127
       ],
-      "in-review": [],
       "blocked": [
         725,
         1087,
@@ -144,10 +145,10 @@
     },
     "1090": {
       "progress": "0/5 acceptance criteria checked · 0/8 child boxes checked",
-      "ready": [
+      "ready": [],
+      "claimed": [
         1100
       ],
-      "claimed": [],
       "in-review": [],
       "blocked": [
         1091,
@@ -162,11 +163,6 @@
     }
   },
   "astra": [
-    [
-      690,
-      7629822957,
-      "Partial result · The size obstruction for literal fibers and a split classifier using ordinal presentations"
-    ],
     [
       696,
       7629775717,
@@ -218,8 +214,6 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [
-    1106
-  ],
+  "unmatched": [],
   "paused_ready": []
 }
