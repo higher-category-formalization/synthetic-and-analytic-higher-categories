@@ -2413,8 +2413,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 520,
-      "lean_decl_count": 5139,
+      "lean_file_count": 521,
+      "lean_decl_count": 5149,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5855,6 +5855,21 @@
             "wordOfLengthToSimplicialQuotient_reduction",
             "oldHomToSimplicialWordQuotient",
             "mono_oldHomToSimplicialWordQuotient"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedHomWordStagePushout.lean",
+          "decls": [
+            "wordSuccClass_mem_stage_iff_boundary",
+            "preimage_enrichedWordQuotientStage",
+            "enrichedWordQuotientStageSucc",
+            "enrichedWordBoundaryToStage",
+            "enrichedWordToSuccStage",
+            "wordStageSucc_comm",
+            "isPullback_enrichedWordQuotientStage_succ",
+            "injOn_enrichedWordToSuccStage_compl_boundary",
+            "isPushout_enrichedWordQuotientStage_succ",
+            "anodyneExtensions_enrichedWordQuotientStageSucc"
           ]
         },
         {
