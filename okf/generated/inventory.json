@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 164,
-      "lean_decl_count": 2034,
+      "lean_file_count": 166,
+      "lean_decl_count": 2075,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1908,6 +1908,7 @@
             "coherentNerveVertexEquiv_naturality",
             "coherentNerveVertexEquiv_eval",
             "coherentNerveRightMappingComposite",
+            "coherentNerveRightMappingComposite_eq_homMap",
             "coherentNerveRightMappingIso",
             "coherentNerveRightMappingIso_hom",
             "coherentNerveRightMappingIso_naturality",
@@ -2202,6 +2203,40 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/PointBaseStraightening.lean",
+          "decls": [
+            "pointBaseSource",
+            "pointBaseTarget",
+            "pointBaseStraightening",
+            "constant_yonedaEquiv",
+            "pointBaseRightMappingInclusion",
+            "pointBaseRightMappingInclusion_markedCone",
+            "pointBaseStraighteningComparison",
+            "markedConeAdjunction",
+            "counitMarkedMap",
+            "pointBaseNerveRightMappingIso",
+            "pointBaseNerveRightMappingIso_hom",
+            "pointBaseMarkedFunctorEquivAtVertices",
+            "pointBaseMarkedFunctorEquivAtVertices_apply",
+            "coneLeg_eq_const",
+            "pointBaseComparison_post",
+            "pointBaseComparison_counit",
+            "pointBaseMarkedFunctorEquivAtVertices_hom",
+            "pointBaseMarkedFunctorEquiv",
+            "pointBaseMarkedFunctorEquiv_apply",
+            "isIso_pointBaseStraighteningComparison",
+            "pointBaseStraighteningIso",
+            "pointBaseStraighteningIso_hom",
+            "pointBaseConeMap_source",
+            "pointBaseConeMap_target",
+            "pointBaseStraighteningMap",
+            "pointBaseStraighteningComparison_naturality",
+            "pointBaseStraighteningComparison_generator",
+            "pointBaseStraighteningFunctor",
+            "pointBaseStraighteningFunctorIso"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/QuasicategoryKanCriterion.lean",
           "decls": [
             "terminalTarget_lift_of_extend",
@@ -2409,6 +2444,22 @@
             "isPushout_of_range_sup_inf",
             "simplicialJoin_isPushout",
             "mono_of_isPushout_join"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SimplicialWalkingArrow.lean",
+          "decls": [
+            "SimplicialWalkingArrow",
+            "source",
+            "target",
+            "empty",
+            "empty_elim",
+            "hom",
+            "composition",
+            "asSCat",
+            "markedShape",
+            "markedFunctorEquiv",
+            "markedFunctorEquiv_apply"
           ]
         },
         {
