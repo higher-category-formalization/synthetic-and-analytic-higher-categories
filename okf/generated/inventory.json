@@ -2914,8 +2914,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 567,
-      "lean_decl_count": 5594,
+      "lean_file_count": 569,
+      "lean_decl_count": 5622,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4447,6 +4447,34 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaConstruction.lean",
+          "decls": [
+            "commaBaseMap",
+            "commaEndpoints",
+            "commaHasPullback",
+            "comma",
+            "commaToInterval",
+            "commaProjection",
+            "comma_isPullback",
+            "isofibration_commaProjection",
+            "commaP0",
+            "commaP1",
+            "commaProjection_eq_prod_lift",
+            "commaToInterval_endpoint_zero",
+            "commaToInterval_endpoint_one",
+            "commaCell",
+            "commaCell_eq_whiskerLeft_genericArrow",
+            "CommaFamily",
+            "commaFamilyOfHom",
+            "commaHomOfFamily",
+            "commaHomEquiv",
+            "commaHomEquiv_apply_b",
+            "commaHomEquiv_apply_c",
+            "commaHomEquiv_apply_arrow",
+            "commaElementEquiv"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean",
           "decls": [
             "transportRightAdjoint",
@@ -5049,6 +5077,16 @@
             "adjunction_counit",
             "exists_adjunction_with_unit_iff",
             "nonempty_adjunction_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PullbackInvariance.lean",
+          "decls": [
+            "map_comparison_square",
+            "isofibration_ihom_map",
+            "bijective_hoIsoClasses_of_pullbackMap",
+            "categoricalEquivalences_of_pullbackMap",
+            "isRepresentableEquivalence_of_pullbackMap"
           ]
         },
         {
@@ -15023,8 +15061,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 275,
-      "lean_decl_count": 6696,
+      "lean_file_count": 280,
+      "lean_decl_count": 6747,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15113,6 +15151,19 @@
             "coveredSections",
             "coveredSections_precompose",
             "horizontalSections"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DependentProduct.lean",
+          "decls": [
+            "total",
+            "proj",
+            "pairsOver",
+            "fiberPairs",
+            "fiberEquiv",
+            "pairsOver_restrict",
+            "fiberEquiv_natural",
+            "small"
           ]
         },
         {
@@ -15552,13 +15603,19 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalPairs.lean",
           "decls": [
-            "map_cell",
             "sigmaComparison_reindex",
             "selectedSections",
             "sigmaSections",
             "sigmaSections_reindex",
             "ordinalDependentSums",
             "OrdinalHierarchy.decode_pair_form"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalReindex.lean",
+          "decls": [
+            "reindexMap_cell",
+            "reindexMap_section"
           ]
         },
         {
@@ -15578,6 +15635,24 @@
             "decode_restrictionName",
             "subst_restrictionName",
             "subst_horizontalRestrictionName"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalRestrictionTerms.lean",
+          "decls": [
+            "restrictionForget",
+            "restrictionComparison_forget",
+            "restrictionForget_mono",
+            "restrictionForget_boundary",
+            "restrictionSections",
+            "restrictionSections_apply",
+            "restriction_compute",
+            "restrictionComparison_reindex",
+            "descend_square",
+            "restrictionForget_reindex",
+            "restrictionSections_reindex",
+            "restriction_agrees_reindex",
+            "restrictionIntro_reindex"
           ]
         },
         {
@@ -15681,6 +15756,15 @@
           "decls": [
             "pairSections_map",
             "reindex_of_map"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/PiLiftBound.lean",
+          "decls": [
+            "Cells",
+            "countable_bisimplex_cells",
+            "mk_sigma_lt",
+            "mk_cells_lt"
           ]
         },
         {
@@ -15980,6 +16064,26 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/DependentProduct.lean",
+          "decls": [
+            "discrete",
+            "p",
+            "q",
+            "point",
+            "base",
+            "display",
+            "graph",
+            "sectionLift",
+            "probe",
+            "lift_injective",
+            "comparison",
+            "productFiberEmbedding",
+            "pFiber",
+            "qFiber",
+            "fibers_lt_univ"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/DisplayGluing.lean",
           "decls": [
             "discrete",
@@ -16244,7 +16348,17 @@
             "agreesAtFalse",
             "liftOutside",
             "liftOutside_label",
-            "selected_reindex"
+            "selected_reindex",
+            "model",
+            "comprehension",
+            "constantSection",
+            "constantSection_label",
+            "constantSection_at_face",
+            "compatible",
+            "introduced",
+            "introduced_recovers",
+            "introducedSubst",
+            "introducedSubst_forget"
           ]
         },
         {
