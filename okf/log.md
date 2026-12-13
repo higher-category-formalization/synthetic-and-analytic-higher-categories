@@ -967,3 +967,7 @@ updated: "2026-12-13"
 ## 2026-12-13 — Geometric simplicial enrichment
 
 - Identified the localized point pairing with the monoidal pairing and computed the ordinary action of geometric simplicial hF in [Book #126](https://github.com/higher-category-formalization/higher-topos-theory/pull/126) for [#1086](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1086).
+
+## 2026-12-13 — Lifts over bisimplex subobjects
+
+- [Core #107](https://github.com/higher-category-formalization/rzk-lean-core/pull/107) proves that for infinite κ, fibers of size less than κ give fewer than κ lifts of a fixed map from a subobject of a bisimplex. This bounds lifts on the pullback of a boundary–horn generator. Constructing the extension with its prescribed pullback remains open in [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690).
