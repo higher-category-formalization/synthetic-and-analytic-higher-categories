@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 133,
-      "lean_decl_count": 1391,
+      "lean_file_count": 135,
+      "lean_decl_count": 1442,
       "rzk_files": [],
       "lean_files": [
         {
@@ -363,6 +363,61 @@
             "HomotopyClass.refl_concat",
             "HomotopyClass.concat_refl",
             "intervalHomotopy"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyGroupBasepointPaths.lean",
+          "decls": [
+            "cubeCenter",
+            "cubeCenter_apply",
+            "cubeScale",
+            "continuous_cubeScale",
+            "cubeScale_one",
+            "cubeRadius",
+            "cubeRadius_def",
+            "continuous_cubeRadius",
+            "cubeRadius_nonneg",
+            "dist_apply_cubeCenter",
+            "abs_sub_half_le_cubeRadius",
+            "cubeRadius_le_one",
+            "cubeRadius_eq_one_iff",
+            "cubeScale_apply_coe",
+            "cubeRadius_cubeScale",
+            "radialProjection",
+            "continuous_radialProjection",
+            "radialProjection_inner",
+            "radialProjection_outer_boundary",
+            "radialProjection_fixed",
+            "collar",
+            "collar_apply",
+            "collarHomotopy",
+            "collarHomotopy_apply",
+            "collarHomotopy_zero",
+            "collarHomotopy_boundary",
+            "transport",
+            "transport_apply",
+            "transport_apply_eq",
+            "HomotopyAlong",
+            "HomotopyAlong.ofHomotopyRel",
+            "collarHomotopyAlong",
+            "HomotopyAlong.map_radialProjection",
+            "HomotopyAlong.homotopic_transport",
+            "transportFamily",
+            "transportFamily_apply",
+            "transportFamily_apply_eq_transport",
+            "transportFamily_apply_of_mem_boundary",
+            "homotopic_transport_of_homotopic",
+            "homotopic_transport_of_path_homotopic",
+            "HomotopyAlong.refl",
+            "homotopic_transport_refl",
+            "HomotopyAlong.trans",
+            "homotopic_transport_trans",
+            "homotopic_transport_symm_transport",
+            "postcompose_transport",
+            "homotopyGroupEquivOfPath",
+            "homotopyGroupMap_equivOfPath",
+            "homotopyGroupMap_surjective_iff_of_path",
+            "homotopyGroupMap_injective_iff_of_path"
           ]
         },
         {
@@ -895,6 +950,12 @@
             "singularEvaluationCounit_surjective",
             "singularEvaluationCounit_components",
             "singularEvaluationCounit_components_bijective"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularEvaluationCounitBasepoints.lean",
+          "decls": [
+            "singularEvaluationCounit_homotopyGroupMap_surjective_at"
           ]
         },
         {
