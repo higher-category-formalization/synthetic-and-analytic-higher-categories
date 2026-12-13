@@ -2133,8 +2133,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 510,
-      "lean_decl_count": 4979,
+      "lean_file_count": 511,
+      "lean_decl_count": 4998,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4133,6 +4133,30 @@
             "projection_comparison",
             "ofTerminal",
             "ofTerminal_homIso_hom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean",
+          "decls": [
+            "actionHom",
+            "actionHom_evaluate",
+            "actionHom_evaluate_app",
+            "post_comp_app",
+            "id_comp_app",
+            "comp_id_app",
+            "product_interchange_app",
+            "actionHom_naturality_app",
+            "homIso_injective_app",
+            "map_comp_app",
+            "actionHom_comp_app",
+            "actionHom_comp",
+            "action",
+            "action_evaluate",
+            "vertex_post",
+            "vertex_comp",
+            "vertex_homIso",
+            "vertex_actionHom",
+            "actionHom_id"
           ]
         },
         {
