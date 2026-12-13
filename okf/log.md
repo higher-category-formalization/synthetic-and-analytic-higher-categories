@@ -963,3 +963,7 @@ updated: "2026-12-13"
 ## 2026-12-13 — Guarded application and analytic targets
 
 - [Core #105](https://github.com/higher-category-formalization/rzk-lean-core/pull/105) checks both application typings at locally equal points and proves equal evaluation lifts for a supplied display and section ([#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705)). [Core #106](https://github.com/higher-category-formalization/rzk-lean-core/pull/106) checks the constant-finality and Yoneda evaluation targets at the Bridge pin `db44b88` ([#1084](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1084)). Both source transports remain open.
+
+## 2026-12-13 — Geometric simplicial enrichment
+
+- Identified the localized point pairing with the monoidal pairing and computed the ordinary action of geometric simplicial hF in [Book #126](https://github.com/higher-category-formalization/higher-topos-theory/pull/126) for [#1086](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1086).

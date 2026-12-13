@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 127,
-      "lean_decl_count": 1318,
+      "lean_file_count": 128,
+      "lean_decl_count": 1333,
       "rzk_files": [],
       "lean_files": [
         {
@@ -644,6 +644,24 @@
             "simplicialGeometricHomotopyFunctor",
             "simplicialGeometricHomotopyFunctor_map",
             "SimplicialFunctor.isFullyFaithful_iff_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricOrdinaryAction.lean",
+          "decls": [
+            "pointUnitIso",
+            "simplicialGeometricUnitPointEquiv",
+            "unitPointEquiv_const",
+            "const_pair",
+            "localized_monoidal_pair",
+            "simplicialGeometricUnitPointEquiv_pair",
+            "unitPointEquiv_postcomp",
+            "geometricHomEquiv",
+            "geometricHomEquiv_id",
+            "geometricHomEquiv_comp",
+            "geometricComponentComparison",
+            "geometricComponentComparisonFullyFaithful",
+            "geometricComponentComparison_map"
           ]
         },
         {
@@ -1893,7 +1911,9 @@
             "F",
             "segment",
             "reach",
-            "point"
+            "point",
+            "forward",
+            "backward"
           ]
         },
         {
