@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 128,
-      "lean_decl_count": 1333,
+      "lean_file_count": 129,
+      "lean_decl_count": 1340,
       "rzk_files": [],
       "lean_files": [
         {
@@ -644,6 +644,16 @@
             "simplicialGeometricHomotopyFunctor",
             "simplicialGeometricHomotopyFunctor_map",
             "SimplicialFunctor.isFullyFaithful_iff_geometric"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialGeometricEquivalenceCriterion.lean",
+          "decls": [
+            "isEssentiallySurjective_iff_geometric",
+            "isGeometricEquivalence_iff",
+            "isFullyFaithful_iff_geometric",
+            "isEssentiallySurjective_iff_geometric",
+            "isGeometricEquivalence_iff"
           ]
         },
         {
@@ -1767,7 +1777,8 @@
             "I",
             "t",
             "collapse",
-            "readOrder"
+            "readOrder",
+            "collapse_not_fullyFaithful"
           ]
         },
         {
@@ -1911,6 +1922,7 @@
             "F",
             "segment",
             "reach",
+            "collapse_fullyFaithful",
             "point",
             "forward",
             "backward"

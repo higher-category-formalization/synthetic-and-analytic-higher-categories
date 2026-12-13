@@ -972,4 +972,8 @@ updated: "2026-12-13"
 
 - [Core #107](https://github.com/higher-category-formalization/rzk-lean-core/pull/107) proves that for infinite κ, fibers of size less than κ give fewer than κ lifts of a fixed map from a subobject of a bisimplex. This bounds lifts on the pullback of a boundary–horn generator. Constructing the extension with its prescribed pullback remains open in [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690).
 - Constructed the enriched action of simplicial weights on cotensors and its strict action on the homotopy 2-category, recovering restriction of diagrams (toward Riehl–Verity 2.4.6). [lean-formalizations#573](https://github.com/higher-category-formalization/lean-formalizations/pull/573)
+
+## 2026-12-13 — Geometric simplicial enrichment
+
+- Checked the three forms of HTT Definition 1.2.10.1 and the enriched equivalence criterion on p. 43 in [Book #127](https://github.com/higher-category-formalization/higher-topos-theory/pull/127) for [#1114](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1114).
 - Proved inner anodyneness of relative cone maps induced by right-anodyne maps, including the marked identity-point cone map in the proof of HTT 2.2.4.1. [lean-formalizations#572](https://github.com/higher-category-formalization/lean-formalizations/pull/572)
