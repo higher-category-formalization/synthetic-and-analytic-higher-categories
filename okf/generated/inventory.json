@@ -14599,7 +14599,7 @@
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
       "lean_file_count": 236,
-      "lean_decl_count": 5995,
+      "lean_decl_count": 6013,
       "rzk_files": [],
       "lean_files": [
         {
@@ -17192,7 +17192,8 @@
             "closed_replay",
             "closed_fiber",
             "closed_comparison",
-            "run_closed_iff"
+            "run_closed_iff",
+            "run_termEq"
           ]
         },
         {
@@ -17209,7 +17210,8 @@
             "Valid.checkedContext",
             "Valid.leftMap",
             "Valid.rightMap",
-            "Valid.termEq_of_samePoint"
+            "Valid.termEq_of_samePoint",
+            "Valid.termEq"
           ]
         },
         {
@@ -18025,6 +18027,7 @@
             "presentation",
             "comparison",
             "allRules",
+            "guardedComparison",
             "L",
             "low",
             "high",
@@ -18308,6 +18311,7 @@
             "Typed.equal",
             "Same.symm",
             "Typed.applyPi",
+            "Typed.applyShape",
             "Typed.restrict",
             "Typed.glue",
             "fundamental"
@@ -18351,7 +18355,8 @@
           "decls": [
             "ProductComparison",
             "applyTerm",
-            "applyCube"
+            "applyCube",
+            "shapeAppAt"
           ]
         },
         {
@@ -18494,7 +18499,8 @@
           "decls": [
             "guardedTerm_eq",
             "applyAt_congr",
-            "shapePoints_applyAt"
+            "shapePoints_applyAt",
+            "shapePoints"
           ]
         },
         {
@@ -20991,8 +20997,20 @@
             "backward",
             "change",
             "dependent",
-            "unavailable",
             "valid",
+            "universeLevel",
+            "universeFiber",
+            "universeAt",
+            "unitCode",
+            "universeRestriction",
+            "universeFunction",
+            "universeContext",
+            "changeUniverseFiber",
+            "movingUniverse",
+            "movingUniverseValid",
+            "unavailable",
+            "available",
+            "unavailableOnLeft",
             "D",
             "test",
             "J",
