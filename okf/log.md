@@ -1093,6 +1093,10 @@ updated: "2026-12-14"
 
 - Lean `9cdddbc` records pullback invariance and comma objects (#1323, #1329, #1333, #1340, #1343, #1352). Core `2169967` records selected restriction terms and the inaccessible dependent-product bound (#1347, #1350).
 
+## 2026-12-14 — Sifted simplicial colimits
+
+- Mounted Lean `2adb068` for preservation of finite products by small sifted colimits of simplicial sets, with binary and terminal comparison equations on the original legs ([#1355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1355)).
+
 ## 2026-12-14 — Realized inner-horn attachment
 
 - Proves ordinary anodyneness of the actual old enriched Hom maps in one realized generating inner-horn cobase change. [lean-formalizations#641](https://github.com/higher-category-formalization/lean-formalizations/pull/641)
