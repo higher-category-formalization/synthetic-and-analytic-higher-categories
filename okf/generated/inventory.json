@@ -1962,8 +1962,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 496,
-      "lean_decl_count": 4788,
+      "lean_file_count": 497,
+      "lean_decl_count": 4799,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8488,6 +8488,22 @@
             "exists_arrows",
             "bijective",
             "pointConeCollapse_bijective"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StraighteningPointIso.lean",
+          "decls": [
+            "intervalInitial",
+            "pointJoinInitial",
+            "point_obj_subsingleton",
+            "point_endo_subsingleton",
+            "pointConeCollapse_degree_bijective",
+            "pointToRealizedHom_bijective",
+            "isIso_pointToRealizedHom",
+            "pointToRealizedHomIso",
+            "pointToRealizedHomIso_hom",
+            "isIso_map_fromStraightening_iff",
+            "isIso_map_rightMappingComparison_iff"
           ]
         },
         {
