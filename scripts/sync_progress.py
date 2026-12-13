@@ -115,38 +115,27 @@ BOOK_ROADMAPS = {
 
 
 def book_roadmaps():
-    symbols = {"Complete": "█", "Partial": "▒", "Open": "░"}
     lines = [
         "",
         "## Book and source roadmaps",
         "",
-        "Each bar shows the tracked proposal stages in source order."
-        " `█` Complete · `▒` Partial · `░` Open."
-        " Partial stages have formalized components or prerequisites."
-        " These stages measure proposal milestones independently of the HTT item ledger"
-        " and the organization roadmap.",
+        "Partial stages have checked components or prerequisites. These counts are separate from the HTT ledger.",
         "",
-        "| Source | Stage progress |",
-        "| --- | --- |",
+        "| Source | Complete | Partial |",
+        "| --- | ---: | ---: |",
     ]
-    for title, (_, stages) in BOOK_ROADMAPS.items():
-        bar = "".join(symbols[status] for _, _, status, _ in stages)
+    for title, (issue, stages) in BOOK_ROADMAPS.items():
         counts = Counter(status for _, _, status, _ in stages)
         lines.append(
-            f"| {title} | `{bar}` {counts['Complete']} / {len(stages)} complete"
-            f" · {counts['Partial']} partial |"
+            f"| [{title}]({issue_progress.URL}/{issue}) | {counts['Complete']}/{len(stages)}"
+            f" | {counts['Partial']} |"
         )
 
-    for title, (issue, stages) in BOOK_ROADMAPS.items():
-        url = (
-            "https://github.com/higher-category-formalization/"
-            f"synthetic-and-analytic-higher-categories/issues/{issue}"
-        )
+    lines += ["", "<details>", "<summary>Stage targets and Blueprint evidence</summary>"]
+    for title, (_, stages) in BOOK_ROADMAPS.items():
         lines += [
             "",
             f"### {title}",
-            "",
-            f"[Hub roadmap #{issue}]({url})",
             "",
             "| Stage | Target | Status | Blueprint evidence |",
             "| --- | --- | --- | --- |",
@@ -154,7 +143,7 @@ def book_roadmaps():
         for stage, target, status, track in stages:
             evidence = f"[Track {track:02}](../blueprint/{TRACKS[track]}.md)" if track is not None else "—"
             lines.append(f"| {stage} | {target} | {status} | {evidence} |")
-    return lines
+    return lines + ["", "</details>"]
 
 
 def progress(done, total):
@@ -247,40 +236,36 @@ def main():
         "",
         roadmap,
         "",
-        "This score counts selected deliverables across"
-        " [Blueprint tracks 00–05](../blueprint/index.md). Each row counts once."
-        " Complete means its stated deliverable is formalized."
-        " Partial means prerequisites or some of the deliverable are formalized."
-        " Specified means a target has been documented. Open means the deliverable remains open."
-        " The percentages describe these rows only. Whole-book coverage and verification evidence appear separately.",
+        "Only completed [Blueprint milestones](../blueprint/index.md) count toward this score. "
+        "Book coverage and verification evidence are tracked separately.",
         "",
-        "| Project | Selected milestones completed |",
-        "| --- | --- |",
+        "| Project | Complete |",
+        "| --- | ---: |",
     ]
     for name, entries in PROJECTS.items():
-        lines.append(f"| {name} | {progress(sum(row[2] == 'Complete' for row in entries), len(entries))} |")
+        done = sum(row[2] == "Complete" for row in entries)
+        lines.append(f"| {name} | {done}/{len(entries)} |")
 
     lines += [
         "",
         "## Higher Topos Theory in Lean",
         "",
-        f"Source: [HTT ledger at `{revision[:7]}`]({ledger_url}). Coverage counts"
-        " `proved` and `reused` entries among all ledger items in each row.",
+        progress(book_total["proved"] + book_total["reused"], sum(book_total.values())),
         "",
-        "| Scope | Coverage | Proved | Reused |",
-        "| --- | --- | ---: | ---: |",
+        f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · [HTT ledger at `{revision[:7]}`]({ledger_url})",
+        "",
+        "<details>",
+        "<summary>Coverage by chapter and appendix</summary>",
+        "",
+        "| Scope | Covered | Proved | Reused |",
+        "| --- | ---: | ---: | ---: |",
     ]
-    for label, counts in [
-        ("**Full book**", book_total),
-        *[(f"Chapter {key}" if key.isdigit() else f"Appendix {key}", counts)
-          for key, counts in chapters.items()],
-    ]:
+    for key, counts in chapters.items():
+        label = f"Chapter {key}" if key.isdigit() else f"Appendix {key}"
         done = counts["proved"] + counts["reused"]
-        lines.append(
-            f"| {label} | {progress(done, sum(counts.values()))} | {counts['proved']:,} | {counts['reused']:,} |"
-        )
-
-    lines.append("")
+        total = sum(counts.values())
+        lines.append(f"| {label} | {done}/{total} ({done / total:.1%}) | {counts['proved']} | {counts['reused']} |")
+    lines += ["", "</details>", ""]
     lines += issue_progress.render(snapshot)
     lines += rzk_evidence(pins)
     lines += book_roadmaps()
@@ -288,8 +273,11 @@ def main():
         "",
         "## Blueprint milestones by project",
         "",
-        "These rows cover the current roadmap across synthetic Rzk, analytic Lean,"
-        " Higher Algebra, K-theory, and the verifier and semantics tracks.",
+        "<details>",
+        f"<summary>All {len(milestones)} milestones and their status</summary>",
+        "",
+        "Complete means the deliverable is formalized. Partial covers components or prerequisites. "
+        "Specified means a documented target. Open means the result is outstanding.",
         "",
     ]
     for name, entries in PROJECTS.items():
@@ -297,7 +285,7 @@ def main():
         for track, milestone, status in entries:
             lines.append(f"| {milestone} | {status} | [{track:02}](../blueprint/{TRACKS[track]}.md) |")
         lines.append("")
-    lines += ["Regenerate offline with `python scripts/sync_progress.py`. "
+    lines += ["</details>", "", "Regenerate offline with `python scripts/sync_progress.py`. "
               "Use `--refresh-issues` with authenticated GitHub CLI to replace the dated queue snapshot.", ""]
     if args.refresh_issues:
         SNAPSHOT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

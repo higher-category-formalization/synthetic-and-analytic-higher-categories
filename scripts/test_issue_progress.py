@@ -1,6 +1,7 @@
 """Tests for the issue snapshot and offline dashboard. No network required."""
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -37,6 +38,21 @@ def read(opened=(), closed=(), comments=()):
 
 
 class QueueTest(unittest.TestCase):
+    def test_tracker_rows_stay_short_and_details_keep_every_issue(self):
+        snap = read([unit(n) for n in range(2000, 2020)])
+        page = "\n".join(queue.render(snap))
+        summary, details = page.split("### Long-term projects")[1].split("<details>", 1)
+        rows = [row for row in summary.splitlines() if row.startswith("| [")]
+        self.assertEqual(len(rows), len(queue.TRACKERS))
+        for row in rows:
+            self.assertLessEqual(len(re.sub(r"\]\([^)]+\)", "]", row)), 140)
+        self.assertIn("| 0/1 | 20 |", summary)
+        self.assertIn("| 1/2 |", summary)
+        self.assertIn("0/1 child boxes checked", details)
+        for n in range(2000, 2020):
+            self.assertNotIn(queue.link(n), summary)
+            self.assertIn(queue.link(n), details)
+
     def test_unmatched_and_paused(self):
         snap = read([unit(2, "lean", "Standalone"), unit(549, name="HA-W2"),
                      dict(unit(8, "lean", "Shared"), body="Part of #580 · #31")])
