@@ -971,3 +971,4 @@ updated: "2026-12-13"
 ## 2026-12-13 — Lifts over bisimplex subobjects
 
 - [Core #107](https://github.com/higher-category-formalization/rzk-lean-core/pull/107) proves that for infinite κ, fibers of size less than κ give fewer than κ lifts of a fixed map from a subobject of a bisimplex. This bounds lifts on the pullback of a boundary–horn generator. Constructing the extension with its prescribed pullback remains open in [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690).
+- Constructed the enriched action of simplicial weights on cotensors and its strict action on the homotopy 2-category, recovering restriction of diagrams (toward Riehl–Verity 2.4.6). [lean-formalizations#573](https://github.com/higher-category-formalization/lean-formalizations/pull/573)
