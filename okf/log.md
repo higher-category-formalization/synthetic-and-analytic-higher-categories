@@ -1075,3 +1075,7 @@ updated: "2026-12-14"
 ## 2026-12-13 — Point-base straightening
 
 - Identified the original point-base straightening functor with actual Q-realization, including its marked generator comparison. [Book #162](https://github.com/higher-category-formalization/higher-topos-theory/pull/162) · [#1320](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1320)
+
+## 2026-12-13 — Typed boundary gluing on covered unions
+
+- Mounted `eeddc14` for unique gluing on the covered union of two compatible typed boundary values, with section correspondence stable under precomposition. [Core #133](https://github.com/higher-category-formalization/rzk-lean-core/pull/133) · [#1332](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1332)

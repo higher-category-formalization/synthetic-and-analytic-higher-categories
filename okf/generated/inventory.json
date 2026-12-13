@@ -14970,8 +14970,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 268,
-      "lean_decl_count": 6586,
+      "lean_file_count": 270,
+      "lean_decl_count": 6617,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15024,6 +15024,24 @@
             "SmallReedyDisplay",
             "CartesianDisplay",
             "SmallReedyDisplay.baseChange"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BoundaryCover.lean",
+          "decls": [
+            "Covers",
+            "Covers.isPushout",
+            "agree_of_glue",
+            "glue",
+            "glue_left",
+            "glue_right",
+            "glue_iff",
+            "agrees_piece",
+            "agrees_cell",
+            "agrees_iff_both",
+            "coveredSections",
+            "coveredSections_precompose",
+            "horizontalSections"
           ]
         },
         {
@@ -15810,6 +15828,29 @@
             "emptyProjection",
             "emptyFibersSmall",
             "emptyLiftCount"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BoundaryCover.lean",
+          "decls": [
+            "discrete",
+            "W",
+            "Face",
+            "U",
+            "E",
+            "leftPoint",
+            "rightPoint",
+            "commonPoint",
+            "l",
+            "r",
+            "overlap",
+            "q",
+            "meet",
+            "cover",
+            "leftBoundary",
+            "rightBoundary",
+            "zero",
+            "glued"
           ]
         },
         {
