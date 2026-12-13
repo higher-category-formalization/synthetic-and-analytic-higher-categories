@@ -14803,8 +14803,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 253,
-      "lean_decl_count": 6339,
+      "lean_file_count": 256,
+      "lean_decl_count": 6426,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15404,6 +15404,32 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReplayHeight.lean",
+          "decls": [
+            "Closure",
+            "measured",
+            "recorded",
+            "selectedRows",
+            "measured_le",
+            "original_height",
+            "selected_entry",
+            "bounds",
+            "index",
+            "predecessor",
+            "predecessor_lt",
+            "standard",
+            "stack",
+            "classifier",
+            "lift_subst_lower",
+            "decode_subst_lower",
+            "Compatible",
+            "comparison",
+            "successor_height",
+            "no_uniform_successor",
+            "strict_cycle"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
           "decls": [
             "NamedDisplay",
@@ -15715,6 +15741,33 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/ReplayHeight.lean",
+          "decls": [
+            "Γ",
+            "lowerLevel",
+            "subtype",
+            "formationProof",
+            "declaration",
+            "imported",
+            "unrelated",
+            "unitParameter",
+            "useOf",
+            "support",
+            "client",
+            "inputs",
+            "externalEvidence",
+            "Witness",
+            "witness",
+            "insufficient",
+            "hi",
+            "lo",
+            "tall",
+            "short",
+            "target",
+            "up"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/SplitDisplays.lean",
           "decls": [
             "vertical",
@@ -15888,6 +15941,15 @@
             "boundedCertifyingChecker",
             "BoundedDeclarationCertificate",
             "checkSchemaReferences",
+            "schemaTelescopeLevels",
+            "CertificateReference.schemaLevels",
+            "CertificateReference.schemaChecks",
+            "telescope_checks",
+            "CertificateReference.schemaChecks_eq",
+            "replayReference_checks",
+            "checkSchemaReferences_checks",
+            "checkSchemaReferences_levels_iff",
+            "checkSchemaReferences_allows",
             "BoundedDeclarationValid",
             "CheckedBoundedDeclaration",
             "replayDeclaration",
@@ -21337,6 +21399,46 @@
             "decoded",
             "raisedType",
             "lifted"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/SchemaHeight.lean",
+          "decls": [
+            "Γ",
+            "one",
+            "two",
+            "telescope",
+            "atUniverse",
+            "dependent",
+            "unitAt",
+            "base",
+            "unitProof",
+            "decl",
+            "useOf",
+            "parameter",
+            "client",
+            "submit",
+            "report",
+            "external",
+            "heights",
+            "high",
+            "low",
+            "dependentArg",
+            "reversed",
+            "skipsTerm",
+            "illClassified",
+            "written",
+            "earlier",
+            "earlierProof",
+            "earlierSubmission",
+            "arg",
+            "earlierRef",
+            "externalRef",
+            "mixedClient",
+            "mixedRefs",
+            "mixedInputs",
+            "mixed",
+            "wrongEarlier"
           ]
         },
         {
