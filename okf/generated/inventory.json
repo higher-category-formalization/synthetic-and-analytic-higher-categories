@@ -14660,8 +14660,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 236,
-      "lean_decl_count": 6046,
+      "lean_file_count": 240,
+      "lean_decl_count": 6081,
       "rzk_files": [],
       "lean_files": [
         {
@@ -14864,6 +14864,13 @@
             "pairEquiv_old",
             "pairEquiv_natural",
             "pairEquiv_unique"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HeightComparison.lean",
+          "decls": [
+            "«prefix»",
+            "decoded_prefix"
           ]
         },
         {
@@ -15485,6 +15492,17 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/HeightComparison.lean",
+          "decls": [
+            "tall",
+            "short",
+            "lowerPair",
+            "lastStep",
+            "pulled",
+            "pulled_eq"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/OrdinalCodes.lean",
           "decls": [
             "small",
@@ -15995,6 +16013,18 @@
             "project",
             "run_sound",
             "closed_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/Height.lean",
+          "decls": [
+            "UniverseLimits.Allows.raiseHeight",
+            "UniverseType.raiseHeight",
+            "CheckedTelescope.raiseHeight",
+            "Derivable.raiseHeight",
+            "Derivable.formationClassifierAllows",
+            "Derivable.formationAllows",
+            "Derivable.typeEqAllows"
           ]
         },
         {
@@ -18308,7 +18338,19 @@
             "eval",
             "J",
             "K",
-            "viaPath"
+            "viaPath",
+            "tallLimits",
+            "proper",
+            "fits",
+            "tallUniverses",
+            "shortUniverses",
+            "lowerTy",
+            "substitutedCode",
+            "substitutedFamily",
+            "tall",
+            "short",
+            "substituted",
+            "highFormation"
           ]
         },
         {
@@ -18386,6 +18428,19 @@
             "Typed.restrict",
             "Typed.glue",
             "fundamental"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/HeightComparison.lean",
+          "decls": [
+            "«prefix»",
+            "prefix_reindex_lift",
+            "prefix_decode",
+            "prefix_lowerCode",
+            "«prefix»",
+            "prefix_small",
+            "prefix_denotes",
+            "valid_prefix_iff"
           ]
         },
         {
