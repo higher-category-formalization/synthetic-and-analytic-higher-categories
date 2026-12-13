@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 130,
-      "lean_decl_count": 1349,
+      "lean_file_count": 131,
+      "lean_decl_count": 1366,
       "rzk_files": [],
       "lean_files": [
         {
@@ -920,6 +920,26 @@
             "singularFaceEquiv_agrees",
             "singularSet_kanComplex",
             "singularSet_quasicategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SingularOrdinaryComparison.lean",
+          "decls": [
+            "singularVertexEquiv",
+            "singularComponentEquiv",
+            "singularComponentEquiv_mk",
+            "singularVertex_naturality",
+            "singularVertex_pair",
+            "singularVertex_id",
+            "singularVertex_comp",
+            "singularHomEquiv",
+            "singularHomEquiv_homMk",
+            "singularComponentComparison",
+            "singularComponentComparison_homMk",
+            "singularComponentComparisonFullyFaithful",
+            "singularComponentComparison_isEquivalence",
+            "singularComponentComparison_map",
+            "isEssentiallySurjective_iff_singular"
           ]
         },
         {
@@ -1999,7 +2019,9 @@
             "F",
             "arr",
             "firstObj",
-            "loop"
+            "swap_essSurj",
+            "loop",
+            "singularLoop"
           ]
         }
       ]
