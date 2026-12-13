@@ -2914,8 +2914,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 565,
-      "lean_decl_count": 5591,
+      "lean_file_count": 567,
+      "lean_decl_count": 5594,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5193,6 +5193,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightProperness.lean",
+          "decls": [
+            "exists_inverse_of_isPullback",
+            "isRepresentableEquivalence_of_isPullback"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialBinaryProduct.lean",
           "decls": [
             "hasConicalBinaryProducts",
@@ -6115,6 +6122,12 @@
             "realizedOrdinalAttachment",
             "isPushout_realizedInnerHornAttachment",
             "isPushout_realizedInnerHornHomAttachment"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerHornCobaseChange.lean",
+          "decls": [
+            "anodyneExtensions_realizedInnerHornCobaseChangeHom"
           ]
         },
         {
