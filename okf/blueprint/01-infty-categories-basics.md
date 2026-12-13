@@ -11,7 +11,7 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-13"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-formalizations/src/categories/67-fibers-of-covariant-triangle-comparison.rzk.md::homotopy-join
   - external/rzk-formalizations/src/categories/68-paths-in-realised-shapes.rzk.md::is-contr-homotopy-join-is-contr-right
@@ -1093,17 +1093,11 @@ For a small sifted category `J`, the usual colimit functor on `J`-diagrams of si
 
 **Shared projection criterion proved.** For `p := (SSet.const x : Δ[0] ⟶ C)`, `isFinal_iff_rlp_leftJoinExtensionsProjection` identifies the boundary condition with lifting against all monomorphisms for `leftJoinExtensionsProjection p`. A lift over a vertex y against the empty boundary gives an edge y → x. In higher dimensions, transpose the joined part of the boundary, lift over the base simplex and transpose back. The two restrictions determine the original boundary by `suffixPointJoinBoundary_isPushout`.
 
-**Shared mapping-space criterion proved.** [Lean #537](https://github.com/higher-category-formalization/lean-formalizations/pull/537) proves Proposition 1.2.12.4 in the shared library. For a quasicategory C the projection is a right fibration. Its fiber over each vertex x is `rightMappingSpace x y`. The trivial Kan terminal-map test for every such fiber gives lifting for the projection, hence strong finality of y. In Δ[1] this holds at 1, while the right mapping space from 1 to 0 has no vertex. The Book pin includes this shared criterion.
+**Shared mapping-space criterion proved.** [Lean #537](https://github.com/higher-category-formalization/lean-formalizations/pull/537) proves Proposition 1.2.12.4 in the shared library. For a quasicategory C, the projection from the slice over y to C is a right fibration. Its fiber over each vertex x is `rightMappingSpace x y`. The vertex y is strongly final exactly when all these fibers are contractible Kan complexes. The proof uses the lifting property of the projection. In Δ[1] this holds at 1, while the right mapping space from 1 to 0 has no vertex. The Book pin includes this shared criterion.
 
-準圏 C では、対象 y へのスライスの射影は右ファイブレーションであり、各頂点 x 上のファイバーは x から y への右写像空間である。すべてのファイバーが可縮な Kan 複体であることと y が強終対象であることの同値を共有ライブラリで証明した。
+**Book projection criterion proved.** [Book #112](https://github.com/higher-category-formalization/higher-topos-theory/pull/112) exports `IsFinal C x ↔ trivialKanFibrations (simplicialOvercategoryProjection p)` from the root for any simplicial set C and vertex x, using the shared pin `32815bb`. The comparison `simplicialOvercategoryIsoShared_projection` gives an isomorphism over C. Transport lifting along it and use `SSet.rlp_monomorphisms` to recover the Book boundary criterion. In Δ[1] the Book projection at 1 lifts against all boundaries. At 0, a lift against the empty boundary over 1 would give an edge 1 → 0.
 
-**Book projection criterion proved.** [Book #112](https://github.com/higher-category-formalization/higher-topos-theory/pull/112) exports `IsFinal C x ↔ trivialKanFibrations (simplicialOvercategoryProjection p)` from the root with the existing shared pin `32815bb`. The comparison `simplicialOvercategoryIsoShared_projection` gives an isomorphism over C. Transport lifting along it and use `SSet.rlp_monomorphisms` to recover the Book boundary criterion. In Δ[1] the Book projection at 1 lifts against all boundaries. At 0, a lift against the empty boundary over 1 would give an edge 1 → 0.
-
-任意の単体的集合 C と頂点 x について、x が強終対象であることと、x へのスライスから C への射影が自明な Kan ファイブレーションであることの同値を Book のルートから利用できる。C 上の同型を通して共有ライブラリの持ち上げ条件を移した。Δ[1] の頂点 1 ではすべての境界に対して持ち上げられる。頂点 0 では、頂点 1 上で空境界を持ち上げると辺 1 → 0 が生じるため、すでにこの場合に失敗する。
-
-**Book mapping-space criterion proved.** [Book #115](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) transfers Proposition 1.2.12.4 to the strict fibers of the Book projection. For a quasicategory, the projection at y is a trivial Kan fibration iff every Book right mapping space into y has a trivial Kan terminal map. The comparison uses `rightMappingSpaceIso` over the identity of the terminal object. The root tests cover both directions and both endpoints of Δ[1]. The comparison with enriched finality in .5 remains open.
-
-準圏について、頂点 y へのスライスからの射影が自明な Kan ファイブレーションであることと、各頂点から y への Book の右写像空間が可縮な Kan 複体であることの同値を示した。終対象上の同型を使って共有ライブラリの判定条件を移し、Δ[1] の両端点を検査した。台帳では命題 1.2.12.4 を再利用済みとした。1.2.12.5 の豊穣圏における終対象との比較は未解決である。
+**Book mapping-space criterion proved.** [Book #115](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) transfers Proposition 1.2.12.4 to the strict fibers of the Book projection. For a quasicategory, the projection at y is a trivial Kan fibration iff every Book right mapping space into y has a trivial Kan terminal map. The comparison uses `rightMappingSpaceIso` over the identity of the terminal object. The root tests cover both directions and both endpoints of Δ[1]. The ledger records Proposition 1.2.12.4 as reused. The comparison with enriched finality in Proposition 1.2.12.5 remains open.
 
 ## Dependencies & Downstream
 
