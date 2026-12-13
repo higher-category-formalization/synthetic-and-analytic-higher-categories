@@ -14692,8 +14692,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 243,
-      "lean_decl_count": 6120,
+      "lean_file_count": 247,
+      "lean_decl_count": 6179,
       "rzk_files": [],
       "lean_files": [
         {
@@ -16076,6 +16076,32 @@
             "Derivable.formationClassifierAllows",
             "Derivable.formationAllows",
             "Derivable.typeEqAllows"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/HistoryHeight.lean",
+          "decls": [
+            "requiredUniverseHeight_le_iff",
+            "inventory",
+            "localHeight",
+            "selected",
+            "maximum",
+            "required",
+            "recorded",
+            "mem_selected",
+            "maximum_le",
+            "required_le_iff",
+            "recorded_le_iff",
+            "covers",
+            "mem_history",
+            "parents_same",
+            "closure_same",
+            "selected_same",
+            "recorded_eq",
+            "admissible",
+            "levels_admissible",
+            "required_le_recorded",
+            "derive"
           ]
         },
         {
@@ -18512,6 +18538,12 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Semantics/HistoryHeight.lean",
+          "decls": [
+            "valid_selected_iff"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Semantics/ImplicitCoercions.lean",
           "decls": [
             "Object",
@@ -18868,6 +18900,20 @@
             "applications",
             "rebound",
             "useRebound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/certificates/HeightBounds.lean",
+          "decls": [
+            "x",
+            "levels",
+            "ctx",
+            "goal",
+            "decl",
+            "a",
+            "inputs",
+            "output",
+            "checked"
           ]
         },
         {
@@ -19783,6 +19829,39 @@
             "arm",
             "overlap",
             "history"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/HistoryHeight.lean",
+          "decls": [
+            "Γ",
+            "one",
+            "higherLevel",
+            "U₀",
+            "coercion",
+            "goal",
+            "core",
+            "formUniverse",
+            "argumentProof",
+            "comparisonProof",
+            "decl",
+            "useOf",
+            "ref",
+            "submit",
+            "argument",
+            "comparison",
+            "client",
+            "unrelated",
+            "cast",
+            "earlier",
+            "imported",
+            "report",
+            "heights",
+            "selectedKeys",
+            "downstream",
+            "downstreamInputs",
+            "wrongHeight",
+            "inlined"
           ]
         },
         {
