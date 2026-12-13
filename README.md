@@ -34,7 +34,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 13, 2026 at 15:33 JST*
+*Updated Dec 13, 2026 at 16:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -42,7 +42,6 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Shared Lean foundations for HTT | [Transferred strong finality to the Book’s actual right mapping spaces](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) and [proved the marked two-object shape of realized right mapping cones](https://github.com/higher-category-formalization/lean-formalizations/pull/551). | [Keima](https://github.com/Yonoha) |
 | Right mapping spaces and coherent realization | [Integrated ordinary anodyneness for realized inner-horn Hom maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1145) and [integrated the point-straightening isomorphism with the realized Hom](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1107). | [Keima](https://github.com/Yonoha) |
 | Enriched equivalences in Lean and Rzk | [Characterized enriched equivalences by full faithfulness and essential surjectivity](https://github.com/higher-category-formalization/lean-formalizations/pull/545) and [proved the corresponding criterion for Rezk maps](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
-| Slices, cones and cocones | [Identified the ordinary slice using diagrams on a literal join with a point](https://github.com/higher-category-formalization/higher-topos-theory/pull/111) and [constructed the nerve comparison for the strict topological slice](https://github.com/higher-category-formalization/higher-topos-theory/pull/110). | [Keima](https://github.com/Yonoha) |
 | Joins and inner-anodyne maps | [Mounted the inner-anodyne theorem for relative cone maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1117). | [Keima](https://github.com/Yonoha) |
 | Filtered colimits and presentability | [Ported the small simplicial-set presentability proof to both Mathlib pins via Yoneda density](https://github.com/higher-category-formalization/lean-formalizations/pull/557). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | [Restricted an iterated colimit along a final diagonal](https://github.com/higher-category-formalization/rzk-formalizations/pull/119). | [Keima](https://github.com/Yonoha) |
