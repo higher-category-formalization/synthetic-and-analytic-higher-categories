@@ -21,8 +21,8 @@ Full per-file and per-declaration index for LLM/script lookup: [`inventory.json`
 | Submodule (`external/`) | `.rzk.md` files | Rzk decls | `.lean` files | Lean decls |
 |---|---:|---:|---:|---:|
 | `higher-topos-theory` | 0 | 0 | 129 | 1340 |
-| `lean-formalizations` | 0 | 0 | 499 | 4837 |
+| `lean-formalizations` | 0 | 0 | 500 | 4845 |
 | `rzk-formalizations` | 245 | 2132 | 0 | 0 |
 | `rzk-lean-core` | 0 | 0 | 210 | 5602 |
 | `rzk-shott` | 33 | 1784 | 0 | 0 |
-| **Total** | **278** | **3916** | **838** | **11779** |
+| **Total** | **278** | **3916** | **839** | **11787** |
