@@ -2133,8 +2133,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 509,
-      "lean_decl_count": 4964,
+      "lean_file_count": 510,
+      "lean_decl_count": 4979,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8682,6 +8682,26 @@
             "extendAcrossCut",
             "existsUnique_simplicialThickening_extension",
             "uniqueMixedSimplices_simplicialNerve"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialWalkingArrow.lean",
+          "decls": [
+            "SimplicialWalkingArrow",
+            "empty",
+            "empty_elim",
+            "hom",
+            "composition",
+            "asSCat",
+            "enrichedMap",
+            "walkingSimplicialArrow",
+            "map_obj_source",
+            "map_obj_target",
+            "map_forward",
+            "markedShape",
+            "markedFunctorEquiv",
+            "markedFunctorEquiv_apply",
+            "markedFunctorEquiv_precomp"
           ]
         },
         {
