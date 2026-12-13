@@ -977,3 +977,4 @@ updated: "2026-12-13"
 
 - Checked the three forms of HTT Definition 1.2.10.1 and the enriched equivalence criterion on p. 43 in [Book #127](https://github.com/higher-category-formalization/higher-topos-theory/pull/127) for [#1114](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1114).
 - Proved inner anodyneness of relative cone maps induced by right-anodyne maps, including the marked identity-point cone map in the proof of HTT 2.2.4.1. [lean-formalizations#572](https://github.com/higher-category-formalization/lean-formalizations/pull/572)
+- Proved that precomposition and postcomposition by a geometric equivalence preserve and reflect both functor predicates in the same enrichment in [Book #128](https://github.com/higher-category-formalization/higher-topos-theory/pull/128) for [#1120](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1120).
