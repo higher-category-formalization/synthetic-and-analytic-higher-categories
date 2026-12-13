@@ -34,7 +34,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 13, 2026 at 11:25 JST*
+*Updated Dec 13, 2026 at 12:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Right mapping spaces and coherent realization | [Proved the identity-point straightening triangle for a slice](https://github.com/higher-category-formalization/lean-formalizations/pull/565) and [computed Homs in the strict pushout used for point straightening](https://github.com/higher-category-formalization/lean-formalizations/pull/568). | [Keima](https://github.com/Yonoha) |
 | Enriched equivalences in Lean and Rzk | [Characterized enriched equivalences by full faithfulness and essential surjectivity](https://github.com/higher-category-formalization/lean-formalizations/pull/545) and [proved the corresponding criterion for Rezk maps](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Slices, cones and cocones | [Identified the ordinary slice using diagrams on a literal join with a point](https://github.com/higher-category-formalization/higher-topos-theory/pull/111) and [constructed the nerve comparison for the strict topological slice](https://github.com/higher-category-formalization/higher-topos-theory/pull/110). | [Keima](https://github.com/Yonoha) |
-| Joins of ∞-categories | [Compared coherent realization with joins and exhibited failure of strict commutation](https://github.com/higher-category-formalization/higher-topos-theory/pull/107) and [computed arrows at the two endpoint inclusions](https://github.com/higher-category-formalization/rzk-formalizations/pull/112). | [Keima](https://github.com/Yonoha) |
+| Joins of ∞-categories | [Compared coherent realization with joins and exhibited failure of strict commutation](https://github.com/higher-category-formalization/higher-topos-theory/pull/107). | [Keima](https://github.com/Yonoha) |
 | Filtered colimits and presentability | [Ported the small simplicial-set presentability proof to both Mathlib pins via Yoneda density](https://github.com/higher-category-formalization/lean-formalizations/pull/557). | [Keima](https://github.com/Yonoha) |
 | Stable categories and Higher Algebra | [Recovered the supplied pullback completion from the normalized loop square](https://github.com/higher-category-formalization/rzk-formalizations/pull/113). | [Keima](https://github.com/Yonoha) |
 | Rzk–Lean model comparison | [Lifted adjunctions along smothering 2-functors with a specified unit or counit](https://github.com/higher-category-formalization/lean-formalizations/pull/552) and [lifted adjoint equivalences and applied the result to slices](https://github.com/higher-category-formalization/lean-formalizations/pull/547). | [Keima](https://github.com/Yonoha) |
