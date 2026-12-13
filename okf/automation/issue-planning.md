@@ -6,12 +6,14 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
 
 ## From a project goal to a Blueprint draft and lane Issues
+
+Apply [the current Hub priorities](parallel-workflow.md#choosing-the-next-assignment) before drafting or reprioritizing Issues. For a staffing shortage, first surface eligible unclaimed work in the affected lane. For a review or integration backlog, link the existing PRs and identify missing reports or handoffs. For a shared engineering blocker, identify affected consumers, the owning repository and a reproducible acceptance check. Reuse existing Issues and preserve pauses and dependencies. A temporary priority changes scheduling without changing the mathematical target.
 
 Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
 

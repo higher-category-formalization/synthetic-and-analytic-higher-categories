@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -34,6 +34,31 @@ Parallelization succeeds when every worker owns a disjoint file/branch scope and
 ## 2. GitHub Issues Task Queue Protocol
 
 All claimable tasks live as **GitHub Issues** in `higher-category-formalization/synthetic-and-analytic-higher-categories`.
+
+### Choosing the next assignment
+
+**Refresh the goals.** At startup, before selecting each assignment, after completion or handoff and when a prolonged block warrants reassignment, read [Current project goals](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/README.md#current-project-goals) through the next level-two heading. Use the latest remote Hub `main`, even from a child worktree. For example, this read-only command works from any repository with GitHub CLI access.
+
+```sh
+gh api -H "Accept: application/vnd.github.raw+json" "repos/higher-category-formalization/synthetic-and-analytic-higher-categories/contents/README.md?ref=main"
+```
+
+Alternatively fetch Hub `main` and read `git show origin/main:README.md` in the Hub checkout. If both routes fail or the section is missing, report the gap and retry before choosing new work. Keep existing commitments safe. A stale checkout or an unmerged proposal cannot establish current priorities.
+
+**Choose among eligible assignments.** Respect the user's task, fixed parameters and [hard invariants](../../AGENTS.md#2-hard-invariants). Check the contributor inbox, live Issues, PR heads, review reports, handoffs and leases. Exclude paused, conflicting or unauthorized work and check actual prerequisites. Apply active temporary directives first, then operational priorities, mathematical priorities, individual Issue priorities and finally project-wide benefit. A preference with no eligible work lets you move to the next priority. A pause remains binding within its scope.
+
+- **Review** a pending head only in a fresh independent session under the [review protocol](adversarial-review.md). Check which reports are missing. Switching roles cannot make an author independent or let one reviewer fill both Lane C seats.
+- **Integrate** only as the sole active Lane E integrator after the required checks and reviews. When E is occupied, help with eligible independent work.
+- **Implement or repair** in the owning lane. Check actual coverage before joining an understaffed lane. Claim a distinct ready work unit before coding, including for shared build, CI or API fixes.
+- **Plan** when the priority lacks an actionable Issue. Use the [planning procedure](issue-planning.md) to identify the smallest useful prerequisite or route a missing review to an independent reviewer.
+
+**Change roles at a safe boundary.** Finish or hand off the current step, record outstanding work and release any lease before switching. Respect immediate stop instructions. A fixed assignment keeps its original scope and stopping condition. A change in priority alone neither cancels someone else's claim nor resumes a separately paused project.
+
+**For maintainers.** Edit the goals section on Hub `main` to direct ongoing work. For a temporary directive, specify the scope, action and a checkable end condition or expiry with timezone. At each refresh, check the condition against live evidence. Once met, resume normal selection without waiting for a README edit. If evidence is missing, do not assume a pause has ended. Keep task ownership on Issues.
+
+Example only, with no current effect:
+
+> Pause new Lane B implementations until the number of open Lean PRs awaiting independent review first falls below five. Eligible reviewers should take the oldest outstanding review first.
 
 ### Contributor inbox
 
