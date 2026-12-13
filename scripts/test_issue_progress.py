@@ -82,6 +82,18 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["lanes"]["core"]["ready"], 3)
         self.assertIn("Standalone Rzk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
 
+    def test_language_design_appears_in_both_queues_while_parser_is_blocked(self):
+        design = dict(unit(1100, "blueprint", "Binding"), body="Part of #1090 · #530")
+        parser = unit(1091, "core", "Parser")
+        parser["labels"][-1]["name"] = "status:blocked"
+        sample = dict(unit(1103, "blueprint", "Sample"), body="Part of #1090")
+        sample["labels"][-1]["name"] = "status:blocked"
+        snap = read([design, parser, sample])
+        self.assertEqual(snap["projects"]["1090"]["ready"], [1100])
+        self.assertEqual(snap["projects"]["1090"]["blocked"], [1091, 1103])
+        self.assertEqual(snap["projects"]["530"]["ready"], [1100])
+        self.assertEqual(snap["lanes"]["blueprint"]["ready"], 1)
+
     def test_boundaries_and_stale_parent(self):
         snap = read(closed=[unit(69, hours=0), unit(12, hours=24), unit(11, hours=168),
                             dict(unit(10, hours=1), state_reason="not_planned"), unit(9, hours=-1)])

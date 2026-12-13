@@ -50,7 +50,7 @@ lake build
 - **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../open-problems/normalization-and-tope-conversion.md)).
 - Verify `#print axioms` on soundness theorems (`verifyTopeCert_sound`, future `verify_sound`, `IsSoundModel` instances).
 
-For [compiler changes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), test the affected stage on valid and invalid source inputs. Once the CLI exists, exercise its exit status and diagnostics on real files without an external parser or precomputed capture. State which parts of source correspondence the proof covers.
+For [compiler changes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), derive valid and invalid inputs from the adopted rules. Check the intended judgment or reason for rejection. Do not compare results or diagnostics with the legacy compiler. Once the CLI exists, exercise its exit status and diagnostics on real files without an external parser or precomputed capture. State which parts of source correspondence the proof covers.
 
 For Bridge changes build both the root and downstream Bridge package with their respective locks.
 

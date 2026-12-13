@@ -190,13 +190,17 @@ lean_refs:
 
 宇宙階層を備えた Rzk の健全性証明、Lean 4 製の独立したコンパイラ、解析側への定理の移送をそれぞれ目標とする。コンパイラはソースと依存先を自ら読み、構文解析、名前解決、精緻化、型検査を行う。受理したとき、元の宣言に対応する判断が、記録した仮定のもとで導出できることを Lean で証明する。
 
+The reviewed specification defines the language. Settle schematic and object binders ([#1100](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100)), then universe inference and annotations ([#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101)), then the first grammar and its elaboration examples ([#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102)). Each extension needs stated rules and proof obligations. Existing checker and model proofs can proceed independently.
+
+新言語の正しさは、採用した仕様と健全性証明で判断する。旧コンパイラとの構文、受理判定、推論、警告の一致は求めない。既存の証明は命題、仮定、宇宙の一般性を保ちながら、少ない修正で移せるかを代表例で調べる（[#1103](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1103)）。変更量を減らすために型規則を緩めない。
+
 | Result | Evidence required |
 |---|---|
 | Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) proves the fundamental theorem for the bounded rules under the evaluation and realization laws below. |
-| Standalone compiler | Install a Lean 4 CLI that reads ordinary and literate Rzk projects, resolves imports, elaborates terms and checks the full admitted profile without external parsers, elaborators or prepared certificates. Prove that success on the actual input yields a derivation of the written claim with its checked dependencies and assumptions. Test both pinned projects and report source locations for failures. |
+| Standalone compiler | Install a Lean 4 CLI that reads ordinary and literate Rzk projects, resolves imports, elaborates terms and checks the full admitted profile without external parsers, elaborators or prepared certificates. Prove that success on the actual input yields a derivation of the written claim with its checked dependencies and assumptions. Demonstrate the new language on real source files and report source locations for failures. |
 | First transports | BR-1 checks a bounded derivation and its dependencies. BR-2 supplies the concrete interpretation. BR-3 identifies the checked source judgment with an analytic final-object or Yoneda statement. Each result records its assumptions. |
-| Full language | For every admitted rule in the pinned profile, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
-| Library use | Replay the upstream-dependent formalizations and the organizational sHoTT fork separately. Link each result to its revision, checked imports and assumptions. Export validated HTT and HA statements to downstream Lean consumers. |
+| Full language | For every admitted rule of the versioned new language, connect source elaboration, certificate replay and validity in a compatible model at the same judgment. Include level lifts, data and path constructors, patterns, modalities and both intervals. Report exclusions and residual trust. |
+| Library use | Check the mathematical ports of the two libraries separately. Trace each result to its original and ported revisions, checked imports and assumptions. Record corrections and outstanding gaps. Export validated HTT and HA statements to downstream Lean consumers. |
 
 Track [compiler coverage](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) separately from [model validity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). A replay with trusted source capture or a supplied elaboration plan leaves the corresponding compiler step open. As each affected rule lands, replay both the failing example and its valid control. A parser failure or unsupported rule leaves the corresponding soundness test open.
 
@@ -263,7 +267,7 @@ Track [compiler coverage](https://github.com/higher-category-formalization/synth
 
 | Boundary | Pinned evidence | Required for source-to-model coverage |
 |---|---|---|
-| Source and MPL | Rzk v0.11.4 (`fbd8b267`), `rzk-1`, and the separately pinned organizational sHoTT corpus at `76c5b0c`. The supplied-instance checker validates fixed level assignments, exact schema arguments and raw object scope. The ordered environment checks earlier references and reports the transitive assumptions in certified proof and conversion dependencies. | Bind each source claim and its elaboration to the checked instance and its certified footprint. |
+| Source and MPL | Historical evidence from Rzk v0.11.4 (`fbd8b267`), `rzk-1`, and the separately pinned organizational sHoTT corpus at `76c5b0c`. The supplied-instance checker validates fixed level assignments, exact schema arguments and raw object scope. The ordered environment checks earlier references and reports the transitive assumptions in certified proof and conversion dependencies. | Bind each new-language claim and its elaboration to the checked instance and its certified footprint. Historical runs establish no compatibility requirement. |
 | Bounded core | Structural scope and substitution, finite level batches, tope certificates, and checked initial universe and variable rules. | Complete typed rules and checked conversion and coercions. Include levels from all premises and dependencies. |
 | Model and extensions | CCTT contracts, sections with split substitution, and a finite-height interface. The language profile also records data and path constructors, patterns, locks, and the auxiliary interval. | Construct a model with the rules and stability laws for each admitted feature. Record all assumptions and coverage gaps. |
 
