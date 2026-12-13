@@ -1096,3 +1096,8 @@ updated: "2026-12-14"
 ## 2026-12-14 — Realized inner-horn attachment
 
 - Proves ordinary anodyneness of the actual old enriched Hom maps in one realized generating inner-horn cobase change. [lean-formalizations#641](https://github.com/higher-category-formalization/lean-formalizations/pull/641)
+
+## 2026-12-13 — Track 05 language and classifier handoffs
+
+- Recorded the reviewed J0.1 binder and source-claim decision and the prerequisite it supplies for #1101. [#1100](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1100#issuecomment-7666320238)
+- Recorded the historical matching-object diagnostic and reassessed the mounted classifier prerequisites for #690, #696 and #700. [#1083](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1083#issuecomment-7666114349)
