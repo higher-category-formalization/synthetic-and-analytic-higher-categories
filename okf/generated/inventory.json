@@ -1942,8 +1942,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 492,
-      "lean_decl_count": 4731,
+      "lean_file_count": 496,
+      "lean_decl_count": 4788,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4455,6 +4455,58 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalRestriction.lean",
+          "decls": [
+            "relativeCylinder",
+            "rightAnodyneExtensions_of_deformation",
+            "rightAnodyneExtensions_of_section",
+            "leftAnodyneExtensions_of_section",
+            "fillsAt",
+            "fillsAt_iff",
+            "colimitOfRightAnodyne",
+            "limitOfLeftAnodyne",
+            "colimitCongr",
+            "colimitComp",
+            "colimitOfTrivial",
+            "IsRightCofinal.isColimitCocone_iff",
+            "limitCongr",
+            "limitComp",
+            "limitOfTrivial",
+            "IsLeftCofinal.isLimitCone_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Cofinality.lean",
+          "decls": [
+            "IsRightCofinal",
+            "IsLeftCofinal",
+            "isRightCofinal_of_rightAnodyne",
+            "isLeftCofinal_of_leftAnodyne",
+            "isRightCofinal_terminalEndpoint",
+            "isEmpty_initialEndpoint_comma",
+            "isLeftCofinal_initialEndpoint",
+            "IsRightCofinal.exists_section",
+            "not_isRightCofinal_initialEndpoint",
+            "deformation_of_section_test",
+            "trivial_fiber_of_deformation",
+            "IsRightCofinal.rlp_of_rightFibrations",
+            "IsLeftCofinal.rlp_of_leftFibrations",
+            "kanComplex_sectionSpace_right",
+            "kanComplex_sectionSpace_left",
+            "restriction_comp",
+            "inverse_comp_iff",
+            "isRightCofinal_comp_iff_of_rightAnodyne",
+            "isLeftCofinal_comp_iff_of_leftAnodyne",
+            "restriction_id",
+            "restriction_homotopy",
+            "restriction_inverse_of_trivial",
+            "isRightCofinal_of_rlp_monomorphisms",
+            "isLeftCofinal_of_rlp_monomorphisms",
+            "isRightCofinal_iff_rlp_rightFactor",
+            "isLeftCofinal_iff_rlp_leftFactor"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentCylinder.lean",
           "decls": [
             "coherentIso.rlp_cylinder_fst",
@@ -6109,6 +6161,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftFibrationSmooth.lean",
+          "decls": [
+            "leftAnodyneExtensions_initialCylinderEndpoint",
+            "pullback_deformation",
+            "smoothMaps_of_leftFibrations",
+            "leftAnodyne_pullback_of_rightFibrations"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/LeftFibrationTransportFunctor.lean",
           "decls": [
             "leftFibrationTransportFunctor",
@@ -7007,6 +7068,22 @@
             "quasicategoryReplacementUnit",
             "innerAnodyneExtensions_quasicategoryReplacementUnit",
             "categoricalEquivalences_quasicategoryReplacement_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/QuillenTheoremA.lean",
+          "decls": [
+            "IsWeaklyContractible",
+            "weak_iff_of_map",
+            "weak_iff_of_anodyne",
+            "weak_iff_of_kan",
+            "weak_fiber_of_trivial",
+            "rightComma_iff_fiber",
+            "rightComma_iff_factor",
+            "isRightCofinal_iff_weaklyContractible",
+            "leftComma_iff_fiber",
+            "leftComma_iff_factor",
+            "isLeftCofinal_iff_weaklyContractible"
           ]
         },
         {

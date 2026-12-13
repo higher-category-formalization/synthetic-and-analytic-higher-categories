@@ -11,7 +11,7 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-12"
+updated: "2026-12-13"
 rzk_refs:
   - external/rzk-formalizations/src/categories/67-fibers-of-covariant-triangle-comparison.rzk.md::homotopy-join
   - external/rzk-formalizations/src/categories/68-paths-in-realised-shapes.rzk.md::is-contr-homotopy-join-is-contr-right
@@ -162,6 +162,12 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::constFunctorVertex
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_constFunctor_quasicategory
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/Cofinality.lean::IsRightCofinal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/Cofinality.lean::IsLeftCofinal
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/QuillenTheoremA.lean::isRightCofinal_iff_weaklyContractible
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/QuillenTheoremA.lean::isLeftCofinal_iff_weaklyContractible
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalRestriction.lean::IsRightCofinal.isColimitCocone_iff
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalRestriction.lean::IsLeftCofinal.isLimitCone_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::isFinal_stdSimplexOne_one
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean::not_isFinal_stdSimplexOne_zero
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVertices.lean::finalVertices_eq_bot_or_contractibleKan
@@ -777,7 +783,7 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 | Coherent-source pushout-product (CIS-1, RV-1) | — | **Proved**: `categoricalAnodyneExtensions_coherentSource_pushoutProduct` | `SSet` | The pushout-product of any simplicial monomorphism and the coherent source inclusion is a monomorphism and passes the categorical-equivalence test. |
 | Postcomposition lifts adjunctions | `is-transposing-adj-postcomp` (`02-adjunctions.rzk.md`) | **Milestone 2** | Quasicategory / CSS | Rzk: `FunExt`, Segalness; Lean: mapping space adjunction on $B^A$ |
 | Pointwise limits in functor categories | `pointwise-limit`, `is-final-evaluate-pointwise-limit-cone` (`03-pointwise-limits.rzk.md`) | **Milestone 3** | Quasicategory / CSS | Assumes right adjoint to diagonal functor; evaluation yields counit cone |
-| Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`) | Planned (HTT §4.1.3 / Kerodon §§7.2.1–7.2.3; Issue #2) | Quasicategory / CSS | Rzk: `FunExt` (and `ExtExt`/Segalness for `05`; `81a`/`81b` need only `FunExt` for realised inner horn & interval endpoint cofinality); quantification over discrete `(S : U)` |
+| Quillen's Theorem A (cofinality) | `is-weakly-contractible`, `is-initial-functor-point-is-initial`, `is-final-functor-point-is-final` (`05`), `cofinality-of-realised-inner-horn-to-unit` (`81a`), `is-initial-functor-realised-interval-start`, `is-final-functor-realised-interval-end` (`81b`) | **Proved** [HTT 4.1.3.1 and its dual](https://github.com/higher-category-formalization/lean-formalizations/pull/509) and preservation and reflection of universal cocones and cones along the appropriate cofinal maps (cf. HTT 4.1.1.8). | Simplicial sets / quasicategories | Lean uses a common universe and tests section restriction against right or left fibrations. The comma criteria require only the codomain to be a quasicategory. Weak contractibility uses Kan replacement. Restriction tests a given cocone or cone in a quasicategory without global existence assumptions. Rzk: `FunExt` (and `ExtExt`/Segalness for `05`; `81a`/`81b` need only `FunExt` for realised inner horn & interval endpoint cofinality); quantification over discrete `(S : U)` |
 | Pointwise Kan extensions, weighted counit & composition coherence | `pointwise-right-kan`, `pointwise-left-kan`, `is-iso-right-kan-composite-comparison`, `right-kan-triple-comparison-coherence`, `equiv-pointwise-left-kan-reflected-comma-pullback`, `equiv-weighted-restriction-counit-of-reflected-values` (`04`, `06`, `08`, `12`, `14`, `99q`–`99s`) | Planned (HTT §4.3) | Quasicategory / CSS | Comma limits/colimits; binary & triple comparison natural isomorphisms; pullback/weighted counit comparisons |
 | Beck–Chevalley & fiberwise base change | `is-iso-right-beck-chevalley`, `is-iso-left-beck-chevalley`, `right-kan-base-change-cartesian-family`, `left-beck-chevalley-horizontal`, `left-beck-chevalley-vertical` (`09`–`11`, `16`) | Planned | Quasicategory / CSS | Cartesian/cocartesian families; horizontal & vertical pasting coherence |
 | Fubini for Grothendieck constructions & total-type (co)limits | `grothendieck-fubini-limit-comparison`, `grothendieck-fubini-colimit-comparison`, `cocartesian-total-colimit` (`17`, `21`–`22`, `29`–`30`) | Planned | Quasicategory / CSS | Iterated (co)limits over cartesian/cocartesian families & base change |
