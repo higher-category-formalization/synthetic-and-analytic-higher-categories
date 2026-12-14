@@ -47,7 +47,7 @@ PROJECTS = {
         (0, "Quasicategory foundations", "Complete"),
         (1, "Strong finality and contractible spaces of final vertices", "Complete"),
         (2, "Left and right fibrations under composition and base change", "Complete"),
-        (2, "Straightening and unstraightening", "Open"),
+        (2, "Straightening and unstraightening", "Partial"),
     ),
     "Filtered colimits and presentability in Lean": (
         (3, "Strict κ-filtered colimits of κ-filtered quasicategories", "Complete"),
