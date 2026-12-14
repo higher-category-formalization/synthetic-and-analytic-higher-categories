@@ -100,11 +100,10 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 14, 2026 at 20:29 JST*
+*Updated Dec 14, 2026 at 21:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Higher Topos Theory in Lean | [Proved the realization unit is a weak equivalence and that singular detects weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/150), and [identified the full-subcategory nerve pullback by its vertices](https://github.com/higher-category-formalization/higher-topos-theory/pull/149). | [Keima](https://github.com/Yonoha) |
 | Right mapping spaces and coherent realization | [Proved that two maps in the marked straightening triangle are geometric weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/175) and [identified point-base straightening with actual Q-realization](https://github.com/higher-category-formalization/higher-topos-theory/pull/162). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | Using the internal finality test, [obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Ryoji](https://github.com/kotonagusi) |
 | Rzk–Lean model comparison | [Mounted relative Reedy fibrancy for dependent products](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1444) and [interpreted abstraction, application and codes for selected ordinal products under the stated size bounds](https://github.com/higher-category-formalization/rzk-lean-core/pull/152). | [Keima](https://github.com/Yonoha) |
