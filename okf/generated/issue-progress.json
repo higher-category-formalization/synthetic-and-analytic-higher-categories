@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T14:54:44+00:00",
+  "as_of": "2026-12-14T15:55:55+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,28 +10,28 @@
       "week": 120
     },
     "lean": {
-      "ready": 0,
-      "claimed": 0,
-      "in-review": 2,
+      "ready": 1,
+      "claimed": 1,
+      "in-review": 0,
       "blocked": 2,
-      "day": 99,
-      "week": 861
+      "day": 97,
+      "week": 863
     },
     "core": {
-      "ready": 0,
+      "ready": 2,
       "claimed": 1,
       "in-review": 1,
       "blocked": 14,
       "day": 50,
-      "week": 116
+      "week": 120
     },
     "blueprint": {
-      "ready": 0,
+      "ready": 2,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 0,
       "blocked": 0,
-      "day": 17,
-      "week": 31
+      "day": 18,
+      "week": 32
     },
     "integrator": {
       "ready": 0,
@@ -63,14 +63,16 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [],
+      "ready": [
+        1558,
+        1560,
+        1561,
+        1563
+      ],
       "claimed": [
-        1546
+        1559
       ],
-      "in-review": [
-        1539,
-        1541
-      ],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -91,14 +93,16 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [],
+      "ready": [
+        1558,
+        1560,
+        1561,
+        1563
+      ],
       "claimed": [
-        1546
+        1559
       ],
-      "in-review": [
-        1539,
-        1541
-      ],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -119,12 +123,13 @@
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [],
-      "claimed": [],
-      "in-review": [
-        1076,
-        1540
+      "ready": [
+        1076
       ],
+      "claimed": [
+        1565
+      ],
+      "in-review": [],
       "blocked": [
         725,
         1087
@@ -134,12 +139,8 @@
     "1090": {
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
-      "claimed": [
-        1546
-      ],
-      "in-review": [
-        1539
-      ],
+      "claimed": [],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     }
@@ -196,6 +197,8 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [],
+  "unmatched": [
+    1556
+  ],
   "paused_ready": []
 }

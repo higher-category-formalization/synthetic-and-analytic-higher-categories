@@ -23,8 +23,8 @@ FOCUS = {
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Interpret general substitutions and dependent applications (#703)",
-    580: "Construct relative real-cube lifts (#1540)",
-    1090: "Resolve the named source dependency (#1546)",
+    580: "Approximate the labeled prism relative to its boundary (#1565)",
+    1090: "Check section and retraction sum codes (#1556)",
 }
 
 
