@@ -3,7 +3,7 @@
 - **Hub Issue**: `higher-category-formalization/synthetic-and-analytic-higher-categories#<issue-number>`
 - **Lane**: `lane:rzk` | `lane:lean` | `lane:core` | `lane:blueprint` | `lane:integrator`
 - **Blueprint Topic**: `okf/blueprint/<file>.md`
-- **Mathematical Source / Counterpart**: <Lurie HTT/HA/Kerodon ref and/or counterpart `path::decl`>
+- **Target** — <edition, exact locator or versioned rule and pinned counterpart `path::decl`>
 
 ## Declarations Added / Updated
 
@@ -15,7 +15,10 @@
 ## Model & Hypotheses Diff vs Source
 
 - **Model**: <Synthetic sHoTT / Quasicategory / Complete Segal Space / CCTTWithShapes / N/A>
-- **Hypothesis Diff**: <"Exact match with source" OR list every stronger/weaker assumption explicitly>
+- **Local claim** — <precise hypothesis and conclusion, actual verification stage>
+- **Source applicability proposed for review** — <Source-faithful / Conditional / Unverified / N/A>
+- **Comparison** — <construct inputs from the source alone, compare modes, universes, coherent choices and conclusions in each direction>
+- **Open premises** — <trusted parameters or missing comparisons, Issues and affected consumers>
 - **Non-Trivial Witness / Sanity Check**: <brief note showing hypotheses are non-vacuous>
 
 ## Mechanical Verification Gates

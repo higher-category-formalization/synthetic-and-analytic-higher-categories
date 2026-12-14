@@ -7,7 +7,7 @@ tags:
   - higher-topos-theory
   - higher-algebra
   - index
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 # Bilingual Blueprint (HTT / HA / Bridge)
@@ -21,11 +21,27 @@ Use the [current queues](../generated/progress.md#work-queues) for assignments a
 | Track | Topic Node | Synthetic (Rzk) | Analytic (Lean 4) |
 |---|---|---|---|
 | **00** | [Foundations & Models of $(\infty,1)$-Categories](00-foundations-and-models.md) | `sHoTT` / RSTT / `simpliciality` (seeded) | Quasicategories and CSS defined. Compare the two models and their diagram limits (#31). |
-| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Proved in `rzk-formalizations` (adjunctions, limits, Quillen A, Kan, Beck–Chevalley, Fubini, weighted counit) | Proved `isFinal_constFunctor`, [Quillen’s Theorem A and its dual](https://github.com/higher-category-formalization/lean-formalizations/pull/509), and the corresponding colimit and limit restriction laws |
-| **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Yoneda, covariant closures, `S-is-rezk-II` (`rzk-shott`); cartesian/cocartesian composition, full Quillen B, exponentiability, Segal telescopes & cocartesian Yoneda pullbacks (`rzk-formalizations` `20`–`99o`) | Left and right fibrations. Compare coherent Homs with point fibers (#725). |
-| **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Deeply seeded in `rzk-formalizations` (cocartesian/pushout/sequential descent, flattening, reflective colimits, Artin gluing `99f`–`99n`, marked localization) | Cardinal bounds and simplicial presentability. General presentability remains open. |
-| **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Pointed structures and suspension–loop adjunction | Pointed quasicategories and fiber sequences. Check #29 before resuming. |
+| **01** | [Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions](01-infty-categories-basics.md) | Adjunctions and fixed-shape limits. Conditional Kan, Quillen A, base change and Fubini results. | Proved `isFinal_constFunctor`, [Quillen’s Theorem A and its dual](https://github.com/higher-category-formalization/lean-formalizations/pull/509), and the corresponding colimit and limit restriction laws |
+| **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Covariant Yoneda, composition and exponentiability. Quillen B assumes reflection data. The modal model for `S-is-rezk-II` remains open. | Left and right fibrations. Compare coherent Homs with point fibers (#725). |
+| **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Descent, gluing, localization and diagonal calculations. Source comparisons remain open. | Cardinal bounds and simplicial presentability. General presentability remains open. |
+| **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Pointed structures and suspension–loop adjunction with chosen data | Pointed quasicategories and fiber sequences. Check #29 before resuming. |
 | **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) | Stratified Rzk in `rzk-lean-core` | [Standalone Lean 4 compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), soundness into CSS & comparison to quasicategories |
+
+## Source applicability
+
+Read a local proof with its stated inputs. **Source-faithful** requires [independent evidence](../automation/adversarial-review.md#two-independent-judgments) that the cited hypotheses give those inputs and the result gives the requested conclusion. **Conditional** identifies an extra premise or a variant. **Unverified** means that comparison is missing, including for unaudited legacy results. Neither classification establishes an error. A successful typecheck or replay leaves the model and the source comparison to be checked separately.
+
+| Claim being compared | Current scope | Next comparison |
+| --- | --- | --- |
+| Synthetic Yoneda | **Unverified** against the current foundation definitions. The [earlier review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/11#issuecomment-7594635525) distinguished evaluation from transport | [#1406](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1406), [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) |
+| Kan and Quillen A | **Conditional**. Families of universal cones or cocones, internal section tests and same-universe discrete targets | [GWB §§4–5](https://arxiv.org/pdf/2501.13229v4#page=24) · [#1391](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1391), [#1392](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1392) |
+| Base change, Fubini and counits | **Conditional** on the supplied operations. Applicability of individual consumers remains **Unverified** | [#1393](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1393), [#1394](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1394), [#1400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1400) |
+| Quillen B | **Conditional** on coherent reflections or a small classifier | [CCW 13.4.5](https://animarium.org/synthetic-category-theory/section/kan-extensions-categorical-colimits-and-descent/descent-and-quillen-s-theorem-b/index.html) · [#1397](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1397) |
+| Diagonals, gluing and descent | **Unverified** as general source results. Local calculations retain their explicit choices and tests | [#1395](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1395), [#1398](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1398), [#1399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399) |
+| Stability from mere existence | **Conditional** on chosen structure. Track 04 remains paused | [#104](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/104) |
+| Bounded soundness and directed univalence | **Conditional** on distinct interpretation data. Joint model validity remains **Unverified** | [#1402](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402), [#1403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403), [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703), [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709) |
+
+See the [pinned Rzk index](https://github.com/higher-category-formalization/rzk-formalizations/blob/086b01d72e67686d3f582d55c7b1e2ebf345595a/FORMALIZATIONS.md) and [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) for the audit and affected users. These judgments do not extend to independent Lean proofs of related statements.
 
 ## Cross-Cutting Links
 

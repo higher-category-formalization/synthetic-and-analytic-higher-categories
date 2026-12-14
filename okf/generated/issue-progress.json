@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-14T03:45:53+00:00",
+  "as_of": "2026-12-14T04:21:53+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 0,
+      "in-review": 1,
       "blocked": 1,
       "day": 5,
       "week": 119
@@ -12,21 +12,21 @@
     "lean": {
       "ready": 1,
       "claimed": 2,
-      "in-review": 3,
+      "in-review": 4,
       "blocked": 3,
-      "day": 113,
-      "week": 805
+      "day": 112,
+      "week": 808
     },
     "core": {
-      "ready": 2,
+      "ready": 1,
       "claimed": 0,
-      "in-review": 1,
-      "blocked": 17,
-      "day": 33,
-      "week": 84
+      "in-review": 2,
+      "blocked": 15,
+      "day": 34,
+      "week": 86
     },
     "blueprint": {
-      "ready": 1,
+      "ready": 13,
       "claimed": 0,
       "in-review": 0,
       "blocked": 2,
@@ -53,9 +53,21 @@
     },
     "30": {
       "progress": "No stage checked (0/4)",
-      "ready": [],
+      "ready": [
+        1391,
+        1392,
+        1393,
+        1394,
+        1395,
+        1397,
+        1398,
+        1399,
+        1400
+      ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1388
+      ],
       "blocked": [
         1088
       ],
@@ -65,14 +77,20 @@
       "progress": "BR-1 checked (1/5)",
       "ready": [
         1371,
-        1372
+        1402,
+        1403,
+        1406
       ],
       "claimed": [
-        1385
+        1407
       ],
       "in-review": [
+        1372,
+        1373,
         1379,
-        1382
+        1382,
+        1385,
+        1389
       ],
       "blocked": [
         696,
@@ -88,8 +106,7 @@
         712,
         714,
         715,
-        1131,
-        1373
+        1131
       ],
       "discrepancies": []
     },
@@ -98,10 +115,13 @@
       "ready": [
         1101,
         1371,
-        1372
+        1402,
+        1403
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1372
+      ],
       "blocked": [
         696,
         700,
@@ -128,7 +148,7 @@
         1076
       ],
       "claimed": [
-        1337
+        1401
       ],
       "in-review": [],
       "blocked": [
@@ -139,19 +159,17 @@
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 3/10 child boxes checked",
+      "progress": "0/5 acceptance criteria checked · 5/10 child boxes checked",
       "ready": [
         1101
       ],
       "claimed": [],
       "in-review": [
-        1093
+        1373
       ],
       "blocked": [
-        1094,
         1102,
         1103,
-        1373,
         1374
       ],
       "discrepancies": []
@@ -209,8 +227,6 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [
-    1378
-  ],
+  "unmatched": [],
   "paused_ready": []
 }

@@ -33,14 +33,14 @@ TRACKS = (
 # One row per selected deliverable. Update status against the linked Blueprint.
 PROJECTS = {
     "sHoTT foundations (Rzk)": (
-        (0, "Segal and Rezk foundations", "Complete"),
-        (0, "Covariant closures and directed univalence", "Complete"),
+        (0, "Segal and Rezk foundations", "Unverified"),
+        (0, "Covariant closures and directed univalence", "Conditional"),
     ),
     "Higher Topos Theory in Rzk": (
-        (1, "Pointwise limits and Kan extensions", "Complete"),
-        (2, "Synthetic Yoneda lemma", "Complete"),
-        (2, "Quillen B for fibration base change", "Complete"),
-        (3, "Descent, flattening and marked localization constructions", "Complete"),
+        (1, "Pointwise limits and Kan extensions", "Conditional"),
+        (2, "Synthetic Yoneda lemma", "Unverified"),
+        (2, "Quillen B for fibration base change", "Conditional"),
+        (3, "Descent, flattening and marked localization constructions", "Unverified"),
         (3, "Presheaf universal property and the Giraud characterization", "Partial"),
     ),
     "Quasicategories and fibrations in Lean": (
@@ -55,7 +55,7 @@ PROJECTS = {
         (3, "Presheaf universal property and Giraud characterization in Lean", "Open"),
     ),
     "Higher Algebra in Rzk": (
-        (4, "Zero morphisms in pointed Segal types", "Complete"),
+        (4, "Zero morphisms in a Segal type with a specified zero object (ExtExt for absorption)", "Complete"),
         (4, "Pointed and stable ∞-categories (HA-1)", "Partial"),
         (4, "∞-Operads, monadicity and presentable stable algebra (HA-2–4)", "Open"),
     ),
@@ -69,7 +69,7 @@ PROJECTS = {
     ),
     "Rzk–Lean model comparison": (
         (0, "Coherent nerve and realization adjunction", "Complete"),
-        (0, "Joyal–Tierney comparison of CSS and quasicategories", "Complete"),
+        (0, "Cosmological biequivalences of CSS and quasicategories (Riehl–Verity E.2.2)", "Complete"),
         (5, "End-to-end transport of covariant Yoneda evaluation", "Partial"),
     ),
     "Rzk Core and Path 2 semantics": (
@@ -207,7 +207,8 @@ def main():
     newline = b"\r\n" if b"\r\n" in readme else b"\n"
     summary = [
         "",
-        f"**Organization roadmap** {roadmap} of selected Blueprint milestones",
+        f"**Organization roadmap** {roadmap} of selected Blueprint milestones. "
+        "[Conditional and unverified claims](okf/blueprint/index.md#source-applicability) are excluded.",
         "",
         "[Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md)"
         " · [Work queues and research](okf/generated/progress.md#work-queues)"
@@ -236,8 +237,9 @@ def main():
         "",
         roadmap,
         "",
-        "Only completed [Blueprint milestones](../blueprint/index.md) count toward this score. "
-        "Book coverage and verification evidence are tracked separately.",
+        "Only Complete results count at their stated scope. "
+        "[Source comparisons](../blueprint/index.md#source-applicability) marked Conditional or Unverified "
+        "remain outside the score. Book coverage and verification evidence are separate.",
         "",
         "| Project | Complete |",
         "| --- | ---: |",
@@ -276,7 +278,8 @@ def main():
         "<details>",
         f"<summary>All {len(milestones)} milestones and their status</summary>",
         "",
-        "Complete means the deliverable is formalized. Partial covers components or prerequisites. "
+        "Complete credits the named result only. Conditional flags a variant or an extra premise. "
+        "Unverified flags a missing comparison. Partial covers components or prerequisites. "
         "Specified means a documented target. Open means the result is outstanding.",
         "",
     ]

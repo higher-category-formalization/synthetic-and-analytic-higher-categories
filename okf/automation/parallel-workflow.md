@@ -78,7 +78,7 @@ At the start of each coordination cycle run `python scripts/contributor_inbox.py
 
 - **Kind** *(separates agent-closable execution units from non-blocking long-term items)*:
   - `kind:work-unit` — Atomic formalization task (**agent-closable** once gates + adversarial review `PASS` + Lane E sync succeed).
-  - `kind:debt` — Non-blocking engineering, refactor, or API-equivalence debt (never blocks other lanes; closed when resolved or by human decision).
+  - `kind:debt` — Optional engineering or refactoring work. Track proofs required for a stated result as work units.
   - `kind:policy` — Architecture / repository-boundary / formalization-direction decisions.
   - `kind:book-proposal` — Candidate books, papers, or features (with starter prompt) for contributors/orchestrators to pick up.
 - **Source errors**: Use `source:erratum` for a suspected or confirmed error in a cited mathematical statement, proof, or transcription. Cite the affected edition and passage so readers can distinguish the original from a transcription. A standalone report takes this label and its track. Keep `kind:work-unit` on a claimable investigation or counterexample. Reserve `kind:debt` for engineering follow-ups.
@@ -122,7 +122,7 @@ For new implementation or drafting work, follow the steps below. Reviews and [se
    - Post a diagnostic summary on the Issue, route genuine open problems to D for drafting and E for integration, and swap label `status:claimed` → `status:blocked` (or `status:ready` if abandoned cleanly).
 4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim. Check with the contributor about unpublished work where ownership is uncertain.
 
-Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
+Lane D delivers a scoped comparison or draft to E. For a mathematical comparison include a [fresh independent report](adversarial-review.md#two-independent-judgments) on the exact draft and its sources. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
 ---
 
@@ -130,14 +130,14 @@ Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #109
 
 1. **Read OKF First**: Traverse `okf/index.md` → target `okf/blueprint/XX-*.md` → relevant `okf/open-problems/*.md` → optionally `okf/references/lean-infty-prior-art.md`.
 2. **Claim & Isolate**: Claim the GitHub Issue. Create an isolated branch and git worktree in the target child repository (`agent/<lane>/<issue-num>-<slug>`). Never commit directly to `main`.
-3. **Draft Statement First (Before Heavy Proof Search)**: Write the exact theorem signature(s) and helper definitions first, verify they compile with placeholder structure or isolated type-check, and check every hypothesis against the issue spec and original mathematical source.
+3. **Draft Statement First (Before Heavy Proof Search)**: Write the exact theorem signature(s) and helper definitions first, verify they compile with placeholder structure or isolated type-check, and compare the inputs and conclusion with the original source. Identify the first missing premise and its consumer before proof search. For a shared definition or a new rule, have an independent reviewer challenge the signature and the intended use before downstream proofs depend on it. The final report still covers the merged candidate.
 4. **Prove & Run Mechanical Gates**: Complete the proof with zero `sorry`, zero custom `axiom`, and zero warnings. Run every required gate in [Verification Gates](verification-gates.md).
 5. **Open Structured PR & Trigger Adversarial Review**: Open a PR in the child repository using the hub handoff block (`.github/PULL_REQUEST_TEMPLATE.md` format), link the hub issue (`Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`), and transition the issue to `status:in-review` + `review:adversarial-pending`.
 6. **Respond to Adversarial Review**:
    - Launch a **fresh, independent reviewer agent** following [Adversarial Statement-Fidelity Reviewer Protocol](adversarial-review.md).
    - For Lane C, apply §4 of that protocol. Obtain a second independent agent review for soundness-critical changes. Use the combined verdict on the current head. Lane E checks the required reports before integration.
    - On `CHANGES_REQUESTED`, fix the findings and rerun checks and reviews. After three unsuccessful rounds Lane C calls a fresh agent to resolve the dispute or split out the blocker. Other lanes follow §5.
-   - If verdict is `PASS`, label `review:adversarial-passed`; for `kind:work-unit` issues, merge into child `main`, queue **Lane E (Integrator)**, and after integration close the Issue autonomously (`status:done`). If non-blocking API/engineering debt remains (e.g., an equivalence with an alternate definition or a stricter temporary hypothesis), file a separate `kind:debt` issue instead of blocking merge.
+   - After `PASS` for the agreed scope, label `review:adversarial-passed`, merge into child `main` and queue **Lane E**. Close only the verified unit after integration. If the Issue requires a stronger conclusion, keep it open and link the missing mathematical work. Apply [§5](adversarial-review.md#scope-of-a-pass).
 
 ---
 
@@ -146,7 +146,7 @@ Lane D delivers a scoped comparison or draft to E. For C read #31, #530 and #109
 Any authorized participant in scope can take this role, including the author of a child PR after independent review. Integration never counts as independent review.
 
 1. **Take the serial role.** Check active leases, recent integration comments across the Hub and open Hub PRs. If occupied, leave the current integrator in place. Otherwise use the [lease service](#live-status--atomic-lease-service-hcf-status-service) with the same Hub-wide scope `lane:integrator` for every batch when available. Record the session, branch, covered Issues and expiry on the lead Issue. With GitHub fallback, post and recheck for concurrent claims before editing. Resolve conflicts before proceeding.
-2. **Check the handoff.** Start on latest Hub `origin/main`. Verify reviews and gates on each merged child head, including [Lane C reports](adversarial-review.md). Advance only the relevant pins to verified descendants on child `main`. For Lane D, verify the draft, decision and applicable reports against the acceptance criteria, recording unresolved premises. A Blueprint-only handoff needs no pin change.
+2. **Check the handoff.** Start on latest Hub `origin/main`. Verify reviews and gates on each merged child head, including [Lane C reports](adversarial-review.md). Advance only the relevant pins to verified descendants on child `main`. For Lane D, verify the draft, decision and applicable reports against the acceptance criteria, recording unresolved premises. A Blueprint-only handoff needs no pin change. Match both judgments to the claim being integrated. If a legacy report covers only the local result, retain that scope and mark the source comparison Unverified until independently established. Require a supplemental report for a missing mandatory finding before crediting a broader claim.
 3. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
 4. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.
 5. Run `python scripts/check_okf.py` and verify **0 errors**.
@@ -159,5 +159,5 @@ Any agent with GitHub permission to label and close Hub issues may do this when 
 
 1. Re-read the issue and recent handoffs. Require an open `kind:work-unit` with satisfied acceptance criteria. Skip disputed, reopened for further work, blocked or actively claimed tasks and any debt, policy, proposal or erratum. Check all required reviews and gates against the actual merged head, including Lane C's extra reports where applicable.
 2. For a Blueprint-only result, verify the linked deliverable, required review and decision in Hub `main`. For each child PR, verify the merge into child `main`. Read the pin from current **remote hub main** with `git ls-tree origin/main:external` after fetching. Run `git merge-base --is-ancestor <merge> <pin>` in the child and check that later changes retain the result. A descendant mounted for a different track counts.
-3. Confirm the applicable Blueprint, log, inventory and parent tracker reflect the result and the OKF checks passed on the integrated tree. If anything is missing, leave the issue open and identify the gap for Lane E. Keep broader milestones open.
+3. Confirm the applicable Blueprint, log, inventory and parent tracker reflect the result and the OKF checks passed on the integrated tree. If anything is missing, leave the issue open and identify the gap for Lane E. Check that the reported source scope meets the Issue. A review label, passing CI or a checked box alone cannot certify it. Keep broader milestones open.
 4. Recheck state and labels immediately before writing. Cite the child PR and merge or the Blueprint handoff, plus the Hub integration in a completion comment, replace the workflow status with `status:done`, preserve other labels and close as completed. Verify the result. Skip already closed issues and avoid duplicate comments on retry.

@@ -10,7 +10,7 @@ tags:
   - modalities
   - tiny-interval
   - triangulated
-updated: "2026-12-12"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-shott/src/triangulated/01-tiny.rzk.md::rar
   - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov
@@ -40,6 +40,8 @@ The [organizational fork](https://github.com/higher-category-formalization/rzk-s
 ## Model comparison
 
 Exponentiation by the simplicial interval fails to preserve the pushout of the two triangles forming a square. Its identity square factors through neither triangle. Thus the ambient simplicial presheaf endofunctor lacks the right adjoint needed for a direct interpretation of tininess. The paper uses cubical spaces with injective fibrations and a stable correction for flat (Lemma 4.12 and Theorem 4.16). [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709) still needs a comparison on the relevant simplicial objects with the Reedy model, respecting universe decoding, Shape, restrictions, substitution and the modal rules. The separate reflection experiment also needs its universal property.
+
+[Cavallo, Riehl and Sattler §§5–6](https://arxiv.org/pdf/2607.02420) study directed univalence for a universal left fibration. To use this for the fork, compare the actual universe, crisp adjunction, interval and modal rules ([#1403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403)). A theorem about that fibration alone cannot witness all these inputs. Check the scope of the [conditional obstruction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709#issuecomment-7629960837) before excluding a candidate model.
 
 ## Blueprint Links
 

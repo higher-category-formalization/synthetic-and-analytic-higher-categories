@@ -20,11 +20,11 @@ PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
     29: "Stable categories and higher algebra",
-    30: "Check synthetic statements against their sources",
+    30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Dependent product sections (#1371) and model soundness (#703)",
     580: "Reuse Lean foundations in HTT straightening (#1111)",
-    1090: "From file input (#1091) to a real declaration (#1373)",
+    1090: "Levels (#1101), grammar (#1102) and correspondence (#1374)",
 }
 
 
@@ -207,7 +207,8 @@ def render(data):
         total = sum(len(group[state]) for state in STATES)
         focus = linked(FOCUS[n])
         if n in PAUSES:
-            focus = f"[**Paused**]({URL}/{n}{PAUSES[n]})"
+            pause = f"[**Paused**]({URL}/{n}{PAUSES[n]})"
+            focus = f"Library {pause} · {focus}" if n == 30 else pause
         lines.append(f"| [{name} #{n}]({URL}/{n}) | {checked} | {total} | {focus} |")
 
         details.extend(["", f"**{name}** · {group['progress']}", ""])

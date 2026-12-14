@@ -61,6 +61,15 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["580"]["ready"], [8])
         self.assertIn("Outside the tracked projects", "\n".join(queue.render(snap)))
 
+    def test_source_audit_does_not_resume_the_library(self):
+        audit = dict(unit(1392, "blueprint"), body="Part of #1387 · #30")
+        snap = read([audit])
+        self.assertEqual(snap["projects"]["30"]["ready"], [1392])
+        self.assertEqual(snap["paused_ready"], [])
+        page = "\n".join(queue.render(snap))
+        self.assertIn(f"Library [**Paused**]({queue.URL}/30)", page)
+        self.assertIn(queue.link(1387), page)
+
     def test_synthetic_pause_leaves_shared_compiler_work_eligible(self):
         core = dict(unit(42, "core", "Source correspondence"), body="Part of #30 · #530")
         snap = read([unit(1088), core])

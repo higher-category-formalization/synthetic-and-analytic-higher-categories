@@ -73,8 +73,10 @@ Every set has exactly one map to a one-point set. These maps commute with every 
 
 In higher categories, an object is *final* if the space of maps to it from each object is contractible. This generalizes uniqueness. We have two independent proofs that **the constant functor at a final object is final**.
 
-- [The synthetic proof in Rzk](https://github.com/higher-category-formalization/rzk-formalizations/blob/d171b847b3e968dcc04bd3b42903b78b03f4ca1d/src/categories/01-final-objects.rzk.md#L8) uses contractibility at each object of the diagram.
+- [The synthetic proof in Rzk](https://github.com/higher-category-formalization/rzk-formalizations/blob/d171b847b3e968dcc04bd3b42903b78b03f4ca1d/src/categories/01-final-objects.rzk.md#L8) uses function extensionality and contractibility at each object of the diagram.
 - [The analytic proof in Lean 4](https://github.com/higher-category-formalization/lean-formalizations/blob/34ea5784bbd6d211c042c241c427693824027715/LeanFormalizations/Quasicategories/FinalObjects.lean#L347-L422) fills boundaries of simplices in a concrete model of higher categories.
+
+The [source audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) distinguishes theorems proved under the cited hypotheses from conditional results and comparisons still to check. For example, the [Kan extension proofs](https://github.com/higher-category-formalization/rzk-formalizations/blob/086b01d72e67686d3f582d55c7b1e2ebf345595a/FORMALIZATIONS.md) start with a family of chosen limits or colimits. Constructing the adjunction from flat pointwise inputs remains open in this library.
 
 ## Why soundness is still open
 
@@ -105,7 +107,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Right mapping spaces and coherent realization | [Identified point-base straightening with actual Q-realization](https://github.com/higher-category-formalization/higher-topos-theory/pull/162) and [integrated composition preservation for the enriched Hom word evaluator](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1307). | [Keima](https://github.com/Yonoha) |
 | Enriched equivalences in Rzk | [Characterized equivalences of Rezk types by hom maps and isomorphism fibers](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Joins and inner-anodyne maps | [Mounted the inner-anodyne theorem for relative cone maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1117). | [Keima](https://github.com/Yonoha) |
-| Colimits in Rzk | [Obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Colimits in Rzk | Using the internal finality test, [obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Rzk–Lean model comparison | [Mounted cartesian base change for actual typed restrictions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1345) and [mounted finite ordinal Reedy classifiers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1262). | [Keima](https://github.com/Yonoha) |
 | Absolute liftings, adjunctions and limits | [Proved pullback invariance under equivalences of cospans in an ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/642) and [constructed constant internal diagrams by restriction from the terminal index](https://github.com/higher-category-formalization/lean-formalizations/pull/608). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Replayed guarded comparisons at the checked ordinary prefix](https://github.com/higher-category-formalization/rzk-lean-core/pull/119) and [checked a guarded function at two locally equal cube points](https://github.com/higher-category-formalization/rzk-lean-core/pull/105). | [Keima](https://github.com/Yonoha) |
@@ -119,7 +121,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Progress on selected milestones</summary>
 
 <!-- formalization-progress:start -->
-**Organization roadmap** `██████████▎░░░░░░░░░` **51.9%** (14 / 27) of selected Blueprint milestones
+**Organization roadmap** `█████▉░░░░░░░░░░░░░░` **29.6%** (8 / 27) of selected Blueprint milestones. [Conditional and unverified claims](okf/blueprint/index.md#source-applicability) are excluded.
 
 [Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md) · [Work queues and research](okf/generated/progress.md#work-queues) · [Rzk evidence and example](okf/generated/progress.md#rzk-verification-evidence)
 <!-- formalization-progress:end -->

@@ -9,7 +9,7 @@ tags:
   - normalization
   - tope-conversion
   - palomar-hygiene
-updated: "2026-12-10"
+updated: "2026-12-14"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Tope.lean::verifyTopeCert_sound
@@ -33,6 +33,10 @@ Separately, SynthLean/HoTTLean (CPP 2026) notes that its certifying typechecker 
    - Prove type-constructor injectivity via a semantic/NbE model (or syntactic confluence/Church–Rosser), **or**
    - Emit explicit conversion derivation certificates that never invoke unproven injectivity rules inside `Derivable`.
 3. **Decoupling semantic soundness from normalization**: Clarifying the exact certificate format (`TopeCert` + conversion/typing certificates) so that `verify j c = true → Derivable j → ⟦j⟧_M` holds **prior to** solving full normalization, while keeping the door open for NbE to power completeness and ergonomic elaboration later.
+
+## Current proof boundary
+
+The certificate route in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) permits proving soundness for accepted inputs before full normalization. Compare the executable front end independently ([#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374), [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708)), then connect actual checked judgments to the interpretation ([#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712)). Acceptance at chosen bounds alone supplies no completeness or decision theorem.
 
 ## Blueprint Links
 

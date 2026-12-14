@@ -1,4 +1,4 @@
-"""Render the evidence behind a selected synthetic milestone without changing its score."""
+"""Report verification evidence separately from source applicability."""
 
 ORG = "https://github.com/higher-category-formalization"
 ISSUES = f"{ORG}/synthetic-and-analytic-higher-categories/issues"
@@ -41,7 +41,10 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
     return [
         "## Rzk verification evidence",
         "",
-        f"**Directed univalence** · [`S-is-rezk-II`]({source}/05-diruniv.rzk.md#L2596) "
+        f"**Conditional source claims** · [Kan extensions]({ISSUES}/1391), [Quillen A]({ISSUES}/1392) "
+        f"and [Quillen B]({ISSUES}/1397). [All comparisons]({ISSUES}/1387).",
+        "",
+        f"**Rezk completeness of S** · [`S-is-rezk-II`]({source}/05-diruniv.rzk.md#L2596) "
         f"at `{CORPUS[:7]}`. **Unknown** means evidence is missing or stale.",
         "",
         "| Stage | Evidence |",
@@ -56,7 +59,8 @@ def rzk_evidence(pins: dict[str, str]) -> list[str]:
         "<summary>Assumptions, historical checks and missing evidence</summary>",
         "",
         *history,
-        f"**Directed univalence.** The example is [`S-is-rezk-II`]({source}/05-diruniv.rzk.md#L2596) "
+        f"**Directed univalence.** [`dua`]({source}/05-diruniv.rzk.md#L817-L822) and Rezk completeness "
+        f"are different declarations. The example is [`S-is-rezk-II`]({source}/05-diruniv.rzk.md#L2596) "
         f"in the organizational `rzk-shott` fork at `{CORPUS[:7]}`. "
         f"It uses [`FunExt`, `WeakFunExt` and `ExtExt`]({source}/05-diruniv.rzk.md#L8-L10). "
         f"The corpus also postulates [`rar`]({source}/01-tiny.rzk.md#L43). "
