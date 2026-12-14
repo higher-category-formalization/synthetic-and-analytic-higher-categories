@@ -3369,8 +3369,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 588,
-      "lean_decl_count": 5814,
+      "lean_file_count": 591,
+      "lean_decl_count": 5837,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4864,6 +4864,30 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/BrownFactorization.lean",
+          "decls": [
+            "brownHasPullback",
+            "brownObject",
+            "brownToCoherentIso",
+            "brownRetraction",
+            "brownProjection",
+            "brownProjection_eq",
+            "brownRetraction_isPullback",
+            "brownEndpointPair_isPullback",
+            "isofibration_brownEndpointPair",
+            "isofibration_brownProjection",
+            "trivialFibration_brownRetraction",
+            "brownSection",
+            "brownSection_retraction",
+            "brownSection_toCoherentIso",
+            "brownSection_toCoherentIso_eq_diagonal_postcompose",
+            "brownSection_projection",
+            "brownSection_endpointPair",
+            "representableEquivalence_brownSection",
+            "representableEquivalence_iff_trivialFibration_brownProjection"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CartesianClosed.lean",
           "decls": [
             "evalOfHomIso",
@@ -6145,6 +6169,13 @@
             "sliceProjection",
             "sliceRight",
             "exists_strictSliceAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TrivialFibrationPullback.lean",
+          "decls": [
+            "representable_rlp_monomorphisms_of_trivialFibration",
+            "trivialFibration_of_isPullback"
           ]
         },
         {
@@ -10423,6 +10454,13 @@
             "hasCardinalLT_simplicialElements_arrows",
             "isCardinalPresentable_of_isKappaSmall",
             "exists_factor_of_isKappaSmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCategoryOrderedHomRetract.lean",
+          "decls": [
+            "orderedHomRetract",
+            "orderedHomAnodyne_of_retract"
           ]
         },
         {

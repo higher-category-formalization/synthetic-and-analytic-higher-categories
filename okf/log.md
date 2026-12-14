@@ -1196,3 +1196,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Explicit local applications and BR-1 composition
 
 - Mounted Core `4b73ae1` for the opt-in G0.2 file checker, its independent source judgment and closed replay, and the exact `comp` comparison against the second BR-1 entry at `[0]` and height three. [Core #148](https://github.com/higher-category-formalization/rzk-lean-core/pull/148) · [#1440](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1440)
+
+## 2026-12-14 — Ordinary Kan anodyneness through ordered Hom retracts
+
+- Mounted Lean `a0e9b30` for the actual retract of the original ordered Hom maps and ordinary Kan anodyneness of the smaller map under the corresponding larger Hom hypothesis. [Lean #665](https://github.com/higher-category-formalization/lean-formalizations/pull/665) · [#1443](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1443)
