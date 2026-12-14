@@ -15841,8 +15841,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 317,
-      "lean_decl_count": 7197,
+      "lean_file_count": 320,
+      "lean_decl_count": 7243,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16405,6 +16405,19 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalProduct.lean",
+          "decls": [
+            "piCharts",
+            "pi",
+            "piComparison",
+            "piComparison_isIso",
+            "piComparison_pullback",
+            "pi_small",
+            "piCharts_reindex",
+            "pi_reindex"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalReindex.lean",
           "decls": [
             "reindexMap_cell",
@@ -16727,6 +16740,20 @@
             "sectionEquiv",
             "probeOver",
             "sectionEquiv_probe"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/SectionLabels.lean",
+          "decls": [
+            "SectionGraph",
+            "sectionGraph",
+            "sectionGraph_injective",
+            "sectionGraph_change",
+            "termGraph",
+            "termGraph_compare",
+            "termGraph_congr",
+            "productLabels",
+            "productLabels_compare"
           ]
         },
         {
@@ -17176,6 +17203,40 @@
             "recoveredSecond",
             "recoveredSecond_comparison",
             "alternateFirst"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalProduct.lean",
+          "decls": [
+            "discrete",
+            "boolProjection",
+            "boolFiber",
+            "boolDisplay",
+            "boolOver",
+            "boolCharts",
+            "boolTable",
+            "boolCoordinate",
+            "boolCartesian",
+            "boolTableSmallThree",
+            "base",
+            "first",
+            "second",
+            "p",
+            "q",
+            "face",
+            "vertex",
+            "test",
+            "sectionLift",
+            "probe",
+            "observe",
+            "observe_section",
+            "sectionLift_injective",
+            "product",
+            "selectedSections",
+            "productFiberEmbedding",
+            "otherFace",
+            "faces_ne",
+            "twoVertices"
           ]
         },
         {
