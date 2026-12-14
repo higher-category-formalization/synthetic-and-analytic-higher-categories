@@ -1117,3 +1117,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Sifted colimits of fixed-object simplicial enrichments
 
 - Mounted Lean `e09cf5c` for fixed-object colimits of simplicial enrichments, with their original Hom legs and pointwise colimit mediators. [Lean #646](https://github.com/higher-category-formalization/lean-formalizations/pull/646) · [#1378](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1378)
+
+## 2026-12-14 — First installable Rzk checker
+
+- Mounted Core `e637764` for the native Lean `rzk-check` executable, which checks one complete provisional J0.1 source declaration at a fixed level value and height. [Core #140](https://github.com/higher-category-formalization/rzk-lean-core/pull/140) · [#1093](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1093)
