@@ -16546,8 +16546,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 349,
-      "lean_decl_count": 7797,
+      "lean_file_count": 351,
+      "lean_decl_count": 7831,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -21094,6 +21094,49 @@
             "footprint_agrees",
             "check",
             "agrees"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Enclosing.lean",
+          "decls": [
+            "Frame",
+            "Input",
+            "empty",
+            "Layer",
+            "wrap",
+            "outer",
+            "build",
+            "term",
+            "type",
+            "level",
+            "typingProof",
+            "formationProof",
+            "claim",
+            "formation",
+            "build_eq",
+            "claim_eq",
+            "formation_eq",
+            "ledger",
+            "formationInstance",
+            "clear",
+            "check",
+            "Accepted",
+            "check_iff",
+            "Accepted.valid",
+            "Certificate",
+            "verifier",
+            "ordinary",
+            "run",
+            "Checked",
+            "Checked.ledger_exact",
+            "run_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/EnclosingInput.lean",
+          "decls": [
+            "collect",
+            "prepare"
           ]
         },
         {
@@ -25891,6 +25934,7 @@
             "entry",
             "contexts",
             "dependent",
+            "enclosing",
             "main"
           ]
         },
