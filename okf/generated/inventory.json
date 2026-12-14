@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 393,
-      "lean_decl_count": 8944,
+      "lean_file_count": 394,
+      "lean_decl_count": 8974,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17141,6 +17141,39 @@
             "pairsOver_restrict",
             "fiberEquiv_natural",
             "small"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectActions.lean",
+          "decls": [
+            "here",
+            "evaluated",
+            "ContextLaw",
+            "FamilyLaw",
+            "SectionLaw",
+            "contexts",
+            "families",
+            "single",
+            "result",
+            "sections",
+            "thenSub",
+            "compose",
+            "subRename",
+            "imagesRename",
+            "Below",
+            "insert",
+            "Route",
+            "Fits",
+            "Route.transport",
+            "routes",
+            "Runs",
+            "runs",
+            "exactTypes",
+            "EqualityLaw",
+            "identify",
+            "comparisons",
+            "Fits.id",
+            "EqualityLaw.tests"
           ]
         },
         {
@@ -19410,6 +19443,7 @@
             "Θ",
             "body_typed",
             "one_step",
+            "world",
             "two_steps",
             "expanded",
             "xy",
@@ -19436,7 +19470,8 @@
             "redex",
             "topRule",
             "onTop",
-            "totalChange"
+            "totalChange",
+            "appX"
           ]
         },
         {
