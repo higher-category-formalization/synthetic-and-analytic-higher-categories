@@ -50,7 +50,7 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 
 ## Work queues
 
-**2026-12-15 03:49 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-15 04:50 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -69,7 +69,7 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 | [Higher Algebra #29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) | 3/6 | 0 | [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) |
 | [Synthetic HTT #30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | 0/4 | 1 | Library [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) · Read-only comparisons ([#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) |
 | [First transports #31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) | 1/5 | 17 | Final objects ([#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707)) and Yoneda evaluation ([#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) |
-| [Full Rzk verification #530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) | 0/6 | 17 | Interpret raw term substitution and Πβ ([#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560)) |
+| [Full Rzk verification #530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) | 0/6 | 17 | Check horizontal restriction and joint soundness ([#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560)) |
 | [HTT library reuse #580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) | 4/6 | 2 | Lift the labeled prism simplicially, then descend along the grid equivalence of pairs |
 | [Standalone Rzk compiler in Lean 4 #1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) | 0/5 | 0 | Compose named substitutions while preserving typing and β-comparison histories |
 

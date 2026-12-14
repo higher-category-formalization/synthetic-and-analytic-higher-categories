@@ -22,7 +22,7 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Interpret raw term substitution and Πβ (#1560)",
+    530: "Check horizontal restriction and joint soundness (#1560)",
     580: "Lift the labeled prism simplicially, then descend along the grid equivalence of pairs",
     1090: "Compose named substitutions while preserving typing and β-comparison histories",
 }
