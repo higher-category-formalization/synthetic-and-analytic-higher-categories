@@ -1208,3 +1208,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Explicit identity formation and the BR-1 motive domain
 
 - Mounted Core `3270c11` for standalone G0.3 identity formation and closed endpoint replay. The first three Π and λ annotations of `ind-path` match the #699 motive prefix at `[0]` and height three. [Core #150](https://github.com/higher-category-formalization/rzk-lean-core/pull/150) · [#1450](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1450)
+
+## 2026-12-14 — Strict reindexing of selected ordinal products
+
+- Mounted Core `0b9b6e4` for strict substitution of selected product tables at a strongly inaccessible ambient bound, with a comparison isomorphism from actual Π and a separate level smallness theorem. Selected code and term laws remain open. [Core #151](https://github.com/higher-category-formalization/rzk-lean-core/pull/151) · [#1454](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1454)
