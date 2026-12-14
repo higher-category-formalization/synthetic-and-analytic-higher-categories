@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 191,
-      "lean_decl_count": 2912,
+      "lean_file_count": 195,
+      "lean_decl_count": 2955,
       "rzk_files": [],
       "lean_files": [
         {
@@ -565,6 +565,27 @@
             "localizedPointEquiv_naturality",
             "geometricUnitHomEquiv",
             "geometricUnitHomEquiv_apply"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GridPrismApproximation.lean",
+          "decls": [
+            "gridCoordinates",
+            "gridCoordinates_apply",
+            "exists_gridLabels",
+            "gridEnd",
+            "gridEnd_fst",
+            "gridEnd_snd",
+            "gridEnd_naturality",
+            "splitTime",
+            "prismCoordinates",
+            "exists_prismLabels",
+            "prismCoordinates_end",
+            "prismCoordinates_side",
+            "PreservesGridFaces",
+            "preservesGridFaces_zero",
+            "preservesGridFaces_succ",
+            "GridPrism"
           ]
         },
         {
@@ -1140,6 +1161,28 @@
             "sourceHomotopic_iff_targetHomotopic_op",
             "targetHomotopic_iff_sourceHomotopic",
             "targetHomotopic_iff_op"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/PositiveSimplexApproximation.lean",
+          "decls": [
+            "mem_positiveLabelIntersection_map",
+            "positiveFaceRecord_naturality",
+            "selectSimplex",
+            "selectSimplex_naturality",
+            "selectSimplex_restrict",
+            "PositiveLabels",
+            "pull",
+            "pull_label",
+            "chart",
+            "selected",
+            "selected_eq",
+            "selected_map",
+            "approximation",
+            "approximation_compare",
+            "approximation_naturality",
+            "pull_approximation",
+            "range_approximation_le"
           ]
         },
         {
@@ -1788,6 +1831,21 @@
             "simplicialUndercategoryHomEquiv",
             "simplicialUndercategoryHomEquiv_naturality",
             "simplicialUndercategoryHomEquiv_stdSimplex_right"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimultaneousGridPrism.lean",
+          "decls": [
+            "cubePoint",
+            "boundaryPoint",
+            "boundaryPoint_apply",
+            "topValue",
+            "sideValue",
+            "sideValue_end",
+            "corner_top",
+            "top_faces",
+            "corner_labels",
+            "exists_gridPrism"
           ]
         },
         {
@@ -3829,6 +3887,10 @@
             "lift",
             "extracted"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SimultaneousGridPrism.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/SliceEquivalences.lean",
