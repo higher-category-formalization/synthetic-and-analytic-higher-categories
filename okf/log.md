@@ -1226,3 +1226,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Applied local types and the BR-1 path-induction result type
 
 - Mounted Core `0b875f9` for the opt-in G0.4 formation rule, which decodes the exact local application after it checks at a universe. The diagnostic reaches the `ind-path` result while its actual method and based-elimination body remain open. [Core #153](https://github.com/higher-category-formalization/rzk-lean-core/pull/153) · [#1462](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1462)
+
+## 2026-12-14 — Named-carrier reflexivity and the BR-1 method annotation
+
+- Mounted Core `daaed35` for standalone G0.5 local reflexivity. The diagnostic checks all six Π and λ annotations of `ind-path` at `[0]` and height three, including the method, with the full declaration remaining in #1470. [Core #154](https://github.com/higher-category-formalization/rzk-lean-core/pull/154) · [#1465](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1465)

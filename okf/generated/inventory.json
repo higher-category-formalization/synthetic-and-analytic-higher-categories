@@ -15926,8 +15926,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 323,
-      "lean_decl_count": 7293,
+      "lean_file_count": 324,
+      "lean_decl_count": 7312,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20061,6 +20061,7 @@
             "Resolved",
             "Has",
             "Has.unique",
+            "Has.refl_iff",
             "Forms",
             "Forms.app_iff",
             "Forms.unique"
@@ -20111,6 +20112,7 @@
             "product",
             "extend",
             "Inferred",
+            "localCarrier",
             "inferLocal",
             "form",
             "Evidence",
@@ -24697,6 +24699,28 @@
             "project",
             "checked",
             "stale",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/Reflexivity.lean",
+          "decls": [
+            "i",
+            "u",
+            "j",
+            "kernel",
+            "raw",
+            "reflType",
+            "accept",
+            "require",
+            "reject",
+            "declaration",
+            "mutateReflexivity",
+            "wrongChild",
+            "exchangeChecks",
+            "motiveTel",
+            "pathBinder",
+            "methodChecks",
             "main"
           ]
         },
