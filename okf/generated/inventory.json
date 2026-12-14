@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 392,
-      "lean_decl_count": 8900,
+      "lean_file_count": 393,
+      "lean_decl_count": 8944,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17654,6 +17654,54 @@
             "Initial.normal",
             "Slots.classify",
             "Initial.sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectWorld.lean",
+          "decls": [
+            "World",
+            "main",
+            "atContext",
+            "model",
+            "terms",
+            "small",
+            "at_context",
+            "same_term",
+            "same",
+            "ordinary_at",
+            "local_at",
+            "same_chart",
+            "pointedProgram",
+            "joined",
+            "joined_full",
+            "joined_face",
+            "joined_pointed",
+            "bounded",
+            "formed",
+            "typed",
+            "pasted",
+            "projected",
+            "from_form",
+            "from_term",
+            "formation",
+            "typing",
+            "lift_paste",
+            "lift_term",
+            "lift_form",
+            "at_full",
+            "at_face",
+            "at_pointed",
+            "selected_chart",
+            "type_at",
+            "term_at",
+            "coercion_at",
+            "add",
+            "added",
+            "inhabited",
+            "preserve",
+            "no_restriction",
+            "preserve_extension",
+            "install"
           ]
         },
         {
@@ -19454,7 +19502,8 @@
             "restricted",
             "covered",
             "δ",
-            "test_cast"
+            "test_cast",
+            "before"
           ]
         },
         {
