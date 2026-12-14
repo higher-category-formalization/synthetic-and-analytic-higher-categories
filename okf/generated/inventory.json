@@ -16758,8 +16758,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 370,
-      "lean_decl_count": 8216,
+      "lean_file_count": 375,
+      "lean_decl_count": 8347,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17032,6 +17032,51 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectInterval.lean",
+          "decls": [
+            "Frame",
+            "full",
+            "ends",
+            "σ",
+            "ambient",
+            "restricted",
+            "variableZ",
+            "lookup",
+            "slotA",
+            "source",
+            "source_Tz",
+            "type",
+            "ambient_type",
+            "restricted_type",
+            "hom",
+            "forget",
+            "hom_forget",
+            "apply",
+            "glue",
+            "term",
+            "ops",
+            "term_cz",
+            "term_cz_pull",
+            "ops_ty",
+            "ops_term",
+            "ops_hom",
+            "subtype",
+            "variable_valid",
+            "typed",
+            "ambient_formation",
+            "restricted_formation",
+            "onFace",
+            "program",
+            "select_full",
+            "select_face",
+            "glue_bz",
+            "boundary",
+            "prescribed",
+            "no_ambient_recOr",
+            "pair_valid"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectUniverses.lean",
           "decls": [
             "Tel",
@@ -17261,6 +17306,28 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HomReindex.lean",
+          "decls": [
+            "reindex",
+            "reindex_comm",
+            "reindex_unique",
+            "reindex_id",
+            "reindex_comp",
+            "reindex_idTyHom",
+            "reindex_compTyHom",
+            "pair_mapSection_reindex",
+            "mapSection_reindex",
+            "transport",
+            "reindex_transport",
+            "mapSection_transport",
+            "reindex_unique_transport_source",
+            "restrictionForget_reindex_hom",
+            "weakenedForget",
+            "mapSection_weakenedForget",
+            "mapSection_weakenedForget_test"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/HorizontalEnds.lean",
           "decls": [
             "H",
@@ -17431,6 +17498,59 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalCoercionFace.lean",
+          "decls": [
+            "lookup_reindex_extend",
+            "base",
+            "projection",
+            "BaseChange",
+            "BaseChange.extend",
+            "baseChange",
+            "raw",
+            "prefixChange",
+            "restrictionTy",
+            "pulled",
+            "context",
+            "telescope",
+            "forget",
+            "toEndpoints",
+            "checked",
+            "depth",
+            "lookup",
+            "telescope_eq",
+            "toTerms",
+            "lookup_z",
+            "lookup_y",
+            "lookup_x",
+            "lookup_A",
+            "endpointsSquare",
+            "toBoundary",
+            "toBoundary_vertex",
+            "toBoundary_inc",
+            "boundarySquare",
+            "ambientTy",
+            "coerced",
+            "boundaryArrow",
+            "glued",
+            "coerced_pair",
+            "glued_pair",
+            "coercion_boundary",
+            "test_glued",
+            "test_coerced",
+            "lift",
+            "lift_forget",
+            "lift_toBoundary",
+            "lift_unique",
+            "boundaryValue",
+            "boundaryValue_proj",
+            "includeBoundary",
+            "includeBoundary_toBoundary",
+            "assigned",
+            "assigned_toBoundary",
+            "assigned_test"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalObstruction.lean",
           "decls": [
             "L",
@@ -17575,6 +17695,33 @@
             "value_test",
             "older_test",
             "newest_test"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/LocalInterpretation.lean",
+          "decls": [
+            "LocalOps",
+            "Program",
+            "operations",
+            "interpret",
+            "Selected",
+            "Selected.operations_eq",
+            "Selected.ready",
+            "Selected.type",
+            "Selected.term",
+            "Selected.coercion",
+            "check",
+            "check_ok",
+            "checkHom",
+            "checkHom_ok",
+            "Selected.subtype",
+            "Selected.var",
+            "NonVar",
+            "Selected.denotes",
+            "Selected.typed",
+            "Selected.conversion",
+            "Selected.formed",
+            "Selected.reject"
           ]
         },
         {
@@ -18595,6 +18742,15 @@
             "parity",
             "swapTest",
             "atPair"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectInterval.lean",
+          "decls": [
+            "run",
+            "run_cz",
+            "run_bz",
+            "wrong"
           ]
         },
         {
