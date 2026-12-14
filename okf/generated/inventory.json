@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 399,
-      "lean_decl_count": 9165,
+      "lean_file_count": 401,
+      "lean_decl_count": 9194,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -18059,6 +18059,17 @@
             "pairEquiv_old",
             "pairEquiv_natural",
             "pairEquiv_unique"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/GuardClosure.lean",
+          "decls": [
+            "comp",
+            "coveredUnion",
+            "coveredUnion_pull",
+            "intersection",
+            "covered_reedy",
+            "covered_pull_reedy"
           ]
         },
         {
@@ -19888,6 +19899,34 @@
             "imageAtOld_include",
             "wrongOld",
             "distinctImages"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/GuardClosure.lean",
+          "decls": [
+            "triangle",
+            "leftFace",
+            "rightFace",
+            "twoEdges",
+            "Γ",
+            "A",
+            "B",
+            "U",
+            "l",
+            "r",
+            "guard",
+            "cover",
+            "leftReflects",
+            "rightReflects",
+            "corner",
+            "boolProjection",
+            "toPoint",
+            "q",
+            "qReedy",
+            "falseValue",
+            "prescription",
+            "top",
+            "σ"
           ]
         },
         {
