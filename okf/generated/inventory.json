@@ -16025,8 +16025,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 324,
-      "lean_decl_count": 7312,
+      "lean_file_count": 326,
+      "lean_decl_count": 7352,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20154,12 +20154,16 @@
             "Ty.span",
             "Binding",
             "Definition",
+            "openMotive",
             "TermAt",
             "TypeAt",
             "ScopeAt",
             "Resolved",
             "Has",
             "Has.unique",
+            "Has.idCode_iff",
+            "openMotive_subst",
+            "Has.based_iff",
             "Has.refl_iff",
             "Forms",
             "Forms.app_iff",
@@ -20212,6 +20216,12 @@
             "extend",
             "Inferred",
             "localCarrier",
+            "inferVar",
+            "applyTo",
+            "Inferred.expect",
+            "motiveLevel",
+            "formMotive",
+            "pathDomain",
             "inferLocal",
             "form",
             "Evidence",
@@ -24686,6 +24696,29 @@
           "decls": []
         },
         {
+          "path": "external/rzk-lean-core/tests/source/BasedJ.lean",
+          "decls": [
+            "i",
+            "u",
+            "kernel",
+            "motive",
+            "method",
+            "domains",
+            "family",
+            "result",
+            "elimination",
+            "expected",
+            "require",
+            "accept",
+            "reject",
+            "checkPremises",
+            "telescope",
+            "shortDeclaration",
+            "rejectsSyntax",
+            "main"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/source/Check.lean",
           "decls": [
             "i",
@@ -24739,6 +24772,23 @@
             "accept",
             "reject",
             "badApplication",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/IdentityCode.lean",
+          "decls": [
+            "i",
+            "u",
+            "kernel",
+            "expected",
+            "require",
+            "accept",
+            "reject",
+            "declaration",
+            "encodeLeaf",
+            "shortChecks",
+            "checkMotive",
             "main"
           ]
         },

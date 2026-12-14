@@ -1236,3 +1236,11 @@ updated: "2026-12-14"
 ## 2026-12-14 — Partial cell attachments and their single-cell pushouts
 
 - Mounted Lean `ffb4a11` for the actual partial stages of a given simultaneous family and its original one-cell transitions. [Lean #671](https://github.com/higher-category-formalization/lean-formalizations/pull/671) · [#1466](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1466)
+
+## 2026-12-14 — Explicit based elimination and the fifth BR-1 port
+
+- Mounted Core `393c144` for standalone G0.6 based elimination. The complete annotated `indPath` type, value and typing judgment match the fifth #699 entry at `[0]` and height three. Ordered replay through finality with FunExt remains open. [Core #155](https://github.com/higher-category-formalization/rzk-lean-core/pull/155) · [#1470](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1470)
+
+## 2026-12-14 — Identity codes in the next BR-1 motives
+
+- Mounted Core `ff78428` for standalone G0.7 identity codes. The isolated `concat` and `ap` motives match the corresponding #699 arguments at `[0]` and height three. The complete declarations and ordered dependencies remain open. [Core #156](https://github.com/higher-category-formalization/rzk-lean-core/pull/156) · [#1476](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1476)
