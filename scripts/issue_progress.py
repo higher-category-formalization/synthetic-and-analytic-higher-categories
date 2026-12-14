@@ -19,7 +19,7 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
-    1587: "Audit Phase II and prove guarded introduction (#1604)",
+    1587: "Prove cofinality, substitution and boundary laws in Lean",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
