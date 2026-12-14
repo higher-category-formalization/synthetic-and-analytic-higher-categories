@@ -1310,3 +1310,5 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-14 — Closed declarations around a named substitution
 
 - Mounted Core `0fe3f7b` for the closed `concat` and `ap` certificates at `[0]` and height three. Full typing and local β comparison each use the earlier `indPath` once. Project import resolution remains open. [Core #172](https://github.com/higher-category-formalization/rzk-lean-core/pull/172) · [#1539](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1539)
+
+- Mounted Book `f69ab37` for lifting real cubes up to homotopy relative to the prescribed boundary toward HTT 2.2.3.7. [Book #177](https://github.com/higher-category-formalization/higher-topos-theory/pull/177) · [Independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/177#pullrequestreview-6333128687) · [#1540](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1540)

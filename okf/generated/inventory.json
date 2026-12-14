@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 181,
-      "lean_decl_count": 2811,
+      "lean_file_count": 184,
+      "lean_decl_count": 2830,
       "rzk_files": [],
       "lean_files": [
         {
@@ -312,6 +312,12 @@
             "hasLift_of_kanClass_pair",
             "hasLiftingProperty_of_kanClass_pair",
             "cubicalBoundary_lifting_iff_rlp_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CubicalHomotopyExtension.lean",
+          "decls": [
+            "cube_boundary_hep"
           ]
         },
         {
@@ -1307,6 +1313,28 @@
             "isIso_prodComparison_stdSimplex",
             "realizedStandardProductHomeo",
             "realizedStandardProductHomeo_apply"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RelativeCubicalLifting.lean",
+          "decls": [
+            "cons_cont",
+            "tail_cont",
+            "side",
+            "cases_boundary",
+            "boundary_closed",
+            "glue",
+            "move",
+            "Solves",
+            "deform",
+            "based",
+            "reflect",
+            "bottom",
+            "top",
+            "normalized",
+            "normalize",
+            "point",
+            "IsWeakHomotopyEquivalence.lift_cube"
           ]
         },
         {
@@ -3549,6 +3577,12 @@
           "decls": [
             "diag",
             "midpoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/RelativeCubicalLifting.lean",
+          "decls": [
+            "collapse"
           ]
         },
         {
