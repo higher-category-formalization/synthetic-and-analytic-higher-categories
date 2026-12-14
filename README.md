@@ -102,7 +102,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 04:26 JST*
+*Updated Dec 15, 2026 at 05:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -113,6 +113,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Hub integration and automation | [Separated local proof correctness from applicability to the cited source statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1409) and refreshed the formalization dashboard. | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Identified the ordered section comparison required for the constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544); the interpreted transfer remains open. | [Keima](https://github.com/Yonoha) |
 | Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub now includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Added and reorganized the Phase II research draft on internal topos semantics, cosmos transfer, and proof extraction ([research tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7711815296)). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
