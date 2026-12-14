@@ -99,16 +99,16 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 14, 2026 at 14:26 JST*
+*Updated Dec 14, 2026 at 15:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Higher Topos Theory in Lean | [Proved the realization unit is a weak equivalence and that singular detects weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/150), and [identified the full-subcategory nerve pullback by its vertices](https://github.com/higher-category-formalization/higher-topos-theory/pull/149). | [Keima](https://github.com/Yonoha) |
 | Right mapping spaces and coherent realization | [Identified point-base straightening with actual Q-realization](https://github.com/higher-category-formalization/higher-topos-theory/pull/162) and [integrated composition preservation for the enriched Hom word evaluator](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1307). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | Using the internal finality test, [obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Ryoji](https://github.com/kotonagusi) |
-| Rzk–Lean model comparison | [Proved the ambient section adjunction for bisimplicial dependent products](https://github.com/higher-category-formalization/rzk-lean-core/pull/144) and [mounted cartesian base change for typed restrictions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1345). | [Keima](https://github.com/Yonoha) |
-| Limits and comma objects in ∞-cosmoi | [Constructed maps of comma objects from oplax cospans](https://github.com/higher-category-formalization/lean-formalizations/pull/653) and [proved discreteness of internal mapping spaces](https://github.com/higher-category-formalization/lean-formalizations/pull/656). | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Recorded the L0.1 universe-level decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1420) and [checked a two-file literate project against its exact earlier declaration](https://github.com/higher-category-formalization/rzk-lean-core/pull/141). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Proved the ambient section adjunction for bisimplicial dependent products](https://github.com/higher-category-formalization/rzk-lean-core/pull/144) and [recorded the limits of the tiny-interval model comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1429). | [Keima](https://github.com/Yonoha) |
+| Limits and comma objects in ∞-cosmoi | [Transported the weak comma property along a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/659) and [proved discreteness of internal mapping spaces](https://github.com/higher-category-formalization/lean-formalizations/pull/656). | [Keima](https://github.com/Yonoha) |
+| Rzk Core and semantics | [Adopted the bounded G0.1 source grammar](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1426) and [mounted the source correspondence proof for ordinary file checks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1434). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Separated local proof correctness from applicability to the cited source statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1409). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
