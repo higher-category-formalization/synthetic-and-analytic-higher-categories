@@ -1173,3 +1173,8 @@ updated: "2026-12-14"
 ## 2026-12-14 — Ordered Homs of ambient sifted simplicial-category colimits
 
 - Mounted Lean `1ca0666` for the ordinary ordered Hom colimit of a given ambient colimiting cocone, with its original legs and endpoint images. [Lean #658](https://github.com/higher-category-formalization/lean-formalizations/pull/658) · [#1425](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1425)
+
+## 2026-12-14 — Ordinary source correspondence and annotation sketches
+
+- Mounted Core `f42b3e4` for the proof that every successful ordinary G0.1 file check yields its independent source judgment, exact inventory and closed replay trees. [Core #145](https://github.com/higher-category-formalization/rzk-lean-core/pull/145) · [#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374)
+- Recorded the reviewed marking and boxed-universe design sketches with ordinary partial application, both modal locks and different-vector specialization obligations. [#1103 reviewed design](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1103#issuecomment-7689251458)

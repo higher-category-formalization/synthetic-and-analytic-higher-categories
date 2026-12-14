@@ -15637,8 +15637,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 300,
-      "lean_decl_count": 6944,
+      "lean_file_count": 301,
+      "lean_decl_count": 6973,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -19465,6 +19465,35 @@
             "requireCheck",
             "checkFile",
             "Checked.sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Correspondence.lean",
+          "decls": [
+            "principal",
+            "principal_eval",
+            "Forms",
+            "Body",
+            "Telescope",
+            "Forms.unique",
+            "Body.unique",
+            "Telescope.unique",
+            "Typed",
+            "ClosedReplay",
+            "closed_of_verify",
+            "join_eq",
+            "bind_ok",
+            "lookup_ok",
+            "atom_ok",
+            "Replays",
+            "lam_body",
+            "goal_ok",
+            "body_ok",
+            "synthesis_ok",
+            "initial_annotation",
+            "first_level",
+            "inventory_of_checkFile",
+            "checkFile_sound"
           ]
         },
         {
@@ -23894,6 +23923,11 @@
             "u",
             "idClaim",
             "changed",
+            "inventory",
+            "id_inventory",
+            "raw_eval",
+            "raw_excluded",
+            "changed_excluded",
             "accepted",
             "rejected",
             "variant",
