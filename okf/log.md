@@ -1290,3 +1290,7 @@ updated: "2026-12-14"
 
 - Mounted Book `f16dd3c` for the actual cubical lifting tests used toward HTT 2.2.3.7. [Book #174](https://github.com/higher-category-formalization/higher-topos-theory/pull/174) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/174#pullrequestreview-6329442391) · [#1520](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1520)
 - Mounted Core `56fedd4` for G0.13 conversion to the written identity result at `[0]` and height three. The local `concat` and `ap` calls match the historical returns and retain both transports. Ordered references, model validity and transfer remain open. [Core #170](https://github.com/higher-category-formalization/rzk-lean-core/pull/170) · [#1528](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1528)
+
+## 2026-12-14 — Geometric weak equivalences of the marked straightening maps
+
+- Mounted Book `1a74786` for the actual geometric weak equivalences and localization of g and f″. [Book #175](https://github.com/higher-category-formalization/higher-topos-theory/pull/175) · [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111)
