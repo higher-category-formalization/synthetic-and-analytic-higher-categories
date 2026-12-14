@@ -1214,3 +1214,7 @@ updated: "2026-12-14"
 - Mounted Core `0b9b6e4` for strict substitution of selected product tables at a strongly inaccessible ambient bound, with a comparison isomorphism from actual Π and a separate level smallness theorem. Selected code and term laws remain open. [Core #151](https://github.com/higher-category-formalization/rzk-lean-core/pull/151) · [#1454](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1454)
 
 - Mounted Book `d9dcf22` for the actual first-fiber Q-mate and the comparison on the original marked generators. [Book #167](https://github.com/higher-category-formalization/higher-topos-theory/pull/167) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/167#pullrequestreview-6326032516) · [#1442](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1442)
+
+## 2026-12-14 — Transfinite stability of actual ordered Homs
+
+- Mounted Lean `f4de165` for the actual limit-stage ordered Hom colimits and ordinary-anodyne first enriched Hom legs under the original successor hypotheses. [Lean #668](https://github.com/higher-category-formalization/lean-formalizations/pull/668) · [#1452](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1452)

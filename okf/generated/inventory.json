@@ -3423,8 +3423,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 591,
-      "lean_decl_count": 5837,
+      "lean_file_count": 594,
+      "lean_decl_count": 5853,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5094,6 +5094,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaLegIso.lean",
+          "decls": [
+            "CommaIsoOver",
+            "commaPastedCell_at_projections",
+            "conjugated_square_iff",
+            "commaIsoOver_iff",
+            "transport_eq_id_iff",
+            "commaIsoOver_refl_iff_commaFiberedIso"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaMap.lean",
           "decls": [
             "unit_postcompose",
@@ -6177,6 +6188,16 @@
             "createsEquivalence",
             "exists_fiberedEquivalence",
             "createsFiberedEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictCommaComparison.lean",
+          "decls": [
+            "arrow_mk_homMk_eq_of_edge_eq",
+            "genericArrow_postcompose",
+            "commaMapStrict",
+            "commaMapStrict_pastedCell",
+            "commaMapStrict_fiberedIso"
           ]
         },
         {
@@ -10524,6 +10545,16 @@
             "sequentialSuccessorHomMap",
             "initialHomLegSequentialComposition",
             "anodyneExtensions_initialHomCoconeLeg"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomTransfiniteAnodyne.lean",
+          "decls": [
+            "orderedHomCoconeAtLimitIsColimit",
+            "orderedHomDiagram_isWellOrderContinuous",
+            "wellOrderSuccessorHomMap",
+            "initialHomLegTransfiniteComposition",
+            "anodyneExtensions_initialHomTransfiniteCoconeLeg"
           ]
         },
         {
