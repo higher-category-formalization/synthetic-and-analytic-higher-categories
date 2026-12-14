@@ -15841,8 +15841,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 314,
-      "lean_decl_count": 7127,
+      "lean_file_count": 316,
+      "lean_decl_count": 7181,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16561,6 +16561,23 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ProductBaseChange.lean",
+          "decls": [
+            "indexSquare",
+            "changeSection",
+            "transposeEvaluation",
+            "pullMap",
+            "pullMap_over",
+            "compareTerm",
+            "apply_along",
+            "apply_compare",
+            "compare_abstract",
+            "compareEquiv",
+            "pull_cartesian",
+            "SmallReedyDisplay.piBaseChange"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/RangeChart.lean",
           "decls": [
             "enumerate",
@@ -17228,6 +17245,53 @@
             "outerReg",
             "innerReg",
             "named"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/ProductBaseChange.lean",
+          "decls": [
+            "K",
+            "U",
+            "Γ",
+            "S",
+            "B",
+            "face",
+            "σ",
+            "E",
+            "E'",
+            "F",
+            "F'",
+            "p",
+            "p'",
+            "q",
+            "q'",
+            "e",
+            "f",
+            "hp",
+            "hq",
+            "label",
+            "labelsDiffer",
+            "selected",
+            "pNotMono",
+            "newGraph",
+            "oldGraph",
+            "overFace",
+            "term",
+            "graphLabel",
+            "graphChange",
+            "comparedLabel",
+            "One",
+            "Zero",
+            "empty",
+            "idx",
+            "unitFamily",
+            "indexCart",
+            "familyComm",
+            "noMapToEmpty",
+            "familyNotCart",
+            "noEmptyProductSection",
+            "unitSection",
+            "noCartesianComparison"
           ]
         },
         {
