@@ -16350,7 +16350,7 @@
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
       "lean_file_count": 346,
-      "lean_decl_count": 7719,
+      "lean_decl_count": 7724,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20903,6 +20903,7 @@
             "Checks",
             "Checks.functions",
             "Checks.redex_iff",
+            "Checks.motive_iff",
             "Forms.app_iff",
             "Forms.unique"
           ]
@@ -20965,7 +20966,9 @@
             "familyResult",
             "inferLocal",
             "form",
+            "transportCode",
             "betaCertificate",
+            "motiveCertificate",
             "ResultProof",
             "ResultProof.functions",
             "Evidence",
@@ -25601,6 +25604,8 @@
             "checkConversion",
             "shortChecks",
             "checkMethod",
+            "checkLift",
+            "motiveChecks",
             "main"
           ]
         },
