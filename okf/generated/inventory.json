@@ -3577,8 +3577,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 601,
-      "lean_decl_count": 5943,
+      "lean_file_count": 604,
+      "lean_decl_count": 5969,
       "rzk_files": [],
       "lean_files": [
         {
@@ -6164,6 +6164,40 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaCriterion.lean",
+          "decls": [
+            "square_of_arrow_mk_eq",
+            "arrow_mk_commaPastedCell",
+            "isWeakCommaCone_of_sliceEquivalence",
+            "fiberedIso_of_arrow_mk_pasting_eq",
+            "arrow_mk_paste_eq_rightFactor",
+            "rightFactor_bijective_of_rightLiftingCommaSliceEquivalence_of_realization",
+            "rightFactor_bijective_of_rightLiftingCommaSliceEquivalence",
+            "rightLifting_isAbsKan_iff_commaSliceEquivalence_of_realization",
+            "rightLifting_isAbsKan_iff_commaSliceEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaEquivalence.lean",
+          "decls": [
+            "arrow_mk_whiskerLeft_inverse",
+            "arrow_mk_commaPastedCell",
+            "identityCommaMap",
+            "identityCommaMap_pastedCell",
+            "rightFactor_bijective",
+            "commaFactor",
+            "rightLiftingCommaInverse",
+            "rightLiftingCommaInverse_factor",
+            "inverse_comp_pastedCell",
+            "left_inverse_pastedCell",
+            "rightLiftingCommaInverse_isos_of_realization",
+            "rightLiftingCommaSliceHomOfRealization",
+            "rightLiftingCommaSliceHomOfRealization_left",
+            "rightLiftingCommaSliceEquivalence_of_realization",
+            "rightLiftingCommaSliceEquivalence"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaMap.lean",
           "decls": [
             "whiskerLeft_rightFactor",
@@ -7192,6 +7226,13 @@
             "hasLiftingProperty_coherentRealization_innerAnodyne",
             "bijective_obj_coherentRealization_innerAnodyne",
             "coherentRealization_innerHornPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentSimultaneousInnerHornAttachment.lean",
+          "decls": [
+            "anodyneExtensions_realizedPushoutHom_of_innerHornInclusions",
+            "anodyneExtensions_realizedAttachCellsHom"
           ]
         },
         {
