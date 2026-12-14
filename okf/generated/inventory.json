@@ -16424,7 +16424,7 @@
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
       "lean_file_count": 347,
-      "lean_decl_count": 7757,
+      "lean_decl_count": 7765,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -21004,6 +21004,8 @@
             "Checks.method_iff",
             "Continued",
             "Continued.compatible",
+            "MethodAt",
+            "MotiveReduction",
             "BodyChecks",
             "BodyChecks.functions",
             "Forms.app_iff",
@@ -21071,15 +21073,20 @@
             "form",
             "transportCode",
             "betaCertificate",
+            "motiveStep",
             "motiveCertificate",
+            "returnCertificate",
             "ResultProof",
             "ResultProof.functions",
             "Evidence",
+            "Reduction",
+            "checkReduction",
             "checkMotive",
             "checkResult",
             "Call",
             "checkMethod",
             "continueCall",
+            "checkReturn",
             "checkLeaf",
             "synthesize"
           ]
@@ -25718,6 +25725,7 @@
             "slotChecks",
             "contextChecks",
             "callChecks",
+            "returnChecks",
             "main"
           ]
         },
