@@ -1178,3 +1178,7 @@ updated: "2026-12-14"
 
 - Mounted Core `f42b3e4` for the proof that every successful ordinary G0.1 file check yields its independent source judgment, exact inventory and closed replay trees. [Core #145](https://github.com/higher-category-formalization/rzk-lean-core/pull/145) · [#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374)
 - Recorded the reviewed marking and boxed-universe design sketches with ordinary partial application, both modal locks and different-vector specialization obligations. [#1103 reviewed design](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1103#issuecomment-7689251458)
+
+## 2026-12-14 — Ordered G0.1 source correspondence
+
+- Mounted Core `a390ab3` for the independent ordered judgment on original manifest and source bytes, exact dependent applications and the one earlier proof use, instantiated on the identity and BR-1 product projects. [Core #146](https://github.com/higher-category-formalization/rzk-lean-core/pull/146) · [#1410](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1410)

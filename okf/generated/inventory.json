@@ -15637,8 +15637,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 301,
-      "lean_decl_count": 6973,
+      "lean_file_count": 305,
+      "lean_decl_count": 7022,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -19443,6 +19443,15 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Call.lean",
+          "decls": [
+            "Call",
+            "argument",
+            "app_replay",
+            "call_ok"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Check.lean",
           "decls": [
             "core",
@@ -19468,6 +19477,18 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Client.lean",
+          "decls": [
+            "ClientGrammar",
+            "ClientSource",
+            "application_sound",
+            "ClientBody",
+            "ClientResolves",
+            "argument_shape",
+            "Application.resolve_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Correspondence.lean",
           "decls": [
             "principal",
@@ -19489,6 +19510,7 @@
             "lam_body",
             "goal_ok",
             "body_ok",
+            "synthesis_at",
             "synthesis_ok",
             "initial_annotation",
             "first_level",
@@ -19516,17 +19538,49 @@
           "path": "external/rzk-lean-core/RzkSource/Literate.lean",
           "decls": [
             "horizontalSpace",
-            "skipWhile",
             "FenceInfo",
             "Fence",
-            "fenceAt",
             "FenceState",
+            "Run",
+            "Line",
+            "Info",
+            "Delimiter",
+            "Candidate",
+            "Closes",
+            "Step",
+            "LineBytes",
+            "Lines",
+            "Selection",
+            "skipWhile",
+            "Run.unique",
+            "skipWhile_sound",
+            "readInfo",
+            "byteArray_beq",
+            "readInfo_sound",
+            "fenceAt",
+            "fenceAt_sound",
             "advance",
+            "fenceInfo_beq",
+            "advance_sound",
             "mask",
+            "set_byte",
+            "mask_sound",
             "scan",
+            "scan_sound",
             "extractLiterate",
             "literate",
-            "literate_size"
+            "literate_size",
+            "literate_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Manifest.lean",
+          "decls": [
+            "ManifestSource",
+            "append_of_endsWith",
+            "moduleName_sound",
+            "lines_of_dropFinal",
+            "manifest_sound"
           ]
         },
         {
@@ -19565,6 +19619,21 @@
             "Checked",
             "check",
             "Checked.sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/ProjectProof.lean",
+          "decls": [
+            "Snapshot",
+            "utf8",
+            "snapshot_of_files",
+            "unlocate",
+            "prepared_ok",
+            "sub_head",
+            "reports",
+            "formation_scope",
+            "Typed",
+            "check_sound"
           ]
         },
         {
