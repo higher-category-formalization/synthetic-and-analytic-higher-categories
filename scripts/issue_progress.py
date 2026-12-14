@@ -23,8 +23,8 @@ FOCUS = {
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Interpret general substitutions and dependent applications (#703)",
-    580: "Construct geometric cubical lifts for HTT 2.2.3.7",
-    1090: "Replay ordered ind-path uses (#705)",
+    580: "Construct relative real-cube lifts (#1540)",
+    1090: "Resolve the named source dependency (#1546)",
 }
 
 
