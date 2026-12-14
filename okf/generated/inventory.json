@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 184,
-      "lean_decl_count": 2830,
+      "lean_file_count": 186,
+      "lean_decl_count": 2859,
       "rzk_files": [],
       "lean_files": [
         {
@@ -350,6 +350,40 @@
             "homotopyCategoryIsoEdgeHomotopyCategory_hom_obj",
             "homotopyCategoryIsoEdgeHomotopyCategory_hom_map",
             "homotopyCategoryFunctor_unique"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChain.lean",
+          "decls": [
+            "EndpointChain",
+            "chain",
+            "left",
+            "right",
+            "bounds",
+            "le",
+            "le_iff",
+            "ext",
+            "single",
+            "mem_single",
+            "eq_single",
+            "edge",
+            "mem_edge",
+            "nonempty_iff",
+            "comp",
+            "mem_comp",
+            "comp_mono",
+            "compOrderHom",
+            "comp_assoc",
+            "single_comp",
+            "comp_single",
+            "map",
+            "mem_map",
+            "map_mono",
+            "mapOrderHom",
+            "map_id",
+            "map_map",
+            "map_single",
+            "map_comp"
           ]
         },
         {
@@ -3516,6 +3550,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/CoherentRealizationJoin.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/EndpointChain.lean",
           "decls": []
         },
         {
