@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 401,
-      "lean_decl_count": 9194,
+      "lean_file_count": 403,
+      "lean_decl_count": 9222,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17088,6 +17088,27 @@
             "coveredSections",
             "coveredSections_precompose",
             "horizontalSections"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BoundaryWeakening.lean",
+          "decls": [
+            "Weakening",
+            "agrees",
+            "comp",
+            "hom",
+            "hom_forget",
+            "hom_proj",
+            "hom_unique",
+            "face_hom",
+            "mapSection",
+            "sections_mapSection",
+            "mapSection_precompose",
+            "hom_comp",
+            "pull",
+            "pull_agrees",
+            "hom_pull_eq_lift",
+            "hom_pull"
           ]
         },
         {
@@ -19548,6 +19569,23 @@
             "rightBoundary",
             "zero",
             "glued"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BoundaryWeakening.lean",
+          "decls": [
+            "discrete",
+            "S",
+            "Γ",
+            "E",
+            "zero",
+            "j",
+            "q",
+            "sectionWith",
+            "strong",
+            "weak",
+            "weakening",
+            "agrees"
           ]
         },
         {
