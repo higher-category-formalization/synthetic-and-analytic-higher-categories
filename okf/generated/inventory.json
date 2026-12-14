@@ -2914,8 +2914,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 570,
-      "lean_decl_count": 5624,
+      "lean_file_count": 572,
+      "lean_decl_count": 5666,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4472,6 +4472,31 @@
             "commaHomEquiv_apply_c",
             "commaHomEquiv_apply_arrow",
             "commaElementEquiv"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaMap.lean",
+          "decls": [
+            "unit_postcompose",
+            "intervalEndpoint_postcompose",
+            "intervalEndpointPair_postcompose",
+            "commaBaseMap_naturality",
+            "commaMap",
+            "commaMap_projection",
+            "commaMap_toInterval",
+            "commaMap_p0",
+            "commaMap_p1",
+            "commaMap_id",
+            "commaMap_comp",
+            "commaIdentityIso",
+            "commaIdentityIso_hom",
+            "commaIdentityIso_hom_endpoint_zero",
+            "commaIdentityIso_hom_endpoint_one",
+            "commaIdentityIso_inv_p0",
+            "commaIdentityIso_inv_p1",
+            "commaIdentityIso_whiskerLeft_genericArrow",
+            "commaIdentityIso_cell",
+            "commaIdentityIso_naturality"
           ]
         },
         {
@@ -7501,6 +7526,33 @@
             "rlp_monomorphisms_internalHomComparison_iff_sectionSpaceRestriction",
             "rlp_monomorphisms_terminalEndpointComparison_iff_edgeSectionEvaluation",
             "fibration_iff_rlp_monomorphisms_edgeSectionEvaluation_target"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean",
+          "decls": [
+            "FixedObjectSimplicialEnrichment",
+            "Map",
+            "id_map",
+            "comp_map",
+            "Map.toEnrichedFunctor",
+            "Map.toEnrichedFunctor_obj",
+            "homFunctor",
+            "homDiagram",
+            "diagramEnrichment",
+            "colimitFunctor",
+            "siftedColimit",
+            "siftedColimit_hom",
+            "unit_colimit_ι",
+            "tensor_colimit_ι",
+            "stage_id",
+            "stage_comp",
+            "siftedColimitCocone",
+            "siftedColimitCocone_ι_map",
+            "homCocone",
+            "siftedColimitDesc",
+            "siftedColimitIsColimit",
+            "siftedColimitIsColimit_desc_map"
           ]
         },
         {

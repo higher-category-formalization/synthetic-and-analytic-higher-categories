@@ -826,6 +826,10 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensionsAdjunction.lean::simplicialJoinUnderRightAdjunction
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_prodComparison_ι
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean::siftedSimplicialColim_terminalComparison_ι
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimit_hom
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitCocone_ι_map
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit_desc_map
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1085,7 +1089,9 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 ## Finite products of sifted simplicial colimits
 
-For a small sifted category `J`, the usual colimit functor on `J`-diagrams of simplicial sets preserves finite Cartesian products. At each stage the canonical binary comparison carries the pointwise product leg to the product of the original legs. The terminal comparison composed with each leg of the constant unit diagram is the identity. [Lean #644](https://github.com/higher-category-formalization/lean-formalizations/pull/644) supplies this input for [#1355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1355). Constructing fixed-object enriched colimits and proving their universal property remain separate steps toward [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+For a small sifted category `J`, the usual colimit functor on `J`-diagrams of simplicial sets preserves finite Cartesian products. At each stage the canonical binary comparison carries the pointwise product leg to the product of the original legs. The terminal comparison composed with each leg of the constant unit diagram is the identity. [Lean #644](https://github.com/higher-category-formalization/lean-formalizations/pull/644) supplies this input for [#1355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1355). [Lean #646](https://github.com/higher-category-formalization/lean-formalizations/pull/646) uses these equations for [#1378](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1378).
+
+For a small sifted diagram of simplicial enrichments on a fixed object type, the colimit enrichment has the usual simplicial colimit of the original Hom diagram at every ordered pair. The enriched cocone legs fix each object and are the original simplicial colimit legs on Homs. The cocone is colimiting among enrichments of that object type, and the map it induces on each Hom is the usual simplicial colimit mediator. The comparison with colimits in all simplicial categories supplies a further step toward the marked geometric comparison in [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 
