@@ -833,6 +833,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::ambientCoconeObjects_eq
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories_desc_homMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso_hom_app_obj
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagram_map_homMap
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1096,7 +1099,9 @@ For a small sifted category `J`, the usual colimit functor on `J`-diagrams of si
 
 For a small sifted diagram of simplicial enrichments on a fixed object type, the colimit enrichment has the usual simplicial colimit of the original Hom diagram at every ordered pair. The enriched cocone legs fix each object and are the original simplicial colimit legs on Homs. The cocone is colimiting among enrichments of that object type, and the map it induces on each Hom is the usual simplicial colimit mediator.
 
-[Lean #649](https://github.com/higher-category-formalization/lean-formalizations/pull/649) proves the ambient universal property for [#1386](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1386). The actual image of the fixed-object cocone is colimiting in small simplicial categories. Every compatible ambient cocone has a common map on objects. Its mediator uses that map and the ordinary simplicial colimit mediator at each ordered Hom, with both endpoint images identified. The identification of realized attachment diagrams with fixed-object diagrams and their geometric comparison remain prerequisites for [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+[Lean #649](https://github.com/higher-category-formalization/lean-formalizations/pull/649) proves the ambient universal property for [#1386](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1386). The actual image of the fixed-object cocone is colimiting in small simplicial categories. Every compatible ambient cocone has a common map on objects. Its mediator uses that map and the ordinary simplicial colimit mediator at each ordered Hom, with both endpoint images identified.
+
+[Lean #652](https://github.com/higher-category-formalization/lean-formalizations/pull/652) proves the normalization theorem for [#1408](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1408). A natural identification from a constant type of labels to the actual object diagram gives a fixed-object enrichment diagram naturally isomorphic to the original. The components use the given labels and identity Hom maps. The transitions use the original ordered Hom maps with the given endpoint labels. Applicability to HTT Lemma 2.2.5.2 is **Conditional**. The actual realized diagrams still need natural constant vertex labels, and cell-family and sequence stability, retracts and the geometric comparison remain prerequisites for [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 
