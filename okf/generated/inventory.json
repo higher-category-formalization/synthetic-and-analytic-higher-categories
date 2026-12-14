@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 396,
-      "lean_decl_count": 9073,
+      "lean_file_count": 398,
+      "lean_decl_count": 9097,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -18594,6 +18594,15 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalExtensionIntro.lean",
+          "decls": [
+            "extensionIntro",
+            "extensionIntro_beta",
+            "extensionIntro_boundary",
+            "extensionIntro_reindex"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalFunctions.lean",
           "decls": [
             "overIdentity",
@@ -19953,6 +19962,31 @@
             "square",
             "labeled",
             "ambient"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalExtensionIntro.lean",
+          "decls": [
+            "drop",
+            "first",
+            "second",
+            "intervalSquare",
+            "weaken",
+            "face",
+            "intervalSmall",
+            "interval",
+            "endpointGuard",
+            "pulledGuard",
+            "agreeingBody",
+            "pulledBoundary",
+            "pulledBody",
+            "introEdge",
+            "introPulled",
+            "diagonal",
+            "diagonal_second",
+            "liftEnds",
+            "liftEnds_fst",
+            "liftEnds_snd"
           ]
         },
         {
