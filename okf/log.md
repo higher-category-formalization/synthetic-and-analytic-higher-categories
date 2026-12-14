@@ -1192,3 +1192,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Relative Reedy dependent products
 
 - Mounted Core `8778ff5` for relative Reedy lifting of the actual Π projection over any bisimplicial base and its small-display form at a shared inaccessible bound. Strict substitution and term equations for selected products remain open. [Core #147](https://github.com/higher-category-formalization/rzk-lean-core/pull/147) · [#1435](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1435)
+
+## 2026-12-14 — Explicit local applications and BR-1 composition
+
+- Mounted Core `4b73ae1` for the opt-in G0.2 file checker, its independent source judgment and closed replay, and the exact `comp` comparison against the second BR-1 entry at `[0]` and height three. [Core #148](https://github.com/higher-category-formalization/rzk-lean-core/pull/148) · [#1440](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1440)

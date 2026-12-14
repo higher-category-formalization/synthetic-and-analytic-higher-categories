@@ -15803,8 +15803,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 307,
-      "lean_decl_count": 7058,
+      "lean_file_count": 314,
+      "lean_decl_count": 7127,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -17384,6 +17384,7 @@
             "report",
             "readModule",
             "checkProject",
+            "Mode",
             "checkPath",
             "usage",
             "run",
@@ -19728,6 +19729,81 @@
             "first_level",
             "inventory_of_checkFile",
             "checkFile_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Check.lean",
+          "decls": [
+            "Typed",
+            "Checked",
+            "requireOK",
+            "checkFile",
+            "checkFile_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Judgment.lean",
+          "decls": [
+            "Ty",
+            "Ty.span",
+            "Term",
+            "Term.span",
+            "Binding",
+            "Definition",
+            "TypeAt",
+            "TermAt",
+            "ScopeAt",
+            "Resolved",
+            "Forms",
+            "Has",
+            "Forms.unique",
+            "Has.unique"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Parser.lean",
+          "decls": [
+            "TypeExpr",
+            "TermExpr",
+            "Binder",
+            "Binders",
+            "Decl",
+            "Source",
+            "expected",
+            "readType",
+            "readTerm",
+            "readBinder",
+            "readBinders",
+            "readDecl",
+            "parseTokens",
+            "parse",
+            "parse_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Resolve.lean",
+          "decls": [
+            "lookup",
+            "resolveType",
+            "resolveTerm",
+            "resolveScope",
+            "resolve",
+            "TypeAt.first_level",
+            "first_level"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/Synthesis.lean",
+          "decls": [
+            "Direct",
+            "Domain",
+            "product",
+            "extend",
+            "form",
+            "Inferred",
+            "inferLocal",
+            "Evidence",
+            "synthesize"
           ]
         },
         {
@@ -24212,6 +24288,34 @@
             "accepted",
             "rejected",
             "variant",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/FunctionSwap.lean",
+          "decls": [
+            "accepted",
+            "expectArgumentMismatch",
+            "swapPrefix",
+            "dependentPrefix",
+            "renamedPrefix",
+            "expectedDependent",
+            "editUnderLambdas",
+            "appParts",
+            "reorderSwap",
+            "captureTypeArgument",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/Functions.lean",
+          "decls": [
+            "i",
+            "expected",
+            "inventory",
+            "accept",
+            "reject",
+            "badApplication",
             "main"
           ]
         },
