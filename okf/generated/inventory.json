@@ -15524,8 +15524,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 299,
-      "lean_decl_count": 6913,
+      "lean_file_count": 300,
+      "lean_decl_count": 6944,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16350,6 +16350,38 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/SectionAdjunction.lean",
+          "decls": [
+            "Data",
+            "readAt",
+            "readAt_restrict",
+            "readAt_over",
+            "readAt_congr",
+            "domain",
+            "compatible",
+            "readCell",
+            "readCell_natural",
+            "evaluation",
+            "evaluation_over",
+            "pack",
+            "abstractLift",
+            "applyLift",
+            "readAt_pack",
+            "readCell_pack",
+            "apply_abstract",
+            "precomp",
+            "pullLift",
+            "abstract_natural",
+            "apply_natural",
+            "abstract_probe",
+            "probe_surjective",
+            "abstract_apply",
+            "sectionEquiv",
+            "probeOver",
+            "sectionEquiv_probe"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
           "decls": [
             "NamedDisplay",
@@ -16554,7 +16586,11 @@
             "productFiberEmbedding",
             "pFiber",
             "qFiber",
-            "fibers_lt_univ"
+            "fibers_lt_univ",
+            "four",
+            "parity",
+            "swapTest",
+            "atPair"
           ]
         },
         {
