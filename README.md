@@ -102,7 +102,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 14, 2026 at 22:25 JST*
+*Updated Dec 15, 2026 at 00:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -112,6 +112,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Limits and comma objects in ∞-cosmoi | [Proved that the comparison for an absolute right lift is a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/676) and [characterized full faithfulness by the interval-to-comma comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/679). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Mounted checking of the fourth method argument under a local `ind-path` type](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1526) and [checked the written return identity in Core](https://github.com/higher-category-formalization/rzk-lean-core/pull/170). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Separated local proof correctness from applicability to the cited source statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1409) and refreshed the formalization dashboard. | [Ryoji](https://github.com/kotonagusi) |
+| Source and model audits | [Identified the ordered section comparison required for the constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544); the interpreted transfer remains open. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
