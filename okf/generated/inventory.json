@@ -15926,8 +15926,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 320,
-      "lean_decl_count": 7243,
+      "lean_file_count": 323,
+      "lean_decl_count": 7293,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16382,6 +16382,26 @@
           "decls": [
             "ExtendsSmallReedyDisplays",
             "ordinalCodes_fibrant_iff"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalFunctions.lean",
+          "decls": [
+            "overIdentity",
+            "currySection",
+            "uncurry_section",
+            "apply_curry_over",
+            "currySection_map",
+            "piComparison_reindex",
+            "presentSections",
+            "piSections",
+            "piSections_val",
+            "piSections_reindex",
+            "ordinalDependentProducts",
+            "piName",
+            "decode_piName",
+            "subst_piName",
+            "lift_piName"
           ]
         },
         {
@@ -17237,6 +17257,38 @@
             "square",
             "labeled",
             "ambient"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalFunctions.lean",
+          "decls": [
+            "discrete",
+            "Γ",
+            "Δ",
+            "endpoint",
+            "σ",
+            "endpoints_ne",
+            "boolDisplay",
+            "bools",
+            "M",
+            "P",
+            "A",
+            "B",
+            "A'",
+            "square",
+            "B'",
+            "boolBody",
+            "arg",
+            "arg'",
+            "readBool",
+            "readBool_reindex",
+            "abstractBool",
+            "substituted",
+            "applyBool",
+            "applyBool'",
+            "products",
+            "wrong",
+            "resultStable"
           ]
         },
         {
@@ -20008,9 +20060,10 @@
             "ScopeAt",
             "Resolved",
             "Has",
+            "Has.unique",
             "Forms",
-            "Forms.unique",
-            "Has.unique"
+            "Forms.app_iff",
+            "Forms.unique"
           ]
         },
         {
@@ -20044,6 +20097,7 @@
             "resolveType",
             "resolveScope",
             "resolve",
+            "noClosedTerm",
             "TypeAt.first_level",
             "first_level"
           ]
@@ -24545,6 +24599,17 @@
             "accepted",
             "rejected",
             "variant",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/FamilyDecoding.lean",
+          "decls": [
+            "accept",
+            "reject",
+            "corrupt",
+            "declaration",
+            "notType",
             "main"
           ]
         },
