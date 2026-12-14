@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T20:57:29+00:00",
+  "as_of": "2026-12-14T21:22:34+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,7 +10,7 @@
       "week": 120
     },
     "lean": {
-      "ready": 0,
+      "ready": 5,
       "claimed": 0,
       "in-review": 0,
       "blocked": 2,
@@ -18,18 +18,18 @@
       "week": 865
     },
     "core": {
-      "ready": 1,
-      "claimed": 0,
+      "ready": 5,
+      "claimed": 2,
       "in-review": 1,
       "blocked": 14,
       "day": 42,
       "week": 124
     },
     "blueprint": {
-      "ready": 11,
+      "ready": 1,
       "claimed": 0,
       "in-review": 0,
-      "blocked": 0,
+      "blocked": 10,
       "day": 16,
       "week": 32
     },
@@ -65,12 +65,16 @@
       "progress": "BR-1 checked (1/5)",
       "ready": [
         1561,
-        1563
+        1607,
+        1608,
+        1609,
+        1610,
+        1611
       ],
-      "claimed": [],
-      "in-review": [
+      "claimed": [
         1560
       ],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -85,7 +89,8 @@
         712,
         714,
         715,
-        1131
+        1131,
+        1563
       ],
       "discrepancies": []
     },
@@ -93,12 +98,18 @@
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
         1561,
-        1563,
-        1604
+        1613,
+        1614,
+        1615,
+        1616,
+        1617
       ],
-      "claimed": [],
+      "claimed": [
+        1560,
+        1612
+      ],
       "in-review": [
-        1560
+        1604
       ],
       "blocked": [
         696,
@@ -114,13 +125,17 @@
         712,
         714,
         715,
-        1131
+        1131,
+        1563
       ],
       "discrepancies": []
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [],
+      "ready": [
+        1607,
+        1608
+      ],
       "claimed": [],
       "in-review": [],
       "blocked": [
@@ -141,6 +156,25 @@
       "progress": "0/6 areas checked",
       "ready": [
         1561,
+        1607,
+        1608,
+        1609,
+        1610,
+        1611,
+        1613,
+        1614,
+        1615,
+        1616,
+        1617
+      ],
+      "claimed": [
+        1560,
+        1612
+      ],
+      "in-review": [
+        1604
+      ],
+      "blocked": [
         1563,
         1595,
         1596,
@@ -150,14 +184,8 @@
         1600,
         1601,
         1602,
-        1603,
-        1604
+        1603
       ],
-      "claimed": [],
-      "in-review": [
-        1560
-      ],
-      "blocked": [],
       "discrepancies": []
     }
   },

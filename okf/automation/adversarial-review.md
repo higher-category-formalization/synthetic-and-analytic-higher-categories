@@ -26,7 +26,7 @@ To prevent confirmation bias:
 
 ## Two independent judgments
 
-For [directed type theory](../blueprint/directed-type-theory.md), compare the pinned section and DTT row to the exact declaration and consumers. Test strict versus propositional computation, substitution under both sorts, varying boundaries, universes, flat quantification, the specified universal cell and which witnesses survive transfer. Record each applicable dependency and any remaining premise. Review a correction at its actual scope. Prior agent review of a research draft cannot replace this check.
+For [directed type theory](../blueprint/directed-type-theory.md), compare the pinned section and DTT row to the exact declaration and consumers. Test strict versus propositional computation, substitution under both sorts, varying boundaries, universes, flat quantification, the specified universal cell and which witnesses survive transfer. Record each applicable dependency and any remaining premise. Review a correction at its actual scope. Prior agent review of a research draft cannot replace this check. Keep each PR review focused on its precise dependencies and claims. Use the [grouped comparison](issue-planning.md#directed-type-theory-revisions) for wider coverage across mounted results.
 
 **Local correctness** asks whether the exact result follows under its stated assumptions. **Source applicability** asks whether a user starting with the cited hypotheses obtains the promised conclusion. Report both for each distinct claim. Group results only when their comparison and assumptions coincide.
 
