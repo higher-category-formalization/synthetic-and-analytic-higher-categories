@@ -12,6 +12,7 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
 - `okf/open-problems/index.md` → tracked Path 2 mathematical & metatheoretic open problems
 - `okf/references/lean-infty-prior-art.md` → optional external Lean 4 $(\infty,1)$-category / HTT prior art
 - `okf/log.md` → chronological record of decisions and milestones
+- For full texts and missing editions, agents with access follow the [private research vault guide](https://github.com/higher-category-formalization/research-vault/blob/main/AGENTS.md). Keep public citations usable without vault access.
 
 ### Choose work for the whole project
 
