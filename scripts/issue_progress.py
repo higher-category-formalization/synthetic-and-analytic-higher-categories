@@ -24,7 +24,7 @@ FOCUS = {
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Reedy model soundness (#696, #703)",
     580: "Reuse Lean foundations in HTT straightening (#1111)",
-    1090: "Extend executable source coverage (#1440)",
+    1090: "Check local reflexivity (#1465)",
 }
 
 

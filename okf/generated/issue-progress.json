@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T06:48:23+00:00",
+  "as_of": "2026-12-14T07:47:50+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -12,18 +12,18 @@
     "lean": {
       "ready": 1,
       "claimed": 2,
-      "in-review": 15,
+      "in-review": 18,
       "blocked": 3,
-      "day": 98,
-      "week": 815
+      "day": 95,
+      "week": 817
     },
     "core": {
-      "ready": 1,
-      "claimed": 0,
-      "in-review": 1,
+      "ready": 0,
+      "claimed": 1,
+      "in-review": 2,
       "blocked": 14,
-      "day": 40,
-      "week": 92
+      "day": 44,
+      "week": 96
     },
     "blueprint": {
       "ready": 9,
@@ -34,12 +34,12 @@
       "week": 22
     },
     "integrator": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 0,
-      "week": 4
+      "day": 1,
+      "week": 5
     }
   },
   "projects": {
@@ -73,11 +73,9 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1446
-      ],
+      "ready": [],
       "claimed": [
-        1445
+        1465
       ],
       "in-review": [
         1379,
@@ -94,7 +92,12 @@
         1432,
         1436,
         1439,
-        1440
+        1445,
+        1451,
+        1456,
+        1458,
+        1460,
+        1462
       ],
       "blocked": [
         696,
@@ -116,12 +119,13 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        1446
+      "ready": [],
+      "claimed": [
+        1465
       ],
-      "claimed": [],
       "in-review": [
-        1440
+        1458,
+        1462
       ],
       "blocked": [
         696,
@@ -147,7 +151,7 @@
         1076
       ],
       "claimed": [
-        1442
+        1463
       ],
       "in-review": [],
       "blocked": [
@@ -160,9 +164,11 @@
     "1090": {
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
-      "claimed": [],
+      "claimed": [
+        1465
+      ],
       "in-review": [
-        1440
+        1462
       ],
       "blocked": [],
       "discrepancies": []
@@ -221,8 +227,7 @@
     ]
   ],
   "unmatched": [
-    1443,
-    1447
+    1466
   ],
   "paused_ready": []
 }
