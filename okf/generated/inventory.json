@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 384,
-      "lean_decl_count": 8645,
+      "lean_decl_count": 8671,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17404,7 +17404,6 @@
             "Computes.valid",
             "Typing.sound",
             "P",
-            "same",
             "pull_lam",
             "pull_pair",
             "pull_app",
@@ -17413,11 +17412,28 @@
             "func_input",
             "sum_input",
             "align",
-            "fix_zero",
+            "labels",
+            "Aligned",
+            "MapsCodes",
+            "MapsCodes.comp",
+            "Images",
+            "Images.renaming",
+            "Images.here",
+            "Images.lift",
+            "Typing.action",
+            "liftId",
+            "labels_id",
+            "Aligned.refl",
+            "asSubst",
+            "Typing.rename",
+            "Portable",
+            "Images.single",
             "Typing.natural",
             "Typing.tests",
             "code_agrees",
-            "formation"
+            "formation",
+            "conversion",
+            "piBeta"
           ]
         },
         {
@@ -19204,7 +19220,17 @@
             "typed_y",
             "applied_typing",
             "pair_typing",
-            "wrong"
+            "wrong",
+            "arr",
+            "ident",
+            "higher",
+            "highHints",
+            "inner",
+            "redex",
+            "result",
+            "weakenSum",
+            "sumHints",
+            "misaligned"
           ]
         },
         {
