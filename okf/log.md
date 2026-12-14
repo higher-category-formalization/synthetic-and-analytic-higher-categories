@@ -1109,3 +1109,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — First annotated source parser
 
 - Mounted Core `16b9347` for complete parsing of one provisional J0.1 definition and a proof of exact-byte lexing and complete grammar consumption. [Core #138](https://github.com/higher-category-formalization/rzk-lean-core/pull/138) · [#1091](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1091)
+
+## 2026-12-14 — First bounded source checker
+
+- Mounted Core `1c6e81f` for resolution of the provisional J0.1 identity file and kernel replay of the exact formation and typing judgments at a supplied level value and height. [Core #139](https://github.com/higher-category-formalization/rzk-lean-core/pull/139) · [#1092](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1092)
