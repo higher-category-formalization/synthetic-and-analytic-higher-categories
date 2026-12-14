@@ -1169,3 +1169,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Tiny interval and crisp model comparison
 
 - Recorded the conditional simplicial obstruction, the mixed-mode lattice binder failure and the higher-level crisp size requirements for applying the published model results to the fork. [#1403 reviewed audit and size note](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403#issuecomment-7688696801)
+
+## 2026-12-14 — Ordered Homs of ambient sifted simplicial-category colimits
+
+- Mounted Lean `1ca0666` for the ordinary ordered Hom colimit of a given ambient colimiting cocone, with its original legs and endpoint images. [Lean #658](https://github.com/higher-category-formalization/lean-formalizations/pull/658) · [#1425](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1425)

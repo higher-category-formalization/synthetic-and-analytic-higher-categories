@@ -3259,8 +3259,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 581,
-      "lean_decl_count": 5758,
+      "lean_file_count": 584,
+      "lean_decl_count": 5778,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4843,6 +4843,19 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedUniqueness.lean",
+          "decls": [
+            "IsWeakCommaCone",
+            "commaCell_isWeakCommaCone",
+            "leg_transport",
+            "square_of_arrow_mk_eq",
+            "nonempty_iso_of_commaPasting",
+            "nonempty_iso_id_of_commaComparisons",
+            "commaFiberedUniqueness",
+            "commaFiberedUniqueness_comma"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFibration.lean",
           "decls": [
             "commaMapPostcompose",
@@ -5485,6 +5498,17 @@
             "quasicategoryIsofibrations_leibnizCotensor_of_positive_boundary",
             "quasicategoryIsofibrations_leibnizCotensor_of_categoricalFibration",
             "rlp_monomorphisms_leibnizCotensor_coherentSource_of_categoricalFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MappingSpace.lean",
+          "decls": [
+            "IsDiscrete",
+            "mappingSpace",
+            "mappingSpace_isPullback",
+            "terminalTwoCell_isIso",
+            "mappingSpace_functorSpace_kanComplex",
+            "mappingSpace_isDiscrete"
           ]
         },
         {
@@ -7957,6 +7981,17 @@
             "rlp_monomorphisms_internalHomComparison_iff_sectionSpaceRestriction",
             "rlp_monomorphisms_terminalEndpointComparison_iff_edgeSectionEvaluation",
             "fibration_iff_rlp_monomorphisms_edgeSectionEvaluation_target"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialCoconeHoms.lean",
+          "decls": [
+            "fixedObjectAmbientCocone",
+            "labelledCoconeObjects",
+            "labelledCoconeObjects_ι_app",
+            "orderedHomCocone",
+            "orderedHomCocone_ι_app",
+            "orderedHomCoconeIsColimit"
           ]
         },
         {
