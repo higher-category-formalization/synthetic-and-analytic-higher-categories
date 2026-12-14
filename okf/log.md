@@ -1265,3 +1265,7 @@ updated: "2026-12-14"
 
 - Mounted Book `b2d12ae` for all three equivalence criteria of HTT Lemma 2.2.3.6. [Book #170](https://github.com/higher-category-formalization/higher-topos-theory/pull/170) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/170#pullrequestreview-6327509387) · [#1483](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1483)
 - Mounted Core `b0f38d1` for the actual `[0]`/height-three interval telescope substitution and the code and both term lookups under arbitrary test precomposition. The substituted face and `recOr` boundary, then the selected restriction, still require comparison. [Core #160](https://github.com/higher-category-formalization/rzk-lean-core/pull/160) · [#1492](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1492) · [#1495](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1495)
+
+## 2026-12-14 — Ordinary anodyneness of realized simultaneous inner-horn Homs
+
+- Mounted Lean `7cd0ce8` for ordinary Kan anodyneness of the actual map on each ordered Hom after realizing a specified simultaneous inner-horn attachment. [Lean #678](https://github.com/higher-category-formalization/lean-formalizations/pull/678) · [#1490](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1490)
