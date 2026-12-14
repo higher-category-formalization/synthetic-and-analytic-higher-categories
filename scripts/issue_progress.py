@@ -22,9 +22,9 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Reedy model soundness (#696, #703)",
-    580: "Prove right-fibration equivalence criteria (#1483)",
-    1090: "Check typed method-result conversion (#1484)",
+    530: "Evaluate the interval restriction and forgetting (#1510, #703)",
+    580: "Identify the ordinal first-fiber comparison and Q mate (#1507)",
+    1090: "Check full calls and ordered ind-path uses",
 }
 
 

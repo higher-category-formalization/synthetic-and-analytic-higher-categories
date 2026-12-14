@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T08:53:16+00:00",
+  "as_of": "2026-12-14T09:54:51+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -12,18 +12,18 @@
     "lean": {
       "ready": 1,
       "claimed": 1,
-      "in-review": 23,
+      "in-review": 27,
       "blocked": 3,
-      "day": 93,
-      "week": 821
+      "day": 90,
+      "week": 825
     },
     "core": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 2,
       "blocked": 14,
-      "day": 50,
-      "week": 102
+      "day": 56,
+      "week": 108
     },
     "blueprint": {
       "ready": 9,
@@ -73,9 +73,7 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1486
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [
         1379,
@@ -100,7 +98,12 @@
         1472,
         1477,
         1481,
-        1484
+        1489,
+        1493,
+        1502,
+        1504,
+        1508,
+        1510
       ],
       "blocked": [
         696,
@@ -122,12 +125,11 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        1486
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [
-        1484
+        1504,
+        1510
       ],
       "blocked": [
         696,
@@ -153,7 +155,7 @@
         1076
       ],
       "claimed": [
-        1483
+        1507
       ],
       "in-review": [],
       "blocked": [
@@ -167,9 +169,7 @@
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
       "claimed": [],
-      "in-review": [
-        1484
-      ],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     }
@@ -227,7 +227,7 @@
     ]
   ],
   "unmatched": [
-    1480
+    1506
   ],
   "paused_ready": []
 }
