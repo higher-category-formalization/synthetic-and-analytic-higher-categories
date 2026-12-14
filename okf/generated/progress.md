@@ -50,14 +50,14 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 
 ## Work queues
 
-**2026-12-14 20:53 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-14 21:54 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 1 | 3 | 120 |
-| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 0 | 0 | 33 | 2 | 84 | 829 |
+| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 0 | 0 | 33 | 2 | 77 | 829 |
 | [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 14 | 63 | 115 |
-| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 8 | 1 | 0 | 0 | 9 | 22 |
+| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 4 | 1 | 4 | 0 | 9 | 22 |
 | [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 0 | 1 | 5 |
 
 ### Long-term projects
@@ -82,8 +82,9 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 
 **Synthetic HTT** · No stage checked (0/4)
 
-- Ready [#1392](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1392), [#1393](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1393), [#1394](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1394), [#1395](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1395), [#1397](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1397), [#1398](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1398), [#1399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399), [#1400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1400)
-- Claimed [#1391](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1391)
+- Ready [#1397](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1397), [#1398](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1398), [#1399](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399), [#1400](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1400)
+- Claimed [#1395](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1395)
+- In review [#1391](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1391), [#1392](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1392), [#1393](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1393), [#1394](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1394)
 - Blocked [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088)
 
 **First transports** · BR-1 checked (1/5)
