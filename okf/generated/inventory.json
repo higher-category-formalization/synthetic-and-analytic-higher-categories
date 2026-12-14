@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 186,
-      "lean_decl_count": 2859,
+      "lean_file_count": 191,
+      "lean_decl_count": 2912,
       "rzk_files": [],
       "lean_files": [
         {
@@ -678,6 +678,40 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledCubeSection.lean",
+          "decls": [
+            "cubeLabels",
+            "cubeLabels_apply",
+            "projection_split",
+            "chooseIndex",
+            "chooseIndex_projection",
+            "labeledSimplex_ext",
+            "chain_eq",
+            "labelSimplex",
+            "project_labelSimplex",
+            "cubeSection",
+            "cubeSection_counit",
+            "cubeSection_label",
+            "cubeSection_naturality"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledCubicalPrism.lean",
+          "decls": [
+            "cubeSection_map_counit",
+            "realized_cubeSection_map_counit",
+            "cubeSection_commSq",
+            "exists_labeledCubicalPrism"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledGeometricEquivalence.lean",
+          "decls": [
+            "counit_geometricWeakEquivalence",
+            "map_geometricWeakEquivalence_iff"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/LabeledResolutionApproximation.lean",
           "decls": [
             "labelNonempty",
@@ -1155,6 +1189,44 @@
             "realizationProductEquiv_apply",
             "continuous_realizationProductEquiv_symm",
             "existsUnique_realizationProduct_probe"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RealizedBooleanCube.lean",
+          "decls": [
+            "bit",
+            "bit_mono",
+            "projection",
+            "projection_apply",
+            "drop",
+            "splitCube",
+            "split_injective",
+            "prepend",
+            "prepend_mono",
+            "split_surjective",
+            "interval",
+            "coordinates",
+            "splitRealized",
+            "coordinates_succ",
+            "coordinates_bijective",
+            "homeo",
+            "homeo_apply",
+            "face",
+            "mem_face",
+            "endpointMap",
+            "interval_endpoint",
+            "face_projection",
+            "reset",
+            "reset_range",
+            "reset_projection",
+            "range_face",
+            "range_upperFace",
+            "range_lowerFace",
+            "face_le_boundary",
+            "range_boundary",
+            "injective_realization",
+            "boundaryHomeo",
+            "boundaryHomeo_apply"
           ]
         },
         {
@@ -3578,6 +3650,12 @@
           "decls": [
             "finiteCG",
             "segment"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LabeledCubicalPrism.lean",
+          "decls": [
+            "repeated"
           ]
         },
         {
