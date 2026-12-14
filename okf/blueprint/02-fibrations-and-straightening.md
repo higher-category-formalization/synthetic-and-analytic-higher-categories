@@ -23,6 +23,7 @@ rzk_refs:
   - external/rzk-shott/src/triangulated/04-amazing-covariant.rzk.md::is-a-cov-shape-ext
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dirglue
+  - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::dua
   - external/rzk-shott/src/triangulated/05-diruniv.rzk.md::S-is-rezk-II
   - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cartesian-composite
   - external/rzk-formalizations/src/categories/25-cartesian-and-cocartesian-composition.rzk.md::is-cocartesian-composite
@@ -404,7 +405,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 3. **$(\infty,1)$-Yoneda Lemma** and representable presheaves.
 4. **Straightening / Unstraightening**:
    - Analytic (HTT Ch. 2–3): $\mathrm{LFib}(B) \simeq \mathrm{Fun}(B, \mathcal{S})$ and $\mathrm{CoCart}(B) \simeq \mathrm{Fun}(B, \mathrm{Cat}_\infty)$.
-   - Synthetic (GWB): **Directed Univalence** (`S-is-rezk-II` for the internal universe of spaces `S`, via tiny interval `𝕀`, `♭`/`ᵒᵖ` modalities, `rar`, and amazing covariance `is-a-cov`).
+   - Synthetic (GWB). The fork packages directed univalence in `dua`, with `dirglue` as its forward map. The separate theorem `S-is-rezk-II` proves Rezk completeness of the internal universe of spaces. The [modal model](../open-problems/triangulated-modalities-and-directed-univalence.md) must interpret the tiny interval, `rar` and the modal rules together.
 
 ## Bilingual Correspondence
 
@@ -559,7 +560,7 @@ This is the central engine of both Lurie's *Higher Topos Theory* (Ch. 2–3) and
 | Discrete reflections & Quillen's Theorem B (canonicity, converse & small classifier) | `dual-quillen-B-base-change-left-fibration` (`35`), `quillen-B-comparison-agrees-with-arrow-based-comparison` (`43`), `equiv-on-reflected-slice-from-fiber-comparisons` (`47`), `quillen-B-with-small-classifier` (`49`) | Planned | Quasicategory / CSS | **Conditional**. The comparison uses a coherently reflected comma family or a small classifier. Canonicity and the converse do not supply these from transition equivalences ([#1397](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1397)). |
 | Exponentiable families, Rezk $\Sigma$, inner-horn telescopes & cocartesian Yoneda pullbacks | `is-rezk-total-type-from-segal` (`50`), `is-segal-exponentiable-family-composition` (`55`), `iff-segal-exponentiable-cocartesian-families-and-covariant-representables` (`61`), `last-fiber-evaluation-adjunction` (`70`), `localization-total-type-at-lifted-marks-of-family-with-both-lifts` (`77`), `is-segal-relative-inner-horn-telescope-from-stage-factorization` (`80`), `is-equiv-gap-on-family-maps-of-cocartesian-yoneda-restrictions` (`99o`) | Planned (Conduché / Ayala–Francis / HTT) | Quasicategory / CSS | Dependent products, both-lift exponentiability, Segal telescopes & cocartesian Yoneda pullback squares (`50`–`99o`) |
 | $(\infty,1)$-Yoneda Lemma | `yoneda-lemma` (`09-yoneda.rzk.md`) | Planned (HTT §5.1.3) | Quasicategory / CSS | Evaluation at the identity for a covariant family over a Segal type, with FunExt. The [source](https://arxiv.org/pdf/1705.07442#page=46) and the CSS transport ([#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) have distinct targets. |
-| Straightening / Unstraightening for Spaces & Directed Univalence | `rar`, `amazing-predicate`, `is-a-cov`, `is-a-cov-shape-ext`, `S`, `dirglue`, `S-is-rezk-II` (`triangulated/01–05`) | Planned (HTT §2.2 / §3.2) | Quasicategory / Triangulated | **Conditional** on the modal and tiny-interval inputs. Distinguish `dua` from Rezk completeness of S. Check the joint model and reachable postulates ([#1403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403), [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709), [#711](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/711)). |
+| Straightening / Unstraightening for Spaces & Directed Univalence | `rar`, `amazing-predicate`, `is-a-cov`, `is-a-cov-shape-ext`, `S`, `dirglue`, `dua`, `S-is-rezk-II` (`triangulated/01–05`) | Planned (HTT §2.2 / §3.2) | Quasicategory / Triangulated | **Conditional** on the modal and tiny-interval inputs. Distinguish `dua` from Rezk completeness of S. Check the joint model and reachable postulates ([#1403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403), [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709), [#711](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/711)). |
 | Straightening / Unstraightening for $\mathrm{Cat}_\infty$ | Planned (synthetic universe of Segal/Rezk types) | Planned (HTT §3.2) | Quasicategory / CSS | Gateway to HTT Ch. 5–6 and HA Ch. 2 |
 
 ## Relative slice comparisons (HTT Proposition 2.1.2.1)
