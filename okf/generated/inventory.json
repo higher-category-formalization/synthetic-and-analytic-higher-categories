@@ -3259,8 +3259,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 584,
-      "lean_decl_count": 5778,
+      "lean_file_count": 588,
+      "lean_decl_count": 5814,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4781,6 +4781,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentEndpointPair.lean",
+          "decls": [
+            "coherentTargetEvaluation",
+            "coherentTargetEvaluation_homEquiv",
+            "diagonal_restrict_vertex",
+            "diagonal_coherentSourceEvaluation",
+            "diagonal_coherentTargetEvaluation",
+            "forwardEdge",
+            "forwardEdge_app_zero",
+            "forwardEdge_app_one",
+            "isofibration_coherentEndpointPair",
+            "isofibration_coherentEndpointPair_of_cosmos"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CoherentEndpointPushoutProduct.lean",
           "decls": [
             "coherentSource",
@@ -4840,6 +4855,24 @@
             "isRepresentableEquivalence_prodMap",
             "isRepresentableEquivalence_cotensorPostcompose",
             "isRepresentableEquivalence_commaMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedTransport.lean",
+          "decls": [
+            "arrow_mk_transport",
+            "square_transport",
+            "arrow_mk_leg",
+            "arrow_mk_whiskerRight_comp",
+            "whiskerRight_comp_eqToHom",
+            "postcomp_isEquivalence",
+            "commaProjection_snd",
+            "commaProjection_fst",
+            "arrow_mk_commaPastedCell",
+            "slice_leg_eq",
+            "counit_pasting_eq",
+            "commaFiberedTransport_isWeakCommaCone",
+            "commaFiberedTransport"
           ]
         },
         {
@@ -5004,6 +5037,20 @@
             "SimplicialCotensor",
             "homIso",
             "unit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CotensorRestrictionEquivalence.lean",
+          "decls": [
+            "homIso_restrict",
+            "representableEquivalence_restrict",
+            "representableEquivalence_cotensor_restrict",
+            "trivialFibration_cotensor_restrict",
+            "coherentSourceEvaluation",
+            "coherentSourceEvaluation_homEquiv",
+            "isofibration_coherentSourceEvaluation",
+            "representableEquivalence_coherentSourceEvaluation",
+            "trivialFibration_coherentSourceEvaluation"
           ]
         },
         {
@@ -10266,6 +10313,15 @@
             "hasCardinalLT_simplicialElements_arrows",
             "isCardinalPresentable_of_isKappaSmall",
             "exists_factor_of_isKappaSmall"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialCoconeHomSequentialAnodyne.lean",
+          "decls": [
+            "sequentialStageLabels_naturality",
+            "sequentialSuccessorHomMap",
+            "initialHomLegSequentialComposition",
+            "anodyneExtensions_initialHomCoconeLeg"
           ]
         },
         {
