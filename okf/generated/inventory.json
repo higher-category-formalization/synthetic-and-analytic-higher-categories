@@ -15435,11 +15435,16 @@
     },
     {
       "name": "rzk-lean-core",
-      "rzk_file_count": 1,
+      "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 296,
-      "lean_decl_count": 6889,
+      "lean_file_count": 299,
+      "lean_decl_count": 6913,
       "rzk_files": [
+        {
+          "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
+          "title": "",
+          "decls": []
+        },
         {
           "path": "external/rzk-lean-core/tests/source/project/Client.rzk.md",
           "title": "Imported identity",
@@ -19211,6 +19216,8 @@
             "formAtom",
             "termAtom",
             "joinLevel",
+            "TermEvidence",
+            "bodyTerm",
             "Evidence",
             "synthesize",
             "Claim.formation",
@@ -19317,6 +19324,7 @@
             "ResolvesScope",
             "Claim",
             "Resolves",
+            "lookup",
             "resolveAtom",
             "resolveScope",
             "resolve"
@@ -20007,6 +20015,22 @@
             "pointwiseLE",
             "threshold_total",
             "horizontalInterval"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Semantics/FinalitySection.lean",
+          "decls": [
+            "RootShape",
+            "guarded",
+            "rootShape",
+            "emptyCtx",
+            "extract",
+            "Interpreted",
+            "interpreted",
+            "Result",
+            "run_section",
+            "certify",
+            "certify_eq_run"
           ]
         },
         {
@@ -23582,6 +23606,10 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/semantics/FinalitySection.lean",
+          "decls": []
+        },
+        {
           "path": "external/rzk-lean-core/tests/shape/Semantics.lean",
           "decls": [
             "Ξ",
@@ -23656,6 +23684,21 @@
             "generalized",
             "expectDeclaration",
             "expectError",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/Product.lean",
+          "decls": [
+            "i",
+            "U",
+            "ty",
+            "sum",
+            "productTerm",
+            "expected",
+            "underLambda",
+            "formationControl",
+            "expectProduct",
             "main"
           ]
         },
