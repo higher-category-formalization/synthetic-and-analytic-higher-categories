@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 398,
-      "lean_decl_count": 9136,
+      "lean_file_count": 399,
+      "lean_decl_count": 9165,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -20600,6 +20600,40 @@
             "CheckedBoundedDeclaration",
             "replayDeclaration",
             "boundedDeclarationVerifier"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/CheckedSubstitutionInterchange.lean",
+          "decls": [
+            "CheckedTermSubst.substCube",
+            "Judgment.context_substTerm",
+            "Judgment.context_reindexCube",
+            "Judgment.cubeMapAfterTerm",
+            "Judgment.substTerm_substCube",
+            "Derivable.substTerm_substCube",
+            "TermSubst.lift_reindexCube",
+            "CheckedTermSubst.liftTerm_substCube",
+            "limits",
+            "face",
+            "guard",
+            "base",
+            "source",
+            "argument",
+            "binder",
+            "under",
+            "atOne",
+            "baseTelescope",
+            "baseChecked",
+            "argumentTyping",
+            "checkedSingle",
+            "sourceChecked",
+            "binderTyping",
+            "underBinderBoundary",
+            "endpointFace",
+            "endpointGuard",
+            "endpointArgument",
+            "endpointContext",
+            "endpointJudgment"
           ]
         },
         {
