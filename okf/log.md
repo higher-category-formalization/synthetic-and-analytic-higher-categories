@@ -1137,3 +1137,8 @@ updated: "2026-12-14"
 ## 2026-12-14 — Source applicability and independent review
 
 - Mounted the [Rzk index correction](https://github.com/higher-category-formalization/rzk-formalizations/pull/122) at `086b01d` with the same proof tree. Separated local correctness from source applicability, corrected the selected milestones and linked the [open comparisons](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387).
+
+## 2026-12-14 — First native finality dependency and conditional root section
+
+- Mounted Core `7cd3810`, which includes the installed CLI check of the provisional `product` port matching the first BR-1 raw judgment at `[0]` and height three. [Core #142](https://github.com/higher-category-formalization/rzk-lean-core/pull/142) · [#1373](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1373)
+- Recorded the interpreted root section from the successful 37-entry certificate replay under a supplied sound interpretation, with the explicit FunExt parameter and trusted elaboration retained. [Core #143](https://github.com/higher-category-formalization/rzk-lean-core/pull/143) · [#1372](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1372)
