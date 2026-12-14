@@ -1125,3 +1125,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Ordinal straightening on final faces
 
 - Mounted Book `117605f` for the natural evaluation of the actual ordinal straightening Hom on the literal final-face pullback and the original first-fiber comparison for right fibrations over ordinals. [Book #163](https://github.com/higher-category-formalization/higher-topos-theory/pull/163) · [#1337](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1337)
+
+## 2026-12-14 — First two-file Rzk project check
+
+- Mounted Core `adcb4a9` for the provisional two-file `rzk-check --project` mode, which extracts a literate client and replays its applications of the exact earlier declaration. [Core #141](https://github.com/higher-category-formalization/rzk-lean-core/pull/141) · [#1094](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1094)

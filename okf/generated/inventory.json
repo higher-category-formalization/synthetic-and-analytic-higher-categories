@@ -15388,11 +15388,17 @@
     },
     {
       "name": "rzk-lean-core",
-      "rzk_file_count": 0,
+      "rzk_file_count": 1,
       "rzk_decl_count": 0,
-      "lean_file_count": 291,
-      "lean_decl_count": 6836,
-      "rzk_files": [],
+      "lean_file_count": 296,
+      "lean_decl_count": 6889,
+      "rzk_files": [
+        {
+          "path": "external/rzk-lean-core/tests/source/project/Client.rzk.md",
+          "title": "Imported identity",
+          "decls": []
+        }
+      ],
       "lean_files": [
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplexLiftBound.lean",
@@ -16874,8 +16880,13 @@
         {
           "path": "external/rzk-lean-core/CheckMain.lean",
           "decls": [
+            "badInput",
+            "report",
+            "readModule",
+            "checkProject",
             "checkPath",
             "usage",
+            "run",
             "main"
           ]
         },
@@ -19183,18 +19194,73 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Literate.lean",
+          "decls": [
+            "horizontalSpace",
+            "skipWhile",
+            "FenceInfo",
+            "Fence",
+            "fenceAt",
+            "FenceState",
+            "advance",
+            "mask",
+            "scan",
+            "extractLiterate",
+            "literate",
+            "literate_size"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Parser.lean",
           "decls": [
             "ReadResult",
             "Reader",
             "expected",
-            "mark",
-            "name",
+            "readMark",
+            "readName",
             "expression",
             "binding",
             "bindings",
             "telescope",
+            "parsePrefix",
             "parseTokens"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Project.lean",
+          "decls": [
+            "Failure",
+            "located",
+            "framed",
+            "files",
+            "declaration",
+            "reference",
+            "applyEarlier",
+            "Prepared",
+            "Prepared.dependency",
+            "Prepared.client",
+            "Prepared.submissions",
+            "recordResult",
+            "prepare",
+            "Matches",
+            "Checked",
+            "check",
+            "Checked.sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/ProjectSyntax.lean",
+          "decls": [
+            "Modules",
+            "Modules.source",
+            "Modules.document",
+            "moduleName",
+            "manifest",
+            "Input",
+            "Application",
+            "Application.decl",
+            "application",
+            "Application.resolve"
           ]
         },
         {
@@ -23524,6 +23590,15 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/tests/source/Literate.lean",
+          "decls": [
+            "blank",
+            "expectOutput",
+            "expectError",
+            "main"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/tests/source/Parse.lean",
           "decls": [
             "token",
@@ -23534,6 +23609,15 @@
             "generalized",
             "expectDeclaration",
             "expectError",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/Project.lean",
+          "decls": [
+            "project",
+            "checked",
+            "stale",
             "main"
           ]
         },
