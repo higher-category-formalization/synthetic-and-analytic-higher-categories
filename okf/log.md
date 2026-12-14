@@ -1258,3 +1258,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — One typed β step in the BR-1 method results
 
 - Mounted Core `f98ddba` for standalone G0.9 result checking. The `concat` and `ap` diagnostics match the specialized written method results and fourth arguments at `[0]` and height three. Conversion at the full calls and ordered `ind-path` references remain open. [Core #158](https://github.com/higher-category-formalization/rzk-lean-core/pull/158) · [#1484](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1484)
+
+## 2026-12-14 — Sections of the decoded two-point restriction
+
+- Mounted Core `d93f3d6` for the exact equal-color section criterion at `[0]` and height three. The actual telescope substitution and interpretation comparison remain open. [Core #159](https://github.com/higher-category-formalization/rzk-lean-core/pull/159) · [#1486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1486)

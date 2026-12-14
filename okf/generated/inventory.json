@@ -16130,8 +16130,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 328,
-      "lean_decl_count": 7405,
+      "lean_file_count": 332,
+      "lean_decl_count": 7470,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16231,6 +16231,30 @@
             "coveredSections",
             "coveredSections_precompose",
             "horizontalSections"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DecodedInterval.lean",
+          "decls": [
+            "ambient",
+            "piece",
+            "agree",
+            "boundary",
+            "boundary_left",
+            "boundary_right",
+            "boundaryReedy",
+            "restrictedCode",
+            "restricted",
+            "decode_restricted",
+            "Extension",
+            "underlying",
+            "underlying_forget",
+            "underlying_boundary",
+            "necessary",
+            "constant",
+            "section_iff",
+            "after_substitution",
+            "compare_of_subst"
           ]
         },
         {
@@ -16403,6 +16427,40 @@
           "decls": [
             "«prefix»",
             "decoded_prefix"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/HorizontalEnds.lean",
+          "decls": [
+            "H",
+            "Bit",
+            "Pt",
+            "EmptyContext",
+            "constantSets",
+            "discrete",
+            "inclusion",
+            "ends",
+            "ends_apply",
+            "reflectsVertical",
+            "horizontalSquare",
+            "leftPoint",
+            "rightPoint",
+            "emptyPoint",
+            "left",
+            "right",
+            "overlap",
+            "left_apply",
+            "right_apply",
+            "meet",
+            "cover",
+            "left_ne_right",
+            "vertices_ne",
+            "oneDegree",
+            "edge",
+            "restrict_edge_left",
+            "restrict_edge_right",
+            "point_value",
+            "endpoints"
           ]
         },
         {
@@ -17066,6 +17124,27 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/SelectedBool.lean",
+          "decls": [
+            "pointFiber",
+            "pointDisplay",
+            "family",
+            "small",
+            "code",
+            "decoded",
+            "comparison",
+            "subst_code",
+            "decoded_small",
+            "read",
+            "cartesian_of_eq",
+            "cartesian",
+            "color",
+            "color_comp",
+            "value",
+            "value_read"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/SplitDisplays.lean",
           "decls": [
             "NamedDisplay",
@@ -17251,6 +17330,12 @@
             "rightBoundary",
             "zero",
             "glued"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DecodedInterval.lean",
+          "decls": [
+            "stack"
           ]
         },
         {
