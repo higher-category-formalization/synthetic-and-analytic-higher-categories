@@ -16349,8 +16349,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 346,
-      "lean_decl_count": 7724,
+      "lean_file_count": 347,
+      "lean_decl_count": 7750,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20875,6 +20875,28 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Functions/ContextReplay.lean",
+          "decls": [
+            "clearFP",
+            "closed",
+            "ok",
+            "many",
+            "node",
+            "cons",
+            "Hit",
+            "Cache",
+            "Answer",
+            "lookup",
+            "isContext",
+            "cached",
+            "Answer.cast",
+            "run",
+            "runAll",
+            "check",
+            "agrees"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Functions/Judgment.lean",
           "decls": [
             "Profile",
@@ -20900,10 +20922,12 @@
             "Has.code_formed",
             "LocalFamily",
             "LocalFamily.binder_iff",
+            "atStart",
             "Checks",
             "Checks.functions",
             "Checks.redex_iff",
             "Checks.motive_iff",
+            "Checks.method_iff",
             "Forms.app_iff",
             "Forms.unique"
           ]
@@ -20964,6 +20988,7 @@
             "pathDomain",
             "Inferred.asDomain",
             "familyResult",
+            "inferRefl",
             "inferLocal",
             "form",
             "transportCode",
@@ -20972,7 +20997,10 @@
             "ResultProof",
             "ResultProof.functions",
             "Evidence",
+            "checkMotive",
             "checkResult",
+            "checkMethod",
+            "checkLeaf",
             "synthesize"
           ]
         },
@@ -25606,6 +25634,9 @@
             "checkMethod",
             "checkLift",
             "motiveChecks",
+            "methodSlot",
+            "slotChecks",
+            "contextChecks",
             "main"
           ]
         },
