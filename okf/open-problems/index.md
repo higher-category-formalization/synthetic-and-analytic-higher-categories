@@ -7,7 +7,7 @@ tags:
   - cctt
   - semantics
   - rzk
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 # Open Mathematical & Metatheoretic Problems (Path 2 & Beyond)
@@ -17,6 +17,8 @@ Because `synthetic-and-analytic-higher-categories` adopts **Path 2 (direct CCTT 
 Rather than hiding these behind silent axioms, we track them here as first-class OKF nodes linked directly to the [Bilingual Blueprint](../blueprint/index.md).
 
 ## Which claims depend on these problems?
+
+The [directed type theory coverage map](../blueprint/directed-type-theory.md) separates strict computation, general proof reduction and directed model localization. [Phase II V.6](https://github.com/higher-category-formalization/directed-type-theory/blob/71ea4d7bdad1fb94a9161ef610d7b3c77338e68b/okf/phase2/00-synthesis/synthesis-part5-simultaneous.md) leaves these open. Route a specific gap through [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) and the affected area before treating it as an implementation premise.
 
 Distinguish an open problem in the literature from an outstanding construction in this project. Record the scope of any solution and recheck the consumer against the same model and size bounds. The [source audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) tracks comparisons that can proceed alongside Lean implementation.
 

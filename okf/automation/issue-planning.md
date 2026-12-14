@@ -6,7 +6,7 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
@@ -71,7 +71,7 @@ For a new book or paper, state its endpoint, source, staged prerequisites, targe
 
 ## Maintaining the queue
 
-On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), #31 (first transports), #530 (full Rzk verification), #580 (HTT library reuse) and #1090 (standalone Rzk compiler). Read the latest tracker and work-unit handoffs. Respect explicit pauses until resumed, even if a released unit is labeled `status:ready`.
+On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), #31 (first transports), #530 (full Rzk verification), #580 (HTT library reuse) #1090 (standalone Rzk compiler) and #1587 (directed type theory). Read the latest tracker and work-unit handoffs. Respect explicit pauses until resumed, even if a released unit is labeled `status:ready`.
 
 - For each unfinished milestone in scope, identify the next checkable statement and its consumers. Follow linked Issues and PRs across historical label variants. Reuse one unit for a shared prerequisite.
 - When an active milestone has no matching work, issue the first independent result whose prerequisites are available. If blocked, record the missing premise and follow it upstream. Avoid splitting work to meet a queue quota.
@@ -91,6 +91,13 @@ Start with a statement in [#31](https://github.com/higher-category-formalization
 During shared maintenance use the update-time filter in [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530). Save relevant upstream reports and the affected rule in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705). Once a real input reaches the feature, attach the corresponding cases to its checks. Keep separate assignments for concrete defects, actual blockers or independently useful theorems. Address known unsound acceptance on supported paths immediately. Preserve the original mathematical claim and universe generality. Legacy compatibility and diagnostic parity are outside scope.
 
 Follow [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) through full rule coverage alongside [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). At the coverage review, record which rule rejects each relevant negative example and which nearby positive case still works. An unsupported in-scope feature stays open. After the first transports, continue through checked elaboration, joint model validity and replay of the mathematical ports of both libraries.
+
+### Directed type theory revisions
+
+1. Read [the coverage map](../blueprint/directed-type-theory.md) and the relevant area under [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587). Reuse open units and mounted declarations by exact statement. Add the DTT row and consuming Issue to an existing unit or its handoff. For a new unit start with `Part of #1587 · #1589` using the actual area number, then any other direct parents. Apply the standard issue template. Keep research-only targets as checklist rows until their statements are public and reviewed.
+2. Route a changed claim to Lane D for an independent source comparison. Name the model, judgmental versus coherent laws, size, quantifier scope and map on competitors. Separate a true special case from the target theorem. A negative audit records an obstruction and the next repair. Require independent review and Lane E integration before releasing a Lean unit relying on that claim. Independently established prerequisites can proceed. Retain the [#1561](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561) hold on opening Phase I §§4–8 Lean units until its independent pass and integration. [#1563](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1563) coordinates shared results.
+3. When a specification changes, trace its consumers transitively. Recheck strict computation against conversion and normalization, checking against soundness, and interpretation against applications, extraction and model localization. A changed transfer signature need not invalidate an independent split construction. Track the exact dependency and reason. Uncheck affected coverage and mark revalidation required. Preserve prior pins, proofs, closed historical work and current leases. Reuse an open unit or create a bounded migration for a changed statement.
+4. After independent review of the new revision, Lane E verifies the actual declaration at the mounted commit and links its evidence to the row. Revalidate prerequisites before their consumers. Check the area on [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) only after all required rows are satisfied. Reconcile the first missing step for [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Never auto-close a policy tracker.
 
 ## Worked routing decisions
 

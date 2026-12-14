@@ -23,7 +23,8 @@ def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
 
 
 def read(opened=(), closed=(), comments=()):
-    trackers = {29: "- [x] **HA-W1**", 30: "- [ ] **HTT-R3**\n  - [ ] #69",
+    trackers = {1587: "- [ ] **DTT I** #1589 — Strict\n- [x] **DTT II** #1590 — Checking",
+                29: "- [x] **HA-W1**", 30: "- [ ] **HTT-R3**\n  - [ ] #69",
                 31: "- [ ] **BR-1**", 530: "- [ ] **General**\n## Linked work\n- [ ] #69",
                 580: "1. [ ] **Port**",
                 1090: "- [ ] **Source input.**\n- [x] **CLI.**\n## Linked work\n- [ ] #1091"}
@@ -38,6 +39,14 @@ def read(opened=(), closed=(), comments=()):
 
 
 class QueueTest(unittest.TestCase):
+    def test_dtt_units_and_area_evidence(self):
+        guard = dict(unit(1604, "core"), body="Part of #1587 · #1589 · #530")
+        audit = dict(unit(1595, "blueprint"), body="Part of #1587 · #1589\nCompare #530")
+        groups = read([guard, audit, unit(1561, "blueprint")])["projects"]
+        self.assertEqual(groups["1587"]["progress"], "1/2 areas checked")
+        self.assertEqual(groups["1587"]["ready"], [1561, 1595, 1604])
+        self.assertEqual(groups["530"]["ready"], [1604])
+
     def test_tracker_rows_stay_short_and_details_keep_every_issue(self):
         snap = read([unit(n) for n in range(2000, 2020)])
         page = "\n".join(queue.render(snap))

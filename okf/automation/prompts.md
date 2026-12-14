@@ -9,7 +9,7 @@ tags:
   - orchestrator
   - adversarial-review
   - book-proposals
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 # Copy-Paste LLM Prompts
@@ -33,6 +33,7 @@ Use §1 for implementation and engineering, §4 for a fresh independent review, 
 Use this launcher for any production lane. Optionally supply a Hub issue number or lane. Sections 4 and 5 are separate responsibilities. Sections 6 and 7 are on demand. Keep the existing Dot section numbers for scheduled runs.
 
 ```text
+For directed type theory identify the DTT row under #1587, source revision, immediate premises and exact consumer before claiming. Follow okf/automation/issue-planning.md (Directed type theory revisions).
 Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. When checking sources, follow the research vault guidance in AGENTS.md if you have access. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Lane E and planning. For Track 05 work on the next executable step or mathematical proof for a named result. State the exact link between the working code and its proof, including any gap. For every mathematical target compare the source binders and conclusion before coding. Trace the first missing premise and its consumers. Request an early independent check before downstream work relies on a new rule or shared definition. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
 ```
 
@@ -45,6 +46,7 @@ For a PR-only assignment stop at review handoff. For repeated runs, recheck the 
 Replace `<REPO>#<PR>` with the target repository and pull request number:
 
 ```text
+For DTT rows distinguish the exact statement proved from its applicability to the pinned paper and downstream proof. Follow okf/automation/issue-planning.md (Directed type theory revisions).
 Read okf/automation/adversarial-review.md and okf/automation/verification-gates.md, then perform an independent Adversarial Statement-Fidelity Review of PR `<REPO>#<PR>`. Reconstruct the target from the original source or versioned specification. Inspect the actual diff, transitively unfold definitions used in every exported theorem, and run all five mandatory attacks (vacuity and non-trivial witness check, source hypothesis fidelity against HTT/HA/Kerodon/Rzk, conclusion strength and stub detection, zero sorry / `#print axioms` / `RzkCore` Mathlib-free purity, and external prior-art license/provenance audit). Start with only the source hypotheses. Check modal binders, universes, coherent choices, model laws and every direction needed. Trace open problems through imported dependencies. Report local correctness separately from Source-faithful, Conditional or Unverified. Link the missing step and consumer. Post the structured review with the head SHA. For Lane C repository work, give `PASS` or `CHANGES_REQUESTED` for your role under §4. The coordinator sets the Hub review label from all required reports. Elsewhere update the label for your verdict, using `ESCALATE_TO_HUMAN` only under §5.
 ```
 
@@ -53,6 +55,7 @@ Read okf/automation/adversarial-review.md and okf/automation/verification-gates.
 ## 5. Lane E Integrator (Serial Hub Sync)
 
 ```text
+For DTT revisions trace affected consumers, preserve historical evidence and update current coverage only after revalidation. Follow okf/automation/issue-planning.md (Directed type theory revisions).
 Read AGENTS.md and follow okf/automation/parallel-workflow.md §4. Acquire the Hub-wide serial integration role for eligible handoffs. Check independent reviews, including Lane C §4 reports. Match the source judgment to the exact scope before counting a result or closing an Issue. Start from latest Hub main, integrate reviewed merges or Blueprint decisions, refresh inventory, verify OKF and merge through a Hub PR. Reconcile completed work units, reassess direct dependents and release the lease. Return to assignment selection in continuous mode.
 ```
 
