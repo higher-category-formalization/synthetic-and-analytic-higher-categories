@@ -16758,8 +16758,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 380,
-      "lean_decl_count": 8542,
+      "lean_file_count": 382,
+      "lean_decl_count": 8588,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17102,6 +17102,44 @@
             "evaluate",
             "evaluate_at",
             "nonconstant"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectFormation.lean",
+          "decls": [
+            "Form",
+            "evaluate",
+            "basic_eval",
+            "extend_slots",
+            "Form.scope",
+            "Form.erase",
+            "Form.compute",
+            "Form.codeLift",
+            "Moves",
+            "moves_assignment",
+            "Moves.renaming",
+            "Moves.basic",
+            "Moves.lift",
+            "Form.substitute",
+            "Form.natural",
+            "Telescope",
+            "telescope",
+            "model",
+            "Telescope.checked",
+            "Form.weakening",
+            "Declarations",
+            "Declarations.extend",
+            "Telescope.compute",
+            "Telescope.ready",
+            "variable_form",
+            "Form.classify",
+            "Form.sound",
+            "Telescope.variable_valid",
+            "Moves.lift_id",
+            "Telescope.change",
+            "Form.classify_natural",
+            "telescope_initial",
+            "Form.fitted"
           ]
         },
         {
@@ -18949,6 +18987,24 @@
         {
           "path": "external/rzk-lean-core/Bridge/tests/DirectApplication.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectFormation.lean",
+          "decls": [
+            "base",
+            "universe_form",
+            "generic_form",
+            "sum_form",
+            "nested",
+            "lvl",
+            "nested_form",
+            "missing",
+            "γ",
+            "replace",
+            "arrow",
+            "fitted",
+            "stack"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/tests/DirectInterval.lean",
