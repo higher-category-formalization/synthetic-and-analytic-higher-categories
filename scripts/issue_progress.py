@@ -23,8 +23,8 @@ FOCUS = {
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Reedy model soundness (#696, #703)",
-    580: "Reuse Lean foundations in HTT straightening (#1111)",
-    1090: "Check local reflexivity (#1465)",
+    580: "Prove right-fibration equivalence criteria (#1483)",
+    1090: "Check typed method-result conversion (#1484)",
 }
 
 
