@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T22:48:02+00:00",
+  "as_of": "2026-12-14T23:54:53+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -19,17 +19,17 @@
     },
     "core": {
       "ready": 0,
-      "claimed": 2,
+      "claimed": 0,
       "in-review": 1,
       "blocked": 14,
-      "day": 47,
-      "week": 129
+      "day": 49,
+      "week": 131
     },
     "blueprint": {
-      "ready": 3,
+      "ready": 4,
       "claimed": 0,
       "in-review": 0,
-      "blocked": 8,
+      "blocked": 7,
       "day": 16,
       "week": 32
     },
@@ -99,10 +99,7 @@
       "ready": [
         1561
       ],
-      "claimed": [
-        1616,
-        1617
-      ],
+      "claimed": [],
       "in-review": [
         1560
       ],
@@ -152,15 +149,13 @@
       "ready": [
         1561,
         1595,
+        1596,
         1597,
         1609,
         1610,
         1611
       ],
-      "claimed": [
-        1616,
-        1617
-      ],
+      "claimed": [],
       "in-review": [
         1560,
         1607,
@@ -168,7 +163,6 @@
       ],
       "blocked": [
         1563,
-        1596,
         1598,
         1599,
         1600,
