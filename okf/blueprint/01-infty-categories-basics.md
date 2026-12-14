@@ -861,6 +861,17 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachmentEmptyIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialAttachmentUnivIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean::partialTransition_isPushout_insert
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::cellIndexLinearOrder
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::cellIndexWellFoundedLT
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_map
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_isColimit
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagram_isPushout_succ
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::partialBase_comp_wellOrderedDiagramTopIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::partialCell_comp_wellOrderedDiagramTopIso
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedDiagramBotIso_inv
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedCocone_isColimit
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean::wellOrderedComposition
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1138,7 +1149,9 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 
 [Lean #668](https://github.com/higher-category-formalization/lean-formalizations/pull/668) computes the actual limit-stage ordered Hom for [#1452](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1452). In a small well-order-continuous diagram with natural constant labels, the ordinary colimit of the earlier ordered Homs is the ordered Hom at the actual limit-stage object. Its legs are the original enriched maps with the two endpoint identifications. The ordered Hom diagram is therefore well-order-continuous. Given an ambient colimiting cocone for the whole diagram and ordinary Kan anodyneness of the original successor Homs, the literal first enriched Hom leg exhibits an ordinary simplicial transfinite composition and is ordinary anodyne.
 
-[Lean #671](https://github.com/higher-category-formalization/lean-formalizations/pull/671) constructs the partial attachments of a specified original family of cells for [#1466](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1466). Each subset uses the original attaching maps, and the maps of the diagram preserve the original base leg and each selected original cell map. Inserting one missing original cell gives the actual pushout of its given generating map along its original attaching map into the previous partial stage. The empty stage compares to the original base and the full stage compares to the original simultaneous attachment on the base and all original cell legs. Applicability to complete HTT Lemma 2.2.5.2 is **Conditional**. The well-ordered assembly of the actual partial stages, the ordinary-anodyne successor Homs and the marked geometric comparisons remain tracked in [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+[Lean #671](https://github.com/higher-category-formalization/lean-formalizations/pull/671) constructs the partial attachments of a specified original family of cells for [#1466](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1466). Each subset uses the original attaching maps, and the maps of the diagram preserve the original base leg and each selected original cell map. Inserting one missing original cell gives the actual pushout of its given generating map along its original attaching map into the previous partial stage. The empty stage compares to the original base and the full stage compares to the original simultaneous attachment on the base and all original cell legs.
+
+[Lean #675](https://github.com/higher-category-formalization/lean-formalizations/pull/675) assembles these stages into an actual well-ordered transfinite refinement for [#1480](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1480). A well-order on the original indices with a terminal stage adjoined selects exactly the cells strictly before each stage. At every genuine limit, the original earlier stages and inclusion maps give a colimit cocone at the actual partial stage. Each nonterminal successor is the pushout of its original generating map along its original attaching map into the earlier stage. The bottom and top comparisons recover the supplied simultaneous attachment and each original cell leg. Applicability to complete HTT Lemma 2.2.5.2 is **Conditional**. Ordinary Kan anodyneness on the actual realized ordered Homs of the full family and the marked geometric comparisons remain tracked in [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 

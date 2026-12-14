@@ -3502,8 +3502,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 598,
-      "lean_decl_count": 5888,
+      "lean_file_count": 601,
+      "lean_decl_count": 5943,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5216,6 +5216,32 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaRepresentation.lean",
+          "decls": [
+            "commaSlice",
+            "leftRepresentation",
+            "rightRepresentation",
+            "leftRepresentationProjection",
+            "rightRepresentationProjection",
+            "leftRepresentationProjection_eq_prod_lift",
+            "rightRepresentationProjection_eq_prod_lift",
+            "leftRepresentationCell",
+            "rightRepresentationCell",
+            "CommaLeftRepresentedBy",
+            "CommaRightRepresentedBy",
+            "CommaLeftRepresentable",
+            "CommaRightRepresentable",
+            "commaLeftRepresentedBy_self",
+            "commaRightRepresentedBy_self",
+            "compBicategoryEquivalence",
+            "nonemptyEquivalence_iff_of_equivalence",
+            "commaLeftRepresentedBy_iff_of_fiberedEquivalence",
+            "commaRightRepresentedBy_iff_of_fiberedEquivalence",
+            "commaLeftRepresentable_iff_of_fiberedEquivalence",
+            "commaRightRepresentable_iff_of_fiberedEquivalence"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaWeakUniversalProperty.lean",
           "decls": [
             "comma_pasting_factorization",
@@ -6060,6 +6086,25 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaMap.lean",
+          "decls": [
+            "whiskerLeft_rightFactor",
+            "arrow_mk_whiskerLeft_rightFactor",
+            "arrow_mk_rightFactor_congr",
+            "arrow_mk_commaPastedCell",
+            "rightLiftingCommaCell",
+            "rightLiftingCommaCell_eq",
+            "rightLiftingCommaMap",
+            "rightLiftingCommaMap_pastedCell",
+            "rightLiftingCommaMap_whisker",
+            "rightLiftingCommaSliceHom",
+            "rightLiftingCommaSliceHom_left",
+            "rightLiftingCommaMapComp",
+            "rightLiftingCommaMapComp_pastedCell_of_realization",
+            "rightLiftingCommaMapComp_pastedCell"
           ]
         },
         {
@@ -12356,6 +12401,31 @@
             "walkingIdempotentCocone",
             "idempotentEdge",
             "identityEdge"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/WellOrderedCellAttachments.lean",
+          "decls": [
+            "cellIndexLinearOrder",
+            "cellIndexWellFoundedLT",
+            "cellsBefore",
+            "cellsBefore_top",
+            "cellsBefore_bot",
+            "coe_mem_cellsBefore_succ",
+            "cellsBefore_succ",
+            "wellOrderedDiagram",
+            "wellOrderedDiagram_map",
+            "wellOrderedDiagram_isColimit",
+            "wellOrderedDiagram_isPushout_succ",
+            "wellOrderedDiagramTopIso",
+            "partialBase_comp_wellOrderedDiagramTopIso",
+            "partialCell_comp_wellOrderedDiagramTopIso",
+            "wellOrderedDiagramBotIso",
+            "wellOrderedDiagramBotIso_inv",
+            "wellOrderedCocone",
+            "wellOrderedCocone_ι_app",
+            "wellOrderedCocone_isColimit",
+            "wellOrderedComposition"
           ]
         },
         {
