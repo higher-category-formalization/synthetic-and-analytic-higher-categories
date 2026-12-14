@@ -1286,3 +1286,4 @@ updated: "2026-12-14"
 ## 2026-12-14 — Book foundation pin for the marked straightening comparisons
 
 - Mounted Book `4acca68` with its verified foundation dependency for the actual marked straightening comparisons. [Book #173](https://github.com/higher-category-formalization/higher-topos-theory/pull/173) · [#1516](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1516)
+- Mounted Core `3f5bdc7` for G0.12 exact dependent endpoint and path applications after the checked method at `[0]` and height three. Both local `ind-path` calls retain the unreduced result. Return conversion and ordered references remain open. [Core #169](https://github.com/higher-category-formalization/rzk-lean-core/pull/169) · [#1525](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1525)

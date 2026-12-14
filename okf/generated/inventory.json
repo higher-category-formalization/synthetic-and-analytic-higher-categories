@@ -16350,7 +16350,7 @@
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
       "lean_file_count": 347,
-      "lean_decl_count": 7750,
+      "lean_decl_count": 7757,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20928,6 +20928,10 @@
             "Checks.redex_iff",
             "Checks.motive_iff",
             "Checks.method_iff",
+            "Continued",
+            "Continued.compatible",
+            "BodyChecks",
+            "BodyChecks.functions",
             "Forms.app_iff",
             "Forms.unique"
           ]
@@ -20999,7 +21003,9 @@
             "Evidence",
             "checkMotive",
             "checkResult",
+            "Call",
             "checkMethod",
+            "continueCall",
             "checkLeaf",
             "synthesize"
           ]
@@ -25637,6 +25643,7 @@
             "methodSlot",
             "slotChecks",
             "contextChecks",
+            "callChecks",
             "main"
           ]
         },
