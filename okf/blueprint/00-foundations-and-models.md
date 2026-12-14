@@ -492,6 +492,8 @@ Establishes the model-theoretic and synthetic foundations shared across HTT and 
 4. **$\infty$-Cosmoi (Riehl–Verity, *Elements of $\infty$-Category Theory*)**: Model-independent 2-categorical interface usable inside Lean to share proofs across Quasicategories and CSS.
 5. **Synthetic Foundations (sHoTT / RSTT / Triangulated)**: Segal types, Rezk types, discrete types, and simpliciality localization (`simp-monad`).
 
+For covariant Yoneda, the organizational sHoTT pin `76c5b0c` retains the `09-yoneda` module and manifest from `8c50995`. The reviewed comparison is **Source-faithful** to Riehl–Shulman v5 Theorem 9.1 for the synthetic statement and operations. Segalness supplies a contractible sum of a composite and its triangle. Covariance supplies a contractible sum of the target and the lift with specified starting value. Rezk completeness adds a separate equivalence from equality to isomorphism. The organizational assumptions and dependencies belong to this corpus. Carry separate import, assumption and universe records for the vendored sHoTT revision. [#1406 reviewed comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1406#issuecomment-7688312072) · [Current organizational declaration](https://github.com/higher-category-formalization/rzk-shott/blob/76c5b0cbd3e708e7d65eddeaaaee31a09c0332ae/src/simplicial-hott/09-yoneda.rzk.md#L198-L209) · [#714](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714)
+
 ## Bilingual Correspondence
 
 | Concept | Synthetic (Rzk) | Analytic (Lean 4) | Model | Hypotheses / Notes |
