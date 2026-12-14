@@ -1186,3 +1186,5 @@ updated: "2026-12-14"
 ## 2026-12-14 — Sequential anodyne stability for original ordered Homs
 
 - Mounted Lean `06290e1` for ordinary-anodyne original first Hom legs of natural-number ambient colimits under the original successor Hom hypotheses. [Lean #662](https://github.com/higher-category-formalization/lean-formalizations/pull/662) · [#1433](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1433)
+
+- Mounted Book `fcd5d31` for the actual enriched straightening adjunction, its strict Q-singular fiber and canonical Kan comparison in Remark 2.2.2.11. [Book #166](https://github.com/higher-category-formalization/higher-topos-theory/pull/166) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/166#pullrequestreview-6325580483) · [#1422](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1422)
