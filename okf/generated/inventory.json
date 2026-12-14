@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 391,
-      "lean_decl_count": 8859,
+      "lean_file_count": 392,
+      "lean_decl_count": 8900,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17234,6 +17234,50 @@
             "representative",
             "along",
             "Comparison.tests"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectExtension.lean",
+          "decls": [
+            "weak",
+            "extended",
+            "castVar",
+            "subst",
+            "erase",
+            "P",
+            "full",
+            "onFace",
+            "drop",
+            "inc",
+            "project",
+            "square",
+            "value",
+            "read_value",
+            "compute",
+            "face_entry",
+            "Chart",
+            "original",
+            "limited",
+            "ambient",
+            "restricted",
+            "forget",
+            "type",
+            "hom",
+            "apply",
+            "prescribed",
+            "term",
+            "ops",
+            "read_type",
+            "read_cast",
+            "not_cast",
+            "program",
+            "selected",
+            "read_slot",
+            "weakened",
+            "boundary_valid",
+            "premises",
+            "sound",
+            "cast_natural"
           ]
         },
         {
@@ -19408,7 +19452,9 @@
             "rule",
             "paste",
             "restricted",
-            "covered"
+            "covered",
+            "δ",
+            "test_cast"
           ]
         },
         {
