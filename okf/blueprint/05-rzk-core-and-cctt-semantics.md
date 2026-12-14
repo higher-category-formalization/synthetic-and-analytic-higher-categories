@@ -49,6 +49,7 @@ lean_refs:
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalIdentity.lean::ordinalIdentityTypes
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalIdentity.lean::decode_idName
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalBasedJ.lean::ordinalBasedElimination
+  - external/rzk-lean-core/Bridge/RzkBridge/DirectUniverses.lean::Initial.sound
   - external/rzk-lean-core/RzkCore/Universe.lean::Level
   - external/rzk-lean-core/RzkCore/Universe.lean::LevelConstraint.check_sound
   - external/rzk-lean-core/RzkCore/Cube.lean::CubeTyping
@@ -595,6 +596,8 @@ Both sketches require checked specialization or reindexing into the caller's exa
 ### Source-to-model boundary
 
 Read each implication separately. A proof at one stage may take the next stage's input as a hypothesis.
+
+**Direct interpretation of bounded ordinary universes.** With one level valuation and finite height, a chosen ordinal hierarchy at that height and a horizontal base assignment, `Direct.Initial.sound` derives the raw Core judgment and `PartialInterpretation.Valid` for the supported context, variable, universe formation, membership and lift rules. It requires a checked telescope and scoped faces. Actual projection computes lookup and the shifted annotation. Codes identified by their decoded table give cumulative values that respect arbitrary semantic pullback, including over bases with no cells. The ordinary Boolean test distinguishes opposite values after substitution. **Source-faithful** for this bounded ordinary slice of [Integrated §3](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/00-program/integrated.md#3-judgments-and-their-simultaneous-interpretation). Dependent Π and Σ, horizontal restriction formation, gluing and forgetting with mixed-boundary tests, and joint induction with general raw substitution remain open in [#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560). Full soundness and transfer remain open. [Core #180 and both reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/180#issuecomment-7707695585)
 
 | Evidence | Exact remaining obligation |
 | --- | --- |
