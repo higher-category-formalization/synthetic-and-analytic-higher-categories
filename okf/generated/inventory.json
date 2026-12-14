@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 405,
-      "lean_decl_count": 9374,
+      "lean_file_count": 406,
+      "lean_decl_count": 9406,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -21784,6 +21784,43 @@
             "Valid.covered",
             "checkFace",
             "verify"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkCore/ModalComparisonCompleteness.lean",
+          "decls": [
+            "Telescope.Formed",
+            "build_iff_formed",
+            "Step.computed",
+            "step_iff",
+            "Comparison.verified",
+            "verify_iff_comparison",
+            "verify_subst",
+            "boxedUnit",
+            "boxAt",
+            "motive",
+            "branch",
+            "redex",
+            "reduct",
+            "result",
+            "pointTel",
+            "proofAnnotation",
+            "targetTel",
+            "targetCtx",
+            "sourceTel",
+            "targetBuilt",
+            "sourceBuilt",
+            "replacementTyped",
+            "sourceAccepted",
+            "inaccessibleTel",
+            "dependentFamily",
+            "stored",
+            "storedType",
+            "dependentPair",
+            "projectedType",
+            "constantFamily",
+            "constantPair",
+            "product"
           ]
         },
         {
