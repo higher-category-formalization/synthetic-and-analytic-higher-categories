@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 170,
-      "lean_decl_count": 2362,
+      "lean_file_count": 171,
+      "lean_decl_count": 2395,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1915,6 +1915,44 @@
             "coherentNerveRightMappingIsoOfObjects",
             "coherentNerveRightMappingComposite_geometricWeakEquivalence",
             "coherentNerveCounit_geometricWeakEquivalence_iff_rightMappingComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentPresheafCorrespondence.lean",
+          "decls": [
+            "SimplicialPresheaf",
+            "value",
+            "evaluation",
+            "action",
+            "evaluation_id",
+            "action_id",
+            "evaluation_comp",
+            "action_comp",
+            "Transformation",
+            "mapValue",
+            "action_naturality",
+            "Correspondence",
+            "old",
+            "apex",
+            "hom",
+            "composition",
+            "emptyHom_elim",
+            "asSCat",
+            "inclusion",
+            "forwardHomIso",
+            "forwardHom_action",
+            "reverseHomIsInitial",
+            "apexHomIsTerminal",
+            "map",
+            "inclusion_map",
+            "map_apex",
+            "map_forwardHom",
+            "unstraightening",
+            "unstraighteningFiber",
+            "unstraighteningFiberIso",
+            "unstraighteningFiberComparison",
+            "unstraighteningFiberComparison_comp_iso",
+            "unstraighteningFiberComparison_homotopyInverse"
           ]
         },
         {

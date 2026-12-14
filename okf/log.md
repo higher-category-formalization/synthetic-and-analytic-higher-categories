@@ -1163,3 +1163,5 @@ updated: "2026-12-14"
 
 - Adopted G0.1 for the explicit ordinary and two-file project profile, with independent correspondence required for every successful check. [#1102 reviewed decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102#issuecomment-7688500843)
 - Recorded the synthetic covariant Yoneda comparison at organizational sHoTT `76c5b0c`, with the stratified port and concrete CSS comparison still open. [#1406 reviewed audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1406#issuecomment-7688312072)
+
+- Mounted Book `6db2ae5` for the one-apex simplicial presheaf correspondence, its actual enriched action and transformation maps, and the strict fiber and canonical Kan comparison of its coherent-slice representer. [Book #165](https://github.com/higher-category-formalization/higher-topos-theory/pull/165) · [#1411](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1411)
