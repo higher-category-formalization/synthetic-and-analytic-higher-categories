@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 389,
-      "lean_decl_count": 8806,
+      "lean_file_count": 391,
+      "lean_decl_count": 8859,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17394,6 +17394,48 @@
             "action",
             "tests",
             "formation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectRestriction.lean",
+          "decls": [
+            "P",
+            "Cut",
+            "Faces",
+            "Cut.trace",
+            "Cut.reedy",
+            "Cut.table",
+            "Cut.forget",
+            "Cut.boundary",
+            "Output",
+            "Cut.output",
+            "boundary",
+            "build",
+            "model",
+            "built",
+            "Prescription",
+            "Prescription.compute",
+            "keep",
+            "Rule",
+            "Rule.compute",
+            "Rule.sound",
+            "Cut.pull_reedy",
+            "Cut.natural",
+            "pair_over",
+            "Cut.value",
+            "Cut.pull_trace",
+            "Cut.value_pack",
+            "Output.reindex",
+            "packed",
+            "same_boundary",
+            "Cut.output_reindex",
+            "Compatible",
+            "from_run",
+            "Prescription.action",
+            "subst_boundary",
+            "Rule.action",
+            "retain",
+            "lifted"
           ]
         },
         {
@@ -19346,6 +19388,27 @@
             "admissible",
             "pointed_typed",
             "missing"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectRestriction.lean",
+          "decls": [
+            "Γ",
+            "base",
+            "hints",
+            "root",
+            "assumed",
+            "total",
+            "atlas",
+            "whole",
+            "faces",
+            "R",
+            "one",
+            "univ",
+            "rule",
+            "paste",
+            "restricted",
+            "covered"
           ]
         },
         {
