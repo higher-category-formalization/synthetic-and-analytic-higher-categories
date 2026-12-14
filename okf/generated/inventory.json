@@ -16205,8 +16205,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 332,
-      "lean_decl_count": 7470,
+      "lean_file_count": 334,
+      "lean_decl_count": 7516,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16586,6 +16586,54 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalTelescope.lean",
+          "decls": [
+            "reindex_transport",
+            "generic_pair",
+            "weaken",
+            "universeTy",
+            "overCode",
+            "dropCode",
+            "genericCode",
+            "firstTy",
+            "overFirst",
+            "dropFirst",
+            "secondTy",
+            "context",
+            "dropSecond",
+            "toCode",
+            "interval",
+            "withCode",
+            "code_proj",
+            "code_beta",
+            "first_eq",
+            "withFirst",
+            "first_proj",
+            "second_eq",
+            "assign",
+            "second_proj",
+            "toCode_assign",
+            "interval_assign",
+            "lookupCode",
+            "lookupCode_assign",
+            "lookupTy",
+            "decode_lookup",
+            "lookupTy_assign",
+            "older",
+            "newest",
+            "older_assign",
+            "newest_assign",
+            "lookupCode_test",
+            "lookupTy_test",
+            "term_test",
+            "read_transport",
+            "read_value",
+            "value_test",
+            "older_test",
+            "newest_test"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/LowerCoherence.lean",
@@ -17596,6 +17644,14 @@
             "boundary",
             "constHorizontal",
             "j"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalTelescope.lean",
+          "decls": [
+            "stack",
+            "observe",
+            "observe_pair"
           ]
         },
         {
