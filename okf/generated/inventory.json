@@ -16578,11 +16578,21 @@
     },
     {
       "name": "rzk-lean-core",
-      "rzk_file_count": 2,
+      "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 351,
-      "lean_decl_count": 7831,
+      "lean_file_count": 355,
+      "lean_decl_count": 7875,
       "rzk_files": [
+        {
+          "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
+          "title": "",
+          "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/finality/Concat.rzk.md",
+          "title": "",
+          "decls": []
+        },
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
           "title": "",
@@ -21095,6 +21105,7 @@
             "ProfileTyped",
             "ProfileChecked",
             "requireOK",
+            "checkDefinition",
             "checkProfile",
             "checkProfile_sound",
             "Typed",
@@ -21260,6 +21271,60 @@
             "parseProfile_sound",
             "parse",
             "parse_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/PathProject.lean",
+          "decls": [
+            "headName",
+            "callee",
+            "ResolvesImport",
+            "requireAt",
+            "resolveImport",
+            "Texts",
+            "decode",
+            "snapshot",
+            "revision",
+            "dependency",
+            "consumer",
+            "files",
+            "Slot",
+            "before",
+            "outer",
+            "after",
+            "beta",
+            "isHead",
+            "usesSlot",
+            "declaration",
+            "Sources",
+            "dependency",
+            "prefixInput",
+            "consumer",
+            "readSources",
+            "Matches",
+            "Reports",
+            "Checked",
+            "check"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/PathProjectProof.lean",
+          "decls": [
+            "Typed",
+            "Checked.replayed",
+            "dependency_eq",
+            "check_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/PathSyntax.lean",
+          "decls": [
+            "Header",
+            "Import",
+            "ClientSource",
+            "readHeader",
+            "Client",
+            "checkClient"
           ]
         },
         {
@@ -25983,6 +26048,15 @@
             "generalized",
             "expectDeclaration",
             "expectError",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/PathsProject.lean",
+          "decls": [
+            "project",
+            "checked",
+            "stale",
             "main"
           ]
         },
