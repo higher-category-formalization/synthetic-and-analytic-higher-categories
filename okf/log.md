@@ -1113,3 +1113,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — First bounded source checker
 
 - Mounted Core `1c6e81f` for resolution of the provisional J0.1 identity file and kernel replay of the exact formation and typing judgments at a supplied level value and height. [Core #139](https://github.com/higher-category-formalization/rzk-lean-core/pull/139) · [#1092](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1092)
+
+## 2026-12-14 — Sifted colimits of fixed-object simplicial enrichments
+
+- Mounted Lean `e09cf5c` for fixed-object colimits of simplicial enrichments, with their original Hom legs and pointwise colimit mediators. [Lean #646](https://github.com/higher-category-formalization/lean-formalizations/pull/646) · [#1378](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1378)
