@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 398,
-      "lean_decl_count": 9097,
+      "lean_decl_count": 9136,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17613,7 +17613,45 @@
             "atPoint",
             "sound",
             "interval",
-            "pointed"
+            "pointed",
+            "resolve",
+            "prefer",
+            "extra",
+            "read",
+            "model",
+            "keep",
+            "preserve",
+            "resolved",
+            "missing",
+            "compute",
+            "pi_read",
+            "sigma_read",
+            "atEdge",
+            "preferTest",
+            "test",
+            "atEdge_natural",
+            "natural",
+            "Joined",
+            "Absent",
+            "Form",
+            "shared",
+            "unpack",
+            "domain",
+            "body",
+            "Form.valid",
+            "Form.sound",
+            "old",
+            "restriction",
+            "atPrefix",
+            "joinInterval",
+            "after",
+            "missingPi",
+            "missingSigma",
+            "product",
+            "sum",
+            "afterRead",
+            "productRead",
+            "sumRead"
           ]
         },
         {
@@ -19656,7 +19694,8 @@
           "decls": [
             "action",
             "onPoints",
-            "wrong"
+            "wrong",
+            "wrongFamily"
           ]
         },
         {
