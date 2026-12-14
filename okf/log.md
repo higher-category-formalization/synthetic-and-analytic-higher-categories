@@ -1232,3 +1232,7 @@ updated: "2026-12-14"
 - Mounted Core `daaed35` for standalone G0.5 local reflexivity. The diagnostic checks all six Π and λ annotations of `ind-path` at `[0]` and height three, including the method, with the full declaration remaining in #1470. [Core #154](https://github.com/higher-category-formalization/rzk-lean-core/pull/154) · [#1465](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1465)
 
 - Mounted Book `18a71de` for the right fibration of actual pointwise Kan unstraightening. [Book #168](https://github.com/higher-category-formalization/higher-topos-theory/pull/168) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/168#pullrequestreview-6326605528) · [#1463](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1463)
+
+## 2026-12-14 — Partial cell attachments and their single-cell pushouts
+
+- Mounted Lean `ffb4a11` for the actual partial stages of a given simultaneous family and its original one-cell transitions. [Lean #671](https://github.com/higher-category-formalization/lean-formalizations/pull/671) · [#1466](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1466)
