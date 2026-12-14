@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 382,
-      "lean_decl_count": 8588,
+      "lean_file_count": 384,
+      "lean_decl_count": 8645,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17373,6 +17373,51 @@
             "slot_bound",
             "get_id",
             "Assignment.comp"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectTerms.lean",
+          "decls": [
+            "Admissible",
+            "instantiate",
+            "Hints",
+            "prodOp",
+            "sumOp",
+            "Family",
+            "binder",
+            "run",
+            "model",
+            "binding",
+            "Typing",
+            "Typing.erase",
+            "Computes",
+            "Computes.denotes",
+            "Computes.atType",
+            "run_lam",
+            "run_app",
+            "run_pair",
+            "run_fst",
+            "run_snd",
+            "pi_eval",
+            "sigma_eval",
+            "Typing.compute",
+            "Computes.valid",
+            "Typing.sound",
+            "P",
+            "same",
+            "pull_lam",
+            "pull_pair",
+            "pull_app",
+            "pull_fst",
+            "pull_snd",
+            "func_input",
+            "sum_input",
+            "align",
+            "fix_zero",
+            "Typing.natural",
+            "Typing.tests",
+            "code_agrees",
+            "formation"
           ]
         },
         {
@@ -19138,6 +19183,28 @@
             "source",
             "target",
             "fits"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectTerms.lean",
+          "decls": [
+            "base",
+            "one",
+            "low",
+            "family",
+            "poly",
+            "specialized",
+            "applied",
+            "pair",
+            "hints",
+            "univ_form",
+            "code",
+            "tel",
+            "typed_x",
+            "typed_y",
+            "applied_typing",
+            "pair_typing",
+            "wrong"
           ]
         },
         {
