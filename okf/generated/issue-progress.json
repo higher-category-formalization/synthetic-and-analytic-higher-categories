@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T17:50:50+00:00",
+  "as_of": "2026-12-14T18:49:20+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -12,17 +12,17 @@
     "lean": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 0,
       "blocked": 2,
-      "day": 66,
-      "week": 864
+      "day": 60,
+      "week": 865
     },
     "core": {
       "ready": 0,
       "claimed": 0,
       "in-review": 1,
       "blocked": 14,
-      "day": 44,
+      "day": 42,
       "week": 124
     },
     "blueprint": {
@@ -30,7 +30,7 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 18,
+      "day": 16,
       "week": 32
     },
     "integrator": {
@@ -121,9 +121,7 @@
       "progress": "4/6 migration steps checked",
       "ready": [],
       "claimed": [],
-      "in-review": [
-        1076
-      ],
+      "in-review": [],
       "blocked": [
         725,
         1087
