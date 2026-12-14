@@ -103,12 +103,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 07:35 JST*
+*Updated Dec 15, 2026 at 08:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Right mapping spaces and straightening | [Proved that two maps in the marked straightening triangle are geometric weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/175). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Mounted a proof that gluing across two covering pieces with matching boundaries commutes with repeated base change](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1624) and [instantiated annotated soundness on two bounded cases](https://github.com/higher-category-formalization/rzk-lean-core/pull/195). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Mounted repeated ordinary context extension over the interpreted prefix](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1626) and [verified gluing with matching boundaries under repeated base change](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1624). | [Keima](https://github.com/Yonoha) |
 | Limits and comma objects in ∞-cosmoi | [Proved that the comparison for an absolute right lift is a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/676) and [characterized full faithfulness by the interval-to-comma comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/679). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Mounted interchange of checked ordinary and cube substitutions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1621) and [checked the written return identity in Core](https://github.com/higher-category-formalization/rzk-lean-core/pull/170). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the formalization dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) after integrating guarded extensions and bounded composite formation. | [Ryoji](https://github.com/kotonagusi) |
