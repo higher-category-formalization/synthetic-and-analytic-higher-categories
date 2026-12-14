@@ -355,7 +355,7 @@ Ordered correspondence remains **Unverified**. #1410 must recover the independen
 
 ### Annotation sketches beyond G0.1
 
-The reviewed #1103 sketches are **Source-faithful** for the pinned source declarations and their binding roles. Their proposed translations are **Conditional** on the stated evidence, and verified ports remain **Unverified**. The vendored sHoTT `f3176d9` marking and inversion example keeps independent levels, the object Σ and dependent pattern and both directed endpoints. The later source partially applies the ordinary function after supplying its Segal witness, so the final map argument must remain in the Π/λ suffix.
+The reviewed #1103 sketches are **Source-faithful** for the pinned source declarations and their binding roles. Their proposed translations are **Conditional** on the stated evidence, and verified ports remain **Unverified**. The marking and inversion example in `rzk-formalizations` `086b01d` uses vendored sHoTT `f3176d9` and keeps independent levels, the object Σ and dependent pattern and both directed endpoints. The later source partially applies the ordinary function after supplying its Segal witness, so the final map argument must remain in the Π/λ suffix.
 
 In the organizational sHoTT `76c5b0c` example, `S` and `S-b` retain scoped `FunExt` and `WeakFunExt`. Check access to the arrow predicate and its extensionality inputs at the first lock introduced by `amazing-tr`, and separately check the original witnesses under the outer `mod ♭ S` lock. The level calculation depends on the stated classifier and admissible lifts. In G0.1, written levels and call arguments remain explicit.
 
