@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 195,
-      "lean_decl_count": 2955,
+      "lean_file_count": 200,
+      "lean_decl_count": 3042,
       "rzk_files": [],
       "lean_files": [
         {
@@ -77,6 +77,24 @@
             "cgRealizationProductFanIsLimit",
             "cgRealizationZeroIsTerminal",
             "cgGeometricRealization_preservesFiniteProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentPosetHom.lean",
+          "decls": [
+            "realizationIso",
+            "endpoint",
+            "unitVertex",
+            "unitVertex_naturality",
+            "unitVertex_eq",
+            "endpoint_vertex",
+            "homMap_isIso",
+            "homIso",
+            "homIso_inv_unit",
+            "homIso_inv_join",
+            "homIso_hom_unit",
+            "homIso_hom_join",
+            "isInitial_of_not_le"
           ]
         },
         {
@@ -384,6 +402,86 @@
             "map_map",
             "map_single",
             "map_comp"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChainDescent.lean",
+          "decls": [
+            "composite_congr",
+            "simplex",
+            "simplex_labels",
+            "chart",
+            "chart_comp",
+            "vertex",
+            "chart_obj",
+            "push_eq_of_represent",
+            "exists_evaluation",
+            "evaluate",
+            "evaluate_push",
+            "evaluate_src",
+            "evaluate_tgt",
+            "evaluate_restrict",
+            "evaluate_identity",
+            "onFlag",
+            "mk_onFlag",
+            "evaluate_composite",
+            "descend",
+            "push_descend",
+            "simplexMap_descend",
+            "factor",
+            "flag_hom_ext"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChainFlags.lean",
+          "decls": [
+            "Point",
+            "unit",
+            "join",
+            "flagCategory",
+            "ofPath",
+            "mem_ofPath",
+            "image",
+            "mem_image",
+            "fromOrdinal",
+            "fromOrdinal_comp",
+            "labels",
+            "flagNerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/EndpointChainRepresentatives.lean",
+          "decls": [
+            "Cell",
+            "push",
+            "push_push",
+            "restrict",
+            "restrict_push",
+            "identity",
+            "push_identity",
+            "composite",
+            "push_composite",
+            "mk_injective",
+            "atEndpoints",
+            "mk_atEndpoints",
+            "transport",
+            "functor_ext",
+            "Index",
+            "Thick",
+            "simplexMap",
+            "thickMap",
+            "enumerate",
+            "pull",
+            "image_pull",
+            "image_injective",
+            "support",
+            "positions",
+            "mem_support",
+            "represent",
+            "simplexMap_injective",
+            "restrictToSupport",
+            "commonSource",
+            "jointRepresent"
           ]
         },
         {
@@ -3650,6 +3748,20 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CoherentPosetHom.lean",
+          "decls": [
+            "actual",
+            "D",
+            "left",
+            "right",
+            "base",
+            "tip",
+            "botN",
+            "via",
+            "actualVia"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/CoherentRealizationComponents.lean",
