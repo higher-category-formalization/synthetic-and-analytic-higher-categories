@@ -3467,8 +3467,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 594,
-      "lean_decl_count": 5853,
+      "lean_file_count": 598,
+      "lean_decl_count": 5888,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5174,6 +5174,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaRectification.lean",
+          "decls": [
+            "brownSection_square",
+            "exists_commaRectification"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaWeakUniversalProperty.lean",
           "decls": [
             "comma_pasting_factorization",
@@ -5816,6 +5823,26 @@
             "adjunction_counit",
             "exists_adjunction_with_unit_iff",
             "nonempty_adjunction_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaChange.lean",
+          "decls": [
+            "oplaxCospanPastedCell_change",
+            "oplaxCommaMap_change_of_pastedCell",
+            "oplaxCommaMap_change"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaEquivalence.lean",
+          "decls": [
+            "representableEquivalence_of_iso",
+            "representableEquivalence_comp",
+            "isRepresentableEquivalence_oplaxCommaMap",
+            "isRepresentableEquivalence_of_oplaxCommaPastedCell",
+            "oplaxCommaMap_fac₀",
+            "oplaxCommaMap_fac₁",
+            "oplaxCommaMap_equivalenceOver"
           ]
         },
         {
@@ -9693,6 +9720,34 @@
           "decls": [
             "rightFibrations_leftJoinExtensionsProjection",
             "quasicategory_leftJoinExtensions"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PartialCellAttachments.lean",
+          "decls": [
+            "attachingMap",
+            "attachingMap_comp",
+            "desc",
+            "comp_desc",
+            "cell_comp_desc",
+            "subsetAttachingMap",
+            "subsetGeneratingMap",
+            "partialAttachment",
+            "partialBase",
+            "partialAttachCells",
+            "partialCell",
+            "partialAttachCells_attachingMap",
+            "partialBase_comm",
+            "partialTransition",
+            "partialBase_transition",
+            "partialCell_transition",
+            "partialAttachmentDiagram",
+            "partialAttachmentEmptyIso",
+            "partialBase_comp_emptyIso",
+            "partialAttachmentUnivIso",
+            "partialBase_comp_univIso",
+            "partialCell_comp_univIso",
+            "partialTransition_isPushout_insert"
           ]
         },
         {
