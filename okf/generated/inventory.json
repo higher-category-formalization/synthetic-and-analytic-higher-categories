@@ -16758,8 +16758,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 366,
-      "lean_decl_count": 8155,
+      "lean_file_count": 370,
+      "lean_decl_count": 8216,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -16979,6 +16979,22 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/CumulativeValues.lean",
+          "decls": [
+            "Entry",
+            "packed",
+            "SameValue",
+            "decode_packed",
+            "valueSetoid",
+            "pullEntry",
+            "pull_packed",
+            "pull_respects",
+            "same_type",
+            "cumulativeValues",
+            "encode_lift"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/DecodedInterval.lean",
           "decls": [
             "ambient",
@@ -17013,6 +17029,43 @@
             "pairsOver_restrict",
             "fiberEquiv_natural",
             "small"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectUniverses.lean",
+          "decls": [
+            "Tel",
+            "index",
+            "Slot",
+            "Slots",
+            "codeAt",
+            "evalType",
+            "evalTel",
+            "eval_univ",
+            "Slot.eval",
+            "pack",
+            "Slot.weaken",
+            "Slot.eval_weaken",
+            "Slots.extend",
+            "Slots.form",
+            "annotation",
+            "Slots.weaken",
+            "annotation_succ",
+            "Variables",
+            "Variables.extend",
+            "eval_checked",
+            "asCode",
+            "name_eq",
+            "asCode_decode",
+            "ordinary",
+            "initial",
+            "Slots.member",
+            "Initial",
+            "Initial.erase",
+            "Normal",
+            "Initial.normal",
+            "Slots.classify",
+            "Initial.sound"
           ]
         },
         {
@@ -17812,6 +17865,22 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalLevels.lean",
+          "decls": [
+            "pointFiber",
+            "cutDisplay",
+            "cutCharts",
+            "ambientCut",
+            "ambientCut_small",
+            "ambientCut_injective",
+            "cutCode",
+            "le_mk_ordinalCodes",
+            "mk_familyFiber",
+            "level_not_lt",
+            "level_eq"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalLift.lean",
           "decls": [
             "SmallReedyDisplay.raiseBound",
@@ -18526,6 +18595,18 @@
             "parity",
             "swapTest",
             "atPair"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectUniverses.lean",
+          "decls": [
+            "base",
+            "two",
+            "checked",
+            "raised",
+            "testSound",
+            "extend",
+            "actual"
           ]
         },
         {
