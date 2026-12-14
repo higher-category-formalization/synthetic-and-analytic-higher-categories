@@ -1121,3 +1121,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — First installable Rzk checker
 
 - Mounted Core `e637764` for the native Lean `rzk-check` executable, which checks one complete provisional J0.1 source declaration at a fixed level value and height. [Core #140](https://github.com/higher-category-formalization/rzk-lean-core/pull/140) · [#1093](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1093)
+
+## 2026-12-14 — Ordinal straightening on final faces
+
+- Mounted Book `117605f` for the natural evaluation of the actual ordinal straightening Hom on the literal final-face pullback and the original first-fiber comparison for right fibrations over ordinals. [Book #163](https://github.com/higher-category-formalization/higher-topos-theory/pull/163) · [#1337](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1337)
