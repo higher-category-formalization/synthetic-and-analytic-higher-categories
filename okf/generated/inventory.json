@@ -3221,8 +3221,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 578,
-      "lean_decl_count": 5733,
+      "lean_file_count": 581,
+      "lean_decl_count": 5758,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5464,6 +5464,37 @@
             "adjunction_counit",
             "exists_adjunction_with_unit_iff",
             "nonempty_adjunction_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaFunctoriality.lean",
+          "decls": [
+            "oplaxCospanIdLeft",
+            "oplaxCospanIdRight",
+            "oplaxCospanCompLeft",
+            "oplaxCospanCompRight",
+            "oplaxCospanPastedCell_id",
+            "oplaxCospanPastedCell_comp",
+            "whiskerLeft_oplaxCospanPastedCell",
+            "arrow_mk_oplaxCospanPastedCell_id",
+            "arrow_mk_oplaxCospanPastedCell_comp",
+            "arrow_mk_oplaxCospanPastedCell_congr",
+            "arrow_mk_whiskerLeft_oplaxCospanPastedCell",
+            "arrow_mk_commaPastedCell",
+            "commaMapIdentity",
+            "oplaxCommaMap_identity",
+            "commaMapOplaxComp",
+            "oplaxCommaMap_composition"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaMap.lean",
+          "decls": [
+            "oplaxCospanPastedCell",
+            "oplaxCommaCell",
+            "oplaxCommaMap",
+            "oplaxCommaMap_pastedCell",
+            "commaFiberedIso_oplaxCommaMap_iff"
           ]
         },
         {
@@ -7957,6 +7988,15 @@
             "fixedObjectDiagramIso_hom_app_obj",
             "fixedObjectDiagramIso_hom_app_map",
             "fixedObjectDiagram_map_homMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean",
+          "decls": [
+            "initialObjectLabels",
+            "initialObjectLabels_hom_app",
+            "initialRealizationLabels",
+            "initialRealizationLabels_hom_app"
           ]
         },
         {

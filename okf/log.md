@@ -1154,3 +1154,7 @@ updated: "2026-12-14"
 - Recorded L0.1's explicit `Param(0)` source profile, exact classifier output and dependency-key requirements for J0.1. [#1101 reviewed decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101#issuecomment-7687922501)
 - Mounted Core `98c3642` for the presheaf section adjunction on arbitrary bisimplicial tests. Relative Reedy lifting and strict substitution for selected dependent products remain in #696. [Core #144](https://github.com/higher-category-formalization/rzk-lean-core/pull/144) · [#1371](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1371)
 - Recorded the conditional walking-arrow obstruction to unrestricted trace realization and the missing comparison between the actual interpretation and the selected horizontal restriction. [#1402 reviewed audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402#issuecomment-7688134094) · [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)
+
+## 2026-12-14 — Initial vertex labels in realized simplicial diagrams
+
+- Mounted Lean `60ce8ad` for constant labels from the original initial-stage arrows, with actual zero-simplex images in coherent realizations. [Lean #655](https://github.com/higher-category-formalization/lean-formalizations/pull/655) · [#1417](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1417)
