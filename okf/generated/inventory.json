@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 174,
-      "lean_decl_count": 2588,
+      "lean_file_count": 175,
+      "lean_decl_count": 2618,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1882,6 +1882,41 @@
             "IsWeakHomotopyEquivalence.comp",
             "IsWeakHomotopyEquivalence.comp_left_iff",
             "IsWeakHomotopyEquivalence.comp_right_iff_of_surjective"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentDiagramKanReplacement.lean",
+          "decls": [
+            "kanReplacementFunctor",
+            "η",
+            "strength",
+            "strength_fst",
+            "strength_snd",
+            "product_hom_ext",
+            "strength_naturality",
+            "strength_unit",
+            "unit_naturality",
+            "strength_associativity",
+            "evaluation_curry_app",
+            "ofAction",
+            "ofAction_action",
+            "pointwiseKanReplacementAction",
+            "replacementAction_id",
+            "replacementAction_comp",
+            "pointwiseKanReplacement",
+            "pointwiseKanReplacement_value",
+            "pointwiseKanReplacement_action",
+            "replacement_naturality",
+            "pointwiseKanReplacementUnit",
+            "pointwiseKanReplacementUnit_mapValue",
+            "pointwiseKanReplacement_kanComplex",
+            "pointwiseKanReplacementUnit_weakEquivalence",
+            "kanReplacement",
+            "kanReplacementUnit",
+            "kanReplacement_value_kanComplex",
+            "kanReplacementUnit_component",
+            "kanReplacementUnit_component_weakEquivalence",
+            "coherentStraightening_hasPointwiseKanReplacement"
           ]
         },
         {
