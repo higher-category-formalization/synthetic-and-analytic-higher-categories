@@ -16261,8 +16261,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 334,
-      "lean_decl_count": 7516,
+      "lean_file_count": 340,
+      "lean_decl_count": 7618,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16642,6 +16642,118 @@
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/Imports.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalBoundary.lean",
+          "decls": [
+            "face",
+            "vertex",
+            "inc",
+            "faceSquare",
+            "side",
+            "point",
+            "intoFace",
+            "sideSquare",
+            "endpointSquare",
+            "covered",
+            "intersection",
+            "fst",
+            "snd",
+            "intersectionSquare",
+            "toEmpty",
+            "empty",
+            "branch",
+            "compatible",
+            "recOr",
+            "recOr_left",
+            "recOr_right",
+            "reedy",
+            "onFace",
+            "onFace_vertex",
+            "onFace_inc",
+            "face_assign",
+            "on_side",
+            "assigned_side",
+            "displayMap",
+            "transported_square",
+            "transported_section",
+            "ambientMap",
+            "ambientSquare",
+            "older_map",
+            "newest_map",
+            "boundary_map",
+            "boundary_ext",
+            "recOr_assign"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalObstruction.lean",
+          "decls": [
+            "L",
+            "U",
+            "left",
+            "right",
+            "face",
+            "X",
+            "Γ",
+            "A",
+            "x",
+            "y",
+            "b",
+            "T",
+            "zero",
+            "ctx",
+            "form",
+            "first",
+            "second",
+            "boundary",
+            "formed",
+            "pointwise",
+            "forced",
+            "telescope",
+            "depth",
+            "lookup_x",
+            "lookup_y",
+            "lookup_missing",
+            "pack",
+            "transport_reindex",
+            "lookup_A",
+            "readAt",
+            "readAt_A",
+            "readAt_x",
+            "readAt_y",
+            "no_realization",
+            "incompatible",
+            "TypedContext",
+            "selected",
+            "transport_section",
+            "no_strict_match",
+            "no_interpretation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalRestriction.lean",
+          "decls": [
+            "restriction_eq",
+            "forget_eq",
+            "lookup_small",
+            "name",
+            "table",
+            "interpreted",
+            "decode_name",
+            "target",
+            "table_assign",
+            "forget_assign",
+            "interpreted_assign",
+            "name_assign",
+            "Assigned",
+            "compare",
+            "compare_forget",
+            "diagonal",
+            "diagonal_value",
+            "assigned_iff",
+            "no_section"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalTelescope.lean",
@@ -17700,6 +17812,26 @@
             "boundary",
             "constHorizontal",
             "j"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalBoundary.lean",
+          "decls": [
+            "stack",
+            "observe",
+            "read_pair"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalObstruction.lean",
+          "decls": [
+            "K"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalRestriction.lean",
+          "decls": [
+            "stack"
           ]
         },
         {
