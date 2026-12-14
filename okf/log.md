@@ -1182,3 +1182,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Ordered G0.1 source correspondence
 
 - Mounted Core `a390ab3` for the independent ordered judgment on original manifest and source bytes, exact dependent applications and the one earlier proof use, instantiated on the identity and BR-1 product projects. [Core #146](https://github.com/higher-category-formalization/rzk-lean-core/pull/146) · [#1410](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1410)
+
+## 2026-12-14 — Sequential anodyne stability for original ordered Homs
+
+- Mounted Lean `06290e1` for ordinary-anodyne original first Hom legs of natural-number ambient colimits under the original successor Hom hypotheses. [Lean #662](https://github.com/higher-category-formalization/lean-formalizations/pull/662) · [#1433](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1433)
