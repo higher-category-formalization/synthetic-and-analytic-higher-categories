@@ -15068,8 +15068,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 287,
-      "lean_decl_count": 6800,
+      "lean_file_count": 290,
+      "lean_decl_count": 6833,
       "rzk_files": [],
       "lean_files": [
         {
@@ -18814,6 +18814,29 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Check.lean",
+          "decls": [
+            "core",
+            "Scope",
+            "Formation",
+            "variableProof",
+            "formAtom",
+            "termAtom",
+            "joinLevel",
+            "Evidence",
+            "synthesize",
+            "Claim.formation",
+            "Claim.typing",
+            "signature",
+            "bounded",
+            "limits",
+            "Checked",
+            "requireCheck",
+            "checkFile",
+            "Checked.sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Lexer.lean",
           "decls": [
             "whitespace",
@@ -18842,6 +18865,18 @@
             "bindings",
             "telescope",
             "parseTokens"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Resolve.lean",
+          "decls": [
+            "ResolvesAtom",
+            "ResolvesScope",
+            "Claim",
+            "Resolves",
+            "resolveAtom",
+            "resolveScope",
+            "resolve"
           ]
         },
         {
@@ -23144,6 +23179,19 @@
         {
           "path": "external/rzk-lean-core/tests/soundness/initial.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/Check.lean",
+          "decls": [
+            "i",
+            "u",
+            "idClaim",
+            "changed",
+            "accepted",
+            "rejected",
+            "variant",
+            "main"
+          ]
         },
         {
           "path": "external/rzk-lean-core/tests/source/Parse.lean",
