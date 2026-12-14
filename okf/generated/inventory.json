@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 387,
-      "lean_decl_count": 8779,
+      "lean_file_count": 389,
+      "lean_decl_count": 8806,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17373,6 +17373,27 @@
             "prescribed",
             "no_ambient_recOr",
             "pair_valid"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectProjected.lean",
+          "decls": [
+            "project",
+            "read",
+            "model",
+            "keep",
+            "decode",
+            "lifted",
+            "generic_decode",
+            "denotes",
+            "family",
+            "snd",
+            "ordinary_image",
+            "sndBeta",
+            "P",
+            "action",
+            "tests",
+            "formation"
           ]
         },
         {
@@ -19309,6 +19330,22 @@
             "run_cz",
             "run_bz",
             "wrong"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectProjected.lean",
+          "decls": [
+            "base",
+            "one",
+            "univ_form",
+            "code",
+            "tel",
+            "pointed",
+            "codes",
+            "member",
+            "admissible",
+            "pointed_typed",
+            "missing"
           ]
         },
         {
