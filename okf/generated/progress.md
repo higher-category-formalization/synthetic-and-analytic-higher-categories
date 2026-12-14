@@ -50,7 +50,7 @@ Only completed [Blueprint milestones](../blueprint/index.md) count toward this s
 
 ## Work queues
 
-**2026-12-14 09:45 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-14 10:52 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
