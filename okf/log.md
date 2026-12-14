@@ -1200,3 +1200,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Ordinary Kan anodyneness through ordered Hom retracts
 
 - Mounted Lean `a0e9b30` for the actual retract of the original ordered Hom maps and ordinary Kan anodyneness of the smaller map under the corresponding larger Hom hypothesis. [Lean #665](https://github.com/higher-category-formalization/lean-formalizations/pull/665) · [#1443](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1443)
+
+## 2026-12-14 — Cartesian base change of dependent products
+
+- Mounted Core `1f1465b` for the actual Π pullback square and evaluation and abstraction under its comparison, including small relative Reedy displays at a common inaccessible bound. Strict selected tables, codes and term equations remain open. [Core #149](https://github.com/higher-category-formalization/rzk-lean-core/pull/149) · [#1446](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1446)
