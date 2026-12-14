@@ -16537,8 +16537,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 347,
-      "lean_decl_count": 7765,
+      "lean_file_count": 349,
+      "lean_decl_count": 7797,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -21066,7 +21066,8 @@
           "path": "external/rzk-lean-core/RzkSource/Functions/ContextReplay.lean",
           "decls": [
             "clearFP",
-            "closed",
+            "Ledger",
+            "append",
             "ok",
             "many",
             "node",
@@ -21080,6 +21081,8 @@
             "Answer.cast",
             "run",
             "runAll",
+            "footprint",
+            "footprint_agrees",
             "check",
             "agrees"
           ]
@@ -21124,6 +21127,30 @@
             "BodyChecks.functions",
             "Forms.app_iff",
             "Forms.unique"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Functions/NamedSubstitution.lean",
+          "decls": [
+            "Request",
+            "descend",
+            "extract",
+            "use",
+            "result",
+            "resultType",
+            "typing",
+            "comparison",
+            "children",
+            "typingProof",
+            "comparisonProof",
+            "typingLedger",
+            "comparisonLedger",
+            "matchesEntry",
+            "check",
+            "check_iff",
+            "replaySound",
+            "sound",
+            "closed_sound"
           ]
         },
         {
@@ -25840,6 +25867,21 @@
             "contextChecks",
             "callChecks",
             "returnChecks",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/NamedSubstitution.lean",
+          "decls": [
+            "require",
+            "checked",
+            "dependency",
+            "request",
+            "blank",
+            "limits",
+            "entry",
+            "contexts",
+            "dependent",
             "main"
           ]
         },
