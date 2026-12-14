@@ -15841,8 +15841,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 316,
-      "lean_decl_count": 7181,
+      "lean_file_count": 317,
+      "lean_decl_count": 7197,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -19836,9 +19836,13 @@
         {
           "path": "external/rzk-lean-core/RzkSource/Functions/Check.lean",
           "decls": [
+            "ProfileTyped",
+            "ProfileChecked",
+            "requireOK",
+            "checkProfile",
+            "checkProfile_sound",
             "Typed",
             "Checked",
-            "requireOK",
             "checkFile",
             "checkFile_sound"
           ]
@@ -19846,18 +19850,19 @@
         {
           "path": "external/rzk-lean-core/RzkSource/Functions/Judgment.lean",
           "decls": [
-            "Ty",
-            "Ty.span",
+            "Profile",
             "Term",
             "Term.span",
+            "Ty",
+            "Ty.span",
             "Binding",
             "Definition",
-            "TypeAt",
             "TermAt",
+            "TypeAt",
             "ScopeAt",
             "Resolved",
-            "Forms",
             "Has",
+            "Forms",
             "Forms.unique",
             "Has.unique"
           ]
@@ -19865,19 +19870,22 @@
         {
           "path": "external/rzk-lean-core/RzkSource/Functions/Parser.lean",
           "decls": [
-            "TypeExpr",
             "TermExpr",
+            "TypeExpr",
             "Binder",
             "Binders",
             "Decl",
+            "ProfileSource",
             "Source",
             "expected",
-            "readType",
             "readTerm",
+            "readType",
             "readBinder",
             "readBinders",
             "readDecl",
             "parseTokens",
+            "parseProfile",
+            "parseProfile_sound",
             "parse",
             "parse_sound"
           ]
@@ -19886,8 +19894,8 @@
           "path": "external/rzk-lean-core/RzkSource/Functions/Resolve.lean",
           "decls": [
             "lookup",
-            "resolveType",
             "resolveTerm",
+            "resolveType",
             "resolveScope",
             "resolve",
             "TypeAt.first_level",
@@ -19897,13 +19905,14 @@
         {
           "path": "external/rzk-lean-core/RzkSource/Functions/Synthesis.lean",
           "decls": [
+            "Allowed",
             "Direct",
             "Domain",
             "product",
             "extend",
-            "form",
             "Inferred",
             "inferLocal",
+            "form",
             "Evidence",
             "synthesize"
           ]
@@ -24418,6 +24427,18 @@
             "accept",
             "reject",
             "badApplication",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/IdentityFormation.lean",
+          "decls": [
+            "accept",
+            "reject",
+            "exchange",
+            "simple",
+            "left",
+            "right",
             "main"
           ]
         },
