@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 384,
-      "lean_decl_count": 8671,
+      "lean_file_count": 386,
+      "lean_decl_count": 8713,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17214,6 +17214,26 @@
             "evaluate",
             "evaluate_at",
             "nonconstant"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectComparison.lean",
+          "decls": [
+            "sigmaEta",
+            "computePair",
+            "sigmaFstBeta",
+            "sigmaSndBeta",
+            "shift",
+            "GenericHints",
+            "P",
+            "generic_body",
+            "piEta",
+            "Comparison",
+            "valid_trans",
+            "Comparison.sound",
+            "representative",
+            "along",
+            "Comparison.tests"
           ]
         },
         {
@@ -19160,6 +19180,38 @@
         {
           "path": "external/rzk-lean-core/Bridge/tests/DirectApplication.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectComparison.lean",
+          "decls": [
+            "base",
+            "one",
+            "labelsAt",
+            "univ_form",
+            "code",
+            "tel",
+            "typed_x",
+            "typed_y",
+            "shortId",
+            "body",
+            "longId",
+            "Δ",
+            "Θ",
+            "body_typed",
+            "one_step",
+            "two_steps",
+            "expanded",
+            "xy",
+            "left_step",
+            "right_step",
+            "pointed",
+            "codes",
+            "member",
+            "admissible",
+            "pointed_typed",
+            "concrete",
+            "actual"
+          ]
         },
         {
           "path": "external/rzk-lean-core/Bridge/tests/DirectFormation.lean",
