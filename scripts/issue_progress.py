@@ -22,9 +22,9 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Interpret general substitutions and dependent applications (#703)",
-    580: "Approximate the labeled prism relative to its boundary (#1565)",
-    1090: "Check section and retraction sum codes (#1556)",
+    530: "Develop direct compatible-section soundness (#1560) and strictly stable based J (#1566)",
+    580: "Lift the labeled prism simplicially, then descend along the grid equivalence of pairs",
+    1090: "Compose named substitutions while preserving typing and β-comparison histories",
 }
 
 
