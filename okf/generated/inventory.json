@@ -16319,8 +16319,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 342,
-      "lean_decl_count": 7645,
+      "lean_file_count": 346,
+      "lean_decl_count": 7719,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16498,6 +16498,39 @@
             "verticalEndpoint_one_app",
             "verticalEndpoint_fst",
             "verticalEndpoint_whiskerRight"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/EvaluateRestriction.lean",
+          "decls": [
+            "Prescription",
+            "universeEntry",
+            "universeEntry_two",
+            "prescription",
+            "prescription_restrict",
+            "prescription_T",
+            "reedy_at",
+            "code",
+            "table",
+            "decode_code",
+            "evaluate",
+            "evaluate_of",
+            "evaluate_T",
+            "evaluate_assign",
+            "natural",
+            "decode_test",
+            "evaluate_decode",
+            "Element",
+            "forgetTerm",
+            "decode_comp",
+            "pullTerm",
+            "transport_reindex",
+            "forget_natural",
+            "forget_boundary",
+            "original_boundary",
+            "generic",
+            "generic_forget",
+            "element_iff"
           ]
         },
         {
@@ -16742,6 +16775,50 @@
             "boundary_map",
             "boundary_ext",
             "recOr_assign"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalCoercion.lean",
+          "decls": [
+            "Γz",
+            "Az",
+            "bz",
+            "Tz",
+            "z",
+            "cz",
+            "formz",
+            "bzd",
+            "zd",
+            "czd",
+            "czbd",
+            "weaken_b",
+            "weaken_T",
+            "weaken_A",
+            "lower",
+            "lower_bz",
+            "table",
+            "extended",
+            "drop",
+            "evaluated",
+            "telescopeZ",
+            "depthZ",
+            "lookup_z",
+            "lookup_old",
+            "Element",
+            "newestElement",
+            "newest_zero",
+            "coercion",
+            "coercion_cz",
+            "weakenedSection",
+            "test",
+            "test_typed",
+            "test_cz",
+            "natural",
+            "substitute",
+            "weakTest",
+            "weak_bz",
+            "weak_natural",
+            "boundary_test"
           ]
         },
         {
@@ -17768,6 +17845,14 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/EvaluateRestriction.lean",
+          "decls": [
+            "K",
+            "onBoundary",
+            "overFace"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/Fibers.lean",
           "decls": [
             "constSpace",
@@ -17908,6 +17993,15 @@
             "stack",
             "observe",
             "read_pair"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalCoercion.lean",
+          "decls": [
+            "K",
+            "swapped",
+            "liftFace",
+            "overFace"
           ]
         },
         {
