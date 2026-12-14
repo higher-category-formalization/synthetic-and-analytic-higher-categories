@@ -1218,3 +1218,11 @@ updated: "2026-12-14"
 ## 2026-12-14 — Transfinite stability of actual ordered Homs
 
 - Mounted Lean `f4de165` for the actual limit-stage ordered Hom colimits and ordinary-anodyne first enriched Hom legs under the original successor hypotheses. [Lean #668](https://github.com/higher-category-formalization/lean-formalizations/pull/668) · [#1452](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1452)
+
+## 2026-12-14 — Terms and level codes of selected dependent products
+
+- Mounted Core `83e8d9a` for selected abstraction and application, strict substitution, and decoding, substitution and lifting of product codes at supplied inaccessible bounds. [Core #152](https://github.com/higher-category-formalization/rzk-lean-core/pull/152) · [#1458](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1458)
+
+## 2026-12-14 — Applied local types and the BR-1 path-induction result type
+
+- Mounted Core `0b875f9` for the opt-in G0.4 formation rule, which decodes the exact local application after it checks at a universe. The diagnostic reaches the `ind-path` result while its actual method and based-elimination body remain open. [Core #153](https://github.com/higher-category-formalization/rzk-lean-core/pull/153) · [#1462](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1462)
