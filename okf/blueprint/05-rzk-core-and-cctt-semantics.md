@@ -303,6 +303,8 @@ lean_refs:
 
 # 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
 
+**Research draft.** The [Phase I paper](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/00-program/integrated.md) proposes a [language](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/03-language/language.md) and a [model](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/04-semantics/general-model.md). Before using its [soundness argument](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/05-results/soundness.md), compare the exact judgments, substitution laws and boundary conditions with the implementation. The [Kan extension comparison](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/05-results/export.md) tracks the specified counit. Neither argument certifies the current compiler or closes a formal obligation.
+
 ## Purpose & Target Repository
 
 [Soundness of stratified Rzk (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), the [standalone Lean 4 compiler (#1090)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share a kernel. Each has its own completion criteria.

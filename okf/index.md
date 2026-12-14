@@ -26,6 +26,8 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 
 ## Entry Points
 
+- [Directed type theory](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/index.md) — Phase I research draft, source comparisons and paper proofs for Track 05.
+
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.
 - [Parallel LLM Automation Playbook](automation/index.md) — 5-lane parallel workflow, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, and mechanical verification gates.

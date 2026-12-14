@@ -1302,3 +1302,7 @@ updated: "2026-12-14"
 - Mounted Core `2e044b2` for substitution of the earlier `indPath` under the six binders of `concat` and `ap` at `[0]` and height three. Typing and β comparison recover the two ordered uses. The enclosing declarations remain open. [Core #171](https://github.com/higher-category-formalization/rzk-lean-core/pull/171) · [#1536](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1536)
 
 - Recorded the [reviewed constant-finality comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1541#issuecomment-7702989366) in Track 05. The external ordered fiber is a space of coherent sections. [Transfer of the checked proof](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707) remains open.
+
+## 2026-12-14 — Directed type theory research draft
+
+Mounted the [Phase I research collection](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/index.md) at `external/directed-type-theory`. The paper and source comparisons are available for public review. Formal verification remains open.
