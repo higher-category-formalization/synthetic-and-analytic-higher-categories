@@ -1262,3 +1262,5 @@ updated: "2026-12-14"
 ## 2026-12-14 — Sections of the decoded two-point restriction
 
 - Mounted Core `d93f3d6` for the exact equal-color section criterion at `[0]` and height three. The actual telescope substitution and interpretation comparison remain open. [Core #159](https://github.com/higher-category-formalization/rzk-lean-core/pull/159) · [#1486](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1486)
+
+- Mounted Book `b2d12ae` for all three equivalence criteria of HTT Lemma 2.2.3.6. [Book #170](https://github.com/higher-category-formalization/higher-topos-theory/pull/170) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/170#pullrequestreview-6327509387) · [#1483](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1483)
