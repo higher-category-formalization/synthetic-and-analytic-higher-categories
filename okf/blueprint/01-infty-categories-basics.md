@@ -836,6 +836,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagramIso_hom_app_obj
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean::fixedObjectDiagram_map_homMap
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialObjectLabels
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialRealizationLabels
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialInitialLabels.lean::initialRealizationLabels_hom_app
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1101,7 +1104,9 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 
 [Lean #649](https://github.com/higher-category-formalization/lean-formalizations/pull/649) proves the ambient universal property for [#1386](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1386). The actual image of the fixed-object cocone is colimiting in small simplicial categories. Every compatible ambient cocone has a common map on objects. Its mediator uses that map and the ordinary simplicial colimit mediator at each ordered Hom, with both endpoint images identified.
 
-[Lean #652](https://github.com/higher-category-formalization/lean-formalizations/pull/652) proves the normalization theorem for [#1408](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1408). A natural identification from a constant type of labels to the actual object diagram gives a fixed-object enrichment diagram naturally isomorphic to the original. The components use the given labels and identity Hom maps. The transitions use the original ordered Hom maps with the given endpoint labels. Applicability to HTT Lemma 2.2.5.2 is **Conditional**. The actual realized diagrams still need natural constant vertex labels, and cell-family and sequence stability, retracts and the geometric comparison remain prerequisites for [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+[Lean #652](https://github.com/higher-category-formalization/lean-formalizations/pull/652) proves the normalization theorem for [#1408](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1408). A natural identification from a constant type of labels to the actual object diagram gives a fixed-object enrichment diagram naturally isomorphic to the original. The components use the given labels and identity Hom maps. The transitions use the original ordered Hom maps with the given endpoint labels.
+
+[Lean #655](https://github.com/higher-category-formalization/lean-formalizations/pull/655) constructs the natural labels from the original arrows out of a specified initial stage for [#1417](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1417). For a simplicial-category diagram those arrows must induce bijections on objects. For a coherent-realization diagram, initial-stage inner-anodyne arrows and the natural vertex identification give these bijections. Each constant label is an initial vertex and realizes to the image of that vertex under the original stage arrow. Applicability to the complete HTT Lemma 2.2.5.2 is **Conditional**. Applying this construction requires the actual stage diagrams and their initial-stage inner-anodyne arrows. The exact Hom of the actual colimit and stability under cell families, sequences and retracts are further premises for the geometric comparison in [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 
