@@ -1129,3 +1129,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — First two-file Rzk project check
 
 - Mounted Core `adcb4a9` for the provisional two-file `rzk-check --project` mode, which extracts a literate client and replays its applications of the exact earlier declaration. [Core #141](https://github.com/higher-category-formalization/rzk-lean-core/pull/141) · [#1094](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1094)
+
+## 2026-12-14 — Fixed-object colimits in simplicial categories
+
+- Mounted Lean `f8d488a` for the ambient colimit of fixed-object simplicial enrichments, including the common object map and pointwise Hom mediator. [Lean #649](https://github.com/higher-category-formalization/lean-formalizations/pull/649) · [#1386](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1386)
