@@ -9,7 +9,7 @@ tags:
   - universe-hierarchy
   - strict-stability
   - bisimplicial-sets
-updated: "2026-12-12"
+updated: "2026-12-14"
 rzk_refs:
   - external/rzk-formalizations/src/categories/05-quillen-theorem-a.rzk.md::is-weakly-contractible
 lean_refs:
@@ -36,6 +36,8 @@ Meanwhile, Weinberger (*Strict stability of extension types*, TAC 2026) proved s
 5. **Relative extension for the finite classifiers**. Small Reedy displays extend along the exterior boundary–horn generators with prescribed pullback and strict fiber bounds at every infinite cardinal $\kappa$. This gives fibrant classifiers of selected ordinal tables when $\kappa \le \mu$. For finite stacks, the gaps $2^{\kappa_i} < \kappa_j$ for $i < j$ and $2^{\kappa_i} < \mu$ at each level give strict nested decoding. The concrete shape and restriction structure for the decoded CCTT model is still required. Extension along arbitrary acyclic cofibrations with prescribed pullback and exact restriction of chosen codes remains unestablished. [Track 05](../blueprint/05-rzk-core-and-cctt-semantics.md) · [#690](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/690)
 
 ## Architectural Impact in This Repo
+
+The [dependent-product size bound](https://github.com/higher-category-formalization/rzk-lean-core/blob/e6377646d01821fa49e10170442771313cf3fdb1/Bridge/RzkBridge/DependentProduct.lean#L95-L102) assumes an inaccessible cardinal. Keep this stronger input separate from the cardinal gaps for the finite classifiers. The section adjunction ([#1371](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1371)), relative fibrancy and strict substitution ([#696](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/696)) and comparison across allowed finite heights ([#700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/700)) require their own proofs.
 
 - The finite concrete specification uses the elegant Reedy classifier theorems for ordinary type formers and the fixed-shape extension theorem of Riehl–Shulman. It states the cardinal and split stability assumptions, separates the lower-universe code from inclusion of classifiers, and identifies the bidegree fiber equivalence needed to transport smallness under pullback. [Reviewed specification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/552#issuecomment-7627182917)
 - Keep `RzkCore.Universe` fully polymorphic over `Level` in `rzk-lean-core`, while interpreting concrete proofs into `UniverseStack M N` for sufficient finite $N$.

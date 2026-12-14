@@ -25,6 +25,12 @@ Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a m
 
 For example, transporting covariant Yoneda into complete Segal spaces spans Tracks 00, 02 and 05. D compares the source and target evaluation maps and their hypotheses. The existing synthetic proof in A supplies the source. B supplies the CSS definitions (see #3) and the analytic evaluation map. C supplies verification and a sound interpretation of the fragment used by that proof (see #5 for part of the core rules). The transport theorem needs these results **and** an identification of the interpreted map with the analytic one. Check the actual declarations before issuing any of these tasks. A lane whose contribution is already available can be cited directly.
 
+## Trace the mathematical premise before parallel work
+
+Write down the source statement with its edition, binders, model and sizes. Derive the inputs of the planned theorem from those assumptions and check the conclusion in the opposite direction. Follow the [review protocol](adversarial-review.md#two-independent-judgments) for variants and unavailable comparisons. For a new language rule give a versioned specification, an intended interpretation and the stability or coherence obligations.
+
+Inspect the actual dependency chain, including closed Issues and the [open-problem catalog](../open-problems/index.md). Identify the first missing implication, its owning unit and the claim it blocks. While one lane builds a working fragment, route an independently decidable mathematical question now. Recheck it at handoff and whenever a dependent claim is selected. Keep independent narrower work available. Never move a required proof to optional engineering debt or treat informal advice as a discharge.
+
 ## What counts as reaching the goal?
 
 | Goal | Evidence of completion | Work backwards through |

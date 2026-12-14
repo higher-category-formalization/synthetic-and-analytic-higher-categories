@@ -10,7 +10,7 @@ tags:
   - restriction-types
   - coercive-subtyping
   - conservativity
-updated: "2026-12-10"
+updated: "2026-12-14"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkCore/Syntax.lean::Expr
@@ -39,6 +39,8 @@ Path 2 models these directly via `CCTTWithShapes` (inspired by Najmaei–van der
 5. **Non-split vs split CCTT coherence**: `CCTTsplit` assumes strict substitution (`reindexTy_comp`), whereas general non-split CCTT coherence is still open in the POPL 2026 paper.
 
 ## Architectural Impact in This Repo
+
+[Typed restrictions](https://github.com/higher-category-formalization/rzk-lean-core/pull/136) cover specific horizontal boundaries and chosen reindexing. Check the actual boundary and every restriction map in [#696](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/696) and [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703). The [trace realization test](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402) asks whether arbitrary pointwise membership can supply this naturality. A successful calculation for the selected displays leaves the general conservativity question open.
 
 - **Short-term pragmatic anchor**: Work inside `SplitComprehensionCat` (`CCTTsplit`) inside `rzk-lean-core` and prove coherence on the core fragment needed for Track 01–02 synthetic proofs.
 - **Blueprint links**: [05. Stratified Rzk Core & CCTT Semantics](../blueprint/05-rzk-core-and-cctt-semantics.md), [01. Basic $(\infty,1)$-Categories](../blueprint/01-infty-categories-basics.md).

@@ -15,6 +15,8 @@ updated: "2026-12-14"
 
 No PR may receive `PASS` from an adversarial reviewer or be merged to `main` unless every applicable mechanical gate below succeeds cleanly.
 
+Mechanical success is one input to [independent review](adversarial-review.md#two-independent-judgments). It cannot establish source applicability. Record any trusted input, supplied model law or open mathematical premise even when all builds and axiom checks pass.
+
 ## Lane A — Synthetic Rzk (`rzk-formalizations`, `rzk-shott`)
 
 ```sh

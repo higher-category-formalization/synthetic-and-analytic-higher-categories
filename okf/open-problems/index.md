@@ -7,7 +7,7 @@ tags:
   - cctt
   - semantics
   - rzk
-updated: "2026-12-10"
+updated: "2026-12-14"
 ---
 
 # Open Mathematical & Metatheoretic Problems (Path 2 & Beyond)
@@ -15,6 +15,14 @@ updated: "2026-12-10"
 Because `synthetic-and-analytic-higher-categories` adopts **Path 2 (direct CCTT / comprehension-category semantics for Rzk's restrictions and coercive subtyping)** alongside stratified universes and the triangulated / directed-univalence track, several genuine open mathematical and metatheoretic problems sit directly on the critical path.
 
 Rather than hiding these behind silent axioms, we track them here as first-class OKF nodes linked directly to the [Bilingual Blueprint](../blueprint/index.md).
+
+## Which claims depend on these problems?
+
+Distinguish an open problem in the literature from an outstanding construction in this project. Record the scope of any solution and recheck the consumer against the same model and size bounds. The [source audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) tracks comparisons that can proceed alongside Lean implementation.
+
+- **Bounded interpretation.** Test the trace presentation now ([#1402](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402)). Construct the missing operations ([#1371](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1371), [#696](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/696)) and the concrete validity proof ([#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)) before using it for [#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707).
+- **Modal interpretation.** Test the crisp adjunction now ([#1403](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403)). Combine the model laws and actual reachable assumptions in [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709), [#710](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/710) and [#711](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/711).
+- **Source acceptance.** Resolve levels, grammar and independent correspondence ([#1101](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1101), [#1102](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102), [#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374)) while developing the compiler. Compose the proofs at the same judgment in [#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712).
 
 ## Problem Catalog
 
