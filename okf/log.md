@@ -1246,3 +1246,7 @@ updated: "2026-12-14"
 - Mounted Core `ff78428` for standalone G0.7 identity codes. The isolated `concat` and `ap` motives match the corresponding #699 arguments at `[0]` and height three. The complete declarations and ordered dependencies remain open. [Core #156](https://github.com/higher-category-formalization/rzk-lean-core/pull/156) · [#1476](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1476)
 
 - Mounted Book `13b3e07` for the actual pointwise Kan replacement used in HTT 2.2.3.15. [Book #169](https://github.com/higher-category-formalization/higher-topos-theory/pull/169) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/169#pullrequestreview-6327045585) · [#1474](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1474)
+
+## 2026-12-14 — Local family arguments for the BR-1 motives
+
+- Mounted Core `a4659e6` for standalone G0.8 type-valued local abstractions. The exact `concat` and `ap` motives are each checked as an argument after shifting past one explicit local consumer. The ordered `ind-path` uses and method and result conversion remain open. [Core #157](https://github.com/higher-category-formalization/rzk-lean-core/pull/157) · [#1478](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1478)

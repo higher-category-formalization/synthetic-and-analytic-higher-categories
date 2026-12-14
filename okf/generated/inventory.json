@@ -16060,8 +16060,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 326,
-      "lean_decl_count": 7352,
+      "lean_file_count": 327,
+      "lean_decl_count": 7377,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20201,6 +20201,10 @@
             "Has.based_iff",
             "Has.refl_iff",
             "Forms",
+            "codeLevels",
+            "Has.code_formed",
+            "LocalFamily",
+            "LocalFamily.binder_iff",
             "Forms.app_iff",
             "Forms.unique"
           ]
@@ -20249,7 +20253,9 @@
             "Domain",
             "product",
             "extend",
+            "FamilyInfo",
             "Inferred",
+            "Inferred.localFamily",
             "localCarrier",
             "inferVar",
             "applyTo",
@@ -20257,6 +20263,8 @@
             "motiveLevel",
             "formMotive",
             "pathDomain",
+            "Inferred.asDomain",
+            "familyResult",
             "inferLocal",
             "form",
             "Evidence",
@@ -24845,6 +24853,28 @@
             "blank",
             "expectOutput",
             "expectError",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/LocalFamily.lean",
+          "decls": [
+            "i",
+            "u",
+            "kernel",
+            "expected",
+            "require",
+            "accept",
+            "reject",
+            "rejectScope",
+            "declaration",
+            "argumentProof",
+            "innerProof",
+            "localFamily",
+            "receiver",
+            "shortChecks",
+            "diagnostics",
+            "checkArgument",
             "main"
           ]
         },
