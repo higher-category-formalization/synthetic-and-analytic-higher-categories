@@ -36,7 +36,7 @@ Separately, SynthLean/HoTTLean (CPP 2026) notes that its certifying typechecker 
 
 ## Current proof boundary
 
-The certificate route in [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) permits proving soundness for accepted inputs before full normalization. Compare the executable front end independently ([#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374), [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708)), then connect actual checked judgments to the interpretation ([#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712)). Acceptance at chosen bounds alone supplies no completeness or decision theorem.
+The certificate route permits proving soundness for accepted inputs before full normalization. For ordinary and ordered G0.1, success entails the independent source judgment and bounded replay evidence. Broader elaboration and the composition with model validity remain open, along with completeness and a decision theorem for full conversion. [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) · [#1374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1374) · [#1410](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1410) · [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708) · [#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712)
 
 ## Blueprint Links
 
