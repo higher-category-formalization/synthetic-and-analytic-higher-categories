@@ -16261,8 +16261,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 340,
-      "lean_decl_count": 7618,
+      "lean_file_count": 342,
+      "lean_decl_count": 7645,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16729,6 +16729,36 @@
             "transport_section",
             "no_strict_match",
             "no_interpretation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/IntervalRecOr.lean",
+          "decls": [
+            "Term",
+            "Result",
+            "element",
+            "element_zero",
+            "element_one",
+            "element_out",
+            "agree",
+            "combine",
+            "first_piece",
+            "second_piece",
+            "evaluate",
+            "branches",
+            "evaluate_of_lookup",
+            "original",
+            "swapped",
+            "test",
+            "natural",
+            "on_piece",
+            "test_left",
+            "test_right",
+            "assigned",
+            "assigned_original",
+            "swap_map",
+            "same_boundary",
+            "assigned_swapped"
           ]
         },
         {
@@ -17826,6 +17856,13 @@
           "path": "external/rzk-lean-core/Bridge/tests/IntervalObstruction.lean",
           "decls": [
             "K"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/IntervalRecOr.lean",
+          "decls": [
+            "K",
+            "readZero"
           ]
         },
         {
