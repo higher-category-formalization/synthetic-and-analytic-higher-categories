@@ -3592,8 +3592,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 604,
-      "lean_decl_count": 5969,
+      "lean_file_count": 608,
+      "lean_decl_count": 6007,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5379,12 +5379,41 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalComma.lean",
+          "decls": [
+            "preservesBinaryProducts",
+            "binaryProductIso",
+            "binaryProductIso_hom_fst",
+            "binaryProductIso_hom_snd",
+            "map_comma_isPullback",
+            "commaIso",
+            "commaIso_hom_commaProjection",
+            "commaIso_hom_commaToInterval",
+            "commaIso_hom_commaP0",
+            "commaIso_hom_commaP1",
+            "map_whiskerLeft_genericArrow",
+            "map_commaCell"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalFunctor.lean",
           "decls": [
             "underlyingFunctor",
             "CosmologicalFunctor",
             "mapCotensor",
             "isLimit_representable_mapCone"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalGenericArrow.lean",
+          "decls": [
+            "cotensorIso",
+            "cotensorIso_homEquiv_hom",
+            "eHomEquiv_underlyingFunctor_map",
+            "map_eHomWhiskerRight",
+            "cotensorIso_homEquiv",
+            "cotensorIso_hom_intervalEndpoint",
+            "map_genericArrow"
           ]
         },
         {
@@ -5640,6 +5669,28 @@
             "hasFiberedTerminal_iff",
             "rowZero_hasFiberedTerminal_iff",
             "coherentNerve_hasFiberedTerminal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FullyFaithfulComma.lean",
+          "decls": [
+            "hFunPostcomp",
+            "fullyFaithful_postcomp_iff_hFunPostcomp",
+            "intervalSlice",
+            "selfCommaMap",
+            "selfCommaMap_whisker",
+            "selfCommaMap_pastedCell",
+            "commaIdentitySliceIso",
+            "fullyFaithfulCommaComparison",
+            "fullyFaithfulCommaComparison_projection",
+            "fullyFaithfulCommaComparison_p0",
+            "fullyFaithfulCommaComparison_p1",
+            "fullyFaithfulCommaComparison_toInterval",
+            "fullyFaithfulCommaComparison_cell",
+            "compEquivalence",
+            "equivalenceOfIso",
+            "isAbsKan_identityRightLift_iff_fullyFaithfulCommaComparison",
+            "fullyFaithfulCommaCriterion"
           ]
         },
         {
@@ -7155,6 +7206,13 @@
             "coherentIso.categoricalEquivalence_cylinder_endpoint",
             "coherentIso.sourceContraction",
             "coherentIso.sourceContraction_equations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentInnerAnodyneHoms.lean",
+          "decls": [
+            "anodyneExtensions_realizedSequentialInnerHornHoms",
+            "anodyneExtensions_realizedInnerAnodyneHom"
           ]
         },
         {
