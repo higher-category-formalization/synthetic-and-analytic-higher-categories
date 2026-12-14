@@ -16758,8 +16758,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 361,
-      "lean_decl_count": 8045,
+      "lean_file_count": 366,
+      "lean_decl_count": 8155,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -16783,6 +16783,113 @@
         }
       ],
       "lean_files": [
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BasedClassifier.lean",
+          "decls": [
+            "Point",
+            "pull",
+            "pull_comp",
+            "pull_id",
+            "ctx",
+            "base",
+            "r",
+            "map",
+            "display_reindex_of_eq",
+            "cartesian",
+            "refl_map",
+            "tableMap",
+            "tableMap_comp",
+            "tableMap_id",
+            "binder_reindex",
+            "map_eq",
+            "map_comp",
+            "map_id",
+            "FamilyCodes",
+            "evaluate_on_pullback",
+            "familyCodes",
+            "classifyTerm",
+            "point_ext",
+            "pointClassifier",
+            "Motive",
+            "Along",
+            "atRefl",
+            "map",
+            "map_type",
+            "map_r",
+            "atRefl_along",
+            "comp",
+            "map_comp",
+            "classifier",
+            "pull",
+            "along_pull",
+            "cancel",
+            "substTransport",
+            "Triple",
+            "Along",
+            "comp",
+            "classifier",
+            "Solution",
+            "restrict",
+            "substCongr",
+            "restrict_comp",
+            "Universal",
+            "solve",
+            "natural",
+            "eliminator",
+            "pull",
+            "along_pull",
+            "eq_pull",
+            "pull_comp",
+            "pull_id",
+            "Universal.equiv",
+            "Universal.natural_equiv",
+            "solution_of_lifting",
+            "existsUniversal"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BasedPath.lean",
+          "decls": [
+            "space",
+            "binder",
+            "base",
+            "refl",
+            "refl_base",
+            "Body",
+            "pullStart",
+            "pullEnd",
+            "start_map",
+            "end_map",
+            "liftBody",
+            "forgetEnd",
+            "pathEquiv",
+            "pathEquiv_precompose",
+            "pathEquiv_val",
+            "pathsOver_val_congr",
+            "section_transport_comp",
+            "present_reindex",
+            "pathsOver_project",
+            "pathsOver_pair",
+            "sections_transport_refl",
+            "pathsOver_specialize_refl",
+            "pathEquiv_over",
+            "pathEquiv_refl_pair",
+            "pathEquiv_refl",
+            "intervalMin",
+            "truncate",
+            "truncate_fst",
+            "truncate_natural",
+            "truncate_path_zero",
+            "truncate_time_zero",
+            "truncate_time_one",
+            "hom_ext",
+            "mono_refl",
+            "paths_congr",
+            "relativeContraction",
+            "hasLiftingProperty_refl",
+            "isReedyTrivialFibration_proj"
+          ]
+        },
         {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/BisimplexLiftBound.lean",
           "decls": [
@@ -17449,6 +17556,16 @@
             "action_comp",
             "action_reindex",
             "OrdinalCharts.action_label"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalBasedJ.lean",
+          "decls": [
+            "reflexive_mono",
+            "base_trivial",
+            "reflexive_lifts",
+            "ordinalGenericTriple",
+            "ordinalBasedElimination"
           ]
         },
         {
@@ -18251,6 +18368,24 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/VerticalEdgeColors.lean",
+          "decls": [
+            "Pt",
+            "z",
+            "o",
+            "colors",
+            "paint",
+            "colors_reedy",
+            "display",
+            "testEdge",
+            "edge",
+            "same",
+            "distinct",
+            "nonconstant_loop",
+            "nonreflexive"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/VerticalLifting.lean",
           "decls": [
             "hConst",
@@ -18617,6 +18752,16 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalBasedJ.lean",
+          "decls": [
+            "Pt",
+            "weaken",
+            "D",
+            "P",
+            "loop_elimination"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/tests/OrdinalCodes.lean",
           "decls": [
             "small",
@@ -18691,16 +18836,6 @@
           "decls": [
             "Pt",
             "z",
-            "o",
-            "colors",
-            "paint",
-            "colors_reedy",
-            "display",
-            "testEdge",
-            "edge",
-            "same",
-            "distinct",
-            "nonconstant_loop",
             "necessary",
             "loop_test",
             "no_discrete_path"
