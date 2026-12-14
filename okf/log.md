@@ -1300,3 +1300,7 @@ updated: "2026-12-14"
 - Mounted Lean `86154d9` and reconciled [BR-5a](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) through [Brown factorization](https://github.com/higher-category-formalization/lean-formalizations/pull/664), [comma equivalences](https://github.com/higher-category-formalization/lean-formalizations/pull/672), the [right](https://github.com/higher-category-formalization/lean-formalizations/pull/677) and [left](https://github.com/higher-category-formalization/lean-formalizations/pull/687) absolute lifting criteria and [preservation on the right](https://github.com/higher-category-formalization/lean-formalizations/pull/684).
 
 - Mounted Core `2e044b2` for substitution of the earlier `indPath` under the six binders of `concat` and `ap` at `[0]` and height three. Typing and β comparison recover the two ordered uses. The enclosing declarations remain open. [Core #171](https://github.com/higher-category-formalization/rzk-lean-core/pull/171) · [#1536](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1536)
+
+## 2026-12-14 — Directed type theory research draft
+
+Mounted the [Phase I research collection](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/index.md) at `external/directed-type-theory`. The paper and source comparisons are available for public review. Formal verification remains open.

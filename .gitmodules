@@ -13,3 +13,6 @@
 [submodule "external/higher-topos-theory"]
 	path = external/higher-topos-theory
 	url = https://github.com/higher-category-formalization/higher-topos-theory.git
+[submodule "external/directed-type-theory"]
+	path = external/directed-type-theory
+	url = https://github.com/higher-category-formalization/directed-type-theory.git

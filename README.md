@@ -91,6 +91,8 @@ Our [first tests of proof transfer](https://github.com/higher-category-formaliza
 
 ## Explore the project
 
+[Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) is a public research draft on how proofs transfer between synthetic and analytic models. Start with the [paper](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/00-program/integrated.md) or its [proof dependencies](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/00-program/integration-map.md). Independent mathematical review and formal verification remain open.
+
 This repository [pairs statements and assumptions](okf/blueprint/index.md) across the two approaches. The [proof repositories](okf/org/repository-topology.md) are mounted under `external/`.
 
 [Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean)
