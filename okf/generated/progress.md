@@ -50,11 +50,11 @@ Only completed [Blueprint milestones](../blueprint/index.md) count toward this s
 
 ## Work queues
 
-**2026-12-14 11:53 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-14 12:16 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 1 | 0 | 0 | 0 | 5 | 119 |
+| [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 1 | 5 | 119 |
 | [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 2 | 0 | 0 | 3 | 114 | 805 |
 | [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 3 | 0 | 0 | 19 | 31 | 82 |
 | [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 1 | 0 | 0 | 2 | 4 | 16 |
@@ -67,7 +67,7 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 | Tracker | Checked | Open units | Focus |
 | --- | ---: | ---: | --- |
 | [Higher Algebra #29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) | 3/6 | 0 | [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) |
-| [Synthetic HTT #30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | 0/4 | 1 | Colimits of pointwise products ([#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088)) |
+| [Synthetic HTT #30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | 0/4 | 1 | [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) |
 | [First transports #31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) | 1/5 | 17 | Final objects ([#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707)) and Yoneda evaluation ([#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) |
 | [Full Rzk verification #530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) | 0/6 | 19 | Dependent product sections ([#1371](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1371)) and model soundness ([#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)) |
 | [HTT library reuse #580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) | 4/6 | 5 | Reuse Lean foundations in HTT straightening ([#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111)) |
@@ -82,7 +82,7 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 
 **Synthetic HTT** · No stage checked (0/4)
 
-- Ready [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088)
+- Blocked [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088)
 
 **First transports** · BR-1 checked (1/5)
 

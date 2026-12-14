@@ -16,11 +16,11 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
-PAUSES = {29: 7624932011}
+PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
     29: "Stable categories and higher algebra",
-    30: "Colimits of pointwise products (#1088)",
+    30: "Check synthetic statements against their sources",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Dependent product sections (#1371) and model soundness (#703)",
     580: "Reuse Lean foundations in HTT straightening (#1111)",
@@ -153,7 +153,7 @@ def collect(get=github, now=None):
                 matched.append(int(n))
         if not matched:
             unmatched.append(num)
-        if state == "ready" and any(n in PAUSES for n in matched):
+        if state == "ready" and any(n in PAUSES and (n != 30 or lane == "rzk") for n in matched):
             paused_ready.append(num)
 
         if lane == "core" and item["comments"]:
@@ -207,7 +207,7 @@ def render(data):
         total = sum(len(group[state]) for state in STATES)
         focus = linked(FOCUS[n])
         if n in PAUSES:
-            focus = f"[**Paused**]({URL}/{n}#issuecomment-{PAUSES[n]})"
+            focus = f"[**Paused**]({URL}/{n}{PAUSES[n]})"
         lines.append(f"| [{name} #{n}]({URL}/{n}) | {checked} | {total} | {focus} |")
 
         details.extend(["", f"**{name}** · {group['progress']}", ""])
@@ -219,7 +219,9 @@ def render(data):
             details.append("- No open units")
         for state in STATES:
             if group[state]:
-                label = "Released" if state == "ready" and n in PAUSES else state.replace("-", " ").capitalize()
+                label = state.replace("-", " ").capitalize()
+                if state == "ready" and n in PAUSES and set(group[state]) <= set(data["paused_ready"]):
+                    label = "Released"
                 details.append(f"- {label} " + ", ".join(map(link, group[state])))
     lines += ["", "<details>", "<summary>Checklists and linked work units by project</summary>",
               *details, "", "[Full snapshot](issue-progress.json)", "", "</details>"]
