@@ -22,9 +22,9 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Dependent product sections (#1371) and model soundness (#703)",
+    530: "Reedy model soundness (#696, #703)",
     580: "Reuse Lean foundations in HTT straightening (#1111)",
-    1090: "Levels (#1101), grammar (#1102) and correspondence (#1374)",
+    1090: "Source correspondence (#1374, #1410)",
 }
 
 
