@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 407,
-      "lean_decl_count": 9456,
+      "lean_decl_count": 9473,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17796,7 +17796,24 @@
             "restrictedSlots",
             "secondTail",
             "two",
-            "another"
+            "another",
+            "back",
+            "back_weak",
+            "via",
+            "extra",
+            "model",
+            "keep",
+            "preserve",
+            "Available",
+            "read",
+            "newest",
+            "previous",
+            "oldMiss",
+            "ext",
+            "repeated",
+            "before",
+            "assign",
+            "repeated_test"
           ]
         },
         {
