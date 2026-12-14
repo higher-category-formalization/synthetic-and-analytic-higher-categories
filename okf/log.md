@@ -1254,3 +1254,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Well-ordered refinement of original cell attachments
 
 - Mounted Lean `9529bde` for the actual genuine limit stages, original successor pushouts and transfinite composition of a specified simultaneous attachment. [Lean #675](https://github.com/higher-category-formalization/lean-formalizations/pull/675) · [#1480](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1480)
+
+## 2026-12-14 — One typed β step in the BR-1 method results
+
+- Mounted Core `f98ddba` for standalone G0.9 result checking. The `concat` and `ap` diagnostics match the specialized written method results and fourth arguments at `[0]` and height three. Conversion at the full calls and ordered `ind-path` references remain open. [Core #158](https://github.com/higher-category-formalization/rzk-lean-core/pull/158) · [#1484](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1484)

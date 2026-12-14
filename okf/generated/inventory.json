@@ -16130,8 +16130,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 327,
-      "lean_decl_count": 7377,
+      "lean_file_count": 328,
+      "lean_decl_count": 7405,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -20246,6 +20246,8 @@
             "Typed",
             "Checked",
             "checkFile",
+            "ProfileTyped.localTyping",
+            "ProfileChecked.direct",
             "checkFile_sound"
           ]
         },
@@ -20275,6 +20277,9 @@
             "Has.code_formed",
             "LocalFamily",
             "LocalFamily.binder_iff",
+            "Checks",
+            "Checks.functions",
+            "Checks.redex_iff",
             "Forms.app_iff",
             "Forms.unique"
           ]
@@ -20337,7 +20342,11 @@
             "familyResult",
             "inferLocal",
             "form",
+            "betaCertificate",
+            "ResultProof",
+            "ResultProof.functions",
             "Evidence",
+            "checkResult",
             "synthesize"
           ]
         },
@@ -24945,6 +24954,30 @@
             "shortChecks",
             "diagnostics",
             "checkArgument",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/MethodBeta.lean",
+          "decls": [
+            "i",
+            "u",
+            "kernel",
+            "raw",
+            "require",
+            "accept",
+            "reject",
+            "declaration",
+            "leaf",
+            "shortTel",
+            "shortDomains",
+            "shortDomain",
+            "shortBody",
+            "shortWritten",
+            "shortReduced",
+            "checkConversion",
+            "shortChecks",
+            "checkMethod",
             "main"
           ]
         },
