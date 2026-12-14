@@ -1306,3 +1306,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Directed type theory research draft
 
 Mounted the [Phase I research collection](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/index.md) at `external/directed-type-theory`. The paper and source comparisons are available for public review. Formal verification remains open.
+
+## 2026-12-14 — Closed declarations around a named substitution
+
+- Mounted Core `0fe3f7b` for the closed `concat` and `ap` certificates at `[0]` and height three. Full typing and local β comparison each use the earlier `indPath` once. Project import resolution remains open. [Core #172](https://github.com/higher-category-formalization/rzk-lean-core/pull/172) · [#1539](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1539)
