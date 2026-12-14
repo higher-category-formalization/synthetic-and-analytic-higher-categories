@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T16:50:54+00:00",
+  "as_of": "2026-12-14T17:50:50+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -11,19 +11,19 @@
     },
     "lean": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 0,
+      "claimed": 0,
+      "in-review": 1,
       "blocked": 2,
-      "day": 68,
+      "day": 66,
       "week": 864
     },
     "core": {
-      "ready": 1,
-      "claimed": 1,
-      "in-review": 0,
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 1,
       "blocked": 14,
-      "day": 45,
-      "week": 123
+      "day": 44,
+      "week": 124
     },
     "blueprint": {
       "ready": 2,
@@ -64,14 +64,13 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        1560,
         1561,
         1563
       ],
-      "claimed": [
-        1566
+      "claimed": [],
+      "in-review": [
+        1560
       ],
-      "in-review": [],
       "blocked": [
         696,
         700,
@@ -93,14 +92,13 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
-        1560,
         1561,
         1563
       ],
-      "claimed": [
-        1566
+      "claimed": [],
+      "in-review": [
+        1560
       ],
-      "in-review": [],
       "blocked": [
         696,
         700,
@@ -122,10 +120,10 @@
     "580": {
       "progress": "4/6 migration steps checked",
       "ready": [],
-      "claimed": [
+      "claimed": [],
+      "in-review": [
         1076
       ],
-      "in-review": [],
       "blocked": [
         725,
         1087

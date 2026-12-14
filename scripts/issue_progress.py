@@ -22,7 +22,7 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Develop direct compatible-section soundness (#1560) and strictly stable based J (#1566)",
+    530: "Interpret dependent Π/Σ and application (#1560)",
     580: "Lift the labeled prism simplicially, then descend along the grid equivalence of pairs",
     1090: "Compose named substitutions while preserving typing and β-comparison histories",
 }
