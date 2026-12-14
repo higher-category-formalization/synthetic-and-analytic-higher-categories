@@ -1188,3 +1188,7 @@ updated: "2026-12-14"
 - Mounted Lean `06290e1` for ordinary-anodyne original first Hom legs of natural-number ambient colimits under the original successor Hom hypotheses. [Lean #662](https://github.com/higher-category-formalization/lean-formalizations/pull/662) · [#1433](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1433)
 
 - Mounted Book `fcd5d31` for the actual enriched straightening adjunction, its strict Q-singular fiber and canonical Kan comparison in Remark 2.2.2.11. [Book #166](https://github.com/higher-category-formalization/higher-topos-theory/pull/166) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/166#pullrequestreview-6325580483) · [#1422](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1422)
+
+## 2026-12-14 — Relative Reedy dependent products
+
+- Mounted Core `8778ff5` for relative Reedy lifting of the actual Π projection over any bisimplicial base and its small-display form at a shared inaccessible bound. Strict substitution and term equations for selected products remain open. [Core #147](https://github.com/higher-category-formalization/rzk-lean-core/pull/147) · [#1435](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1435)

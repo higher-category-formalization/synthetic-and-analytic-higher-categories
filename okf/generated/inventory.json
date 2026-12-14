@@ -15803,8 +15803,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 2,
       "rzk_decl_count": 0,
-      "lean_file_count": 305,
-      "lean_decl_count": 7022,
+      "lean_file_count": 307,
+      "lean_decl_count": 7058,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Use.rzk.md",
@@ -16007,7 +16007,9 @@
             "generatorHomotopy_reset_ι",
             "generatorHomotopy_first_ι",
             "generatorHomotopy_second_ι",
-            "exists_generatorHomotopy"
+            "exists_generatorHomotopy",
+            "VerticalDeformation",
+            "exists_generatorDeformation"
           ]
         },
         {
@@ -16594,6 +16596,18 @@
             "hasSmallFibers_iff_bisimplex",
             "smallReedyDisplay_iff_bisimplex",
             "smallReedyDisplay_iff_cartesianBisimplex"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/ReedyProduct.lean",
+          "decls": [
+            "restrictLeg",
+            "baseChange",
+            "lifting",
+            "hasLiftingProperty_of_reedyGenerator_pullback",
+            "generator_lifting",
+            "reedy",
+            "SmallReedyDisplay.pi"
           ]
         },
         {
@@ -17210,6 +17224,38 @@
             "firstTerm",
             "secondTerm",
             "diagonal"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/ReedyProduct.lean",
+          "decls": [
+            "degreeZero",
+            "discrete",
+            "p",
+            "q",
+            "discreteReedy",
+            "pReedy",
+            "qReedy",
+            "pNotMono",
+            "boundaryHorn",
+            "j",
+            "jGenerator",
+            "missingVertex",
+            "endpoint",
+            "boundaryEmpty",
+            "jImage",
+            "endpointImage",
+            "upper",
+            "lower",
+            "pulled",
+            "upperEmpty",
+            "emptyTo",
+            "emptyReedy",
+            "top",
+            "noLiftSquare",
+            "lowerNoMap",
+            "noPulledLift",
+            "noProductFibration"
           ]
         },
         {
