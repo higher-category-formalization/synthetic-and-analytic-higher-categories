@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T10:46:16+00:00",
+  "as_of": "2026-12-14T11:53:30+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,24 +10,24 @@
       "week": 120
     },
     "lean": {
-      "ready": 1,
-      "claimed": 2,
-      "in-review": 30,
-      "blocked": 3,
-      "day": 88,
-      "week": 827
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 33,
+      "blocked": 2,
+      "day": 84,
+      "week": 829
     },
     "core": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 1,
+      "claimed": 0,
+      "in-review": 0,
       "blocked": 14,
-      "day": 60,
-      "week": 112
+      "day": 63,
+      "week": 115
     },
     "blueprint": {
-      "ready": 9,
-      "claimed": 0,
+      "ready": 8,
+      "claimed": 1,
       "in-review": 0,
       "blocked": 0,
       "day": 9,
@@ -54,7 +54,6 @@
     "30": {
       "progress": "No stage checked (0/4)",
       "ready": [
-        1391,
         1392,
         1393,
         1394,
@@ -64,7 +63,9 @@
         1399,
         1400
       ],
-      "claimed": [],
+      "claimed": [
+        1391
+      ],
       "in-review": [],
       "blocked": [
         1088
@@ -74,10 +75,7 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [],
-      "claimed": [
-        1524,
-        1525
-      ],
+      "claimed": [],
       "in-review": [
         1379,
         1382,
@@ -107,8 +105,9 @@
         1508,
         1513,
         1518,
-        1521,
-        1523
+        1523,
+        1524,
+        1529
       ],
       "blocked": [
         696,
@@ -131,12 +130,8 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [],
-      "claimed": [
-        1525
-      ],
-      "in-review": [
-        1521
-      ],
+      "claimed": [],
+      "in-review": [],
       "blocked": [
         696,
         700,
@@ -157,31 +152,23 @@
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [
-        1076
-      ],
-      "claimed": [
-        1520
-      ],
+      "ready": [],
+      "claimed": [],
       "in-review": [
-        1516
+        1076,
+        1111
       ],
       "blocked": [
         725,
-        1087,
-        1111
+        1087
       ],
       "discrepancies": []
     },
     "1090": {
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
-      "claimed": [
-        1525
-      ],
-      "in-review": [
-        1521
-      ],
+      "claimed": [],
+      "in-review": [],
       "blocked": [],
       "discrepancies": []
     }
