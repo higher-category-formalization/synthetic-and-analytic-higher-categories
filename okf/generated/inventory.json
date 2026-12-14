@@ -16696,8 +16696,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 356,
-      "lean_decl_count": 7888,
+      "lean_file_count": 357,
+      "lean_decl_count": 7900,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -21318,6 +21318,7 @@
             "Has",
             "Has.unique",
             "Has.piCode_iff",
+            "Has.sigmaCode_iff",
             "Has.idCode_iff",
             "openMotive_subst",
             "Has.based_iff",
@@ -21341,7 +21342,8 @@
             "BodyChecks.functions",
             "Forms.app_iff",
             "Forms.unique",
-            "Has.piCode_inventory"
+            "Has.piCode_inventory",
+            "Has.sigmaCode_inventory"
           ]
         },
         {
@@ -26237,6 +26239,21 @@
             "motiveTel",
             "pathBinder",
             "methodChecks",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/SumCode.lean",
+          "decls": [
+            "i",
+            "U",
+            "limits",
+            "require",
+            "accept",
+            "reject",
+            "leaf",
+            "domain",
+            "family",
             "main"
           ]
         },
