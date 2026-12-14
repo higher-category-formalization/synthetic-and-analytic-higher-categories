@@ -1142,3 +1142,7 @@ updated: "2026-12-14"
 
 - Mounted Core `7cd3810`, which includes the installed CLI check of the provisional `product` port matching the first BR-1 raw judgment at `[0]` and height three. [Core #142](https://github.com/higher-category-formalization/rzk-lean-core/pull/142) · [#1373](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1373)
 - Recorded the interpreted root section from the successful 37-entry certificate replay under a supplied sound interpretation, with the explicit FunExt parameter and trusted elaboration retained. [Core #143](https://github.com/higher-category-formalization/rzk-lean-core/pull/143) · [#1372](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1372)
+
+## 2026-12-14 — Constant object labels in simplicial-category diagrams
+
+- Mounted Lean `bc6295d` for natural reindexing along a supplied constant object labeling, preserving the exact ordered transition Hom maps. [Lean #652](https://github.com/higher-category-formalization/lean-formalizations/pull/652) · [#1408](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1408)

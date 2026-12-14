@@ -3184,8 +3184,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 575,
-      "lean_decl_count": 5698,
+      "lean_file_count": 578,
+      "lean_decl_count": 5733,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4717,6 +4717,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaClassification.lean",
+          "decls": [
+            "CommaMap",
+            "commaPastedCell",
+            "CommaFiberedIso",
+            "arrow_mk_commaPastedCell",
+            "leg_transport",
+            "arrow_mk_eq_iff_square",
+            "commaFiberedIso_iff_commaPastedCell_eq",
+            "commaFiberedIsoSetoid",
+            "commaClassification",
+            "commaClassification_mk"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaConstruction.lean",
           "decls": [
             "commaBaseMap",
@@ -4792,6 +4807,21 @@
             "commaIdentityIso_whiskerLeft_genericArrow",
             "commaIdentityIso_cell",
             "commaIdentityIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaWeakUniversalProperty.lean",
+          "decls": [
+            "comma_pasting_factorization",
+            "comma_oneCellInduction",
+            "arrow_whiskerRight_comp",
+            "product_twoCell_components",
+            "product_arrow_ext",
+            "arrow_mk_transport",
+            "comma_twoCellInduction",
+            "isIso_of_arrow_mk_eq",
+            "product_twoCell_isIso",
+            "comma_twoCellConservativity"
           ]
         },
         {
@@ -7870,6 +7900,26 @@
             "siftedColimitIsColimitInSimplicialCategories",
             "siftedColimitIsColimitInSimplicialCategories_desc_obj",
             "siftedColimitIsColimitInSimplicialCategories_desc_homMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialDiagram.lean",
+          "decls": [
+            "reindexComparison",
+            "transport_id",
+            "transport_comp",
+            "reindexIso",
+            "ontoReindexing_comp",
+            "map_injective",
+            "stageLabels",
+            "stageLabels_naturality",
+            "reindexedTransition",
+            "reindexedTransition_comm",
+            "fixedObjectDiagram",
+            "fixedObjectDiagramIso",
+            "fixedObjectDiagramIso_hom_app_obj",
+            "fixedObjectDiagramIso_hom_app_map",
+            "fixedObjectDiagram_map_homMap"
           ]
         },
         {
