@@ -1146,3 +1146,5 @@ updated: "2026-12-14"
 ## 2026-12-14 — Constant object labels in simplicial-category diagrams
 
 - Mounted Lean `bc6295d` for natural reindexing along a supplied constant object labeling, preserving the exact ordered transition Hom maps. [Lean #652](https://github.com/higher-category-formalization/lean-formalizations/pull/652) · [#1408](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1408)
+
+- Mounted Book `2ebbdd5` for the actual coherent-slice representation of marked relative cone maps, the strict Q-singular fiber, and the canonical homotopy comparison under the forward-Hom Kan hypothesis. [Book #164](https://github.com/higher-category-formalization/higher-topos-theory/pull/164) · [#1401](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1401)

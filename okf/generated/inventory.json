@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 169,
-      "lean_decl_count": 2330,
+      "lean_file_count": 170,
+      "lean_decl_count": 2362,
       "rzk_files": [],
       "lean_files": [
         {
@@ -1915,6 +1915,43 @@
             "coherentNerveRightMappingIsoOfObjects",
             "coherentNerveRightMappingComposite_geometricWeakEquivalence",
             "coherentNerveCounit_geometricWeakEquivalence_iff_rightMappingComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentUnstraighteningFiber.lean",
+          "decls": [
+            "coherentUnstraighteningNervePoint",
+            "coherentUnstraightening",
+            "coherentUnstraighteningLabel",
+            "coherentTranspose_vertex",
+            "coherentTranspose_point",
+            "coherentUnstraighteningFiber",
+            "coherentUnstraighteningFiberRightMappingIso",
+            "coherentUnstraighteningFiber_restriction",
+            "coherentUnstraighteningFiber_restriction_point",
+            "coherentUnstraighteningFiberIso",
+            "coherentConeVertex",
+            "coherentRelativeCone",
+            "coherentRelativeConeBase",
+            "coherentRelativeConeApex",
+            "unstraighteningJoinExtensions",
+            "coherentUnstraighteningJoinEquiv",
+            "coherentJoinAdjoint_apex",
+            "coherentJoinAdjointEquiv",
+            "coherentRelativeConeDescEquiv",
+            "coherentUnstraighteningHomEquiv",
+            "coherentRelativeConeMap",
+            "coherentRelativeConeMap_coneLeg",
+            "coherentRelativeConeMap_base",
+            "coherentUnstraighteningHomEquiv_coneLeg",
+            "coherentUnstraighteningHomEquiv_naturality",
+            "tensorUnit_kanComplex",
+            "emptyHom_kanComplex",
+            "walkingArrow_kanHom",
+            "coherentRightMappingSingular_kanComplex",
+            "coherentUnstraighteningFiberComparison",
+            "coherentUnstraighteningFiberComparison_comp_iso",
+            "coherentUnstraighteningFiberComparison_homotopyInverse"
           ]
         },
         {
