@@ -1269,3 +1269,5 @@ updated: "2026-12-14"
 ## 2026-12-14 — Ordinary anodyneness of realized simultaneous inner-horn Homs
 
 - Mounted Lean `7cd0ce8` for ordinary Kan anodyneness of the actual map on each ordered Hom after realizing a specified simultaneous inner-horn attachment. [Lean #678](https://github.com/higher-category-formalization/lean-formalizations/pull/678) · [#1490](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1490)
+
+- Mounted Book `071c04a` for Kan lifting of actual simplicial slice restriction in HTT Lemma 2.2.3.4. [Book #171](https://github.com/higher-category-formalization/higher-topos-theory/pull/171) · [Exact independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/171#pullrequestreview-6327880578) · [#1497](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1497)

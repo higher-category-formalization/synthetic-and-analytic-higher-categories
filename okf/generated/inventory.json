@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 176,
-      "lean_decl_count": 2688,
+      "lean_file_count": 177,
+      "lean_decl_count": 2698,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3131,6 +3131,21 @@
             "simplicialOvercategoryIsoShared_postcomp",
             "categoricalEquivalences_simplicialOvercategoryPostcomp",
             "categoricalEquivalences_simplicialUndercategoryChange"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SliceSectionRestriction.lean",
+          "decls": [
+            "sectionDiagramPoint_post",
+            "isPullback_sectionSpaceSliceBaseChange",
+            "sectionSpaceSliceBaseChangeIso",
+            "sectionSpaceSliceBaseChangeIso_hom_fst",
+            "sectionSpaceSliceBaseChangeIso_hom_snd",
+            "sectionSpaceSliceRestriction",
+            "sectionSpaceSliceRestriction_family_fst",
+            "sectionSpaceSliceRestriction_family_snd",
+            "sectionSpaceSliceRestriction_rightFibrations",
+            "sectionSpaceSliceRestriction_fibration"
           ]
         },
         {
