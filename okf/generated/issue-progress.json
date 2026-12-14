@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T09:54:51+00:00",
+  "as_of": "2026-12-14T10:46:16+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -11,19 +11,19 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 1,
-      "in-review": 27,
+      "claimed": 2,
+      "in-review": 30,
       "blocked": 3,
-      "day": 90,
-      "week": 825
+      "day": 88,
+      "week": 827
     },
     "core": {
       "ready": 0,
-      "claimed": 0,
-      "in-review": 2,
+      "claimed": 1,
+      "in-review": 1,
       "blocked": 14,
-      "day": 56,
-      "week": 108
+      "day": 60,
+      "week": 112
     },
     "blueprint": {
       "ready": 9,
@@ -74,7 +74,10 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [],
-      "claimed": [],
+      "claimed": [
+        1524,
+        1525
+      ],
       "in-review": [
         1379,
         1382,
@@ -101,9 +104,11 @@
         1489,
         1493,
         1502,
-        1504,
         1508,
-        1510
+        1513,
+        1518,
+        1521,
+        1523
       ],
       "blocked": [
         696,
@@ -126,10 +131,11 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [],
-      "claimed": [],
+      "claimed": [
+        1525
+      ],
       "in-review": [
-        1504,
-        1510
+        1521
       ],
       "blocked": [
         696,
@@ -155,9 +161,11 @@
         1076
       ],
       "claimed": [
-        1507
+        1520
       ],
-      "in-review": [],
+      "in-review": [
+        1516
+      ],
       "blocked": [
         725,
         1087,
@@ -168,8 +176,12 @@
     "1090": {
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
-      "claimed": [],
-      "in-review": [],
+      "claimed": [
+        1525
+      ],
+      "in-review": [
+        1521
+      ],
       "blocked": [],
       "discrepancies": []
     }
@@ -226,8 +238,6 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [
-    1506
-  ],
+  "unmatched": [],
   "paused_ready": []
 }

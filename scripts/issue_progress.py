@@ -22,9 +22,9 @@ FOCUS = {
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Evaluate the interval restriction and forgetting (#1510, #703)",
-    580: "Identify the ordinal first-fiber comparison and Q mate (#1507)",
-    1090: "Check full calls and ordered ind-path uses",
+    530: "Interpret general substitutions and dependent applications (#703)",
+    580: "Compare cubical and simplicial lifting tests (#1520)",
+    1090: "Check the fourth ind-path argument at its substituted motive (#1521)",
 }
 
 
