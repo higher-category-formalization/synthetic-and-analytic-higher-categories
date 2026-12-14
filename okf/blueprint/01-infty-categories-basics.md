@@ -830,6 +830,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitCocone_ι_map
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit
   - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimit.lean::siftedColimitIsColimit_desc_map
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::ambientCoconeObjects_eq
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean::siftedColimitIsColimitInSimplicialCategories_desc_homMap
 ---
 
 # 01. Basic $(\infty,1)$-Categories, Limits, Cofinality & Kan Extensions
@@ -1091,7 +1094,9 @@ Core formal $(\infty,1)$-category theory prerequisite to HTT and HA (cf. Lurie H
 
 For a small sifted category `J`, the usual colimit functor on `J`-diagrams of simplicial sets preserves finite Cartesian products. At each stage the canonical binary comparison carries the pointwise product leg to the product of the original legs. The terminal comparison composed with each leg of the constant unit diagram is the identity. [Lean #644](https://github.com/higher-category-formalization/lean-formalizations/pull/644) supplies this input for [#1355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1355). [Lean #646](https://github.com/higher-category-formalization/lean-formalizations/pull/646) uses these equations for [#1378](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1378).
 
-For a small sifted diagram of simplicial enrichments on a fixed object type, the colimit enrichment has the usual simplicial colimit of the original Hom diagram at every ordered pair. The enriched cocone legs fix each object and are the original simplicial colimit legs on Homs. The cocone is colimiting among enrichments of that object type, and the map it induces on each Hom is the usual simplicial colimit mediator. The comparison with colimits in all simplicial categories supplies a further step toward the marked geometric comparison in [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
+For a small sifted diagram of simplicial enrichments on a fixed object type, the colimit enrichment has the usual simplicial colimit of the original Hom diagram at every ordered pair. The enriched cocone legs fix each object and are the original simplicial colimit legs on Homs. The cocone is colimiting among enrichments of that object type, and the map it induces on each Hom is the usual simplicial colimit mediator.
+
+[Lean #649](https://github.com/higher-category-formalization/lean-formalizations/pull/649) proves the ambient universal property for [#1386](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1386). The actual image of the fixed-object cocone is colimiting in small simplicial categories. Every compatible ambient cocone has a common map on objects. Its mediator uses that map and the ordinary simplicial colimit mediator at each ordered Hom, with both endpoint images identified. The identification of realized attachment diagrams with fixed-object diagrams and their geometric comparison remain prerequisites for [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111).
 
 ## Strong finality in the Book
 

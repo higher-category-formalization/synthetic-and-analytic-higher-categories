@@ -3184,8 +3184,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 572,
-      "lean_decl_count": 5666,
+      "lean_file_count": 575,
+      "lean_decl_count": 5698,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4742,6 +4742,31 @@
             "commaHomEquiv_apply_c",
             "commaHomEquiv_apply_arrow",
             "commaElementEquiv"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaEquivalence.lean",
+          "decls": [
+            "isRepresentableEquivalence_prodMap",
+            "isRepresentableEquivalence_cotensorPostcompose",
+            "isRepresentableEquivalence_commaMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFibration.lean",
+          "decls": [
+            "commaMapPostcompose",
+            "commaMapBaseChange",
+            "commaMap_factorization",
+            "commaMapBaseChange_isPullback",
+            "boundaryCotensorIsoProd_naturality",
+            "boundaryLeibnizTarget",
+            "boundaryLeibnizMap",
+            "commaToBoundaryLeibniz",
+            "commaMapPostcompose_isPullback",
+            "isofibration_prodMap",
+            "isofibration_commaMap",
+            "trivialFibration_commaMap"
           ]
         },
         {
@@ -7823,6 +7848,28 @@
             "siftedColimitDesc",
             "siftedColimitIsColimit",
             "siftedColimitIsColimit_desc_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FixedObjectSimplicialColimitAmbient.lean",
+          "decls": [
+            "asSmallSimplicialCategory",
+            "toSmallSimplicialCategories",
+            "reindex",
+            "intoOriginalTarget",
+            "intoOriginalTarget_injective",
+            "intoOriginalTarget_precomp",
+            "ontoReindexing",
+            "intoOriginalTarget_ontoReindexing",
+            "ontoReindexing_map",
+            "chosenStage",
+            "ambientCoconeObjects",
+            "ambientCoconeObjects_eq",
+            "ambientCoconeOnFixedObjects",
+            "ambientCoconeOnFixedObjects_ι_map",
+            "siftedColimitIsColimitInSimplicialCategories",
+            "siftedColimitIsColimitInSimplicialCategories_desc_obj",
+            "siftedColimitIsColimitInSimplicialCategories_desc_homMap"
           ]
         },
         {
