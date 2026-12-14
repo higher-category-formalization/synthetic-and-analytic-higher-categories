@@ -12,13 +12,14 @@ LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
 STATES = ("ready", "claimed", "in-review", "blocked")
 TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
             530: "Full Rzk verification", 580: "HTT library reuse",
-            1090: "Standalone Rzk compiler in Lean 4"}
+            1090: "Standalone Rzk compiler in Lean 4", 1587: "Directed type theory"}
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
 PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
+    1587: "Audit Phase II and prove guarded introduction (#1604)",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
@@ -56,6 +57,9 @@ def member(project, item, children):
     if item["number"] in children:
         return True
     title = item["title"]
+    # Phase I handoffs keep their original parentage and claims.
+    if project == 1587 and item["number"] in {1560, 1561, 1563}:
+        return True
     if project == 29 and ("track:04-ha" in labels(item) or "HA-W" in title):
         return True
     if project == 30 and "HTT-R" in title:
@@ -79,7 +83,10 @@ def stage_summary(number, body):
         done = [name for mark, name in matches if mark != " "]
         if matches:
             return (", ".join(done) if done else "No stage") + f" checked ({len(done)}/{len(matches)})"
-    if number in (530, 1090):
+    if number == 1587:
+        marks = re.findall(r"^- \[([xX ])\] \*\*DTT (?:I|II|III|IV|V|VI)\*\* #\d+ ", body, re.M)
+        noun = "areas"
+    elif number in (530, 1090):
         marks = re.findall(r"^- \[([xX ])\] \*\*", body.partition("## Linked work")[0], re.M)
         noun = "acceptance criteria"
     elif number == 580:

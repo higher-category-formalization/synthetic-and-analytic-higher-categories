@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -142,6 +142,8 @@ Lane D delivers a scoped comparison or draft to E. For a mathematical comparison
 ---
 
 ## 4. Integrator Lifecycle (Lane E — Serial)
+
+For [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) apply the [revision procedure](issue-planning.md#directed-type-theory-revisions) when integrating a paper pin, a source audit or a consuming declaration. State the exact scope credited and update the affected checklist and direct consumers. A documentation pin can record a candidate without certifying its mathematics.
 
 Any authorized participant in scope can take this role, including the author of a child PR after independent review. Integration never counts as independent review.
 

@@ -9,7 +9,7 @@ tags:
   - rzk
   - lean4
   - bilingual-blueprint
-updated: "2026-12-13"
+updated: "2026-12-15"
 ---
 
 # `synthetic-and-analytic-higher-categories` — OKF Knowledge Hub
@@ -26,7 +26,7 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 
 ## Entry Points
 
-- [Directed type theory](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/index.md) — Phase I research draft, source comparisons and paper proofs for Track 05.
+- [Directed type theory formalization](blueprint/directed-type-theory.md) — [Phase II research draft](https://github.com/higher-category-formalization/directed-type-theory/blob/71ea4d7bdad1fb94a9161ef610d7b3c77338e68b/okf/phase2/index.md), six coverage areas and their Lean consumers.
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.

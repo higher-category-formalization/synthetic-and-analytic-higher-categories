@@ -11,7 +11,7 @@ tags:
   - bisimplicial-sets
   - tope-certificates
   - transport-bridge
-updated: "2026-12-14"
+updated: "2026-12-15"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkSource.lean::parse_sound
@@ -328,6 +328,8 @@ lean_refs:
 ---
 
 # 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
+
+**Phase II.** [Theorem 0.1](https://github.com/higher-category-formalization/directed-type-theory/blob/71ea4d7bdad1fb94a9161ef610d7b3c77338e68b/okf/phase2/00-synthesis/synthesis.md) uses coherent computation. [V.6](https://github.com/higher-category-formalization/directed-type-theory/blob/71ea4d7bdad1fb94a9161ef610d7b3c77338e68b/okf/phase2/00-synthesis/synthesis-part5-simultaneous.md) limits extraction to specified constructors and model equivalence to relative free expansions. Use the [six-area coverage map](directed-type-theory.md) for the remaining Lean obligations. Keep the split model below as a separate baseline.
 
 **Research draft.** The [Phase I paper](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/00-program/integrated.md) proposes a [language](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/03-language/language.md) and a [model](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/04-semantics/general-model.md). Before using its [soundness argument](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/05-results/soundness.md), compare the exact judgments, substitution laws and boundary conditions with the implementation. The [Kan extension comparison](https://github.com/higher-category-formalization/directed-type-theory/blob/d36f28c4e744366afa0c44ad5587cbf463645d75/okf/research/05-results/export.md) tracks the specified counit. Neither argument certifies the current compiler or closes a formal obligation.
 

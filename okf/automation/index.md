@@ -8,7 +8,7 @@ tags:
   - parallel-workflow
   - adversarial-review
   - index
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 # Parallel LLM Automation Playbook
@@ -16,6 +16,8 @@ updated: "2026-12-14"
 This directory defines how multiple autonomous LLM agents (Codex, Antigravity, Claude, etc.) and human maintainers collaborate in parallel across all repositories in `higher-category-formalization` without merge contention, statement drift, or axiom leakage.
 
 ## Core Design
+
+For [directed type theory](../blueprint/directed-type-theory.md), use [the revision procedure](issue-planning.md#directed-type-theory-revisions) from planning through integration.
 
 1. **GitHub Issues as the shared task queue** on `higher-category-formalization/synthetic-and-analytic-higher-categories` (no Git-file contention for claiming tasks).
 2. **4 parallel production lanes + 1 serial Integrator lane** so parallel workers never collide on hub submodule pointers or `okf/log.md`.
