@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 403,
-      "lean_decl_count": 9222,
+      "lean_file_count": 405,
+      "lean_decl_count": 9274,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17088,6 +17088,34 @@
             "coveredSections",
             "coveredSections_precompose",
             "horizontalSections"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/BoundaryCoverBaseChange.lean",
+          "decls": [
+            "sectionsOfPullback",
+            "sectionsOfPullback_val",
+            "sectionsOfPullback_comp",
+            "pullMapOfEq",
+            "pullMapOfEq_forget",
+            "pullMapOfEq_cartesian",
+            "pull_compare",
+            "Covers.pull",
+            "coverIntersectionMap",
+            "coverIntersectionMap_fst",
+            "coverIntersectionMap_snd",
+            "coverIntersectionMap_cartesian",
+            "pull_match",
+            "glueOfPulls",
+            "pull_glue",
+            "glueOfPulls_compare",
+            "gluePullMap",
+            "gluePullMap_forget",
+            "gluePullMap_cartesian",
+            "coveredSectionsAlong",
+            "coveredSections_baseChange",
+            "castCoveredSection_val",
+            "coveredSections_baseChange_comp"
           ]
         },
         {
@@ -19569,6 +19597,40 @@
             "rightBoundary",
             "zero",
             "glued"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/BoundaryCoverBaseChange.lean",
+          "decls": [
+            "discrete",
+            "U",
+            "E",
+            "Piece",
+            "W",
+            "zero",
+            "leftPoint",
+            "rightPoint",
+            "commonPoint",
+            "l",
+            "r",
+            "overlap",
+            "q",
+            "meet",
+            "cover",
+            "a",
+            "b",
+            "matched",
+            "swapEquiv",
+            "swap",
+            "swapDisplay",
+            "leftSquare",
+            "rightSquare",
+            "face",
+            "ambient",
+            "pulled",
+            "pulled_label",
+            "pulledSection",
+            "pulledTwice"
           ]
         },
         {
