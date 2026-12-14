@@ -97,18 +97,17 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 14, 2026 at 12:27 JST*
+*Updated Dec 14, 2026 at 13:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Higher Topos Theory in Lean | [Proved the realization unit is a weak equivalence and that singular detects weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/150), and [identified the full-subcategory nerve pullback by its vertices](https://github.com/higher-category-formalization/higher-topos-theory/pull/149). | [Keima](https://github.com/Yonoha) |
 | Right mapping spaces and coherent realization | [Identified point-base straightening with actual Q-realization](https://github.com/higher-category-formalization/higher-topos-theory/pull/162) and [integrated composition preservation for the enriched Hom word evaluator](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1307). | [Keima](https://github.com/Yonoha) |
-| Enriched equivalences in Rzk | [Characterized equivalences of Rezk types by hom maps and isomorphism fibers](https://github.com/higher-category-formalization/rzk-formalizations/pull/116). | [Keima](https://github.com/Yonoha) |
 | Joins and inner-anodyne maps | [Mounted the inner-anodyne theorem for relative cone maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1117). | [Keima](https://github.com/Yonoha) |
 | Colimits in Rzk | [Obtained a final binary diagonal from chosen coproducts](https://github.com/higher-category-formalization/rzk-formalizations/pull/121) and [derived finality for positive finite diagonals](https://github.com/higher-category-formalization/rzk-formalizations/pull/120). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Rzk–Lean model comparison | [Mounted cartesian base change for actual typed restrictions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1345) and [mounted finite ordinal Reedy classifiers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1262). | [Keima](https://github.com/Yonoha) |
-| Absolute liftings, adjunctions and limits | [Proved pullback invariance under equivalences of cospans in an ∞-cosmos](https://github.com/higher-category-formalization/lean-formalizations/pull/642) and [constructed constant internal diagrams by restriction from the terminal index](https://github.com/higher-category-formalization/lean-formalizations/pull/608). | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Replayed guarded comparisons at the checked ordinary prefix](https://github.com/higher-category-formalization/rzk-lean-core/pull/119) and [checked a guarded function at two locally equal cube points](https://github.com/higher-category-formalization/rzk-lean-core/pull/105). | [Keima](https://github.com/Yonoha) |
+| Limits and comma objects in ∞-cosmoi | [Proved pullback invariance under equivalences of cospans](https://github.com/higher-category-formalization/lean-formalizations/pull/642) and [proved the weak universal property of comma ∞-categories](https://github.com/higher-category-formalization/lean-formalizations/pull/650). | [Keima](https://github.com/Yonoha) |
+| Rzk Core and semantics | [Installed the standalone Lean Rzk checker](https://github.com/higher-category-formalization/rzk-lean-core/pull/140) and [checked a two-file literate project with an exact earlier declaration](https://github.com/higher-category-formalization/rzk-lean-core/pull/141). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the work queues after diagonal-colimit integration and the Lane C split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1137). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
