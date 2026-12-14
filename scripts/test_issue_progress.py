@@ -61,6 +61,16 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["580"]["ready"], [8])
         self.assertIn("Outside the tracked projects", "\n".join(queue.render(snap)))
 
+    def test_synthetic_pause_leaves_shared_compiler_work_eligible(self):
+        core = dict(unit(42, "core", "Source correspondence"), body="Part of #30 · #530")
+        snap = read([unit(1088), core])
+        self.assertEqual(snap["paused_ready"], [1088])
+        page = "\n".join(queue.render(snap))
+        self.assertIn(f"[**Paused**]({queue.URL}/30)", page)
+        self.assertIn(f"[**Paused**]({queue.URL}/29#issuecomment-7624932011)", page)
+        self.assertIn("Ready [#42]", page)
+        self.assertNotIn("Released [#42]", page)
+
     def test_reopened_shared_units_aliases_and_pauses(self):
         a = unit(69, tags=("track:03-htt", "track:03-presentability"))
         b = unit(170, tags=("track:03-presentability",))
