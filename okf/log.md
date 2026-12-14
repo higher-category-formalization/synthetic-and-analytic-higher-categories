@@ -1158,3 +1158,8 @@ updated: "2026-12-14"
 ## 2026-12-14 — Initial vertex labels in realized simplicial diagrams
 
 - Mounted Lean `60ce8ad` for constant labels from the original initial-stage arrows, with actual zero-simplex images in coherent realizations. [Lean #655](https://github.com/higher-category-formalization/lean-formalizations/pull/655) · [#1417](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1417)
+
+## 2026-12-14 — First compiler grammar and Yoneda source comparison
+
+- Adopted G0.1 for the explicit ordinary and two-file project profile, with independent correspondence required for every successful check. [#1102 reviewed decision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1102#issuecomment-7688500843)
+- Recorded the synthetic covariant Yoneda comparison at organizational sHoTT `76c5b0c`, with the stratified port and concrete CSS comparison still open. [#1406 reviewed audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1406#issuecomment-7688312072)
