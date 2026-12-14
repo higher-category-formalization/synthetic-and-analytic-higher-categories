@@ -16696,8 +16696,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 357,
-      "lean_decl_count": 7900,
+      "lean_file_count": 359,
+      "lean_decl_count": 7961,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17701,6 +17701,58 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalShapeProduct.lean",
+          "decls": [
+            "isReedyFibrant_verticallyDiscrete",
+            "isReedyFibration_horizontalProjection",
+            "hasSmallFibers_horizontalProjection",
+            "HorizontalShape",
+            "pull",
+            "Graph",
+            "sectionGraph",
+            "sectionGraph_injective",
+            "sectionGraph_change",
+            "termGraph",
+            "termGraph_compare",
+            "termGraph_congr",
+            "labels",
+            "labels_compare",
+            "display",
+            "charts",
+            "shapePi",
+            "comparison",
+            "comparison_pullback",
+            "shapePi_small",
+            "charts_pull",
+            "shapePi_reindex",
+            "comparison_reindex",
+            "present",
+            "shapePiSections",
+            "shapePiSections_val",
+            "shapePiSections_reindex",
+            "shapePi_apply_reindex",
+            "pair",
+            "pair_coord",
+            "pair_base",
+            "evaluate",
+            "beta",
+            "eta",
+            "shapePi_pullback",
+            "pair_pull",
+            "evaluate_reindex",
+            "extension",
+            "extension_reindex",
+            "extensionSections",
+            "extension_boundary",
+            "apply_transport",
+            "extensionSections_reindex",
+            "shapePiName",
+            "decode_shapePiName",
+            "subst_shapePiName",
+            "lift_shapePiName"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/OrdinalSigma.lean",
           "decls": [
             "labels",
@@ -18599,6 +18651,25 @@
             "introduced_recovers",
             "introducedSubst",
             "introducedSubst_forget"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/OrdinalShapeProduct.lean",
+          "decls": [
+            "interval_small",
+            "drop",
+            "interval_square",
+            "first",
+            "second",
+            "square",
+            "weaken",
+            "weakened_iff",
+            "interval",
+            "edge",
+            "weakened",
+            "weakened_sections",
+            "body",
+            "absEdge"
           ]
         },
         {
