@@ -1294,3 +1294,5 @@ updated: "2026-12-14"
 ## 2026-12-14 — Geometric weak equivalences of the marked straightening maps
 
 - Mounted Book `1a74786` for the actual geometric weak equivalences and localization of g and f″. [Book #175](https://github.com/higher-category-formalization/higher-topos-theory/pull/175) · [#1111](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1111)
+
+- Recorded [nine reviewed source comparisons](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387#issuecomment-7702233089) in Tracks 01–03, including [Kan representability](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1391#issuecomment-7698072422) and [the terminal-diagram test for Quillen A](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1392#issuecomment-7699094520). The Rzk results retain their stated hypotheses.
