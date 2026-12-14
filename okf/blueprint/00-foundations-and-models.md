@@ -472,6 +472,16 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryRepresentableEquivalences.lean::QCat.categoricalEquivalences_iff_representable
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowFiberedUniqueness.lean::arrowFiberedUniqueness
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaConstruction.lean::commaHomEquiv
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/BrownFactorization.lean::representableEquivalence_iff_trivialFibration_brownProjection
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaClassification.lean::commaClassification
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/MappingSpace.lean::mappingSpace_isDiscrete
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedUniqueness.lean::commaFiberedUniqueness
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CommaFiberedTransport.lean::commaFiberedTransport
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaEquivalence.lean::oplaxCommaMap_equivalenceOver
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightLiftingCommaCriterion.lean::rightLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaCriterion.lean::leftLifting_isAbsKan_iff_commaSliceEquivalence_of_realization
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/FullyFaithfulComma.lean::fullyFaithfulCommaCriterion
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAbsoluteRightLifting.lean::mapRightLifting_isAbsKan
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/PullbackInvariance.lean::isRepresentableEquivalence_of_pullbackMap
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean::genericArrowPasting_isSmothering
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalFullyFaithfulReflection.lean::isLimit_of_mapCone
@@ -700,6 +710,16 @@ The interval cotensor represents arrows in the weak sense of Elements 3.2.5. The
 The weak arrow property transports along fibered equivalences. Pullbacks along isofibrations have the weak universal property. Inverses in the homotopy 2-category detect representable equivalences. Together with right properness, the [pullback comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/642) establishes invariance under objectwise equivalences of commuting cospans with corresponding isofibration legs.
 
 Pulling the interval cotensor back along the ordered pair of functors constructs the [comma object](https://github.com/higher-category-formalization/lean-formalizations/pull/643). Its projection is an isofibration. Maps from a parameter object classify pairs of maps with an actual interval arrow between their composites.
+
+In any ∞-cosmos, the identity cospan recovers the arrow object. The induced comma map is an equivalence, isofibration or trivial fibration when the three vertical maps of a strictly commuting cospan comparison have that property ([Elements 3.4.4–5](https://github.com/higher-category-formalization/lean-formalizations/pull/648)). The weak universal property [classifies span maps](https://github.com/higher-category-formalization/lean-formalizations/pull/651) up to isomorphism over both legs by their pasted 2-cells. The comma object of two elements is [discrete](https://github.com/higher-category-formalization/lean-formalizations/pull/656) in the sense that all its representables are Kan. For isofibrations over C × B, the weak comma property gives [uniqueness up to fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/657) and [transports along such equivalences](https://github.com/higher-category-formalization/lean-formalizations/pull/659).
+
+[Brown factorization](https://github.com/higher-category-formalization/lean-formalizations/pull/664) (Elements 1.2.19) uses the walking isomorphism and stability of trivial fibrations under arbitrary pullback. Every functor factors as an equivalence followed by an isofibration, which is trivial exactly when the original functor is an equivalence. This [rectifies pseudo-commuting cospans](https://github.com/higher-category-formalization/lean-formalizations/pull/670). Oplax comma maps compose up to fibered isomorphism. With three vertical equivalences and invertible comparison cells, every realization of the prescribed paste is an equivalence. The chosen comparison lies over r × q in projection order (p₁,p₀) ([Exercises 3.4.ii–iv](https://github.com/higher-category-formalization/lean-formalizations/pull/672)).
+
+### Absolute liftings and cosmological functors (BR-5a)
+
+Comma representations are invariant under equivalence in the enriched slice over the fixed base ([Elements 3.5.1–2](https://github.com/higher-category-formalization/lean-formalizations/pull/673)). The lifting is absolute exactly when the comparison realizing the prescribed pasting is the **forward arrow** of an equivalence in the homotopy 2-category of the enriched slice. This holds for [absolute right liftings over C × B](https://github.com/higher-category-formalization/lean-formalizations/pull/677) and [absolute left liftings over B × C](https://github.com/higher-category-formalization/lean-formalizations/pull/687) (Theorem 3.5.3 and its dual). Each converse recovers unique factorization at every test object. For the identity liftings, either variance is equivalent to full faithfulness on every representable homotopy category and to the [specified interval-to-comma equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/679) over A × A.
+
+A cosmological functor transports the generic arrow, both comma legs and the classifying cell. The [transported comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/683) realizes the image pasting. Thus it [preserves absolute right liftings](https://github.com/higher-category-formalization/lean-formalizations/pull/684) at all test objects of the target cosmos (Corollary 3.5.7, right case). Preservation of absolute left liftings and the general model comparison in [BR-5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remain open.
 
 ## Downstream & External Prior Art
 

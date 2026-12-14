@@ -3725,8 +3725,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 608,
-      "lean_decl_count": 6007,
+      "lean_file_count": 613,
+      "lean_decl_count": 6067,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5480,6 +5480,15 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAbsoluteRightLifting.lean",
+          "decls": [
+            "mapRightLiftingCommaSliceHomOfRealization_left",
+            "mapRightLiftingCommaSliceEquivalence_of_realization",
+            "mapRightLiftingCommaSliceEquivalence",
+            "mapRightLifting_isAbsKan"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean",
           "decls": [
             "transportRightAdjoint",
@@ -5591,6 +5600,28 @@
             "rowZero_hasLeftAdjointRightInverse_iff",
             "coherentNerve_hasRightAdjointRightInverse_iff",
             "coherentNerve_hasLeftAdjointRightInverse_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalRightLiftingCommaMap.lean",
+          "decls": [
+            "commaIsoOfEq",
+            "commaIsoOfEq_hom_p0",
+            "commaIsoOfEq_hom_p1",
+            "map_commaCellOfEq",
+            "rightRepresentationIso",
+            "rightRepresentationIso_hom_commaP0",
+            "rightRepresentationIso_hom_commaP1",
+            "mapRightLiftingCell",
+            "mapRightLiftingCommaMap",
+            "mapRightLiftingCommaMap_hom",
+            "arrow_mk_comp_congr",
+            "map_whiskerLeft_commaCell",
+            "map_rightRepresentationCell",
+            "map_rightLiftingCommaCell",
+            "arrow_mk_commaPastedCell",
+            "mapRightLiftingCommaMap_pastedCell",
+            "mapRightLiftingCommaMap_chosen_pastedCell"
           ]
         },
         {
@@ -6111,6 +6142,60 @@
             "fullyFaithful_fixedExponent",
             "isAbsKan_identityRightLift_fixedExponent",
             "isAbsKan_identityLeftLift_fixedExponent"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaCriterion.lean",
+          "decls": [
+            "square_of_arrow_mk_eq",
+            "arrow_mk_commaPastedCell",
+            "isWeakCommaCone_of_sliceEquivalence",
+            "fiberedIso_of_arrow_mk_pasting_eq",
+            "exists_commaPastedCell_comp_rightUnitor",
+            "arrow_mk_paste_eq_leftFactor",
+            "leftFactor_bijective_of_leftLiftingCommaSliceEquivalence_of_realization",
+            "leftFactor_bijective_of_leftLiftingCommaSliceEquivalence",
+            "leftLifting_isAbsKan_iff_commaSliceEquivalence_of_realization",
+            "leftLifting_isAbsKan_iff_commaSliceEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaEquivalence.lean",
+          "decls": [
+            "arrow_mk_whiskerLeft_inverse",
+            "arrow_mk_commaPastedCell",
+            "identityCommaMap",
+            "identityCommaMap_pastedCell",
+            "leftFactor_bijective",
+            "commaFactor",
+            "leftLiftingCommaInverse",
+            "leftLiftingCommaInverse_factor",
+            "inverse_comp_pastedCell",
+            "left_inverse_pastedCell",
+            "leftLiftingCommaInverse_isos_of_realization",
+            "leftLiftingCommaSliceHomOfRealization",
+            "leftLiftingCommaSliceHomOfRealization_left",
+            "leftLiftingCommaSliceEquivalence_of_realization",
+            "leftLiftingCommaSliceEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaMap.lean",
+          "decls": [
+            "whiskerLeft_leftFactor",
+            "arrow_mk_whiskerLeft_leftFactor",
+            "arrow_mk_leftFactor_congr",
+            "arrow_mk_commaPastedCell",
+            "leftLiftingCommaCell",
+            "leftLiftingCommaCell_eq",
+            "leftLiftingCommaMap",
+            "leftLiftingCommaMap_pastedCell",
+            "leftLiftingCommaMap_whisker",
+            "leftLiftingCommaSliceHom",
+            "leftLiftingCommaSliceHom_left",
+            "leftLiftingCommaMapComp",
+            "leftLiftingCommaMapComp_pastedCell_of_realization",
+            "leftLiftingCommaMapComp_pastedCell"
           ]
         },
         {
