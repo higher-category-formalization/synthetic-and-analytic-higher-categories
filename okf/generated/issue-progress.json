@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T03:16:12+00:00",
+  "as_of": "2026-12-14T03:45:53+00:00",
   "lanes": {
     "rzk": {
       "ready": 0,
@@ -10,20 +10,20 @@
       "week": 119
     },
     "lean": {
-      "ready": 2,
-      "claimed": 0,
-      "in-review": 0,
+      "ready": 1,
+      "claimed": 2,
+      "in-review": 3,
       "blocked": 3,
-      "day": 114,
+      "day": 113,
       "week": 805
     },
     "core": {
-      "ready": 3,
+      "ready": 2,
       "claimed": 0,
-      "in-review": 0,
-      "blocked": 19,
-      "day": 31,
-      "week": 82
+      "in-review": 1,
+      "blocked": 17,
+      "day": 33,
+      "week": 84
     },
     "blueprint": {
       "ready": 1,
@@ -67,8 +67,13 @@
         1371,
         1372
       ],
-      "claimed": [],
-      "in-review": [],
+      "claimed": [
+        1385
+      ],
+      "in-review": [
+        1379,
+        1382
+      ],
       "blocked": [
         696,
         700,
@@ -120,10 +125,11 @@
     "580": {
       "progress": "4/6 migration steps checked",
       "ready": [
-        1076,
+        1076
+      ],
+      "claimed": [
         1337
       ],
-      "claimed": [],
       "in-review": [],
       "blocked": [
         725,
@@ -133,16 +139,15 @@
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 1/10 child boxes checked",
+      "progress": "0/5 acceptance criteria checked · 3/10 child boxes checked",
       "ready": [
-        1091,
         1101
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1093
+      ],
       "blocked": [
-        1092,
-        1093,
         1094,
         1102,
         1103,
@@ -204,6 +209,8 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [],
+  "unmatched": [
+    1378
+  ],
   "paused_ready": []
 }
