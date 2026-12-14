@@ -1165,3 +1165,7 @@ updated: "2026-12-14"
 - Recorded the synthetic covariant Yoneda comparison at organizational sHoTT `76c5b0c`, with the stratified port and concrete CSS comparison still open. [#1406 reviewed audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1406#issuecomment-7688312072)
 
 - Mounted Book `6db2ae5` for the one-apex simplicial presheaf correspondence, its actual enriched action and transformation maps, and the strict fiber and canonical Kan comparison of its coherent-slice representer. [Book #165](https://github.com/higher-category-formalization/higher-topos-theory/pull/165) · [#1411](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1411)
+
+## 2026-12-14 — Tiny interval and crisp model comparison
+
+- Recorded the conditional simplicial obstruction, the mixed-mode lattice binder failure and the higher-level crisp size requirements for applying the published model results to the fork. [#1403 reviewed audit and size note](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1403#issuecomment-7688696801)
