@@ -102,17 +102,17 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 03:25 JST*
+*Updated Dec 15, 2026 at 04:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Right mapping spaces and straightening | [Proved that two maps in the marked straightening triangle are geometric weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/175). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Mounted relative Reedy fibrancy for dependent products](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1444) and [interpreted abstraction, application and codes for selected ordinal products under the stated size bounds](https://github.com/higher-category-formalization/rzk-lean-core/pull/152). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Mounted relative Reedy fibrancy for dependent products](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1444) and [proved gluing for ordinary branches with compatible covers and given cellwise assignments](https://github.com/higher-category-formalization/rzk-lean-core/pull/188). | [Keima](https://github.com/Yonoha) |
 | Limits and comma objects in ∞-cosmoi | [Proved that the comparison for an absolute right lift is a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/676) and [characterized full faithfulness by the interval-to-comma comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/679). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Mounted checking of the fourth method argument under a local `ind-path` type](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1526) and [checked the written return identity in Core](https://github.com/higher-category-formalization/rzk-lean-core/pull/170). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Separated local proof correctness from applicability to the cited source statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1409) and refreshed the formalization dashboard. | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Identified the ordered section comparison required for the constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544); the interpreted transfer remains open. | [Keima](https://github.com/Yonoha) |
-| Finite-chain coherent Homs in HTT | [Merged the finite-chain comparison and exposed its public import in the Book](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub still pins the preceding revision; HTT 1.1.5.9 remains planned. | [Ryoji](https://github.com/kotonagusi) |
+| Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub now includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
