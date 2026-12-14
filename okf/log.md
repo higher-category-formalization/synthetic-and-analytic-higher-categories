@@ -1250,3 +1250,7 @@ updated: "2026-12-14"
 ## 2026-12-14 — Local family arguments for the BR-1 motives
 
 - Mounted Core `a4659e6` for standalone G0.8 type-valued local abstractions. The exact `concat` and `ap` motives are each checked as an argument after shifting past one explicit local consumer. The ordered `ind-path` uses and method and result conversion remain open. [Core #157](https://github.com/higher-category-formalization/rzk-lean-core/pull/157) · [#1478](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1478)
+
+## 2026-12-14 — Well-ordered refinement of original cell attachments
+
+- Mounted Lean `9529bde` for the actual genuine limit stages, original successor pushouts and transfinite composition of a specified simultaneous attachment. [Lean #675](https://github.com/higher-category-formalization/lean-formalizations/pull/675) · [#1480](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1480)
