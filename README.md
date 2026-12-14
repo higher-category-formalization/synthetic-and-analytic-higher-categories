@@ -102,7 +102,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 02:33 JST*
+*Updated Dec 15, 2026 at 03:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Rzk Core and semantics | [Mounted checking of the fourth method argument under a local `ind-path` type](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1526) and [checked the written return identity in Core](https://github.com/higher-category-formalization/rzk-lean-core/pull/170). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Separated local proof correctness from applicability to the cited source statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1409) and refreshed the formalization dashboard. | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Identified the ordered section comparison required for the constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544); the interpreted transfer remains open. | [Keima](https://github.com/Yonoha) |
-| Finite-chain coherent Homs in HTT | [Added the public import and documented the finite-chain scope of HTT 1.1.5.9](https://github.com/higher-category-formalization/higher-topos-theory/pull/180); the pull request is still open and the ledger row remains planned. | [Ryoji](https://github.com/kotonagusi) |
+| Finite-chain coherent Homs in HTT | [Merged the finite-chain comparison and exposed its public import in the Book](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub still pins the preceding revision; HTT 1.1.5.9 remains planned. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
