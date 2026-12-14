@@ -5,8 +5,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 177,
-      "lean_decl_count": 2698,
+      "lean_file_count": 178,
+      "lean_decl_count": 2723,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2491,6 +2491,35 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OrdinalFirstFiberMate.lean",
+          "decls": [
+            "isIso_kanClass_coherentRightMappingProjection",
+            "isIso_kanClass_coherentRightMappingCounit",
+            "coherentRightMappingAdjunction_isIso_kanClass_iff",
+            "coherentRightMappingAdjunction_geometricWeakEquivalence_iff",
+            "ordinalFiberToStraightening_isIso_kanClass",
+            "ordinalPoint",
+            "coherentUnstraighteningLabel_ordinal",
+            "ordinalConstantComparison",
+            "actualOrdinalFiber",
+            "actualOrdinalFiber_condition",
+            "ordinalFirstFiberConeMap_eq",
+            "ordinalRelativeConeBase_vertex",
+            "ordinalRelativeConeApex_eq",
+            "coherentStraighteningOrdinalValueIso",
+            "homMap_comp_targetTransport",
+            "ordinalMarkedAt",
+            "ordinalMarkedAt_transport",
+            "coherentFirstFiberComparison_ordinalMarkedAt",
+            "coherentFirstFiberComparison_ordinal",
+            "coherentFirstFiberComparison_ordinal_geometricWeakEquivalence",
+            "coherentFirstFiberComparison_ordinal_isIso_kanClass",
+            "ordinalAdjoint_firstFiber_geometricWeakEquivalence",
+            "coherentFirstFiberMap_eq_vertexFiberMap",
+            "ordinalAdjoint_pointwiseEquivalence_of_components_isIso_kanClass"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OrdinalStraightening.lean",
           "decls": [
             "constantCategory",
@@ -2954,6 +2983,7 @@
             "rightAnodyneExtensions_terminalCoface",
             "whiskerLeft_terminalCoface",
             "exists_firstSimplexFiber_deformationRetraction",
+            "firstSimplexFiberInclusion_hasSimplicialHomotopyInverse",
             "firstSimplexFiberInclusion_geometricWeakEquivalence",
             "rightMappingRealization_map_firstSimplexFiberInclusion_geometricWeakEquivalence"
           ]
