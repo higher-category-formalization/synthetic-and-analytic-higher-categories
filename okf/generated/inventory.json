@@ -17305,8 +17305,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 454,
-      "lean_decl_count": 11229,
+      "lean_file_count": 455,
+      "lean_decl_count": 11256,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -22702,15 +22702,19 @@
             "Forest.replay",
             "verify",
             "verify_sound",
+            "verifyTyping",
+            "verifyTyping_sound",
             "verifyDecoding",
             "verifyDecoding_sound",
             "Decorated",
             "Decorated.erase",
             "Decorated.replays",
             "verify_complete",
+            "verifyTyping_complete",
             "verifyDecoding_complete",
             "Forest.decorates",
             "verify_iff_decorated",
+            "verifyTyping_iff_decorated",
             "verifyDecoding_iff_decorated"
           ]
         },
@@ -26799,6 +26803,34 @@
             "bound",
             "opposite",
             "badCorner"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/Evaluation.lean",
+          "decls": [
+            "leaf",
+            "prepend",
+            "origin",
+            "r",
+            "i",
+            "j",
+            "domainGuard",
+            "patchFace",
+            "familyAt",
+            "label",
+            "base",
+            "sectionLabel",
+            "context",
+            "sectionVar",
+            "line",
+            "family",
+            "patchTyping",
+            "extensionForm",
+            "patchValid",
+            "validBase",
+            "validContext",
+            "tuple",
+            "application"
           ]
         },
         {
