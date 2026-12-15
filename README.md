@@ -115,7 +115,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 05:34 JST*
+*Updated Dec 16, 2026 at 06:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Rzk Core and semantics | [Checked supported annotated C1 requests](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the formalization dashboard’s work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [wired the project news thread to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Added a tiny-interval research draft on obstructions, stratified models, powered C1 and triangulated axioms. [Directed type theory tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587). | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Drafted [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [C1 conversion and evidence-preserving X3 extraction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7749584647). Research drafts, not formalization results. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
