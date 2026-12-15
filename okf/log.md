@@ -1445,6 +1445,8 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 - Mounted Core `0190b3b` for raw simultaneous substitution across matching C1 lock words, with parent truncation, ordered patches and mixed action. The #1612 comparison covers one shared raw arrow. DTT-II.2 remains open for typed admissibility. [Core #231 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/231#issuecomment-7726415196) · [#1665 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1665#issuecomment-7726491094)
 
+- Mounted Core `59e35a3` for C1 typed left context actions and natural pullback comparison for a fresh two-entry dependent block. Display hypotheses are supplied. Typed syntax, modal right tables and the full dependent lock interpretation remain open. [Core #232 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/232#issuecomment-7727080504) · [#1674 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1674#issuecomment-7727182256)
+
 ## 2026-12-15 — Phase I source and model comparison
 
 - Integrated the [reviewed Phase I audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561#issuecomment-7727105405) for Steps 4, 5 and 11 at `d36f28c4` with conditional Lean applicability and its remaining model and counit obligations.

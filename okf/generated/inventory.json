@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 439,
-      "lean_decl_count": 10626,
+      "lean_file_count": 441,
+      "lean_decl_count": 10672,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17420,6 +17420,47 @@
             "pull_agrees",
             "hom_pull_eq_lift",
             "hom_pull"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/C1Actions.lean",
+          "decls": [
+            "Mode",
+            "Index",
+            "Context",
+            "directedContexts",
+            "displays",
+            "Letter",
+            "indices",
+            "act",
+            "act_pair",
+            "act_pair_map_comp",
+            "Table",
+            "reindex",
+            "reindex_id",
+            "reindex_comp",
+            "readElements",
+            "precompose",
+            "precompose_reindex",
+            "entry_congr",
+            "total",
+            "proj",
+            "lift",
+            "lift_proj",
+            "lift_isPullback",
+            "precompose_total",
+            "precompose_proj",
+            "precompose_lift",
+            "freshTotal",
+            "freshLift",
+            "freshProj",
+            "freshBlock_isPullback",
+            "freshBlock_displays",
+            "freshLift_comp",
+            "freshBlockComparison",
+            "freshBlockComparison_hom_fst",
+            "freshBlockComparison_hom_snd",
+            "freshBlockComparison_naturality"
           ]
         },
         {
@@ -20443,6 +20484,21 @@
             "weak",
             "weakening",
             "agrees"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/C1Actions.lean",
+          "decls": [
+            "d0",
+            "d1",
+            "flat",
+            "directed",
+            "swapBool",
+            "base",
+            "first",
+            "second",
+            "degree",
+            "point"
           ]
         },
         {
