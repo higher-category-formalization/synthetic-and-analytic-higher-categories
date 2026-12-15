@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T18:51:14+00:00",
+  "as_of": "2026-12-15T19:54:09+00:00",
   "milestones": {
     "M4": {
       "claimed": [
@@ -35,23 +35,23 @@
     },
     "lean": {
       "ready": 4,
-      "claimed": 3,
-      "in-review": 14,
+      "claimed": 2,
+      "in-review": 13,
       "blocked": 5,
-      "day": 34,
-      "week": 899
+      "day": 38,
+      "week": 903
     },
     "core": {
-      "ready": 3,
-      "claimed": 0,
+      "ready": 2,
+      "claimed": 1,
       "in-review": 2,
-      "blocked": 40,
+      "blocked": 42,
       "day": 34,
       "week": 158
     },
     "blueprint": {
       "ready": 0,
-      "claimed": 0,
+      "claimed": 1,
       "in-review": 1,
       "blocked": 7,
       "day": 4,
@@ -128,7 +128,9 @@
       "ready": [
         1560
       ],
-      "claimed": [],
+      "claimed": [
+        1834
+      ],
       "in-review": [
         1795
       ],
@@ -147,7 +149,9 @@
         714,
         715,
         1131,
-        1563
+        1563,
+        1835,
+        1836
       ],
       "discrepancies": []
     },
@@ -156,17 +160,15 @@
       "ready": [],
       "claimed": [
         1676,
-        1807,
-        1826
+        1807
       ],
       "in-review": [
         1608,
         1698,
         1700,
-        1808,
-        1815,
-        1817,
-        1822
+        1826,
+        1829,
+        1838
       ],
       "blocked": [
         725,
@@ -197,11 +199,11 @@
         1610,
         1611,
         1677,
-        1732,
         1798
       ],
       "claimed": [
-        1676
+        1676,
+        1732
       ],
       "in-review": [
         1608,
@@ -248,7 +250,8 @@
         1767,
         1768,
         1777,
-        1799
+        1799,
+        1835
       ],
       "discrepancies": []
     }
