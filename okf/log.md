@@ -1478,3 +1478,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Explicit C1 forcing replay
 
 - Mounted Core `a3f8627` for finite proof replay of a level-zero forced equation, preserving the actual patch occurrence and the literal typed conclusion. The replay theorems preserve independent decorations of the written tree. [Core #236 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/236#issuecomment-7728663862) · [#1667 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1667#issuecomment-7728745117).
+
+## 2026-12-15 — Recompute ordinary prescriptions after shape change
+
+- Mounted Core `16e2b87` for the checked mixed substitution, computed boundary in both orders and explicit forgetting at a named changed face. The pasted prescription case remains open for #703. [Core #237 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/237#issuecomment-7729069692) · [#1560 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7729181829).
