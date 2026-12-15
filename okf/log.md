@@ -1542,3 +1542,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Interpret one checked replacement at a restricted binder
 
 - Mounted Core `9da24d6` for the typed single assignment, its ambient and face reads, and its selected pullback law in the ordinal Reedy model. [Core #247 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/247#issuecomment-7733671617) · [Partial #1560 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7733850014).
+
+## 2026-12-15 — Prove the strict-fiber homotopy Cartesian criterion for Cartesian edges
+
+- Mounted Book `0f68e29` for the precise square of HTT 2.4.4.3 and partial evidence for A.2.4.5 at Kan corners. [Book #199 exact preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/199#issuecomment-7733888614) · [#1712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1712).
