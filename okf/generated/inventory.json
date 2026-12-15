@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 244,
-      "lean_decl_count": 3556,
+      "lean_file_count": 247,
+      "lean_decl_count": 3607,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3119,6 +3119,56 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianFibrations.lean",
+          "decls": [
+            "stdSimplexLastEdge",
+            "stdSimplexLastEdge_eq",
+            "isCartesianEdge_of_forall_lastOuterHorn_factor",
+            "isCartesianEdge_of_forall_stdSimplex",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_factor",
+            "stdSimplex_δ_two_comp_σ_zero",
+            "stdSimplex_δ_one_comp_σ_zero",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_quasicategory",
+            "IsCartesianFibration.isCartesianEdge_of_isLocallyCartesianEdge",
+            "IsCartesianFibration.isLocallyCartesianEdge_iff",
+            "isLocallyCartesianEdge_const",
+            "IsCartesianFibration.isCartesianEdge_const",
+            "IsCartesianFibration.isCartesianEdge_first_iff_long",
+            "stdSimplex_edge_eq_mkOfLe",
+            "stdSimplex_edge_eq_of_apply_eq",
+            "stdSimplex_two_edge_cases",
+            "stdSimplex_one_edge_cases",
+            "IsCartesianFibration.isCartesianEdge_comp_of_apply_eq",
+            "cartesianEdgeSubcomplex",
+            "mem_cartesianEdgeSubcomplex_iff",
+            "IsCartesianFibration.mem_cartesianEdgeSubcomplex_iff",
+            "isCartesianEdge_comp_cartesianEdgeSubcomplex_ι",
+            "range_le_cartesianEdgeSubcomplex",
+            "isCartesianEdge_comp_of_horn",
+            "isCartesianEdge_comp_of_horn_two",
+            "isCartesianEdge_δ_of_horn_two",
+            "hasLift_cartesianEdgeSubcomplex",
+            "IsCartesianFibration.isCartesianEdge_cartesianEdgeSubcomplex",
+            "IsCartesianFibration.innerFibration_cartesianEdgeSubcomplex",
+            "IsCartesianFibration.isRightFibration_cartesianEdgeSubcomplex",
+            "IsLocallyCartesianFibration",
+            "IsLocallyCartesianFibration.innerFibration",
+            "IsCartesianFibration.isLocallyCartesianFibration",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_comp_eq_id",
+            "isLocallyCartesianFibration_iff",
+            "stdSimplex_two_factor",
+            "isLocallyCartesianEdge_iff_isCartesianEdge_pullback",
+            "isLocallyCartesianEdge_first_iff_long_of_isCartesianEdge_last",
+            "IsCartesianEdge.isLocallyCartesianEdge_first_iff_long",
+            "isLocallyCartesianEdge_long_of_first_of_forall_iff",
+            "isLocallyCartesianEdge_of_forall_long_of_first",
+            "IsCartesianFibration.isCartesianEdge_of_forall_long_of_first",
+            "IsCartesianFibration.isLocallyCartesianEdge_long",
+            "IsLocallyCartesianFibration.isCartesianFibration",
+            "IsLocallyCartesianFibration.isLocallyCartesianEdge_long"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NerveInnerFibrations.lean",
           "decls": [
             "nerveMap_existsUnique_innerHornLift",
@@ -4516,6 +4566,21 @@
           "decls": [
             "repeated"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LocallyCartesianFibrations.lean",
+          "decls": [
+            "toPoint",
+            "isCartesianFibration_toPoint",
+            "noDescendingEdge",
+            "not_isCartesianEdge_toPoint_id",
+            "not_isRightFibration_toPoint",
+            "cartesianEdgeSubcomplex_toPoint_ne_top"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LocallyCartesianFibrationsImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/MonotoneCoupling.lean",
