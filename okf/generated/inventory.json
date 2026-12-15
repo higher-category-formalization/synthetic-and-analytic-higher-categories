@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 408,
-      "lean_decl_count": 9557,
+      "lean_decl_count": 9571,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17569,7 +17569,12 @@
             "repeat_read",
             "Sends.covered",
             "weakenPoints",
-            "weaken"
+            "weaken",
+            "Compatible",
+            "denotes",
+            "LocalConversion.common",
+            "conversion",
+            "conversion_subst"
           ]
         },
         {
@@ -19926,13 +19931,22 @@
             "atChart",
             "noGlobal",
             "sameSection",
+            "installedAgreement",
             "twice",
             "onLeft",
             "images",
             "nonvar",
             "fixedLeft",
             "missesRight",
-            "absentImage"
+            "absentImage",
+            "duplicate",
+            "expand",
+            "nestedCopy",
+            "typedExpand",
+            "expandReads",
+            "Compared",
+            "computes",
+            "computesAt"
           ]
         },
         {
