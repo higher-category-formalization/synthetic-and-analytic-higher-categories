@@ -1558,3 +1558,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Mount the fiber sequence of a locally Cartesian edge
 
 - Mounted Book `6ee7c35` for HTT 2.4.1.11–12 and the right mapping-space fiber sequence in 2.4.4.2 over the specified image edge. [Book #201 exact preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/201#issuecomment-7734916027) · [#1722](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1722) · [IAS proof correction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1730#issuecomment-7733739474).
+
+## 2026-12-15 — Replay decoding after restriction forces a C1 code
+
+- Mounted Core `73e29dd` for typed `El₀` comparison after a shape restriction in the literal-`U₀` extension fragment, including the neutral-to-unit and neutral-to-marked readings of the universe test. [Core #250 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/250#issuecomment-7735084799) · [#1734 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1734#issuecomment-7735169904).
