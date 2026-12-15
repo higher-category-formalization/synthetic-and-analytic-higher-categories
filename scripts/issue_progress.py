@@ -24,7 +24,7 @@ FOCUS = {
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
     530: "Interpret guarded extensions and context actions",
-    580: "Lift the labeled prism simplicially, then descend along the grid equivalence of pairs",
+    580: "Verify Lemma 2.2.3.7 under the geometric hypothesis (#1649)",
     1090: "Resolve ordered imports from bytes and connect the C1 checker",
 }
 
