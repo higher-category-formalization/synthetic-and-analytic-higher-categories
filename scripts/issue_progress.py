@@ -19,13 +19,13 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
 PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
-    1587: "Prove cofinality, substitution and boundary laws in Lean",
+    1587: "C1 kernel, typed patches and analytic comparisons",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
     31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Resolve the remaining ordinary/flat chart comparison (#1560)",
+    530: "Interpret guarded extensions and context actions",
     580: "Lift the labeled prism simplicially, then descend along the grid equivalence of pairs",
-    1090: "Compose named substitutions while preserving typing and β-comparison histories",
+    1090: "Resolve ordered imports from bytes and connect the C1 checker",
 }
 
 
@@ -129,6 +129,7 @@ def collect(get=github, now=None):
         parents[str(n)]["discrepancies"] = stale
 
     lanes = {key: dict.fromkeys((*STATES, "day", "week"), 0) for key in LANES}
+    milestones = {}
     notes = []
     unmatched = []
     paused_ready = []
@@ -158,6 +159,9 @@ def collect(get=github, now=None):
             if member(int(n), item, children[int(n)]):
                 group[state].append(num)
                 matched.append(int(n))
+        tag = re.search(r"^\[Lane [BC] / DTT [^/]+ / (M[1-6])\]", item["title"])
+        if 1587 in matched and tag:
+            milestones.setdefault(tag[1], {}).setdefault(state, []).append(num)
         if not matched:
             unmatched.append(num)
         if state == "ready" and any(n in PAUSES and (n != 30 or lane == "rzk") for n in matched):
@@ -173,7 +177,7 @@ def collect(get=github, now=None):
                     title = re.sub(r"[^\w ·,.!?()’'–+⁻¹≥≤∞=→↔∏ΣΠ-]", " ", title)
                     notes.append([num, int(comment["id"]), " ".join(title.split())[:180]])
 
-    return {"as_of": end.isoformat(), "lanes": lanes, "projects": parents, "astra": notes,
+    return {"as_of": end.isoformat(), "milestones": milestones, "lanes": lanes, "projects": parents, "astra": notes,
             "unmatched": unmatched, "paused_ready": paused_ready}
 
 
@@ -233,6 +237,23 @@ def render(data):
                 details.append(f"- {label} " + ", ".join(map(link, group[state])))
     lines += ["", "<details>", "<summary>Checklists and linked work units by project</summary>",
               *details, "", "[Full snapshot](issue-progress.json)", "", "</details>"]
+    if data.get("milestones"):
+        lines += ["", "<details>", "<summary>C1 development milestones · open units</summary>", "",
+                  "The six milestones group active implementation work. "
+                  "For paper scope, executable behavior, local proofs, general results, instances and "
+                  "independent comparison see the [evidence map](../blueprint/directed-type-theory/index.md).",
+                  "", "| Milestone | Ready | Claimed | In review | Blocked |",
+                  "| --- | --- | --- | --- | --- |"]
+        for number, name in enumerate(("Explicit kernel", "Certified checker", "Source and CLI",
+                                       "Model and comparisons", "Extraction", "Internal language"), 1):
+            key = f"M{number}"
+            row = data["milestones"].get(key, {})
+            cells = [" ".join(map(link, row.get(state, []))) or "–" for state in STATES]
+            lines.append(f"| {key} · {name} | " + " | ".join(cells) + " |")
+        lines += ["", "Only open work units with a milestone in the title are listed. "
+                  "An empty cell confers no mathematical credit. "
+                  "[Implementation order](../blueprint/directed-type-theory/implementation-roadmap.md)",
+                  "", "</details>"]
     lines += ["", "### Informal mathematical research", "",
               "Astra notes on open Lane C work units are proof advice. They confer no review verdict or formal credit.", ""]
     if data["astra"]:

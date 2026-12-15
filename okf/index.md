@@ -26,7 +26,7 @@ This repository is a **pure OKF + integration hub (Option A)** for a multi-repos
 
 ## Entry Points
 
-- [Directed type theory formalization](blueprint/directed-type-theory.md) — [Phase II research draft](https://github.com/higher-category-formalization/directed-type-theory/blob/71ea4d7bdad1fb94a9161ef610d7b3c77338e68b/okf/phase2/index.md), six coverage areas and their Lean consumers.
+- [Directed type theory formalization](blueprint/directed-type-theory/index.md) — [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/index.md), six areas and the [C1 implementation order](blueprint/directed-type-theory/implementation-roadmap.md).
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.

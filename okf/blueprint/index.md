@@ -25,7 +25,7 @@ Use the [current queues](../generated/progress.md#work-queues) for assignments a
 | **02** | [Fibrations, Yoneda, Straightening/Unstraightening & Directed Univalence](02-fibrations-and-straightening.md) | Covariant Yoneda, composition and exponentiability. Quillen B assumes reflection data. The modal model for `S-is-rezk-II` remains open. | Left and right fibrations. Compare coherent Homs with point fibers (#725). |
 | **03** | [Presentability & Higher Topos Theory (HTT)](03-presentability-and-htt.md) | Descent, gluing, localization and diagonal calculations. Source comparisons remain open. | Cardinal bounds and simplicial presentability. General presentability remains open. |
 | **04** | [Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)](04-higher-algebra.md) | Pointed structures and suspension–loop adjunction with chosen data | Pointed quasicategories and fiber sequences. Check #29 before resuming. |
-| **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) · [Directed type theory](directed-type-theory.md) | Stratified Rzk in `rzk-lean-core` | [Standalone Lean 4 compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), soundness into CSS & comparison to quasicategories |
+| **05** | [Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge](05-rzk-core-and-cctt-semantics.md) · [Directed type theory](directed-type-theory/index.md) | Stratified Rzk in `rzk-lean-core` | [Standalone Lean 4 compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), soundness into CSS & comparison to quasicategories |
 
 ## Source applicability
 

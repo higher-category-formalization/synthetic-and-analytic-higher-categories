@@ -39,6 +39,18 @@ def read(opened=(), closed=(), comments=()):
 
 
 class QueueTest(unittest.TestCase):
+    def test_c1_milestones_are_separate_from_proof_credit(self):
+        a = dict(unit(1662, "core", "[Lane C / DTT II.7 / M1] Shape"), body="Part of #1587 · #1590")
+        b = dict(unit(1676, "lean", "[Lane B / DTT IV.6–7 / M4] Proper"), body="Part of #1587 · #1592")
+        b["labels"][-1]["name"] = "status:blocked"
+        data = read([a, b, unit(1561, "blueprint")])
+        self.assertEqual(data["milestones"], {"M1": {"ready": [1662]}, "M4": {"blocked": [1676]}})
+        self.assertEqual(data["projects"]["1587"]["progress"], "1/2 areas checked")
+        details = "\n".join(queue.render(data)).split("C1 development milestones")[1].split("</details>")[0]
+        self.assertIn("M1 · Explicit kernel | " + queue.link(1662), details)
+        self.assertIn("– | – | – | " + queue.link(1676), details)
+        self.assertNotIn(queue.link(1561), details)
+
     def test_dtt_units_and_area_evidence(self):
         guard = dict(unit(1604, "core"), body="Part of #1587 · #1589 · #530")
         audit = dict(unit(1595, "blueprint"), body="Part of #1587 · #1589\nCompare #530")
