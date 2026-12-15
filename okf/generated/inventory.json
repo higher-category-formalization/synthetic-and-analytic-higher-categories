@@ -4341,8 +4341,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 613,
-      "lean_decl_count": 6067,
+      "lean_file_count": 614,
+      "lean_decl_count": 6084,
       "rzk_files": [],
       "lean_files": [
         {
@@ -7979,6 +7979,28 @@
             "coconeFiberRestrictTo_fst",
             "coconeFiberRestrictTo_snd",
             "isPullback_coconeFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalComposition.lean",
+          "decls": [
+            "sectionSpace_hom_ext",
+            "sectionSpaceHomEquiv_symm_val",
+            "sectionSpaceHomEquiv_eval",
+            "sectionSpaceBaseChange",
+            "sectionSpaceBaseChangeInv",
+            "sectionSpaceBaseChange_val",
+            "sectionSpaceBaseChangeInv_val",
+            "sectionSpaceBaseChange_unit",
+            "sectionSpaceRestriction_baseChange",
+            "IsRightCofinal.hasSimplicialHomotopyInverse_restriction",
+            "IsLeftCofinal.hasSimplicialHomotopyInverse_restriction",
+            "isRightCofinal_comp_iff",
+            "isLeftCofinal_comp_iff",
+            "IsRightCofinal.comp",
+            "IsLeftCofinal.comp",
+            "IsRightCofinal.isColimitCocone_comp_iff",
+            "IsLeftCofinal.isLimitCone_comp_iff"
           ]
         },
         {
