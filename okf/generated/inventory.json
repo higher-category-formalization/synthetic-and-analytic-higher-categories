@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 235,
-      "lean_decl_count": 3367,
+      "lean_file_count": 238,
+      "lean_decl_count": 3396,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2458,6 +2458,29 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianMappingFibers.lean",
+          "decls": [
+            "trivialKanFibrations_eq_rlp_monomorphisms",
+            "trivialKanFibrations_terminal_from_iff_hasSimplicialHomotopyInverse",
+            "hasSimplicialHomotopyInverse_terminal_from_pullback_of_trivialKanFibrations",
+            "trivialKanFibrations_of_isLeftFibration_of_contractibleFibers",
+            "trivialKanFibrations_of_isRightFibration_of_contractibleFibers",
+            "relativeSimplicialOvercategoryProjection",
+            "simplicialOvercategoryRelativeComparison_projection",
+            "isRightFibration_relativeSimplicialOvercategoryProjection",
+            "relativeSimplicialOvercategoryFiber",
+            "simplicialOvercategoryFiberRelativeComparison",
+            "simplicialOvercategoryFiberRelativeComparison_fst",
+            "simplicialOvercategoryFiberRelativeComparison_snd",
+            "isPullback_simplicialOvercategoryFiberRelativeComparison",
+            "trivialKanFibrations_simplicialOvercategoryFiberRelativeComparison",
+            "trivialKanFibrations_simplicialOvercategoryRelativeComparison_iff",
+            "cartesianEdgeFiberComparison",
+            "trivialKanFibrations_cartesianEdgeFiberComparison",
+            "isPCartesianEdge_iff_hasSimplicialHomotopyInverse_cartesianEdgeFiberComparison"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentDiagramKanReplacement.lean",
           "decls": [
             "kanReplacementFunctor",
@@ -3549,6 +3572,9 @@
             "strictFiberMap",
             "strictFiberMap_comp",
             "strictFiberMap_id",
+            "isPullback_vertexFiberMap",
+            "rlp_monomorphisms_of_rightFibrations_of_hasSimplicialHomotopyInverse",
+            "rlp_monomorphisms_of_rightFibrations_of_rlp_vertexFiberMap",
             "strictFiberMap_isPullback",
             "RightFibrationPointwiseEquivalence",
             "strictPathTarget_rlp_monos",
@@ -4111,6 +4137,23 @@
         },
         {
           "path": "external/higher-topos-theory/tests/CartesianFibrationsImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianMappingFibers.lean",
+          "decls": [
+            "coherentIso_vertices_ne",
+            "coherentIso_trivial",
+            "coherentIso_isLeftFibration",
+            "coherentIso_isRightFibration",
+            "coherentIso_contractible",
+            "coherentIso_fiber_contractible",
+            "toPoint",
+            "noDescendingEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianMappingFibersImports.lean",
           "decls": []
         },
         {
