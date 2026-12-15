@@ -1522,3 +1522,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Replay marked C1 abstraction and whole-domain safety
 
 - Mounted Core `b9e907e` for written abstraction certificates with ordered patch agreements, scoped mark evidence and exact typing replay. [Core #244 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/244#issuecomment-7732347452) · [Partial #1670 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670#issuecomment-7732411839).
+
+## 2026-12-15 — Complete the Book's cofinal composition, product and cancellation results
+
+- Mounted Book `2136c31` for all four parts of HTT 4.1.1.3, the product corollary 4.1.1.13 and right anodyne cancellation in 4.1.2.2. The Book now uses the shared cofinal composition pin already mounted in the Hub. [Book #196 exact-tree review](https://github.com/higher-category-formalization/higher-topos-theory/pull/196#issuecomment-7732938196) · [#1705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1705).

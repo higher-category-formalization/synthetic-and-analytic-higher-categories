@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 232,
-      "lean_decl_count": 3352,
+      "lean_file_count": 235,
+      "lean_decl_count": 3367,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3974,6 +3974,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalComposition.lean",
+          "decls": [
+            "isCofinal_comp_iff",
+            "IsCofinal.comp",
+            "IsRightAnodyne.whiskerLeft",
+            "hasLiftingProperty_whiskerLeft",
+            "trivialKanFibrations_whiskerLeft",
+            "IsCofinal.whiskerLeft",
+            "isRightAnodyne_of_comp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/Cofinality.lean",
           "decls": [
             "IsCofinal",
@@ -4100,6 +4112,24 @@
         {
           "path": "external/higher-topos-theory/tests/CartesianFibrationsImports.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CofinalComposition.lean",
+          "decls": [
+            "vertex",
+            "point",
+            "isCofinal_point_one",
+            "point_zero_ne_point_one"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CofinalCompositionImports.lean",
+          "decls": [
+            "vertex",
+            "point",
+            "isCofinal_point_one",
+            "point_zero_ne_point_one"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/Cofinality.lean",
