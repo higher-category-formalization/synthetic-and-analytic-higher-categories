@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 410,
-      "lean_decl_count": 9675,
+      "lean_decl_count": 9706,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17617,7 +17617,21 @@
             "denotesAt",
             "atChart",
             "termMiss",
-            "missingAt"
+            "missingAt",
+            "read_rename",
+            "Charts",
+            "stable",
+            "Images.replaces",
+            "ord",
+            "Images.lift",
+            "assign_lift",
+            "assign_lift_cube",
+            "variableCode",
+            "Images.moves",
+            "assign_binder",
+            "compatibleFormation",
+            "slotsOfTelescope",
+            "Equality.formation"
           ]
         },
         {
@@ -20015,6 +20029,7 @@
             "typedExpand",
             "expandReads",
             "Compared",
+            "dupData",
             "computes",
             "computesAt",
             "shift",
@@ -20045,7 +20060,23 @@
             "eqAtPrefix",
             "Together",
             "onWorld",
-            "endpointAtlas"
+            "endpointAtlas",
+            "localAtlas",
+            "allImages",
+            "good",
+            "oldStable",
+            "cannotReplace",
+            "badReady",
+            "silentKey",
+            "Lifted",
+            "liftFace",
+            "onlyCode",
+            "prefixCodes",
+            "preservesCodes",
+            "wrapCodes",
+            "FormedPair",
+            "toPair",
+            "atTelescope"
           ]
         },
         {
