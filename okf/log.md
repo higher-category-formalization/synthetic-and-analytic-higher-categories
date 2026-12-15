@@ -1458,3 +1458,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Declarative C1 marked-extension fragment
 
 - Mounted Core `e9ec59e` for the one-directed-block judgments, regularity and typed simultaneous substitution. #1667 can use these judgments for independent explicit replay. [Core #234 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/234#issuecomment-7727771235) · [#1666 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1666#issuecomment-7727852672)
+
+## 2026-12-15 — Boundaries, locks and varying-slice comparison
+
+- Integrated the [reviewed Lane D report](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595#issuecomment-7727637942) for #1595–#1597, covering the sufficient guard test, the bounded lock and substitution evidence, and the selected strict sections. The general moving-boundary, dependent locked and localized comparisons retain their stated obligations.
