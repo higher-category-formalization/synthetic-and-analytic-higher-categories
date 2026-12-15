@@ -1444,3 +1444,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 - Mounted Core `63b9dba` for finite decision of scoped positive C1 guard entailment on nonempty weak Boolean chains, with certified strict counterexamples and tuple substitution. DTT-II.7 remains open for typed mode and boundary decisions. [Core #230 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/230#issuecomment-7726156560) · [#1664 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1664#issuecomment-7726225351)
 
 - Mounted Core `0190b3b` for raw simultaneous substitution across matching C1 lock words, with parent truncation, ordered patches and mixed action. The #1612 comparison covers one shared raw arrow. DTT-II.2 remains open for typed admissibility. [Core #231 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/231#issuecomment-7726415196) · [#1665 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1665#issuecomment-7726491094)
+
+## 2026-12-15 — Phase I source and model comparison
+
+- Integrated the [reviewed Phase I audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561#issuecomment-7727105405) for Steps 4, 5 and 11 at `d36f28c4` with conditional Lean applicability and its remaining model and counit obligations.
