@@ -50,14 +50,14 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 
 ## Work queues
 
-**2026-12-15 22:51 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-15 23:48 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 1 | 0 | 120 |
-| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 8 | 2 | 3 | 4 | 55 | 884 |
+| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 8 | 3 | 5 | 4 | 30 | 884 |
 | [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 4 | 0 | 1 | 38 | 42 | 157 |
-| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 7 | 14 | 36 |
+| [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 7 | 5 | 36 |
 | [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 0 | 0 | 5 |
 
 ### Long-term projects
@@ -70,7 +70,7 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 | [Synthetic HTT #30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | 0/4 | 1 | Library [**Paused**](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) · Read-only comparisons ([#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) |
 | [First transports #31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) | 1/5 | 24 | Final objects ([#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707)) and Yoneda evaluation ([#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) |
 | [Full Rzk verification #530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) | 0/6 | 16 | Interpret guarded extensions and context actions |
-| [HTT library reuse #580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) | 4/6 | 7 | Compare the fibrant slice for HTT Lemma 2.2.3.9 |
+| [HTT library reuse #580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) | 4/6 | 10 | Compare the fibrant slice for HTT Lemma 2.2.3.9 |
 | [Standalone Rzk compiler in Lean 4 #1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) | 0/5 | 0 | Resolve ordered imports from bytes and connect the C1 checker |
 | [Directed type theory #1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) | 0/6 | 48 | C1 kernel, typed patches and analytic comparisons |
 
@@ -99,8 +99,8 @@ Checked = top-level tracker boxes. Projects can share open units. See the [integ
 
 **HTT library reuse** · 4/6 migration steps checked
 
-- Claimed [#1676](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1676), [#1779](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1779)
-- In review [#1608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1608), [#1698](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1698), [#1700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1700)
+- Claimed [#1676](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1676), [#1783](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1783), [#1784](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1784)
+- In review [#1608](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1608), [#1698](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1698), [#1700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1700), [#1779](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1779), [#1782](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1782)
 - Blocked [#725](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/725), [#1704](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1704)
 
 **Standalone Rzk compiler in Lean 4** · 0/5 acceptance criteria checked · 11/11 child boxes checked

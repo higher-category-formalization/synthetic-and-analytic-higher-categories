@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T13:51:47+00:00",
+  "as_of": "2026-12-15T14:48:22+00:00",
   "milestones": {
     "M4": {
       "claimed": [
@@ -27,10 +27,10 @@
     },
     "lean": {
       "ready": 8,
-      "claimed": 2,
-      "in-review": 3,
+      "claimed": 3,
+      "in-review": 5,
       "blocked": 4,
-      "day": 55,
+      "day": 30,
       "week": 884
     },
     "core": {
@@ -46,7 +46,7 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 7,
-      "day": 14,
+      "day": 5,
       "week": 36
     },
     "integrator": {
@@ -144,12 +144,15 @@
       "ready": [],
       "claimed": [
         1676,
-        1779
+        1783,
+        1784
       ],
       "in-review": [
         1608,
         1698,
-        1700
+        1700,
+        1779,
+        1782
       ],
       "blocked": [
         725,
