@@ -1,0 +1,41 @@
+name: Discord news
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.event.issue.number == 1772 && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Forward the news comment to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          node <<'NODE'
+          const { comment } = JSON.parse(require('node:fs').readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
+          let url;
+          try { url = new URL(process.env.DISCORD_WEBHOOK_URL); }
+          catch { throw new Error('Missing or invalid DISCORD_WEBHOOK_URL'); }
+          url.searchParams.set('wait', 'true');
+          const header = '**HCFP News** · @' + comment.user.login + '\n';
+          const link = '\n<' + comment.html_url + '>';
+          const limit = 2000 - header.length - link.length;
+          const body = comment.body.length <= limit ? comment.body
+            : comment.body.slice(0, limit - 1).replace(/[\uD800-\uDBFF]$/, '') + '…';
+          fetch(url, {
+            method: 'POST',
+            redirect: 'error',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ content: header + body + link, allowed_mentions: { parse: [] } })
+          }).then(response => {
+            if (!response.ok) throw new Error('Discord returned HTTP ' + response.status);
+          }).catch(() => {
+            console.error('Discord delivery failed. Check the webhook and channel settings.');
+            process.exitCode = 1;
+          });
+          NODE
