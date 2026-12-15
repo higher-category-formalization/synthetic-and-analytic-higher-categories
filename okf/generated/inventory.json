@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 247,
-      "lean_decl_count": 3607,
+      "lean_file_count": 258,
+      "lean_decl_count": 3774,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2400,6 +2400,58 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/Bifibrations.lean",
+          "decls": [
+            "stdSimplexInitialEdge",
+            "stdSimplexFinalEdge",
+            "IsDegenerateEdge",
+            "isDegenerateEdge_iff_mem_degenerate",
+            "IsDegenerateEdge.comp",
+            "IsBifibration",
+            "IsBifibration.innerFibration",
+            "eq_const_yonedaEquiv",
+            "yonedaEquiv_const_edge",
+            "nonempty_invStruct_of_isDegenerateEdge",
+            "isIso_homMk_iff_of_edge_eq",
+            "isIso_homMk_δ_two_iff_δ_one",
+            "stdSimplex_δ_one_comp_σ_zero'",
+            "stdSimplex_δ_zero_comp_σ_zero'",
+            "stdSimplex_δ_two_comp_σ_zero'",
+            "exists_triangle_of_isCartesianEdge",
+            "IsBifibration.exists_lift_of_target",
+            "IsBifibration.exists_lift_of_source",
+            "IsBifibration.exists_lift_isDegenerateEdge",
+            "IsBifibration.isCartesianEdge_of_isDegenerateEdge",
+            "IsBifibration.isCartesianFibration_snd",
+            "bifibrationFiber",
+            "bifibrationFiberProj",
+            "IsBifibration.isLeftFibration_fiberProj",
+            "IsBifibration.quasicategory_fiber",
+            "IsBifibration.isCartesianEdge_iff_of_comp_eq_const",
+            "IsBifibration.isCartesianEdge_snd_iff",
+            "IsBifibration.isCartesianEdge_snd_iff_isIso",
+            "isDegenerateEdge_of_isTerminal",
+            "isDegenerateEdge_of_fst",
+            "isDegenerateEdge_of_snd",
+            "innerFibration_of_isLeftFibration",
+            "innerFibration_of_isRightFibration",
+            "quasicategory_tensor",
+            "quasicategory_of_isTerminal",
+            "stdSimplexInitialEdge_zero",
+            "stdSimplexFinalEdge_zero",
+            "hasLift_hornOneOne_of_isDegenerateEdge",
+            "hasLift_hornOneZero_of_isDegenerateEdge",
+            "IsBifibration.isLeftFibration_of_isTerminal",
+            "IsBifibration.isRightFibration_of_isTerminal",
+            "hasLift_lastHorn_of_isLeftFibration",
+            "hasLift_firstHorn_of_isRightFibration",
+            "isBifibration_of_isLeftFibration",
+            "isBifibration_of_isRightFibration",
+            "isBifibration_iff_isLeftFibration",
+            "isBifibration_iff_isRightFibration"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianEdges.lean",
           "decls": [
             "sharedExtension",
@@ -2584,6 +2636,39 @@
             "cartesianEdgeFiberComparison",
             "trivialKanFibrations_cartesianEdgeFiberComparison",
             "isPCartesianEdge_iff_hasSimplicialHomotopyInverse_cartesianEdgeFiberComparison"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianOvercategories.lean",
+          "decls": [
+            "simplicialOvercategoryRelativeProjection",
+            "simplicialOvercategoryRelativeProjection_fst",
+            "simplicialOvercategoryRelativeProjection_snd",
+            "simplicialOvercategoryPostcomp_projection",
+            "isPullback_relativeProjection_shared",
+            "simplicialOvercategoryRelativeProjectionIsoShared",
+            "isRightFibration_simplicialOvercategoryRelativeProjection",
+            "stdSimplex_δ_zero_comp_σ_zero'",
+            "stdSimplex_δ_one_comp_σ_zero'",
+            "stdSimplex_δ_two_comp_σ_zero'",
+            "exists_triangle_of_isCartesianEdge",
+            "IsCartesianFibration.isCartesianEdge_comp_of_comp_eq_const",
+            "IsCartesianFibration.isCartesianEdge_comp_of_forall_exists",
+            "isCartesianEdge_simplicialOvercategoryPostcomp_of_isCartesianEdge",
+            "IsCartesianFibration.exists_isCartesianEdge_simplicialOvercategoryPostcomp",
+            "IsCartesianFibration.isCartesianFibration_simplicialOvercategoryPostcomp",
+            "IsCartesianFibration.isCartesianEdge_simplicialOvercategoryPostcomp_iff",
+            "joinAssoc",
+            "joinAssoc_naturality",
+            "simplicialJoinInl_comp_joinAssoc",
+            "simplicialJoinInl_comp_joinAssoc_inv",
+            "exists_simplicialOvercategoryPostcomp_of_isCocartesianEdge",
+            "isCocartesianEdge_simplicialOvercategoryPostcomp_of_isCocartesianEdge",
+            "IsCocartesianFibration.isCocartesianFibration_simplicialOvercategoryPostcomp",
+            "opStdSimplexMap_bijective'",
+            "opVertexMap_comp'",
+            "IsCocartesianFibration.isCocartesianEdge_simplicialOvercategoryPostcomp_iff",
+            "IsCocartesianFibration.isCartesianEdge_op_simplicialOvercategoryPostcomp_iff"
           ]
         },
         {
@@ -3119,6 +3204,70 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianConsequences.lean",
+          "decls": [
+            "stdSimplex_δ_zero_comp_σ_zero",
+            "stdSimplex_δ_one_comp_σ_zero",
+            "stdSimplex_δ_two_comp_σ_zero",
+            "stdSimplex_δ_zero_comp_δ_two",
+            "stdSimplex_δ_zero_comp_δ_one",
+            "IsCartesianEdge.exists_triangle",
+            "IsLocallyCartesianEdge.exists_triangle",
+            "isCartesianFibration_iff_forall_stdSimplex",
+            "baseChangeMap",
+            "baseChangeMap_fst",
+            "baseChangeMap_snd",
+            "isPullback_baseChangeMap",
+            "innerFibration_baseChangeMap",
+            "isLocallyCartesianEdge_baseChangeMap_iff",
+            "isLocallyCartesianEdge_first_iff_long_of_fiberwise",
+            "isLocallyCartesianEdge_iff_exists_fiberwise",
+            "isLocallyCartesianFibration_of_fiberwise",
+            "isLocallyCartesianFibration_and_isLocallyCartesianEdge_iff_of_fiberwise",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_isCartesianEdge_of_quasicategory",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_isCartesianEdge",
+            "isCartesianEdge_first_of_isLocallyCartesianEdge_long",
+            "isCartesianEdge_long_of_isLocallyCartesianEdge_first"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianCriterion.lean",
+          "decls": [
+            "trivialKanFibrations_eq_rlp",
+            "exists_stdSimplex_join",
+            "subsingleton_simplicialOvercategoryFiber_stdSimplex",
+            "inl'_le_inr'",
+            "le_of_simplicialOvercategoryFiber_stdSimplex",
+            "isEmpty_simplicialOvercategoryFiber_stdSimplex",
+            "nonempty_simplicialOvercategoryFiber_stdSimplex",
+            "isTerminalSimplicialOvercategoryFiberStdSimplex",
+            "simplicialOvercategoryFiberHomEquiv_change_id",
+            "isPullback_simplicialOvercategoryFiberChange",
+            "simplicialOvercategoryFiberHomEquiv_restrict_self",
+            "cartesianEdgeFiberSquareTop_comp_simplicialOvercategoryFiberChange",
+            "trivialKanFibrations_cartesianEdgeFiberSquareTop_of_isPullback",
+            "trivialKanFibrations_cartesianEdgeFiberSquareTop_iff",
+            "trivialKanFibrations_simplicialOvercategoryFiberRestrict_of_leftAnodyne",
+            "stdSimplex_δ_one_comp_δ_zero",
+            "stdSimplex_δ_zero_comp_δ_zero",
+            "trivialKanFibrations_cartesianEdgeFiberSquareTop_of_triangle",
+            "stdSimplex_δ_one_comp_δ_two",
+            "stdSimplex_vertex_ext",
+            "yonedaEquiv_stdSimplex_map_comp",
+            "yonedaEquiv_δ_one_comp",
+            "yonedaEquiv_δ_zero_comp",
+            "trivialKanFibrations_cartesianEdgeFiberSquareTop_of_isLocallyCartesianEdge",
+            "isIso_of_isEmpty_zero",
+            "isCartesianEdge_of_forall_long_of_first_stdSimplex",
+            "IsLocallyCartesianFibration.of_isPullback",
+            "forall_long_of_first_of_isPullback",
+            "IsLocallyCartesianFibration.isCartesianEdge_of_forall_long_of_first",
+            "IsLocallyCartesianFibration.isCartesianEdge_tfae",
+            "IsLocallyCartesianFibration.isCartesianEdge_of_isLocallyCartesianEdge_of_forall_long",
+            "IsLocallyCartesianFibration.isCartesianFibration_tfae"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianFibrations.lean",
           "decls": [
             "stdSimplexLastEdge",
@@ -3128,6 +3277,7 @@
             "isCartesianEdge_of_isLocallyCartesianEdge_of_factor",
             "stdSimplex_δ_two_comp_σ_zero",
             "stdSimplex_δ_one_comp_σ_zero",
+            "isCartesianEdge_of_isLocallyCartesianEdge_of_triangle",
             "isCartesianEdge_of_isLocallyCartesianEdge_of_quasicategory",
             "IsCartesianFibration.isCartesianEdge_of_isLocallyCartesianEdge",
             "IsCartesianFibration.isLocallyCartesianEdge_iff",
@@ -4300,6 +4450,24 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/Bifibrations.lean",
+          "decls": [
+            "isBifibration_of_isIso",
+            "isBifibration_id",
+            "hasLift_tensorHom",
+            "isBifibration_tensorHom",
+            "noDescendingEdge",
+            "edgeOneZero",
+            "not_isCartesianEdge_edgeOneZero",
+            "vertexZero",
+            "not_isBifibration_vertexZero"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/BifibrationsImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/CartesianEdgeOrientation.lean",
           "decls": [
             "p",
@@ -4373,6 +4541,33 @@
         },
         {
           "path": "external/higher-topos-theory/tests/CartesianMappingFibersImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianOvercategories.lean",
+          "decls": [
+            "toPoint",
+            "isCartesianFibration_toPoint",
+            "isCocartesianFibration_toPoint",
+            "noDescendingEdge",
+            "not_isCartesianEdge_toPoint_id",
+            "not_isCocartesianEdge_toPoint_id",
+            "one",
+            "overEdgeMap",
+            "overEdgeMap_inr",
+            "overEdgeMap_inl",
+            "overEdge",
+            "overEdge_projection",
+            "isCartesianFibration_postcomp",
+            "not_isCartesianEdge_overEdge",
+            "not_isRightFibration_postcomp",
+            "isCocartesianFibration_postcomp",
+            "not_isCocartesianEdge_overEdge",
+            "not_isLeftFibration_postcomp"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianOvercategoriesImports.lean",
           "decls": []
         },
         {
@@ -4568,6 +4763,28 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/tests/LocallyCartesianConsequences.lean",
+          "decls": [
+            "toPoint",
+            "isCartesianFibration_toPoint",
+            "hpLoc",
+            "noDescendingEdge",
+            "not_isLocallyCartesianEdge_toPoint_id",
+            "pullback_id_hom_ext",
+            "isLocallyCartesianFibration_baseChangeMap_comp_id",
+            "isLocallyCartesianEdge_id",
+            "isLocallyCartesianFibration_baseChangeMap_id_comp"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LocallyCartesianConsequencesImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LocallyCartesianCriterionImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/LocallyCartesianFibrations.lean",
           "decls": [
             "toPoint",
@@ -4575,7 +4792,8 @@
             "noDescendingEdge",
             "not_isCartesianEdge_toPoint_id",
             "not_isRightFibration_toPoint",
-            "cartesianEdgeSubcomplex_toPoint_ne_top"
+            "cartesianEdgeSubcomplex_toPoint_ne_top",
+            "hpLoc"
           ]
         },
         {

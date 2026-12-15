@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-14"
+updated: "2026-12-16"
 ---
 
 # Change Log
@@ -1574,3 +1574,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Type C1 substitution through a dependent lock
 
 - Mounted Core `d391e39` for checked validity, image typing, fresh lift and parent truncation under a matching lock, with typed opening at the substituted annotation. [Core #252 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/252#issuecomment-7736053135) · [#1737 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1737#issuecomment-7736149837).
+
+## 2026-12-16 — Cartesian criteria, overcategories and bifibrations
+
+- Mounted Book `7a93ef4` for HTT 2.4.2.7–8, 2.4.2.10–11, 2.4.2.13–14, 2.4.3.1–2 and 2.4.7.2, 2.4.7.5. Remark 2.4.7.4 remains partial. [#1779](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1779) · [#1782](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1782) · [#1783](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1783) · [#1784](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1784)
