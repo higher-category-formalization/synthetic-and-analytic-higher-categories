@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 323,
-      "lean_decl_count": 4705,
+      "lean_file_count": 326,
+      "lean_decl_count": 4725,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3679,6 +3679,8 @@
             "cylinderEdge_fst",
             "IsHomotopicRelOver.refl",
             "isHomotopicRelOver_iff_of_isTerminal",
+            "boundary_zero_tensor_hom_ext",
+            "isHomotopicRelOver_const_of_invStruct",
             "stdSimplex_hom_ext",
             "mem_vertexFiberSubcomplex_stdSimplex_iff",
             "isFiberEquivalence_iff_of_stdSimplex",
@@ -3698,11 +3700,10 @@
             "hornGlue_hom_ext",
             "firstOuterHornInitialEdge_zero",
             "nonempty_invStruct_hornGlue_edge",
-            "exists_triangle",
-            "boundary_zero_tensor_hom_ext",
-            "exists_relative_triangle",
+            "InvertibleCylinder.exists_triangle",
+            "InvertibleCylinder.exists_relative_triangle",
             "horn_one_zero_ι",
-            "exists_cylinder_extension",
+            "InvertibleCylinder.exists_extension",
             "δ₂_σ₁",
             "δ₁_σ₁",
             "δ₀_σ₁",
@@ -5334,6 +5335,27 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/Presheaves.lean",
+          "decls": [
+            "presheaves",
+            "vertexEquiv",
+            "const",
+            "vertexEquiv_const",
+            "presheavesWith",
+            "presheaves_eq_presheavesWith",
+            "uliftFunctorSelfIso",
+            "presheavesWithIsoFunctorSimplicialSet",
+            "isTerminalUliftOpPoint",
+            "uncurry_unitNatIso_hom_app",
+            "comp_unitNatIso_inv_app",
+            "functorSimplicialSetVertexEquiv_yonedaEquiv",
+            "pointIso",
+            "pointVertexEquiv",
+            "pointVertexEquiv_const",
+            "pointIso_hom_app"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/RightExact.lean",
           "decls": [
             "IsKappaRightExact",
@@ -6057,6 +6079,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/tests/Presheaves.lean",
+          "decls": [
+            "point"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PresheavesImports.lean",
+          "decls": [
+            "point",
+            "empty"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/tests/QuillenTheoremA.lean",
           "decls": []
         },
@@ -6302,8 +6337,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 636,
-      "lean_decl_count": 6256,
+      "lean_file_count": 640,
+      "lean_decl_count": 6290,
       "rzk_files": [],
       "lean_files": [
         {
@@ -8166,6 +8201,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAbsoluteLeftLifting.lean",
+          "decls": [
+            "mapLeftLiftingCommaSliceHomOfRealization_left",
+            "mapLeftLiftingCommaSliceEquivalence_of_realization",
+            "mapLeftLiftingCommaSliceEquivalence",
+            "mapLeftLifting_isAbsKan",
+            "mapLeftLiftingCell_unit",
+            "mapLeftLifting_isAbsKan_unit"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAbsoluteRightLifting.lean",
           "decls": [
             "mapRightLiftingCommaSliceHomOfRealization_left",
@@ -8284,6 +8330,28 @@
             "homotopyTwoFunctor_mapFunctor_comp_homFunctor",
             "IsBiequivalence.isEquivalence_mapFunctor",
             "IsBiequivalence.toHomotopyTwoCategory"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalLeftLiftingCommaMap.lean",
+          "decls": [
+            "commaIsoOfEqRight",
+            "commaIsoOfEqRight_hom_p0",
+            "commaIsoOfEqRight_hom_p1",
+            "map_commaCellOfEqRight",
+            "leftRepresentationIso",
+            "leftRepresentationIso_hom_commaP0",
+            "leftRepresentationIso_hom_commaP1",
+            "mapLeftLiftingCell",
+            "mapLeftLiftingCommaMap",
+            "mapLeftLiftingCommaMap_hom",
+            "arrow_mk_comp_congr",
+            "map_whiskerLeft_commaCell",
+            "map_leftRepresentationCell",
+            "map_leftLiftingCommaCell",
+            "arrow_mk_commaPastedCell",
+            "mapLeftLiftingCommaMap_pastedCell",
+            "mapLeftLiftingCommaMap_chosen_pastedCell"
           ]
         },
         {
@@ -9189,6 +9257,19 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightKanCounitComparison.lean",
+          "decls": [
+            "cone",
+            "cone_comp",
+            "pullEdge",
+            "whiskerLeft_cone",
+            "whiskerLeft_cone_of_insertion",
+            "commaCone",
+            "commaCone_comp",
+            "whiskerLeft_commaCone"
           ]
         },
         {
@@ -10163,6 +10244,14 @@
             "limitComp",
             "limitOfTrivial",
             "IsLeftCofinal.isLimitCone_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CofinalSmoothBaseChange.lean",
+          "decls": [
+            "IsRightCofinal.of_isPullback_smooth",
+            "IsRightCofinal.of_isPullback_leftFibration",
+            "IsRightCofinal.isColimitCocone_iff_of_isPullback_smooth"
           ]
         },
         {
