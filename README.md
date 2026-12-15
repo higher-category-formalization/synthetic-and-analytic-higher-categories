@@ -115,14 +115,14 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 06:33 JST*
+*Updated Dec 16, 2026 at 07:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Rzk–Lean model comparison | [Mounted single replacement at a checked restricted binder](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1760). General restricted assignments and simultaneous substitution remain open. | [Keima](https://github.com/Yonoha) |
 | Cartesian edges and mapping spaces in HTT | [Mounted the strict Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729) and [drafted the iterated-slice comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/219). Finality in HTT 2.4.1.9 remains open. | [Keima](https://github.com/Yonoha) |
 | Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Checked supported annotated C1 requests](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
+| Rzk Core and semantics | [Drafted the marked relative-union criterion for one terminal-index probe](https://github.com/higher-category-formalization/rzk-lean-core/pull/257) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the formalization dashboard’s work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [wired the project news thread to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory | Drafted [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [C1 conversion and evidence-preserving X3 extraction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7749584647). Research drafts, not formalization results. | [Ryoji](https://github.com/kotonagusi) |
