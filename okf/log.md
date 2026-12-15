@@ -1490,3 +1490,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Replay C1 decoding formation for the nullary frame
 
 - Mounted Core `c6f4dfd` for checked level-zero decoding at the supplied code, typed frame weakening and the projection used by the arity-zero D case. [Core #238 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/238#issuecomment-7729690526) · [#1709 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1709#issuecomment-7729774658).
+
+## 2026-12-15 — Reevaluate typed C1 applications under shape restriction
+
+- Mounted Core `b788769` for exact forcing certificates, checked reconciliation of overlapping hits and reevaluation at the pulled application. [Core #239 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/239#issuecomment-7730160482) · [#1669 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1669#issuecomment-7730270176).
