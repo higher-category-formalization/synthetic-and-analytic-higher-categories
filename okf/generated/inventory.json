@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 441,
-      "lean_decl_count": 10672,
+      "lean_file_count": 443,
+      "lean_decl_count": 10695,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -18116,6 +18116,21 @@
             "mixedRead",
             "changeAssignment",
             "mixed"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectOrdinaryImages.lean",
+          "decls": [
+            "Fits",
+            "Fits.head",
+            "Fits.tail",
+            "termScope",
+            "Fits.scoped",
+            "Fits.checked",
+            "Fits.moves",
+            "Fits.realize",
+            "Fits.over",
+            "actionSoundOfImages"
           ]
         },
         {
@@ -20788,6 +20803,24 @@
             "run_cz",
             "run_bz",
             "wrong"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectOrdinaryImages.lean",
+          "decls": [
+            "redex",
+            "replace",
+            "hints",
+            "code",
+            "tel",
+            "redexTyping",
+            "portable",
+            "fits",
+            "endpointImages",
+            "restriction",
+            "movedRestriction",
+            "localHint",
+            "missingWeakenedHint"
           ]
         },
         {

@@ -1450,3 +1450,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Phase I source and model comparison
 
 - Integrated the [reviewed Phase I audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561#issuecomment-7727105405) for Steps 4, 5 and 11 at `d36f28c4` with conditional Lean applicability and its remaining model and counit obligations.
+
+## 2026-12-15 — Ordinary substitution in the ordinal interpretation
+
+- Mounted Core `5bd7e2c` for compatible image reads on supported ordinary substitutions and their use in the named restriction action with explicit forgetting. Compatible images through restriction displays and their pullback law remain open for #703. [Core #233 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/233#issuecomment-7727466261) · [#1560 partial handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7727560123)
