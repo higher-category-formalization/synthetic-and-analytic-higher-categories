@@ -1,11 +1,9 @@
 {
-  "as_of": "2026-12-15T19:54:09+00:00",
+  "as_of": "2026-12-15T20:50:38+00:00",
   "milestones": {
     "M4": {
-      "claimed": [
-        1676
-      ],
-      "ready": [
+      "in-review": [
+        1676,
         1677
       ]
     },
@@ -34,25 +32,25 @@
       "week": 120
     },
     "lean": {
-      "ready": 4,
+      "ready": 2,
       "claimed": 2,
-      "in-review": 13,
+      "in-review": 16,
       "blocked": 5,
       "day": 38,
       "week": 903
     },
     "core": {
       "ready": 2,
-      "claimed": 1,
-      "in-review": 2,
+      "claimed": 0,
+      "in-review": 3,
       "blocked": 42,
       "day": 34,
       "week": 158
     },
     "blueprint": {
       "ready": 0,
-      "claimed": 1,
-      "in-review": 1,
+      "claimed": 0,
+      "in-review": 2,
       "blocked": 7,
       "day": 4,
       "week": 36
@@ -89,16 +87,15 @@
       "progress": "BR-1 checked (1/5)",
       "ready": [
         1560,
-        1609,
         1610,
-        1611,
-        1677
+        1611
       ],
-      "claimed": [
-        1676
-      ],
+      "claimed": [],
       "in-review": [
         1608,
+        1609,
+        1676,
+        1677,
         1678,
         1679,
         1795
@@ -128,11 +125,10 @@
       "ready": [
         1560
       ],
-      "claimed": [
-        1834
-      ],
+      "claimed": [],
       "in-review": [
-        1795
+        1795,
+        1834
       ],
       "blocked": [
         696,
@@ -159,11 +155,12 @@
       "progress": "4/6 migration steps checked",
       "ready": [],
       "claimed": [
-        1676,
-        1807
+        1807,
+        1840
       ],
       "in-review": [
         1608,
+        1676,
         1698,
         1700,
         1826,
@@ -195,20 +192,19 @@
       "progress": "0/6 areas checked",
       "ready": [
         1560,
-        1609,
         1610,
         1611,
-        1677,
         1798
       ],
-      "claimed": [
-        1676,
-        1732
-      ],
+      "claimed": [],
       "in-review": [
         1608,
+        1609,
+        1676,
+        1677,
         1678,
         1679,
+        1732,
         1735,
         1736,
         1769,
