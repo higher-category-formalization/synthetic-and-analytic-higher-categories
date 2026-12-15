@@ -1,14 +1,12 @@
 {
-  "as_of": "2026-12-15T05:50:58+00:00",
+  "as_of": "2026-12-15T06:45:13+00:00",
   "milestones": {
     "M1": {
       "in-review": [
-        1662,
-        1663
+        1664,
+        1665
       ],
       "blocked": [
-        1664,
-        1665,
         1666,
         1667
       ]
@@ -27,8 +25,6 @@
     },
     "M4": {
       "claimed": [
-        1672,
-        1673,
         1674
       ],
       "ready": [
@@ -60,25 +56,25 @@
     "lean": {
       "ready": 7,
       "claimed": 1,
-      "in-review": 4,
+      "in-review": 6,
       "blocked": 1,
-      "day": 60,
+      "day": 57,
       "week": 872
     },
     "core": {
       "ready": 0,
-      "claimed": 4,
+      "claimed": 2,
       "in-review": 2,
-      "blocked": 23,
-      "day": 47,
-      "week": 136
+      "blocked": 21,
+      "day": 49,
+      "week": 140
     },
     "blueprint": {
       "ready": 4,
       "claimed": 0,
       "in-review": 0,
       "blocked": 7,
-      "day": 12,
+      "day": 10,
       "week": 32
     },
     "integrator": {
@@ -183,13 +179,15 @@
         1676
       ],
       "claimed": [
-        1681
+        1689
       ],
       "in-review": [
         1607,
         1608,
         1644,
-        1649
+        1649,
+        1681,
+        1686
       ],
       "blocked": [
         725
@@ -200,9 +198,7 @@
       "progress": "0/5 acceptance criteria checked · 11/11 child boxes checked",
       "ready": [],
       "claimed": [],
-      "in-review": [
-        1663
-      ],
+      "in-review": [],
       "blocked": [
         1671
       ],
@@ -225,15 +221,13 @@
       ],
       "claimed": [
         1560,
-        1672,
-        1673,
         1674
       ],
       "in-review": [
         1607,
         1608,
-        1662,
-        1663
+        1664,
+        1665
       ],
       "blocked": [
         1563,
@@ -243,8 +237,6 @@
         1601,
         1602,
         1603,
-        1664,
-        1665,
         1666,
         1667,
         1668,
