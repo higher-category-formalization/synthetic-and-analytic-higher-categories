@@ -1518,3 +1518,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Replay level-zero quotation computation
 
 - Mounted Core `b72f63c` for the checked decoding of a literal quote and neutral readback of a typed code variable on a live guard. [Core #243 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/243#issuecomment-7731984281) · [#1714 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1714#issuecomment-7732066158).
+
+## 2026-12-15 — Replay marked C1 abstraction and whole-domain safety
+
+- Mounted Core `b9e907e` for written abstraction certificates with ordered patch agreements, scoped mark evidence and exact typing replay. [Core #244 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/244#issuecomment-7732347452) · [Partial #1670 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670#issuecomment-7732411839).
