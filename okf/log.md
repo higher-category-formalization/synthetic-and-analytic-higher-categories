@@ -1474,3 +1474,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — HTT Book Cartesian and filtered interfaces
 
 - Mounted Book `da6219f` with eight reviewed Cartesian items, six filteredness and exactness items, and the strict ledger field-count check. Planned rows keep their stated gaps. [#1681](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1681) · [#1689](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1689) · [#1697](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697).
+
+## 2026-12-15 — Explicit C1 forcing replay
+
+- Mounted Core `a3f8627` for finite proof replay of a level-zero forced equation, preserving the actual patch occurrence and the literal typed conclusion. The replay theorems preserve independent decorations of the written tree. [Core #236 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/236#issuecomment-7728663862) · [#1667 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1667#issuecomment-7728745117).
