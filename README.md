@@ -104,7 +104,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 14:26 JST*
+*Updated Dec 15, 2026 at 15:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -112,10 +112,10 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Rzk–Lean model comparison | [Mounted checked dependent variable renaming on horizontal cuts](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1657) and [checked local assignments under binders](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1645). | [Keima](https://github.com/Yonoha) |
 | Limits and comma objects in ∞-cosmoi | [Proved that the comparison for an absolute right lift is a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/676) and [characterized full faithfulness by the interval-to-comma comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/679). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Mounted checked replay for two successive named substitutions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1658) and [a verified order guard for one resolved shape application](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1654). | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed the formalization dashboard and its work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738). | [Ryoji](https://github.com/kotonagusi) |
-| Source and model audits | [Recorded the crisp tiny-interval comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1429) and [identified the ordered-section comparison still needed for constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544). | [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | [Refreshed the dashboard queues and the HTT follow-up focus](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738). | [Ryoji](https://github.com/kotonagusi) |
+| Source and model audits | [Identified the ordered-section comparison still needed for constant-finality transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1544). | [Keima](https://github.com/Yonoha) |
 | Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub now includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Added a Phase III research draft and clarified the scope of univalence erasure in its transfer specification ([project tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587)), following the [Phase II mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1605). | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Developed the Phase III research draft and [mounted its reviewed edition](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1680), with [C1 implementation, model and proof-transfer work](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
