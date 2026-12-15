@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 418,
-      "lean_decl_count": 9901,
+      "lean_file_count": 420,
+      "lean_decl_count": 9922,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17690,6 +17690,20 @@
             "action",
             "tests",
             "formation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectRenaming.lean",
+          "decls": [
+            "Matches",
+            "Matches.codes",
+            "Matches.tail",
+            "isSubst",
+            "Telescope.rename",
+            "checked",
+            "assignRenaming",
+            "renamedEquality",
+            "renamedSound"
           ]
         },
         {
@@ -20245,6 +20259,23 @@
             "admissible",
             "pointed_typed",
             "missing"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectRenaming.lean",
+          "decls": [
+            "hints",
+            "tel",
+            "formA",
+            "rule",
+            "collapse",
+            "collapsed",
+            "checkCollapse",
+            "duplicate",
+            "comparison",
+            "contraction",
+            "corrupt",
+            "mismatch"
           ]
         },
         {
