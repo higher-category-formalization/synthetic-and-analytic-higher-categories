@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 418,
-      "lean_decl_count": 9880,
+      "lean_decl_count": 9901,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17384,7 +17384,18 @@
             "combined",
             "combinedShapes",
             "fromLocal",
-            "fromRestricted"
+            "fromRestricted",
+            "Cut.moves",
+            "Cut.images",
+            "Cut.square",
+            "Cut.tracks",
+            "covered",
+            "Labels",
+            "compatible",
+            "slots",
+            "action",
+            "outSound",
+            "actionSound"
           ]
         },
         {
@@ -20180,7 +20191,17 @@
             "interval",
             "bad",
             "wrongSlot",
-            "together"
+            "together",
+            "Δ",
+            "shift",
+            "shifted",
+            "typedShift",
+            "weakened",
+            "copy",
+            "nest",
+            "nested",
+            "typedNest",
+            "nestedFailure"
           ]
         },
         {
