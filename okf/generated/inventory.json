@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 423,
-      "lean_decl_count": 9973,
+      "lean_decl_count": 9979,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17687,7 +17687,12 @@
             "faceImages",
             "transfer",
             "pullRead",
-            "action"
+            "action",
+            "cubeSquare",
+            "faceRows",
+            "mixedRead",
+            "changeAssignment",
+            "mixed"
           ]
         },
         {
@@ -20239,6 +20244,7 @@
             "V",
             "deep",
             "duplicateImage",
+            "atZero",
             "moved"
           ]
         },
