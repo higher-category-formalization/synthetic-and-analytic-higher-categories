@@ -1570,3 +1570,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Verify the relative union test over a shared parameter
 
 - Mounted Core `8c3c2f4` for the sufficient column-anodyne union test under two separately good projections and the prescribed-square comparison after cartesian parameter change at terminal external index. [Core #251 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/251#issuecomment-7735543874) · [#1731 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1731#issuecomment-7735774661).
+
+## 2026-12-15 — Type C1 substitution through a dependent lock
+
+- Mounted Core `d391e39` for checked validity, image typing, fresh lift and parent truncation under a matching lock, with typed opening at the substituted annotation. [Core #252 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/252#issuecomment-7736053135) · [#1737 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1737#issuecomment-7736149837).
