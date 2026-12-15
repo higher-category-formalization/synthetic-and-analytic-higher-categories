@@ -1195,6 +1195,8 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 
 **Book mapping-space criterion proved.** [Book #115](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) transfers Proposition 1.2.12.4 to the strict fibers of the Book projection. For a quasicategory, the projection at y is a trivial Kan fibration iff every Book right mapping space into y has a trivial Kan terminal map. The comparison uses `rightMappingSpaceIso` over the identity of the terminal object. The root tests cover both directions and both endpoints of Δ[1]. The ledger records Proposition 1.2.12.4 as reused. The comparison with enriched finality in Proposition 1.2.12.5 remains open.
 
+**Enriched finality and the space of strong final vertices.** [Book #189](https://github.com/higher-category-formalization/higher-topos-theory/pull/189) defines finality by terminal enriched hom objects (HTT 1.2.12.1). The full subcategory on strongly final vertices is empty or contractible, including in the Book pullback presentation. Applying this conclusion to enriched final vertices in 1.2.12.9 still requires the comparison in 1.2.12.5.
+
 ## Dependencies & Downstream
 
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md)
