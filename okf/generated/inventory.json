@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 408,
-      "lean_decl_count": 9600,
+      "lean_decl_count": 9620,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17583,7 +17583,25 @@
             "Sends.beforeCube",
             "mixed_section",
             "Rule.mixed",
-            "Rule.mixed_valid"
+            "Rule.mixed_valid",
+            "cmp",
+            "origin",
+            "projection",
+            "assign",
+            "Images",
+            "Images.sends",
+            "Images.cons",
+            "Images.tail",
+            "Images.head",
+            "assign_iff",
+            "Images.rename",
+            "assign_id",
+            "Images.comp",
+            "assign_comp",
+            "assign_single",
+            "Rule.single",
+            "assign_cube",
+            "Images.of_replaces"
           ]
         },
         {
@@ -19975,7 +19993,9 @@
             "selectedOld",
             "selectedNew",
             "BothOrders",
-            "atKeys"
+            "atKeys",
+            "assignExpand",
+            "compound"
           ]
         },
         {
