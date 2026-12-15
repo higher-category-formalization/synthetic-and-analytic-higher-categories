@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 238,
-      "lean_decl_count": 3396,
+      "lean_file_count": 241,
+      "lean_decl_count": 3446,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2876,6 +2876,51 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyCartesianSquares.lean",
+          "decls": [
+            "hasSimplicialHomotopyInverse_of_isIso",
+            "hasSimplicialHomotopyInverse_comp_of_isIso",
+            "hasSimplicialHomotopyInverse_comp_isIso_iff",
+            "hasSimplicialHomotopyInverse_comp_iff_left",
+            "hasSimplicialHomotopyInverse_comp_iff_right",
+            "kanComplex_pullback_of_fibration",
+            "KanFibrationReplacement",
+            "ofFibration",
+            "exists_anodyne",
+            "nonempty",
+            "kanComplex_obj",
+            "gap",
+            "gap_fst",
+            "gap_snd",
+            "ofFibration_gap",
+            "hasSimplicialHomotopyInverse_gap_iff_of_kanCospan",
+            "hasSimplicialHomotopyInverse_gap_iff_of_anodyne",
+            "hasSimplicialHomotopyInverse_gap_iff",
+            "IsHomotopyCartesian",
+            "isHomotopyCartesian_iff_exists",
+            "isHomotopyCartesian_iff_forall",
+            "IsHomotopyCartesian.hasSimplicialHomotopyInverse_gap",
+            "isHomotopyCartesian_iff_of_kanCospan",
+            "isHomotopyCartesian_iff_of_fibration",
+            "isHomotopyCartesian_of_isPullback",
+            "isHomotopyCartesian_flip_iff",
+            "IsHomotopyCartesian.flip",
+            "fibration_simplicialOvercategoryFiberChange_of_vertex",
+            "cartesianEdgeFiberSquareTop",
+            "cartesianEdgeFiberSquareLeft",
+            "cartesianEdgeFiberSquareRight",
+            "cartesianEdgeFiberSquareBottom",
+            "restrict_change_eq",
+            "cartesianEdgeFiberSquare_commSq",
+            "cartesianEdgeFiberPullbackComparison",
+            "isIso_cartesianEdgeFiberPullbackComparison",
+            "cartesianEdgeFiberComparison_comp_pullbackComparison",
+            "fibration_cartesianEdgeFiberSquareRight",
+            "isHomotopyCartesian_cartesianEdgeFiberSquare_iff",
+            "isPCartesianEdge_iff_isHomotopyCartesian_cartesianEdgeFiberSquare"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyExtensionLifting.lean",
           "decls": [
             "initialEndpointComparison",
@@ -4322,6 +4367,25 @@
             "const_ne",
             "cubeVertex"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/HomotopyCartesianSquares.lean",
+          "decls": [
+            "toPoint",
+            "coherentIso_vertices_ne",
+            "x₀Map",
+            "contractSq",
+            "x₀Map_hasSimplicialHomotopyInverse",
+            "contractSq_gap",
+            "contractSq_isHomotopyCartesian",
+            "emptySSet",
+            "emptyMap",
+            "noDescendingEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/HomotopyCartesianSquaresImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/LabeledCubicalPrism.lean",
