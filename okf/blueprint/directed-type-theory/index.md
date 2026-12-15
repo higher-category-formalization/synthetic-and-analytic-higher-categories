@@ -2,7 +2,7 @@
 type: blueprint
 title: "Directed type theory formalization"
 description: "Six formalization areas, their evidence and the C1 development order."
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 
 # Directed type theory formalization
@@ -32,7 +32,7 @@ The six GitHub checklists hold the 54 stable row identifiers. One proof can serv
 | [Split interpretation](01-strict-foundations.md) | S, T and J | Selected chart computations | Guard and gluing lemmas | Open | Bounded ordinal charts | [#1595](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595) |
 | [Localization](03-coherent-semantics.md) | L | Certificate accounting planned | Mixed substitution | Open | Comparison pending | [#1597](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1597) |
 | [Applications](04-applications.md) | VA plus semantic premises | Selected replay | Conditional section | Open | Analytic inputs only | [#1598](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598)–[#1601](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601) |
-| [Extraction](05-proof-extraction.md) | D, G, O and X | Nullary D verifier and C1 replay | Forward typing and typed shape substitution | Replay iff local guard admission in the retained grammar | Open | Scoped [#1675](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675), extraction comparison open in [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602) |
+| [Extraction](05-proof-extraction.md) | D, G, O and X | Nullary D verifier, arbitrary-arity dependent display frame compiler (`#1746`) and C1 replay | Forward typing, typed shape substitution and dependent pull certificate soundness (`PullCertificate.verify_sound`, `reindex_sound`) | Replay iff local guard admission in the retained grammar; literal domain check for dependent pulls | Open | Scoped [#1675](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675) and [#1746](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1746), D3 reflection and extraction comparison open in [#1748](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1748) and [#1602](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1602) |
 | [Internal language](06-internal-language.md) | R and B | Mathematical target | R1 inputs planned | Open | Open | [#1603](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1603) |
 
 Each comparison number links to an investigation. It does not imply a pass. Update a cell only when a milestone changes, keeping declaration-level evidence on the linked tracker.
