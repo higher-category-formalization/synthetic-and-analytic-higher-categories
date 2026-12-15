@@ -1482,3 +1482,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Recompute ordinary prescriptions after shape change
 
 - Mounted Core `16e2b87` for the checked mixed substitution, computed boundary in both orders and explicit forgetting at a named changed face. The pasted prescription case remains open for #703. [Core #237 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/237#issuecomment-7729069692) · [#1560 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7729181829).
+
+## 2026-12-15 — Identify geometric weak equivalences with Kan-invertible maps
+
+- Mounted Book `5da89fa` to identify Kan replacement as a localization at geometric weak equivalences and supply the componentwise input for HTT Lemma 2.2.3.7. [Book #198 review](https://github.com/higher-category-formalization/higher-topos-theory/pull/198#issuecomment-7730288085) · [#1644](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1644).
