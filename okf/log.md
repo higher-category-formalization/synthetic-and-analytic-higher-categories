@@ -1530,3 +1530,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Construct verified derivations from scoped C1 annotations
 
 - Mounted Core `a94de53` for annotated formation, synthesis, checking and marked application with exact verifier exports and completeness relative to the supplied premises. [Core #245 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/245#issuecomment-7732993614) · [#1670 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670#issuecomment-7733066587).
+
+## 2026-12-15 — Reuse contractible vertex fibers and verify the strict Cartesian edge comparison
+
+- Mounted Book `0a9d738` for HTT 2.1.3.4 and its dual, and for the reduced strict-fiber form reached in the proof of 2.4.4.3. [Exact Book review](https://github.com/higher-category-formalization/higher-topos-theory/pull/202#issuecomment-7733424695) · [#1708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1708).
