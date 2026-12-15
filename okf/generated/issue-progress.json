@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T15:53:00+00:00",
+  "as_of": "2026-12-15T16:52:43+00:00",
   "milestones": {
     "M4": {
       "claimed": [
@@ -34,25 +34,25 @@
       "week": 120
     },
     "lean": {
-      "ready": 8,
-      "claimed": 2,
-      "in-review": 6,
+      "ready": 7,
+      "claimed": 5,
+      "in-review": 12,
       "blocked": 5,
-      "day": 26,
+      "day": 24,
       "week": 888
     },
     "core": {
-      "ready": 4,
+      "ready": 3,
       "claimed": 0,
       "in-review": 1,
       "blocked": 40,
-      "day": 37,
-      "week": 157
+      "day": 35,
+      "week": 158
     },
     "blueprint": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 0,
-      "in-review": 0,
+      "in-review": 1,
       "blocked": 7,
       "day": 4,
       "week": 36
@@ -94,14 +94,14 @@
         1611,
         1677,
         1678,
-        1679,
-        1795
+        1679
       ],
       "claimed": [
         1676
       ],
       "in-review": [
-        1608
+        1608,
+        1795
       ],
       "blocked": [
         696,
@@ -126,11 +126,12 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
-        1560,
-        1795
+        1560
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1795
+      ],
       "blocked": [
         696,
         700,
@@ -155,7 +156,10 @@
       "ready": [],
       "claimed": [
         1676,
-        1796
+        1802,
+        1806,
+        1807,
+        1808
       ],
       "in-review": [
         1608,
@@ -163,7 +167,12 @@
         1700,
         1788,
         1790,
-        1793
+        1793,
+        1796,
+        1797,
+        1800,
+        1803,
+        1804
       ],
       "blocked": [
         725,
@@ -195,9 +204,7 @@
         1678,
         1679,
         1732,
-        1735,
         1736,
-        1769,
         1798
       ],
       "claimed": [
@@ -205,7 +212,8 @@
       ],
       "in-review": [
         1608,
-        1746
+        1735,
+        1769
       ],
       "blocked": [
         1563,
