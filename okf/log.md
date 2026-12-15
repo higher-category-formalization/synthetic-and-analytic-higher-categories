@@ -1486,3 +1486,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Identify geometric weak equivalences with Kan-invertible maps
 
 - Mounted Book `5da89fa` to identify Kan replacement as a localization at geometric weak equivalences and supply the componentwise input for HTT Lemma 2.2.3.7. [Book #198 review](https://github.com/higher-category-formalization/higher-topos-theory/pull/198#issuecomment-7730288085) · [#1644](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1644).
+
+## 2026-12-15 — Replay C1 decoding formation for the nullary frame
+
+- Mounted Core `c6f4dfd` for checked level-zero decoding at the supplied code, typed frame weakening and the projection used by the arity-zero D case. [Core #238 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/238#issuecomment-7729690526) · [#1709 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1709#issuecomment-7729774658).

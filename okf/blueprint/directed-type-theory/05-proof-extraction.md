@@ -17,6 +17,12 @@ G and O allow intermediate C1 reasoning for polarized diagram assertions under t
 
 Historical replay and the conditional section in [#1372](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1372) are inputs to [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). The D verifier, sharpening and X3 reconstruction still require distinct formal proofs. A finite input alone gives no general extraction theorem.
 
+## Nullary frame for D sharpening (DTT-V.3)
+
+[#1709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1709) supplies C1 formation and explicit replay for the arity-zero display of [D §3](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/05-extraction/diagrams.md#3-sharpening-and-equality-reflection). The checked example places the level-one code declaration before the telescope, weakens it from empty shapes, and forms `El₀(c_F)` at level zero. Extending the context gives the last variable at that weakened display. Typed substitution preserves the actual code. [Replay evidence](02-computational-metatheory.md#replay-of-level-zero-decoding-formation-dtt-ii1-and-ii8) · [Exact reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/238#issuecomment-7729690526)
+
+The next bounded #1675 work is to represent D contexts and deductions and sharpen a nullary projection, reindexing and identity evaluation using the mounted frame and replay. Positive arities require checked products and annotated application. D equality reflection, X3 reconstruction and the analytic comparison remain open.
+
 ## Next Lean work
 
 M5 · Start with [#1675](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675) and [#1668](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1668). Then implement polarity checks and X3 reconstruction, carrying comparison evidence and provenance. Keep strict and based outputs separate. The paper proves termination on its fragment. Eliminating unbounded auxiliary search remains a research goal.
