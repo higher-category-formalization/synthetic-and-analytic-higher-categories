@@ -1454,3 +1454,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Ordinary substitution in the ordinal interpretation
 
 - Mounted Core `5bd7e2c` for compatible image reads on supported ordinary substitutions and their use in the named restriction action with explicit forgetting. Compatible images through restriction displays and their pullback law remain open for #703. [Core #233 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/233#issuecomment-7727466261) · [#1560 partial handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7727560123)
+
+## 2026-12-15 — Declarative C1 marked-extension fragment
+
+- Mounted Core `e9ec59e` for the one-directed-block judgments, regularity and typed simultaneous substitution. #1667 can use these judgments for independent explicit replay. [Core #234 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/234#issuecomment-7727771235) · [#1666 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1666#issuecomment-7727852672)
