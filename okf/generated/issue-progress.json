@@ -1,11 +1,6 @@
 {
-  "as_of": "2026-12-15T22:45:24+00:00",
+  "as_of": "2026-12-15T23:53:20+00:00",
   "milestones": {
-    "M4": {
-      "in-review": [
-        1677
-      ]
-    },
     "M3": {
       "ready": [
         1798
@@ -25,19 +20,19 @@
       "week": 120
     },
     "lean": {
-      "ready": 1,
-      "claimed": 5,
-      "in-review": 7,
+      "ready": 0,
+      "claimed": 2,
+      "in-review": 9,
       "blocked": 4,
-      "day": 52,
-      "week": 917
+      "day": 56,
+      "week": 921
     },
     "core": {
       "ready": 2,
-      "claimed": 1,
-      "in-review": 2,
+      "claimed": 0,
+      "in-review": 3,
       "blocked": 42,
-      "day": 30,
+      "day": 28,
       "week": 159
     },
     "blueprint": {
@@ -81,14 +76,10 @@
       "ready": [
         1560
       ],
-      "claimed": [
-        1610
-      ],
+      "claimed": [],
       "in-review": [
-        1608,
-        1609,
+        1610,
         1611,
-        1677,
         1795
       ],
       "blocked": [
@@ -144,19 +135,18 @@
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [
-        1704
-      ],
+      "ready": [],
       "claimed": [
         1807,
-        1846,
-        1849
+        1856
       ],
       "in-review": [
-        1608,
-        1842,
+        1704,
         1844,
-        1850
+        1846,
+        1849,
+        1850,
+        1855
       ],
       "blocked": [
         725,
@@ -169,10 +159,10 @@
       "ready": [
         1798
       ],
-      "claimed": [
+      "claimed": [],
+      "in-review": [
         1851
       ],
-      "in-review": [],
       "blocked": [
         1799
       ],
@@ -184,17 +174,13 @@
         1560,
         1798
       ],
-      "claimed": [
-        1610,
-        1851
-      ],
+      "claimed": [],
       "in-review": [
-        1608,
-        1609,
+        1610,
         1611,
-        1677,
         1732,
-        1769
+        1769,
+        1851
       ],
       "blocked": [
         1563,
