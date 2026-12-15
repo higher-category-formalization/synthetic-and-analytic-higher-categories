@@ -17305,8 +17305,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 449,
-      "lean_decl_count": 11002,
+      "lean_file_count": 450,
+      "lean_decl_count": 11033,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -22577,12 +22577,16 @@
             "Forest.replay",
             "verify",
             "verify_sound",
+            "verifyDecoding",
+            "verifyDecoding_sound",
             "Decorated",
             "Decorated.erase",
             "Decorated.replays",
             "verify_complete",
+            "verifyDecoding_complete",
             "Forest.decorates",
-            "verify_iff_decorated"
+            "verify_iff_decorated",
+            "verifyDecoding_iff_decorated"
           ]
         },
         {
@@ -26563,6 +26567,38 @@
         {
           "path": "external/rzk-lean-core/Semantics.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/Decoding.lean",
+          "decls": [
+            "leaf",
+            "prepend",
+            "decode",
+            "empty",
+            "frame",
+            "weakened",
+            "code",
+            "display",
+            "frameProof",
+            "weakenedProof",
+            "displayProof",
+            "checkedDisplay",
+            "frameWeakening",
+            "extended",
+            "earlierCode",
+            "extendedProof",
+            "extendedRequest",
+            "patches",
+            "patchDomain",
+            "overlapContext",
+            "overlapGoal",
+            "withPatches",
+            "lineTyping",
+            "patchValidity",
+            "validOverlap",
+            "invalidOverlap",
+            "patchRequest"
+          ]
         },
         {
           "path": "external/rzk-lean-core/tests/c1/Entails.lean",
