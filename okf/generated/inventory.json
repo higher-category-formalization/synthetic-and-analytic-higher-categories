@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 225,
-      "lean_decl_count": 3313,
+      "lean_file_count": 227,
+      "lean_decl_count": 3324,
       "rzk_files": [],
       "lean_files": [
         {
@@ -708,6 +708,16 @@
             "localizedPointEquiv_naturality",
             "geometricUnitHomEquiv",
             "geometricUnitHomEquiv_apply"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GeometricKanComparison.lean",
+          "decls": [
+            "rlp_monomorphisms_of_simplicialGeometricWeakEquivalences",
+            "simplicialGeometricWeakEquivalences_of_comp",
+            "isIso_toKanHomotopyCategory_map_of_simplicialGeometricWeakEquivalences",
+            "simplicialGeometricWeakEquivalences_iff_isIso_toKanHomotopyCategory_map",
+            "simplicialGeometricWeakEquivalences_eq_inverseImage_isomorphisms"
           ]
         },
         {
@@ -4183,6 +4193,17 @@
           "decls": [
             "finiteCG",
             "segment"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/GeometricKanComparison.lean",
+          "decls": [
+            "not_kanComplex_stdSimplex_one",
+            "collapse",
+            "constZero",
+            "constZero_not_mono",
+            "lastCollapse",
+            "constZero_not_epi"
           ]
         },
         {
