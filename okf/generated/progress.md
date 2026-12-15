@@ -28,9 +28,9 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 
 ## Higher Topos Theory in Lean
 
-`█▏░░░░░░░░░░░░░░░░░░` **6.0%** (104 / 1,730)
+`█▎░░░░░░░░░░░░░░░░░░` **6.4%** (110 / 1,730)
 
-67 proved · 37 reused · [HTT ledger at `0a9d738`](https://github.com/higher-category-formalization/higher-topos-theory/blob/0a9d73862031ea94e776b7dc178ed98746045e79/docs/ledger.csv)
+73 proved · 37 reused · [HTT ledger at `47408e0`](https://github.com/higher-category-formalization/higher-topos-theory/blob/47408e0f88626575e2eab4bc611ebca5d0d737bb/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -38,7 +38,7 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 | Scope | Covered | Proved | Reused |
 | --- | ---: | ---: | ---: |
 | Chapter 1 | 49/110 (44.5%) | 36 | 13 |
-| Chapter 2 | 39/177 (22.0%) | 28 | 11 |
+| Chapter 2 | 45/177 (25.4%) | 34 | 11 |
 | Chapter 3 | 0/128 (0.0%) | 0 | 0 |
 | Chapter 4 | 10/162 (6.2%) | 3 | 7 |
 | Chapter 5 | 6/427 (1.4%) | 0 | 6 |
