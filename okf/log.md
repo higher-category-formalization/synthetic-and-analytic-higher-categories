@@ -1546,3 +1546,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Prove the strict-fiber homotopy Cartesian criterion for Cartesian edges
 
 - Mounted Book `0f68e29` for the precise square of HTT 2.4.4.3 and partial evidence for A.2.4.5 at Kan corners. [Book #199 exact preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/199#issuecomment-7733888614) · [#1712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1712).
+
+## 2026-12-15 — Check an installed C1v1 project with an ordered dependent use
+
+- Mounted Core `0fe9c4b` for the versioned route from actual manifest and file bytes to checked client typing, with the selected earlier dependency and proof occurrences. [Core #248 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/248#issuecomment-7734150194) · [#1671 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671#issuecomment-7734223888).
