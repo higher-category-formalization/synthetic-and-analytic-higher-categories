@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T16:52:43+00:00",
+  "as_of": "2026-12-15T17:54:52+00:00",
   "milestones": {
     "M4": {
       "claimed": [
@@ -34,19 +34,19 @@
       "week": 120
     },
     "lean": {
-      "ready": 7,
-      "claimed": 5,
-      "in-review": 12,
+      "ready": 6,
+      "claimed": 6,
+      "in-review": 11,
       "blocked": 5,
-      "day": 24,
-      "week": 888
+      "day": 31,
+      "week": 895
     },
     "core": {
       "ready": 3,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 2,
       "blocked": 40,
-      "day": 35,
+      "day": 34,
       "week": 158
     },
     "blueprint": {
@@ -156,23 +156,19 @@
       "ready": [],
       "claimed": [
         1676,
-        1802,
-        1806,
         1807,
-        1808
+        1808,
+        1815,
+        1817
       ],
       "in-review": [
         1608,
         1698,
         1700,
-        1788,
-        1790,
-        1793,
-        1796,
         1797,
-        1800,
-        1803,
-        1804
+        1804,
+        1806,
+        1811
       ],
       "blocked": [
         725,
@@ -187,7 +183,9 @@
         1798
       ],
       "claimed": [],
-      "in-review": [],
+      "in-review": [
+        1809
+      ],
       "blocked": [
         1799
       ],
@@ -204,16 +202,18 @@
         1678,
         1679,
         1732,
-        1736,
         1798
       ],
       "claimed": [
-        1676
+        1676,
+        1736
       ],
       "in-review": [
         1608,
         1735,
-        1769
+        1769,
+        1809,
+        1813
       ],
       "blocked": [
         1563,
@@ -307,6 +307,9 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [],
+  "unmatched": [
+    1814,
+    1819
+  ],
   "paused_ready": []
 }
