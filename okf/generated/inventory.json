@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 267,
-      "lean_decl_count": 3936,
+      "lean_file_count": 273,
+      "lean_decl_count": 4040,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3127,6 +3127,97 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/InitialFinalObjects.lean",
+          "decls": [
+            "isInitial_iff_isFinal_op",
+            "isInitial_iff_trivialKanFibrations_simplicialUndercategoryProjection",
+            "opTerminalIso",
+            "isInitial_iff_trivialKanFibrations_leftMappingSpace",
+            "IsEnrichedInitial",
+            "isEnrichedInitial_iff_isEnrichedFinal_op",
+            "isEnrichedInitial_iff_nonempty_iso_unit",
+            "IsHInitial",
+            "isHInitial_of_weakEquivalence",
+            "IsHInitial",
+            "isHInitial_iff",
+            "isHInitial_iff_isHFinal_op",
+            "isHInitial_of_weakEquivalence",
+            "IsHInitial.nonempty_hom",
+            "IsHInitial",
+            "vertex_surjective",
+            "isHInitial_iff",
+            "isHInitial_of_weakEquivalence",
+            "IsHInitial.nonempty_realizedHom",
+            "IsHInitial.isInitial_homotopyCategory",
+            "isHInitial_iff_of_iso",
+            "obj",
+            "hom",
+            "hom_self",
+            "hom_comp",
+            "chain",
+            "not_triangle",
+            "boundaryMap",
+            "yonedaEquiv_ι_two",
+            "yonedaEquiv_ι_zero",
+            "yonedaEquiv_ι_one",
+            "boundaryMap_last",
+            "boundaryMap_first",
+            "δ_yonedaEquiv_of_extension",
+            "extension_of_δ",
+            "δ_zero_mk₁",
+            "δ_one_mk₁",
+            "mk₁_injective",
+            "boundaryOne_faces",
+            "exists_extension_boundaryOne",
+            "exists_boundaryTwo_mk₁",
+            "exists_extension_boundaryTwo",
+            "comp_eq_of_extension_boundaryTwo",
+            "exists_extension_boundary_nerve",
+            "isFinal_nerve_iff_nonempty_isTerminal",
+            "isInitial_nerve_iff_nonempty_isInitial",
+            "trivialKanFibrations_simplicialOvercategoryProjection_nerve_iff",
+            "trivialKanFibrations_simplicialUndercategoryProjection_nerve_iff",
+            "weakEquivalence_toPoint_of_isInitial",
+            "isInitialEdge",
+            "weakEquivalence_endpointHom",
+            "SimplicialMap.isHFinal_nerve_of_forall_le",
+            "SimplicialMap.isHInitial_nerve_of_forall_le",
+            "nerveHomotopyFunctor",
+            "nerveHomotopyFunctor_map_homMk",
+            "SimplicialMap.IsHFinal.nonempty_isTerminal_nerve",
+            "SimplicialMap.IsHInitial.nonempty_isInitial_nerve",
+            "SimplicialMap.isHFinal_nerve_iff_nonempty_isTerminal",
+            "SimplicialMap.isHInitial_nerve_iff_nonempty_isInitial",
+            "SimplicialMap.isHFinal_nerve_iff_nonempty_isTerminal_of_rightMappingComparison",
+            "SimplicialMap.isHFinal_nerve_iff_nonempty_isTerminal_of_fiberToStraightening",
+            "isoNerve_vertex",
+            "isHInitial_stdSimplex_zero",
+            "not_isHInitial_stdSimplex_one",
+            "innerHornTwoOneVertex",
+            "no_edge_horn_two_one",
+            "SimplicialMap.isCategoricalEquivalence_of_innerAnodyneExtensions",
+            "SimplicialMap.isCategoricalEquivalence_horn_two_one",
+            "isFinal_stdSimplex_two_two",
+            "not_isFinal_horn_two_one_two",
+            "not_quasicategory_horn_two_one",
+            "exists_isCategoricalEquivalence_not_isFinal_isFinal",
+            "Obj",
+            "sub",
+            "mem_sub_of_ne_star",
+            "sub_ext",
+            "vert",
+            "no_edge",
+            "not_isFinal_one",
+            "isTerminalZero",
+            "isFinal_zero",
+            "chain",
+            "hornMap",
+            "not_quasicategory",
+            "nonempty_iso",
+            "exists_not_quasicategory_iso_isFinal_not_isFinal"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/JoinedAnodyneExtensions.lean",
           "decls": [
             "innerAnodyneExtensions_of_isPushout_rightAnodyne_join",
@@ -3188,6 +3279,18 @@
             "isLeftFibration_pullbackHom",
             "isLeftAnodyne_pushoutProduct",
             "trivialKanFibrations_pullbackHom"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftFibrationContractibleFibers.lean",
+          "decls": [
+            "kanComplex_terminal",
+            "isIso_of_contractible",
+            "hasLiftingProperty_boundary_of_fibration_of_trivial_vertexFibers",
+            "trivialKanFibrations_of_fibration_of_trivial_vertexFibers",
+            "isIso_leftFibrationTransport_map_homMk_of_contractibleFibers",
+            "trivialKanFibrations_of_isLeftFibration_of_contractibleFibers_of_transportCriterion",
+            "trivialKanFibrations_of_isLeftFibration_of_contractibleFibers_viaTransport"
           ]
         },
         {
@@ -4940,10 +5043,39 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/InitialFinalObjects.lean",
+          "decls": [
+            "isTerminalTwo",
+            "isInitialZero",
+            "left_ne_right"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/InitialFinalObjectsImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/LabeledCubicalPrism.lean",
           "decls": [
             "repeated"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LeftFibrationContractibleFibers.lean",
+          "decls": [
+            "isLeftFibration_id",
+            "hasSimplicialHomotopyInverse_of_isIso",
+            "contractibleFibers_id",
+            "walkingEdge",
+            "reaches",
+            "dependsOn",
+            "checkDependency",
+            "checkNoModuleDependency"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LeftFibrationContractibleFibersImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/LeftFibrationTransport.lean",
