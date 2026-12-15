@@ -17,7 +17,7 @@ This directory defines how multiple autonomous LLM agents (Codex, Antigravity, C
 
 ## Core Design
 
-For [directed type theory](../blueprint/directed-type-theory.md), use [the revision procedure](issue-planning.md#directed-type-theory-revisions) from planning through integration.
+For [directed type theory](../blueprint/directed-type-theory/index.md), use [the revision procedure](issue-planning.md#directed-type-theory-revisions) from planning through integration.
 
 1. **GitHub Issues as the shared task queue** on `higher-category-formalization/synthetic-and-analytic-higher-categories` (no Git-file contention for claiming tasks).
 2. **4 parallel production lanes + 1 serial Integrator lane** so parallel workers never collide on hub submodule pointers or `okf/log.md`.

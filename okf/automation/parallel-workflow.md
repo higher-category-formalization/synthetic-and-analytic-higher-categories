@@ -143,7 +143,7 @@ Lane D delivers a scoped comparison or draft to E. For a mathematical comparison
 
 ## 4. Integrator Lifecycle (Lane E — Serial)
 
-For [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) apply the [revision procedure](issue-planning.md#directed-type-theory-revisions) when integrating a paper pin, a source audit or a consuming declaration. State the exact scope credited, update the affected checklist and direct consumers, and check whether the mounted results unlock a grouped comparison. A documentation pin can record a candidate without certifying its mathematics.
+For [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) apply the [revision procedure](issue-planning.md#directed-type-theory-revisions) when integrating a paper pin, a source audit or a consuming declaration. State the exact scope credited, update the affected checklist and direct consumers, and check whether the mounted results unlock a grouped comparison. A documentation pin can record a candidate without certifying its mathematics. Recheck direct GitHub dependencies at each integration and release unclaimed units only when their actual inputs are available. Keep detailed handoffs on the Issue. Update only the relevant area page for a milestone or change of assumptions.
 
 Any authorized participant in scope can take this role, including the author of a child PR after independent review. Integration never counts as independent review.
 
