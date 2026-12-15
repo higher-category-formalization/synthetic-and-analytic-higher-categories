@@ -17356,8 +17356,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 455,
-      "lean_decl_count": 11262,
+      "lean_file_count": 457,
+      "lean_decl_count": 11318,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -22397,6 +22397,20 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/C1/Quotation.lean",
+          "decls": [
+            "Reading",
+            "Result",
+            "prepend",
+            "Evidence",
+            "finish",
+            "finish_type",
+            "readback",
+            "readback_quote_type",
+            "readback_var_type"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/C1/Shape.lean",
           "decls": [
             "Point",
@@ -22763,16 +22777,20 @@
             "verifyTyping_sound",
             "verifyDecoding",
             "verifyDecoding_sound",
+            "verifyTypeEq",
+            "verifyTypeEq_sound",
             "Decorated",
             "Decorated.erase",
             "Decorated.replays",
             "verify_complete",
             "verifyTyping_complete",
             "verifyDecoding_complete",
+            "verifyTypeEq_complete",
             "Forest.decorates",
             "verify_iff_decorated",
             "verifyTyping_iff_decorated",
-            "verifyDecoding_iff_decorated"
+            "verifyDecoding_iff_decorated",
+            "verifyTypeEq_iff_decorated"
           ]
         },
         {
@@ -27007,6 +27025,54 @@
             "withOverlapSection",
             "overlapSectionLabel",
             "overlapNeutral"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/Quotation.lean",
+          "decls": [
+            "leaf",
+            "prepend",
+            "observed",
+            "origin",
+            "frame",
+            "code",
+            "quoteUnit",
+            "frameProof",
+            "neutral",
+            "replaceCode",
+            "replacedCode",
+            "recomputed",
+            "recomputedCertificate",
+            "checkedComputation",
+            "quotationReport",
+            "shapeBlock",
+            "genericFamily",
+            "zeroFamily",
+            "genericFormation",
+            "zeroFormation",
+            "generic",
+            "collapse",
+            "specialize",
+            "specializedQuote",
+            "genericTyping",
+            "universeLabel",
+            "sectionBlock",
+            "evalCode",
+            "sectionFormation",
+            "sectionProof",
+            "evalDecoding",
+            "dead",
+            "deadProof",
+            "patches",
+            "extendedType",
+            "patchDomain",
+            "overlap",
+            "overlapGoal",
+            "lineTyping",
+            "extensionFormation",
+            "goodFormation",
+            "badFormation",
+            "ambient"
           ]
         },
         {

@@ -1514,3 +1514,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Mount the geometric form of Quillen's Theorem A
 
 - Mounted Book `a068f6f` for the geometric comma criterion at every target vertex, its left-cofinal dual, and geometric weak homotopy equivalence of cofinal maps. [Exact Book review](https://github.com/higher-category-formalization/higher-topos-theory/pull/200#issuecomment-7732190535) · [#1686](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1686).
+
+## 2026-12-15 — Replay level-zero quotation computation
+
+- Mounted Core `b72f63c` for the checked decoding of a literal quote and neutral readback of a typed code variable on a live guard. [Core #243 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/243#issuecomment-7731984281) · [#1714 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1714#issuecomment-7732066158).
