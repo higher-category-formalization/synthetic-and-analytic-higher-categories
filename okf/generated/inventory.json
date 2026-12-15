@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 227,
-      "lean_decl_count": 3324,
+      "lean_file_count": 229,
+      "lean_decl_count": 3325,
       "rzk_files": [],
       "lean_files": [
         {
@@ -3315,6 +3315,12 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OrdinalStraighteningEquivalence.lean",
+          "decls": [
+            "ordinalAdjoint_pointwiseEquivalence_of_components_weakEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OrdinaryAnodyneProducts.lean",
           "decls": [
             "fibration_iff_isLeftFibration_and_isRightFibration",
@@ -4246,6 +4252,10 @@
           "decls": [
             "indiscreteCG"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/OrdinalStraighteningEquivalence.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/OrdinaryOvercategory.lean",

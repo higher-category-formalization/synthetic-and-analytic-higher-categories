@@ -1502,3 +1502,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Replay typing of a directed section at an admitted tuple
 
 - Mounted Core `ae09b24` for structural verification of the exact evaluation typing with its written annotation, section, tuple and formed dependent body. [Core #241 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/241#issuecomment-7730963541) · [#1716 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1716#issuecomment-7731060014).
+
+## 2026-12-15 — Prove HTT Lemma 2.2.3.7 under the geometric hypothesis
+
+- Mounted Book `6e0de0b` for pointwise equivalence of the actual ordinal adjoint on strict vertex fibers under the original componentwise geometric weak equivalences. [Book #191 preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/191#issuecomment-7731652256) · [#1649](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1649).
