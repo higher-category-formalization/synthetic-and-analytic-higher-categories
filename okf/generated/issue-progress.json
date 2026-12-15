@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T20:50:38+00:00",
+  "as_of": "2026-12-15T21:50:41+00:00",
   "milestones": {
     "M4": {
       "in-review": [
@@ -34,17 +34,17 @@
     "lean": {
       "ready": 2,
       "claimed": 2,
-      "in-review": 16,
-      "blocked": 5,
-      "day": 38,
-      "week": 903
+      "in-review": 17,
+      "blocked": 4,
+      "day": 40,
+      "week": 905
     },
     "core": {
       "ready": 2,
       "claimed": 0,
       "in-review": 3,
       "blocked": 42,
-      "day": 34,
+      "day": 33,
       "week": 158
     },
     "blueprint": {
@@ -87,13 +87,13 @@
       "progress": "BR-1 checked (1/5)",
       "ready": [
         1560,
-        1610,
-        1611
+        1610
       ],
       "claimed": [],
       "in-review": [
         1608,
         1609,
+        1611,
         1676,
         1677,
         1678,
@@ -153,24 +153,25 @@
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [],
+      "ready": [
+        1704
+      ],
       "claimed": [
         1807,
-        1840
+        1844
       ],
       "in-review": [
         1608,
         1676,
-        1698,
-        1700,
         1826,
         1829,
-        1838
+        1838,
+        1840,
+        1842
       ],
       "blocked": [
         725,
-        1642,
-        1704
+        1642
       ],
       "discrepancies": []
     },
@@ -193,13 +194,13 @@
       "ready": [
         1560,
         1610,
-        1611,
         1798
       ],
       "claimed": [],
       "in-review": [
         1608,
         1609,
+        1611,
         1676,
         1677,
         1678,
