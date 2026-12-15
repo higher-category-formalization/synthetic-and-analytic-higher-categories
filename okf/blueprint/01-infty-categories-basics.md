@@ -1221,6 +1221,8 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 
 **Colimits in ∞-categories (HTT 1.2.13.4–1.2.13.8) and cofinal undercategories (HTT 4.1.1.7–4.1.1.8).** [Book #222](https://github.com/higher-category-formalization/higher-topos-theory/pull/222) defines `IsInfinityColimit`/`IsInfinityLimit` via strong initiality/finality in slices, proves uniqueness as an empty-or-contractible Kan complex, full-subcategory colimit preservation, and the overcategory/undercategory slice isomorphism `(C_{/q})_{p/} ≅ (C_{p₀/})_{/r}` (rows `1.2.13.4`–`1.2.13.8` remain `planned` pending the enriched-vs-strong comparison and remaining directions). [Book #223](https://github.com/higher-category-formalization/higher-topos-theory/pull/223) proves HTT Proposition 4.1.1.7 (`IsCofinal.hasSimplicialHomotopyInverse_simplicialUndercategoryFiberRestrict`, `proved`) and the forward implications `(1)⇒(2)` and `(1)⇒(3)` of Proposition 4.1.1.8 (`4.1.1.8` remains `planned`).
 
+**The ∞-category of spaces `S = N(Kan)` (HTT 1.2.16.1, 1.2.16.2, 1.2.16.4).** [Book #233](https://github.com/higher-category-formalization/higher-topos-theory/pull/233) defines `InfinityCategoryOfSpaces` as the coherent nerve of the simplicial category of Kan complexes and proves the HTT 1.2.16.1, 1.2.16.2, and 1.2.16.4 items (`InfinityCategoryOfSpaces.lean`).
+
 ## Dependencies & Downstream
 
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md)
