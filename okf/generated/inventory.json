@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 258,
-      "lean_decl_count": 3774,
+      "lean_file_count": 267,
+      "lean_decl_count": 3936,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2414,10 +2414,6 @@
             "nonempty_invStruct_of_isDegenerateEdge",
             "isIso_homMk_iff_of_edge_eq",
             "isIso_homMk_δ_two_iff_δ_one",
-            "stdSimplex_δ_one_comp_σ_zero'",
-            "stdSimplex_δ_zero_comp_σ_zero'",
-            "stdSimplex_δ_two_comp_σ_zero'",
-            "exists_triangle_of_isCartesianEdge",
             "IsBifibration.exists_lift_of_target",
             "IsBifibration.exists_lift_of_source",
             "IsBifibration.exists_lift_isDegenerateEdge",
@@ -2433,8 +2429,6 @@
             "isDegenerateEdge_of_isTerminal",
             "isDegenerateEdge_of_fst",
             "isDegenerateEdge_of_snd",
-            "innerFibration_of_isLeftFibration",
-            "innerFibration_of_isRightFibration",
             "quasicategory_tensor",
             "quasicategory_of_isTerminal",
             "stdSimplexInitialEdge_zero",
@@ -2648,10 +2642,6 @@
             "isPullback_relativeProjection_shared",
             "simplicialOvercategoryRelativeProjectionIsoShared",
             "isRightFibration_simplicialOvercategoryRelativeProjection",
-            "stdSimplex_δ_zero_comp_σ_zero'",
-            "stdSimplex_δ_one_comp_σ_zero'",
-            "stdSimplex_δ_two_comp_σ_zero'",
-            "exists_triangle_of_isCartesianEdge",
             "IsCartesianFibration.isCartesianEdge_comp_of_comp_eq_const",
             "IsCartesianFibration.isCartesianEdge_comp_of_forall_exists",
             "isCartesianEdge_simplicialOvercategoryPostcomp_of_isCartesianEdge",
@@ -3067,6 +3057,22 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/HFinalContractibility.lean",
+          "decls": [
+            "nonempty_isTerminal_toSimplicialGeometricHomotopyCategory_obj_iff",
+            "isHFinal_iff_weakEquivalence",
+            "SimplicialMap.isHFinal_iff_weakEquivalence",
+            "simplicialGeometricWeakEquivalences_toPoint_iff_trivialKanFibrations",
+            "simplicialGeometricWeakEquivalences_realizedHom_toPoint_iff",
+            "simplicialGeometricWeakEquivalences_rightMappingComparison_iff",
+            "SimplicialMap.isHFinal_iff_isFinal_of_rightMappingComparison",
+            "SimplicialMap.isHFinal_iff_isFinal_of_fiberToStraightening",
+            "isFinal_of_rightAnodyneExtensions_point",
+            "SimplicialMap.isHFinal_of_isFinal_of_rightMappingComparison",
+            "SimplicialMap.isHFinal_of_isFinal_of_fiberToStraightening"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/HomotopyCartesianSquares.lean",
           "decls": [
             "hasSimplicialHomotopyInverse_of_isIso",
@@ -3194,6 +3200,35 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftFibrationTransport.lean",
+          "decls": [
+            "leftFibrationTransport",
+            "leftFibrationTransport_obj_mk",
+            "leftFibrationTransport_obj_mk_obj",
+            "leftFibrationTransport_map_homMk",
+            "leftFibrationTransport_map_homMk_id",
+            "leftFibrationTransport_map_homMk_comp",
+            "ι₀_braiding",
+            "ι₁_braiding",
+            "fiber_hom_ext",
+            "family_endpoints",
+            "exists_section_of_family",
+            "exists_family_of_section",
+            "exists_leftFibrationTransport_lift",
+            "leftFibrationTransport_map_homMk_eq_classOf",
+            "homotopic_comp_transport_iff_exists_family",
+            "hasSimplicialHomotopyInverse_eqToHom_iff",
+            "isIso_transportOnEdge_iff",
+            "fibration_iff_isIso_leftFibrationTransport_map_homMk",
+            "fibration_iff_isIso_leftFibrationTransport_map",
+            "isIso_leftFibrationTransport_map_homMk_iff",
+            "fibration_iff_hasSimplicialHomotopyInverse_transport",
+            "surjective_of_isLeftFibration_of_hasSimplicialHomotopyInverse",
+            "surjective_of_isLeftFibration_of_isIso_toKanHomotopyCategory_map",
+            "fibration_of_isLeftFibration_of_isGroupoid"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftMappingSpaces.lean",
           "decls": [
             "simplicialUndercategoryPointFiberIsoLeftMappingSpace",
@@ -3206,12 +3241,8 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianConsequences.lean",
           "decls": [
-            "stdSimplex_δ_zero_comp_σ_zero",
-            "stdSimplex_δ_one_comp_σ_zero",
-            "stdSimplex_δ_two_comp_σ_zero",
             "stdSimplex_δ_zero_comp_δ_two",
             "stdSimplex_δ_zero_comp_δ_one",
-            "IsCartesianEdge.exists_triangle",
             "IsLocallyCartesianEdge.exists_triangle",
             "isCartesianFibration_iff_forall_stdSimplex",
             "baseChangeMap",
@@ -3233,7 +3264,6 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LocallyCartesianCriterion.lean",
           "decls": [
-            "trivialKanFibrations_eq_rlp",
             "exists_stdSimplex_join",
             "subsingleton_simplicialOvercategoryFiber_stdSimplex",
             "inl'_le_inr'",
@@ -3275,8 +3305,11 @@
             "isCartesianEdge_of_forall_lastOuterHorn_factor",
             "isCartesianEdge_of_forall_stdSimplex",
             "isCartesianEdge_of_isLocallyCartesianEdge_of_factor",
-            "stdSimplex_δ_two_comp_σ_zero",
+            "stdSimplex_δ_zero_comp_σ_zero",
             "stdSimplex_δ_one_comp_σ_zero",
+            "stdSimplex_δ_two_comp_σ_zero",
+            "IsCartesianEdge.exists_triangle",
+            "exists_triangle_of_isCartesianEdge",
             "isCartesianEdge_of_isLocallyCartesianEdge_of_triangle",
             "isCartesianEdge_of_isLocallyCartesianEdge_of_quasicategory",
             "IsCartesianFibration.isCartesianEdge_of_isLocallyCartesianEdge",
@@ -4389,6 +4422,131 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/Idempotents.lean",
+          "decls": [
+            "WalkingRetract",
+            "Hom",
+            "Hom.id",
+            "Hom.comp",
+            "e",
+            "r",
+            "i",
+            "i_comp_r",
+            "r_comp_i",
+            "e_comp_r",
+            "i_comp_e",
+            "e_comp_e",
+            "eq_X_or_eq_Y",
+            "X_ne_Y",
+            "hom_X_X",
+            "e_ne_id",
+            "hom_X_Y",
+            "hom_Y_X",
+            "hom_Y_Y",
+            "isInitialY",
+            "idemInclusion",
+            "idemInclusionFullyFaithful",
+            "idemInclusion_map_idempotent",
+            "nerveVertex",
+            "nerveEquiv_nerveVertex",
+            "nerveVertex_surjective",
+            "IdemPlus",
+            "idemToIdemPlus",
+            "idemChainOfX",
+            "idemChainOfX_comp",
+            "idemInclusion_comp_injective",
+            "mem_range_idemToIdemPlus_iff",
+            "range_idemToIdemPlus_eq_fullSubcategory",
+            "retractSimplex",
+            "Ret",
+            "retractObj",
+            "retractChain_obj",
+            "retractChain_eq_of_forall_obj_eq_Y",
+            "retractSimplex_app_obj",
+            "nerveVertex_Y_mem_ret",
+            "retractSimplexToRet",
+            "retVertexY",
+            "mem_range_stdSimplex_δ_one_iff",
+            "retractObj_eq_Y_iff",
+            "retractObj_eq_iff",
+            "stdSimplex_zero_ext",
+            "retVertexY_w",
+            "isPullback_ret_app",
+            "range_ret_app",
+            "ret_app_injective",
+            "isPushout_ret",
+            "idemChainE",
+            "map_eq_of_eq",
+            "map_eq_one_of_eq",
+            "succAbove_predAbove_eq",
+            "idemRestrict",
+            "idemRestrict_map",
+            "idem_σ_map_eq_one",
+            "idem_mem_degenerate_iff",
+            "idemChainE_map",
+            "eq_idemChainE",
+            "idem_mem_nonDegenerate_iff",
+            "existsUnique_idem_nonDegenerate",
+            "idem_δ_mem_nonDegenerate",
+            "NonDegenerateClosedUnderFaces",
+            "NonDegenerateClosedUnderFaces.map_mono",
+            "HasUniqueNonDegenerateSimplices",
+            "simplex",
+            "simplex_mem",
+            "eq_simplex",
+            "exists_eq_map_simplex",
+            "map_simplex_eq",
+            "exists_comparisonValue",
+            "comparisonValue",
+            "comparisonValue_eq",
+            "hom",
+            "hom_app",
+            "hom_comp_hom",
+            "iso",
+            "hom_ext",
+            "idem_hasUniqueNonDegenerateSimplices",
+            "idem_nonDegenerateClosedUnderFaces",
+            "isoIdem",
+            "iso_idem_ext",
+            "nonempty_unique_iso_idem",
+            "idemRightConeRetraction",
+            "simplicialRightConeDiagram_app_idemRightConeRetraction",
+            "exists_simplicialRightCone_idem_retraction",
+            "isWeaklyContractible_stdSimplex",
+            "IsWeaklyContractible.of_retract",
+            "opJoinPointIso",
+            "opJoinPointIso_inr",
+            "isRightAnodyne_simplicialRightConePoint",
+            "isWeaklyContractible_simplicialRightCone",
+            "isWeaklyContractible_of_simplicialRightCone_retraction",
+            "isWeaklyContractible_idem",
+            "isIso_of_bijective_comp",
+            "joinPointStdIso",
+            "joinPointStdIso_inl",
+            "joinPointStdIso_inr",
+            "joinPointChainEquiv",
+            "joinPointChainEquiv_apply",
+            "joinPointChainEquiv_point",
+            "joinPointChainEquiv_base",
+            "joinPointChainEquiv_comp",
+            "nerveUndercategoryHomEquiv",
+            "nerveUndercategoryHomEquiv_projection",
+            "const_nerveVertex_comp",
+            "nerveUndercategoryHomEquiv_change",
+            "isIso_simplicialUndercategoryProjection_nerve_of_isInitial",
+            "isWeaklyContractible_simplicialUndercategory_vertex",
+            "idemVertex",
+            "const_idemVertex_comp",
+            "idemUndercategoryChange",
+            "idemUndercategoryChange_projection",
+            "nerveUndercategoryHomEquiv_idemUndercategoryChange",
+            "idemCommaComparison",
+            "idemCommaComparison_fst",
+            "idemCommaComparison_snd",
+            "isCofinal_idemToIdemPlus"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean",
           "decls": [
             "IsWeaklyContractible",
@@ -4738,6 +4896,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/tests/HFinalContractibility.lean",
+          "decls": [
+            "v",
+            "rightMappingComparison_of_isFinal_of_isHFinal",
+            "rightMappingComparison_stdSimplexOne_one"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/HFinalContractibilityImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/HomotopyCartesianSquares.lean",
           "decls": [
             "toPoint",
@@ -4757,10 +4927,45 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/Idempotents.lean",
+          "decls": [
+            "vertexY",
+            "vertexY_not_mem_range",
+            "idempotentEdge",
+            "identityEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/IdempotentsImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/LabeledCubicalPrism.lean",
           "decls": [
             "repeated"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LeftFibrationTransport.lean",
+          "decls": [
+            "finalVertex",
+            "walkingEdge",
+            "walkingEdge_source",
+            "walkingEdge_target",
+            "const_zero_ne_finalVertex",
+            "isLeftFibration_finalVertex",
+            "nonempty_point_fiber_iff",
+            "not_isIso_transport_walkingEdge",
+            "not_surjective_finalVertex",
+            "maxCylinder",
+            "ι₀_maxCylinder",
+            "ι₁_maxCylinder",
+            "isLeftFibration_id"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LeftFibrationTransportImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/LocallyCartesianConsequences.lean",
@@ -4896,7 +5101,6 @@
         {
           "path": "external/higher-topos-theory/tests/RightMappingStraighteningWeakEquivalences.lean",
           "decls": [
-            "simplexQuasicategory",
             "firstMark",
             "lastMark",
             "pointedRaw",

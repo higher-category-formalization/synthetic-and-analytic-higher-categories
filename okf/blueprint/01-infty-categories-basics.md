@@ -11,7 +11,7 @@ tags:
   - cofinality
   - kan-extensions
   - beck-chevalley
-updated: "2026-12-14"
+updated: "2026-12-16"
 rzk_refs:
   - external/rzk-formalizations/src/categories/67-fibers-of-covariant-triangle-comparison.rzk.md::homotopy-join
   - external/rzk-formalizations/src/categories/68-paths-in-realised-shapes.rzk.md::is-contr-homotopy-join-is-contr-right
@@ -1210,6 +1210,10 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 **Book mapping-space criterion proved.** [Book #115](https://github.com/higher-category-formalization/higher-topos-theory/pull/115) transfers Proposition 1.2.12.4 to the strict fibers of the Book projection. For a quasicategory, the projection at y is a trivial Kan fibration iff every Book right mapping space into y has a trivial Kan terminal map. The comparison uses `rightMappingSpaceIso` over the identity of the terminal object. The root tests cover both directions and both endpoints of Δ[1]. The ledger records Proposition 1.2.12.4 as reused. The comparison with enriched finality in Proposition 1.2.12.5 remains open.
 
 **Enriched finality and the space of strong final vertices.** [Book #189](https://github.com/higher-category-formalization/higher-topos-theory/pull/189) defines finality by terminal enriched hom objects (HTT 1.2.12.1). The full subcategory on strongly final vertices is empty or contractible, including in the Book pullback presentation. Applying this conclusion to enriched final vertices in 1.2.12.9 still requires the comparison in 1.2.12.5.
+
+**Weak-contractibility characterization of H-finality and reduction of 1.2.12.5.** [Book #209](https://github.com/higher-category-formalization/higher-topos-theory/pull/209) proves unconditionally that H-finality (HTT 1.2.12.1) is equivalent to geometric weak contractibility of every coherent Hom into the vertex (`SimplicialMap.isHFinal_iff_weakEquivalence`), closing the previous saturation gap. For a quasicategory, it reduces HTT 2.2.4.1 to its first factor `f'` (`simplicialGeometricWeakEquivalences_rightMappingComparison_iff`) and proves both assertions of HTT 1.2.12.5 conditionally on 2.2.4.1 (`SimplicialMap.isHFinal_iff_isFinal_of_rightMappingComparison`, `SimplicialMap.isHFinal_of_isFinal_of_rightMappingComparison`); 1.2.12.5 and 2.2.4.1 remain `planned` pending the general first-factor weak equivalence (#1791).
+
+**Idempotents, retracts, and cofinality of `Idem → Idem⁺`.** [Book #210](https://github.com/higher-category-formalization/higher-topos-theory/pull/210) constructs `Idem⁺` and `Ret`, proves weak contractibility of `Idem` via its right-cone retraction (`isWeaklyContractible_idem`), and proves cofinality of `Idem → Idem⁺` (`isCofinal_idemToIdemPlus`), closing HTT 4.4.5.2, 4.4.5.3, 4.4.5.10, and 4.4.5.11 in the Book ledger.
 
 ## Dependencies & Downstream
 
