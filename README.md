@@ -115,17 +115,17 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 03:33 JST*
+*Updated Dec 16, 2026 at 04:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Rzk–Lean model comparison | [Mounted single replacement at a checked restricted binder](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1760). General restricted assignments and simultaneous substitution remain open. | [Keima](https://github.com/Yonoha) |
-| Cartesian edges and mapping spaces in HTT | [Mounted the strict Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729) and [checked naturality of the iterated-slice comparison in a draft](https://github.com/higher-category-formalization/higher-topos-theory/pull/219). Finality in HTT 2.4.1.9 remains open. | [Keima](https://github.com/Yonoha) |
+| Cartesian edges and mapping spaces in HTT | [Mounted the strict Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729) and [drafted the iterated-slice comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/219). Finality in HTT 2.4.1.9 remains open. | [Keima](https://github.com/Yonoha) |
 | Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Checked supported annotated C1 requests](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the formalization dashboard’s work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [wired the project news thread to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Clarified the scope of univalence erasure in the Phase III transfer interface. [C1 implementation and proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) are tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Added a tiny-interval research draft on obstructions, stratified models, powered C1 and triangulated axioms. [Directed type theory tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587). | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
