@@ -22,10 +22,10 @@ FOCUS = {
     1587: "C1 kernel, typed patches and analytic comparisons",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
-    31: "Final objects (#707) and Yoneda evaluation (#706)",
-    530: "Interpret guarded extensions and context actions",
+    31: "First transfers on C1; constant-finality root (#1799)",
+    530: "Guarded C1 interpretation (#1732, #1742, #703)",
     580: "Compare the fibrant slice for HTT Lemma 2.2.3.9",
-    1090: "Resolve ordered imports from bytes and connect the C1 checker",
+    1090: "Ordered C1 imports (#1798) and finality root (#1799)",
 }
 
 
