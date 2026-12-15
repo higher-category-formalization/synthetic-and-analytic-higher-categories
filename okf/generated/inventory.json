@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 435,
-      "lean_decl_count": 10288,
+      "lean_file_count": 437,
+      "lean_decl_count": 10348,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -21746,6 +21746,52 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkCore/C1/Entails.lean",
+          "decls": [
+            "Tope",
+            "Chain.vertices",
+            "Tope.evalOn",
+            "Tope.eval",
+            "Tope.eval_le_eq_true_iff",
+            "Tope.evalOn_eq_of_same_vertices",
+            "Tope.eval_eq_of_same_vertices",
+            "Tope.subst",
+            "Tope.subst_id",
+            "Tope.subst_comp",
+            "Tope.eval_subst",
+            "Tope.Entails",
+            "Tope.Entails.subst",
+            "Point.lt",
+            "weight",
+            "weight_le",
+            "toNat_mono",
+            "eq_of_toNat_eq",
+            "weight_mono_eq",
+            "weight_lt",
+            "IsStrictChain",
+            "length_add_weight_le",
+            "IsStrictChain.length_le",
+            "points",
+            "mem_points",
+            "strictLists",
+            "mem_strictLists",
+            "strictChains",
+            "mem_strictChains_iff",
+            "eraseDups_pairwise_strict",
+            "Chain.vertices_pairwise",
+            "Chain.strictVertices",
+            "Chain.mem_strictVertices_iff",
+            "Chain.isStrictChain_strictVertices",
+            "Tope.eval_strictVertices",
+            "chainOfCons",
+            "chainOfCons_vertices",
+            "Tope.findCounterexample",
+            "Tope.findCounterexample_sound",
+            "Tope.checkEntails",
+            "Tope.checkEntails_eq_true_iff"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkCore/C1/Shape.lean",
           "decls": [
             "Point",
@@ -25824,6 +25870,30 @@
         {
           "path": "external/rzk-lean-core/Semantics.lean",
           "decls": []
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/Entails.lean",
+          "decls": [
+            "rising",
+            "lower",
+            "upper",
+            "endpoints",
+            "edge",
+            "repeatedEdge",
+            "atZero",
+            "atOne",
+            "collapse",
+            "coordEqualsZero",
+            "joinCoords",
+            "t",
+            "s",
+            "rightFace",
+            "bottomFace",
+            "horn",
+            "bound",
+            "opposite",
+            "badCorner"
+          ]
         },
         {
           "path": "external/rzk-lean-core/tests/c1/Shape.lean",
