@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 425,
-      "lean_decl_count": 10028,
+      "lean_file_count": 426,
+      "lean_decl_count": 10054,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17579,6 +17579,35 @@
             "evaluate",
             "evaluate_at",
             "nonconstant"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectBinder.lean",
+          "decls": [
+            "factors",
+            "ops",
+            "add",
+            "program",
+            "atContext",
+            "model",
+            "terms",
+            "small",
+            "at_context",
+            "preserve",
+            "missing",
+            "onBinder",
+            "selected",
+            "cast",
+            "premises",
+            "not_cast",
+            "boundaryValue",
+            "atSlot",
+            "boundaryValid",
+            "soundFromRead",
+            "sound",
+            "add_base",
+            "based",
+            "realized"
           ]
         },
         {
@@ -20528,6 +20557,8 @@
             "deep",
             "duplicateImage",
             "atZero",
+            "originalBinder",
+            "oldMiss",
             "moved"
           ]
         },
