@@ -1,16 +1,9 @@
 {
-  "as_of": "2026-12-15T21:50:41+00:00",
+  "as_of": "2026-12-15T22:45:24+00:00",
   "milestones": {
     "M4": {
       "in-review": [
-        1676,
         1677
-      ]
-    },
-    "M6": {
-      "in-review": [
-        1678,
-        1679
       ]
     },
     "M3": {
@@ -32,20 +25,20 @@
       "week": 120
     },
     "lean": {
-      "ready": 2,
-      "claimed": 2,
-      "in-review": 17,
+      "ready": 1,
+      "claimed": 5,
+      "in-review": 7,
       "blocked": 4,
-      "day": 40,
-      "week": 905
+      "day": 52,
+      "week": 917
     },
     "core": {
       "ready": 2,
-      "claimed": 0,
-      "in-review": 3,
+      "claimed": 1,
+      "in-review": 2,
       "blocked": 42,
-      "day": 33,
-      "week": 158
+      "day": 30,
+      "week": 159
     },
     "blueprint": {
       "ready": 0,
@@ -86,18 +79,16 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        1560,
+        1560
+      ],
+      "claimed": [
         1610
       ],
-      "claimed": [],
       "in-review": [
         1608,
         1609,
         1611,
-        1676,
         1677,
-        1678,
-        1679,
         1795
       ],
       "blocked": [
@@ -158,16 +149,14 @@
       ],
       "claimed": [
         1807,
-        1844
+        1846,
+        1849
       ],
       "in-review": [
         1608,
-        1676,
-        1826,
-        1829,
-        1838,
-        1840,
-        1842
+        1842,
+        1844,
+        1850
       ],
       "blocked": [
         725,
@@ -180,10 +169,10 @@
       "ready": [
         1798
       ],
-      "claimed": [],
-      "in-review": [
-        1809
+      "claimed": [
+        1851
       ],
+      "in-review": [],
       "blocked": [
         1799
       ],
@@ -193,24 +182,19 @@
       "progress": "0/6 areas checked",
       "ready": [
         1560,
-        1610,
         1798
       ],
-      "claimed": [],
+      "claimed": [
+        1610,
+        1851
+      ],
       "in-review": [
         1608,
         1609,
         1611,
-        1676,
         1677,
-        1678,
-        1679,
         1732,
-        1735,
-        1736,
-        1769,
-        1809,
-        1813
+        1769
       ],
       "blocked": [
         1563,
@@ -306,8 +290,7 @@
     ]
   ],
   "unmatched": [
-    1814,
-    1819
+    1852
   ],
   "paused_ready": []
 }
