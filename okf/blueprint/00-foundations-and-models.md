@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-14"
+updated: "2026-12-16"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -338,14 +338,14 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::actionHom_comp_app
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::actionHom_id
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::vertex_actionHom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean::equivalenceOfRepresentableEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean::equivalenceOfRepresentableEquivalence_hom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::homotopyTwoFunctor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::IsBiequivalence.toHomotopyTwoCategory
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryRepresentables.lean::equivalenceOfRepresentableEquivalence
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryRepresentables.lean::equivalenceOfRepresentableEquivalence_hom
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoFunctor.lean::homotopyTwoFunctor
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoFunctor.lean::IsBiequivalence.toHomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::rowZeroHomotopyTwoFunctor_isBiequivalence
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::coherentNerveHomotopyTwoFunctor_isBiequivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::adjunctionEquiv
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::mapAdjunction_reflectAdjunction
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::adjunctionEquiv
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::mapAdjunction_reflectAdjunction
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::rowZero_nonempty_adjunction_iff
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::coherentNerve_nonempty_adjunction_iff
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createRightAdjoint
