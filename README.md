@@ -104,17 +104,18 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 20:34 JST*
+*Updated Dec 15, 2026 at 21:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Rzk–Lean model comparison | [Mounted binary pasting under combined cube and term substitution](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1723) for ordinary branches; the general restricted-component comparison remains open. | [Keima](https://github.com/Yonoha) |
-| Cofinality in Lean | [Mounted the proof of composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), together with its left-fibration dual. | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Checked annotated C1 requests and exported typed certificates](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) for the supported one-root fragment. | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed the formalization dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738); the mounted Lean HTT ledger reached 100 covered items. | [Ryoji](https://github.com/kotonagusi) |
-| Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), with the remaining model comparisons identified. | [Keima](https://github.com/Yonoha) |
-| Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub now includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Developed the Phase III research draft and [mounted its reviewed edition](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1680), with [C1 implementation, model and proof-transfer work](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
+| Rzk–Lean model comparison | [Mounted single replacement at a checked restricted binder](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1760). General restricted assignments and simultaneous substitution remain open. | [Keima](https://github.com/Yonoha) |
+| Cartesian edges and mapping spaces in HTT | [Mounted contractible strict vertex fibers and the reduced Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729). This step uses strict fibers, not the full square criterion. | [Keima](https://github.com/Yonoha) |
+| Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
+| Rzk Core and semantics | [Mounted checks for supported annotated C1 requests](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) and [submitted replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | [Refreshed the formalization dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) to 104 covered HTT items and [set up a thread for significant implementation news](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1773). | [Ryoji](https://github.com/kotonagusi) |
+| Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), with remaining model comparisons identified. | [Keima](https://github.com/Yonoha) |
+| Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Clarified the scope of univalence erasure in the Phase III transfer interface. [C1 implementation and proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) are tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
 
