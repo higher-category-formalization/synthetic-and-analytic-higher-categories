@@ -1550,3 +1550,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Check an installed C1v1 project with an ordered dependent use
 
 - Mounted Core `0fe9c4b` for the versioned route from actual manifest and file bytes to checked client typing, with the selected earlier dependency and proof occurrences. [Core #248 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/248#issuecomment-7734150194) · [#1671 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671#issuecomment-7734223888).
+
+## 2026-12-15 — Type dependent C1 products, applications and beta
+
+- Mounted Core `9358f8d` for declarative dependent product formation, abstraction, application and typed beta under substitution in one directed root block. [Core #249 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/249#issuecomment-7734477416) · [#1733 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1733#issuecomment-7734560526).

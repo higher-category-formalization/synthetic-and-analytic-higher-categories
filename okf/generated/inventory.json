@@ -17493,8 +17493,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 5,
       "rzk_decl_count": 0,
-      "lean_file_count": 468,
-      "lean_decl_count": 11756,
+      "lean_file_count": 469,
+      "lean_decl_count": 11781,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/c1/Client.rzk.md",
@@ -22558,6 +22558,10 @@
             "CheckedSafe",
             "TypedMap",
             "HasType.formation",
+            "Form.constructorPremises",
+            "Form.piPremises",
+            "Form.elTyping",
+            "Form.extensionOverlaps",
             "TypeEq.formations",
             "TermEq.typings",
             "Safe.typing",
@@ -22640,6 +22644,7 @@
             "OpenMap.identity",
             "singleProjection",
             "OpenMap.single",
+            "HasType.apply",
             "insertShapesProjection",
             "OpenMap.insertShapes",
             "Form.atTuple",
@@ -22664,6 +22669,7 @@
             "TypedMap.onShapes",
             "TypedMap.single",
             "TypedMap.insertShapes",
+            "TermEq.computeLam",
             "TermEq.computeAbs",
             "shapeMap_bind",
             "Safe.evaluateMoving"
@@ -27595,6 +27601,30 @@
             "withOverlapSection",
             "overlapSectionLabel",
             "overlapNeutral"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/Products.lean",
+          "decls": [
+            "codeFamily",
+            "frame",
+            "frameValid",
+            "earlierCode",
+            "family",
+            "familyTyping",
+            "earlierCodeTyping",
+            "argumentControl",
+            "localIdentity",
+            "decoded",
+            "varying",
+            "identityBody",
+            "identityTyping",
+            "varyingFormation",
+            "withCode",
+            "newCode",
+            "withCodeValid",
+            "replacement",
+            "varyingBeta"
           ]
         },
         {
