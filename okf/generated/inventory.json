@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 408,
-      "lean_decl_count": 9643,
+      "lean_file_count": 410,
+      "lean_decl_count": 9675,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -19659,6 +19659,33 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/TotalGuardObstruction.lean",
+          "decls": [
+            "Tx",
+            "Ty",
+            "first",
+            "second",
+            "prescription",
+            "identity_reflects",
+            "prescription_reedy",
+            "restriction",
+            "projectionIso",
+            "isoFiber",
+            "fiberPoint",
+            "singleton_range",
+            "singleton_coordinates",
+            "coordinates",
+            "restriction_eq",
+            "introduced",
+            "forget_section",
+            "section_unique",
+            "selectedContext",
+            "older_ne_newest",
+            "encode_transport",
+            "incompatible"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/TransportCorrection.lean",
           "decls": [
             "RelativeVerticalPath.inPullback",
@@ -20841,6 +20868,21 @@
             "independentPullback",
             "coordinates",
             "selected"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/TotalGuardObstruction.lean",
+          "decls": [
+            "K",
+            "P",
+            "sx",
+            "sy",
+            "forgotten",
+            "atVertex",
+            "localOps",
+            "program",
+            "interpretation",
+            "concrete_obstruction"
           ]
         },
         {
