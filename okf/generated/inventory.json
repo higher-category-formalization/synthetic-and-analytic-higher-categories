@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 422,
-      "lean_decl_count": 9954,
+      "lean_file_count": 423,
+      "lean_decl_count": 9973,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17669,6 +17669,25 @@
             "compatibleFormation",
             "slotsOfTelescope",
             "Equality.formation"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectNested.lean",
+          "decls": [
+            "resolve",
+            "model",
+            "realized",
+            "retains",
+            "localRead",
+            "keepType",
+            "keepHom",
+            "preserve",
+            "sound",
+            "ofRule",
+            "faceImages",
+            "transfer",
+            "pullRead",
+            "action"
           ]
         },
         {
@@ -20215,7 +20234,12 @@
             "nest",
             "nested",
             "typedNest",
-            "nestedFailure"
+            "nestedFailure",
+            "δ",
+            "V",
+            "deep",
+            "duplicateImage",
+            "moved"
           ]
         },
         {
