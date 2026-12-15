@@ -17316,7 +17316,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 455,
-      "lean_decl_count": 11256,
+      "lean_decl_count": 11262,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17912,7 +17912,9 @@
             "term_subst_constant",
             "fits_constant",
             "boundary_of_run",
-            "mixed"
+            "mixedOfBoundary",
+            "mixed",
+            "mixedPaste"
           ]
         },
         {
@@ -18070,6 +18072,7 @@
             "Rule.branches",
             "Placed",
             "Rule.sound",
+            "Rule.actionOn",
             "Rule.action",
             "Respects",
             "Rule.tests",
@@ -21009,6 +21012,9 @@
             "projectCube",
             "changedGuard",
             "mixedRestriction",
+            "changedRight",
+            "changedFace",
+            "mixedPaste",
             "localHint",
             "missingWeakenedHint"
           ]
