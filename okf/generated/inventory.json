@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 408,
-      "lean_decl_count": 9571,
+      "lean_decl_count": 9600,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17574,7 +17574,16 @@
             "denotes",
             "LocalConversion.common",
             "conversion",
-            "conversion_subst"
+            "conversion_subst",
+            "CubeRows",
+            "CubeRows.find_eq",
+            "CubeRows.read_eq",
+            "cube_section",
+            "slot_isSome",
+            "Sends.beforeCube",
+            "mixed_section",
+            "Rule.mixed",
+            "Rule.mixed_valid"
           ]
         },
         {
@@ -19946,7 +19955,27 @@
             "expandReads",
             "Compared",
             "computes",
-            "computesAt"
+            "computesAt",
+            "shift",
+            "shifted",
+            "shiftRow",
+            "shiftEnds",
+            "shiftRows",
+            "faceCopy",
+            "faceExpand",
+            "typedFace",
+            "shiftSends",
+            "termFirst",
+            "cubeFirst",
+            "stale",
+            "charts",
+            "freshOps",
+            "twoKeys",
+            "different",
+            "selectedOld",
+            "selectedNew",
+            "BothOrders",
+            "atKeys"
           ]
         },
         {
