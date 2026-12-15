@@ -17491,11 +17491,16 @@
     },
     {
       "name": "rzk-lean-core",
-      "rzk_file_count": 4,
+      "rzk_file_count": 5,
       "rzk_decl_count": 0,
-      "lean_file_count": 462,
-      "lean_decl_count": 11642,
+      "lean_file_count": 468,
+      "lean_decl_count": 11756,
       "rzk_files": [
+        {
+          "path": "external/rzk-lean-core/tests/source/c1/Client.rzk.md",
+          "title": "",
+          "decls": []
+        },
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
           "title": "",
@@ -22154,6 +22159,7 @@
             "badInput",
             "report",
             "readModule",
+            "checkC1Project",
             "checkProject",
             "Mode",
             "checkPath",
@@ -25464,6 +25470,119 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/C1/Application.lean",
+          "decls": [
+            "Point",
+            "domain",
+            "lineFamily",
+            "label",
+            "context",
+            "writtenApplication",
+            "application",
+            "fiber",
+            "leaf",
+            "prepend",
+            "extensionAnnotation",
+            "Evidence",
+            "Evidence.forest",
+            "Evidence.report",
+            "Evidence.sound",
+            "replay",
+            "checkApplication",
+            "lineTyping",
+            "fiberEquation",
+            "Evidence.aliasTypingForest",
+            "checkAlias",
+            "checkAlias_forest",
+            "checkAlias_occurrence"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/C1/Files.lean",
+          "decls": [
+            "decode",
+            "decode_sound",
+            "moduleName_sound",
+            "manifestLines",
+            "trimFinalLine",
+            "trimFinalLine_sound",
+            "parseManifest",
+            "manifest",
+            "ManifestSource",
+            "plainModules_sound",
+            "parseManifest_sound",
+            "manifest_sound",
+            "ModuleFile",
+            "isLiterate",
+            "suffix",
+            "ModuleText",
+            "ModuleText.toFile",
+            "unlocated",
+            "readCode",
+            "readModule",
+            "readFiles",
+            "ModuleSource",
+            "ModuleSources",
+            "ReadFiles",
+            "readModule_sound",
+            "readModules_sound",
+            "readFiles_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/C1/Syntax.lean",
+          "decls": [
+            "Coordinate",
+            "Coordinate.spell",
+            "Coordinate.point",
+            "Index",
+            "Index.spell",
+            "Index.point",
+            "Header",
+            "available",
+            "Header.fresh",
+            "Header.spell",
+            "Body",
+            "Body.spell",
+            "Definition",
+            "imports",
+            "Definition.spell",
+            "coordinate",
+            "indexFrom",
+            "header",
+            "readBody",
+            "definition"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/C1.lean",
+          "decls": [
+            "ModuleFile.words",
+            "ModuleFile.keyFor",
+            "Result",
+            "Entry",
+            "Entry.name",
+            "Entry.key",
+            "parameterKey",
+            "Resolves",
+            "freshName",
+            "History",
+            "reason",
+            "resolve",
+            "nextEntry",
+            "located",
+            "ProjectResult",
+            "ProjectResult.files",
+            "Corresponds",
+            "finish",
+            "checkProject",
+            "process",
+            "process_sound",
+            "History.last",
+            "process_imported"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Call.lean",
           "decls": [
             "Call",
@@ -25962,6 +26081,14 @@
             "moduleName_sound",
             "lines_of_dropFinal",
             "manifest_sound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/RzkSource/Ordered.lean",
+          "decls": [
+            "lookup",
+            "lookup_iff",
+            "lookup_sound"
           ]
         },
         {
@@ -31007,6 +31134,28 @@
             "telescope",
             "shortDeclaration",
             "rejectsSyntax",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/C1Project.lean",
+          "decls": [
+            "manifestText",
+            "base",
+            "early",
+            "later",
+            "client",
+            "document",
+            "plainFiles",
+            "files",
+            "require",
+            "run",
+            "reject",
+            "spaces",
+            "revision",
+            "declarationKey",
+            "addressesBelow",
+            "checkAccepted",
             "main"
           ]
         },
