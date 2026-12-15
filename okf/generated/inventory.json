@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 423,
-      "lean_decl_count": 9979,
+      "lean_file_count": 425,
+      "lean_decl_count": 10028,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -24169,6 +24169,38 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Functions/OrderedClients.lean",
+          "decls": [
+            "Uses",
+            "Uses.ordered",
+            "Uses.typingLedger",
+            "Uses.comparisonLedger",
+            "empty",
+            "Target",
+            "Target.outer",
+            "Target.closed",
+            "Target.leaf",
+            "Target.comparison",
+            "Error",
+            "peel",
+            "target",
+            "lookup",
+            "useMatches",
+            "matches_iff",
+            "earlier_sound",
+            "reverseSlots",
+            "layout",
+            "close",
+            "prepare",
+            "Accepted",
+            "check",
+            "check_iff",
+            "replay_sound",
+            "run",
+            "run_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Functions/Parser.lean",
           "decls": [
             "TermExpr",
@@ -29019,6 +29051,33 @@
             "contexts",
             "dependent",
             "enclosing",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/OrderedClients.lean",
+          "decls": [
+            "require",
+            "checked",
+            "source",
+            "limits",
+            "codeUniverse",
+            "blank",
+            "emptyLedger",
+            "varArrow",
+            "closeClaim",
+            "composition",
+            "homotopy",
+            "identity",
+            "historicalUses",
+            "outerDomains",
+            "condition",
+            "historicalClaim",
+            "port",
+            "succeeds",
+            "rejects",
+            "checkLedgers",
+            "checkClient",
             "main"
           ]
         },
