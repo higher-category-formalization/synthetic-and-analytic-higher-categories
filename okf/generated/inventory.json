@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 445,
-      "lean_decl_count": 10919,
+      "lean_file_count": 446,
+      "lean_decl_count": 10927,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -18124,7 +18124,7 @@
             "Fits",
             "Fits.head",
             "Fits.tail",
-            "termScope",
+            "_root_.RzkBridge.Direct.Terms.Typing.scope",
             "Fits.scoped",
             "Fits.checked",
             "Fits.moves",
@@ -18166,6 +18166,18 @@
             "assignRenaming",
             "renamedEquality",
             "renamedSound"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectRestrictedLift.lean",
+          "decls": [
+            "P",
+            "Output.testForget",
+            "Output.testForget_eq",
+            "Output.testForget_reindex",
+            "Output.reindex_comp",
+            "prescriptionScope",
+            "ofImages"
           ]
         },
         {
@@ -20819,6 +20831,7 @@
             "endpointImages",
             "restriction",
             "movedRestriction",
+            "liftedRestriction",
             "localHint",
             "missingWeakenedHint"
           ]
