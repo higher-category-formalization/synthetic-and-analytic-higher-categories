@@ -1,13 +1,11 @@
 {
-  "as_of": "2026-12-15T06:45:13+00:00",
+  "as_of": "2026-12-15T07:51:01+00:00",
   "milestones": {
     "M1": {
       "in-review": [
-        1664,
-        1665
+        1666
       ],
       "blocked": [
-        1666,
         1667
       ]
     },
@@ -23,18 +21,15 @@
         1671
       ]
     },
-    "M4": {
-      "claimed": [
-        1674
-      ],
-      "ready": [
-        1676,
-        1677
-      ]
-    },
     "M5": {
       "blocked": [
         1675
+      ]
+    },
+    "M4": {
+      "ready": [
+        1676,
+        1677
       ]
     },
     "M6": {
@@ -55,34 +50,34 @@
     },
     "lean": {
       "ready": 7,
-      "claimed": 1,
-      "in-review": 6,
+      "claimed": 0,
+      "in-review": 7,
       "blocked": 1,
-      "day": 57,
+      "day": 54,
       "week": 872
     },
     "core": {
       "ready": 0,
-      "claimed": 2,
-      "in-review": 2,
-      "blocked": 21,
-      "day": 49,
-      "week": 140
+      "claimed": 1,
+      "in-review": 1,
+      "blocked": 20,
+      "day": 47,
+      "week": 143
     },
     "blueprint": {
-      "ready": 4,
+      "ready": 0,
       "claimed": 0,
-      "in-review": 0,
+      "in-review": 3,
       "blocked": 7,
-      "day": 10,
-      "week": 32
+      "day": 11,
+      "week": 33
     },
     "integrator": {
       "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 1,
+      "day": 0,
       "week": 5
     }
   },
@@ -108,7 +103,6 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        1561,
         1609,
         1610,
         1611,
@@ -146,9 +140,7 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        1561
-      ],
+      "ready": [],
       "claimed": [
         1560
       ],
@@ -178,16 +170,15 @@
       "ready": [
         1676
       ],
-      "claimed": [
-        1689
-      ],
+      "claimed": [],
       "in-review": [
         1607,
         1608,
         1644,
         1649,
         1681,
-        1686
+        1686,
+        1689
       ],
       "blocked": [
         725
@@ -207,10 +198,6 @@
     "1587": {
       "progress": "0/6 areas checked",
       "ready": [
-        1561,
-        1595,
-        1596,
-        1597,
         1609,
         1610,
         1611,
@@ -220,14 +207,15 @@
         1679
       ],
       "claimed": [
-        1560,
-        1674
+        1560
       ],
       "in-review": [
+        1595,
+        1596,
+        1597,
         1607,
         1608,
-        1664,
-        1665
+        1666
       ],
       "blocked": [
         1563,
@@ -237,7 +225,6 @@
         1601,
         1602,
         1603,
-        1666,
         1667,
         1668,
         1669,
