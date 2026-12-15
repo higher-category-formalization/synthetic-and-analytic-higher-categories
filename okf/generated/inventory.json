@@ -17284,8 +17284,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 448,
-      "lean_decl_count": 10992,
+      "lean_file_count": 449,
+      "lean_decl_count": 11002,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17870,6 +17870,18 @@
             "representative",
             "along",
             "Comparison.tests"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectCubePrescription.lean",
+          "decls": [
+            "ConstantImages",
+            "ConstantImages.lift",
+            "form_subst_constant",
+            "term_subst_constant",
+            "fits_constant",
+            "boundary_of_run",
+            "mixed"
           ]
         },
         {
@@ -20963,6 +20975,9 @@
             "restriction",
             "movedRestriction",
             "liftedRestriction",
+            "projectCube",
+            "changedGuard",
+            "mixedRestriction",
             "localHint",
             "missingWeakenedHint"
           ]
