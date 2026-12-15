@@ -1534,3 +1534,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Reuse contractible vertex fibers and verify the strict Cartesian edge comparison
 
 - Mounted Book `0a9d738` for HTT 2.1.3.4 and its dual, and for the reduced strict-fiber form reached in the proof of 2.4.4.3. [Exact Book review](https://github.com/higher-category-formalization/higher-topos-theory/pull/202#issuecomment-7733424695) · [#1708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1708).
+
+## 2026-12-15 — Replay checked nullary D deductions in C1
+
+- Mounted Core `3c17bfb` for forward sharpening of directed nullary projection, shape reindexing and admitted evaluation to exact C1 typing. [Core #246 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/246#issuecomment-7733319988) · [#1675 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675#issuecomment-7733380821).
