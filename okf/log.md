@@ -1494,3 +1494,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Reevaluate typed C1 applications under shape restriction
 
 - Mounted Core `b788769` for exact forcing certificates, checked reconciliation of overlapping hits and reevaluation at the pulled application. [Core #239 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/239#issuecomment-7730160482) · [#1669 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1669#issuecomment-7730270176).
+
+## 2026-12-15 — Audit written C1 certificate occurrences
+
+- Mounted Core `b4f0197` for exact occurrence addresses, dependency closure in retained declaration prefixes and a syntactic universe reserve for written C1 proof forests. [Core #240 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/240#issuecomment-7730621880) · [#1668 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1668#issuecomment-7730707973).
