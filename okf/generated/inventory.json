@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 408,
-      "lean_decl_count": 9538,
+      "lean_decl_count": 9557,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17555,7 +17555,21 @@
             "glueAgain",
             "piece",
             "leg",
-            "onPrefix"
+            "onPrefix",
+            "Tracks",
+            "pick",
+            "Tracks.find_eq",
+            "cart",
+            "Sends",
+            "sends_rename",
+            "checkedSlot",
+            "matchOfPull",
+            "subst_read",
+            "subst_section",
+            "repeat_read",
+            "Sends.covered",
+            "weakenPoints",
+            "weaken"
           ]
         },
         {
@@ -19913,7 +19927,12 @@
             "noGlobal",
             "sameSection",
             "twice",
-            "onLeft"
+            "onLeft",
+            "images",
+            "nonvar",
+            "fixedLeft",
+            "missesRight",
+            "absentImage"
           ]
         },
         {
