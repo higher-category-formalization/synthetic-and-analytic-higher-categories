@@ -1554,3 +1554,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Type dependent C1 products, applications and beta
 
 - Mounted Core `9358f8d` for declarative dependent product formation, abstraction, application and typed beta under substitution in one directed root block. [Core #249 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/249#issuecomment-7734477416) · [#1733 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1733#issuecomment-7734560526).
+
+## 2026-12-15 — Mount the fiber sequence of a locally Cartesian edge
+
+- Mounted Book `6ee7c35` for HTT 2.4.1.11–12 and the right mapping-space fiber sequence in 2.4.4.2 over the specified image edge. [Book #201 exact preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/201#issuecomment-7734916027) · [#1722](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1722) · [IAS proof correction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1730#issuecomment-7733739474).
