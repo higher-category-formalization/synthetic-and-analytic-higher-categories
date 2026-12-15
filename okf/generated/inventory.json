@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 414,
-      "lean_decl_count": 9796,
+      "lean_file_count": 416,
+      "lean_decl_count": 9825,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17363,6 +17363,31 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectFaces.lean",
+          "decls": [
+            "vertical",
+            "Placed",
+            "placement",
+            "faces",
+            "placed",
+            "restriction",
+            "paste",
+            "restricted",
+            "restrictedShapes",
+            "bothRead",
+            "agrees",
+            "compatibleRestricted",
+            "oldOther",
+            "widen",
+            "widenTerm",
+            "widenValid",
+            "combined",
+            "combinedShapes",
+            "fromLocal",
+            "fromRestricted"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectFormation.lean",
           "decls": [
             "Form",
@@ -17394,6 +17419,7 @@
             "Form.sound",
             "Telescope.variable_valid",
             "Moves.lift_id",
+            "Telescope.cartesian",
             "Telescope.change",
             "Form.classify_natural",
             "telescope_initial",
@@ -20142,6 +20168,19 @@
             "FormedPair",
             "toPair",
             "atTelescope"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectFaces.lean",
+          "decls": [
+            "hints",
+            "tel",
+            "formA",
+            "rule",
+            "interval",
+            "bad",
+            "wrongSlot",
+            "together"
           ]
         },
         {
