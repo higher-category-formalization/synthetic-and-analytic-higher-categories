@@ -17153,8 +17153,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 432,
-      "lean_decl_count": 10237,
+      "lean_file_count": 435,
+      "lean_decl_count": 10288,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17420,6 +17420,41 @@
             "pull_agrees",
             "hom_pull_eq_lift",
             "hom_pull"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/C1Anodyne.lean",
+          "decls": [
+            "InRange",
+            "hornPull",
+            "pullbackAnodyne",
+            "anodyne_of_cartesian",
+            "anodyne_le_monomorphisms"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/C1Guard.lean",
+          "decls": [
+            "ColumnAnodyne",
+            "mono_columnAnodyne",
+            "Good",
+            "good_of_reflectsVertical",
+            "good_horizontal",
+            "Good.of_isPullback",
+            "good_coveredUnion",
+            "complement",
+            "complement_reflects",
+            "relativeColumn",
+            "relativeInclusion",
+            "faceOfTest",
+            "meetOfTest",
+            "restriction_agrees",
+            "prescribedMap",
+            "relativeTest",
+            "relativeTest_hasLift_iff",
+            "relativeInclusion_anodyne",
+            "relativeInclusion_pull",
+            "typed_pull"
           ]
         },
         {
@@ -20408,6 +20443,37 @@
             "weak",
             "weakening",
             "agrees"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/C1Guard.lean",
+          "decls": [
+            "vertical",
+            "L",
+            "N",
+            "h",
+            "testAnodyne",
+            "toPoint",
+            "bitsToPoint",
+            "q",
+            "qReedy",
+            "prescription",
+            "σ",
+            "face",
+            "display",
+            "pickLeft",
+            "pickLeft_precomp",
+            "chosenSection",
+            "chosen_branch_lift",
+            "endpoint",
+            "baseFace",
+            "overlap",
+            "disjoint",
+            "emptySSet",
+            "pointSSet",
+            "emptyToPoint",
+            "emptyFibration",
+            "verticalEndpoint_not_good"
           ]
         },
         {
