@@ -1566,3 +1566,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Mount Cartesian-edge subcomplexes and locally Cartesian fibrations
 
 - Mounted Book `47408e0` for HTT 2.4.2.5 and 2.4.2.6, with partial evidence for the triangle and composition criteria in 2.4.2.7 and 2.4.2.8. [Book #203 exact preview review](https://github.com/higher-category-formalization/higher-topos-theory/pull/203#issuecomment-7735711567) · [#1762 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1762#issuecomment-7735720072).
+
+## 2026-12-15 — Verify the relative union test over a shared parameter
+
+- Mounted Core `8c3c2f4` for the sufficient column-anodyne union test under two separately good projections and the prescribed-square comparison after cartesian parameter change at terminal external index. [Core #251 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/251#issuecomment-7735543874) · [#1731 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1731#issuecomment-7735774661).
