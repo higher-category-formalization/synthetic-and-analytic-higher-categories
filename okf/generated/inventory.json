@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 420,
-      "lean_decl_count": 9922,
+      "lean_file_count": 422,
+      "lean_decl_count": 9954,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -23809,6 +23809,29 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Functions/NamedComposition.lean",
+          "decls": [
+            "empty",
+            "compose",
+            "limits",
+            "ExpectedUses",
+            "ExpectedUses.typingLedger",
+            "ExpectedUses.comparisonLedger",
+            "Resolves",
+            "resolves",
+            "resolves_iff",
+            "checkTyping",
+            "checkComparison",
+            "check",
+            "Accepted",
+            "check_iff",
+            "Resolves.derivable",
+            "Accepted.sound",
+            "run",
+            "run_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Functions/NamedSubstitution.lean",
           "decls": [
             "Request",
@@ -28648,6 +28671,25 @@
             "contextChecks",
             "callChecks",
             "returnChecks",
+            "main"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/NamedComposition.lean",
+          "decls": [
+            "require",
+            "checked",
+            "sourceId",
+            "submission",
+            "useOf",
+            "blank",
+            "limits",
+            "i",
+            "U",
+            "emptyLedger",
+            "peel",
+            "checkResidual",
+            "checkDuplicates",
             "main"
           ]
         },
