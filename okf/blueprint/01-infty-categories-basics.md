@@ -1217,6 +1217,8 @@ For a small sifted diagram of simplicial enrichments on a fixed object type, the
 
 **Idempotents, retracts, and cofinality of `Idem → Idem⁺`.** [Book #210](https://github.com/higher-category-formalization/higher-topos-theory/pull/210) constructs `Idem⁺` and `Ret`, proves weak contractibility of `Idem` via its right-cone retraction (`isWeaklyContractible_idem`), and proves cofinality of `Idem → Idem⁺` (`isCofinal_idemToIdemPlus`), closing HTT 4.4.5.2, 4.4.5.3, 4.4.5.10, and 4.4.5.11 in the Book ledger.
 
+**Ordinary-category Quillen's Theorem A (HTT Cor. 4.1.3.3).** [Book #216](https://github.com/higher-category-formalization/higher-topos-theory/pull/216) constructs the simplicial isomorphism `nerveStructuredArrowIso` identifying the nerve of the comma category `StructuredArrow d F` with `N(C) ×_{N(D)} N(D)_{d/}`, proves cofinality of `nerveMap F` from weak contractibility of every comma nerve (`isCofinal_nerveMap_iff`), and proves HTT Corollary 4.1.3.3 (`simplicialGeometricWeakEquivalences_nerveMap_of_isWeaklyContractible_nerve_structuredArrow`, `proved`), while generalizing the nerve-undercategory API of #210 to independent object/hom universes `{C : Type v} [Category.{u} C]`.
+
 ## Dependencies & Downstream
 
 - **Depends on**: [00. Foundations & Models](00-foundations-and-models.md)
