@@ -104,15 +104,14 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 19:27 JST*
+*Updated Dec 15, 2026 at 20:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Right mapping spaces and straightening | [Proved that two maps in the marked straightening triangle are geometric weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/175). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Mounted ordinary substitution images for named restrictions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1696) and [compared dependent C1 reindexing with pullbacks in Core](https://github.com/higher-category-formalization/rzk-lean-core/pull/232). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Mounted binary pasting under combined cube and term substitution](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1723) for ordinary branches; the general restricted-component comparison remains open. | [Keima](https://github.com/Yonoha) |
 | Cofinality in Lean | [Mounted the proof of composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), together with its left-fibration dual. | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Mounted explicit typing replay for dependent C1 evaluation at an admitted tuple](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1720), including evaluation on an unforced patch. | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed the formalization dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) with mounted HTT coverage and updated issue queues. | [Ryoji](https://github.com/kotonagusi) |
+| Rzk Core and semantics | [Checked annotated C1 requests and exported typed certificates](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) for the supported one-root fragment. | [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | [Refreshed the formalization dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738); the mounted Lean HTT ledger reached 100 covered items. | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), with the remaining model comparisons identified. | [Keima](https://github.com/Yonoha) |
 | Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub now includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory | Developed the Phase III research draft and [mounted its reviewed edition](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1680), with [C1 implementation, model and proof-transfer work](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
