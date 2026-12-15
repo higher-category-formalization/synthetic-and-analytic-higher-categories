@@ -1462,3 +1462,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Boundaries, locks and varying-slice comparison
 
 - Integrated the [reviewed Lane D report](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1595#issuecomment-7727637942) for #1595–#1597, covering the sufficient guard test, the bounded lock and substitution evidence, and the selected strict sections. The general moving-boundary, dependent locked and localized comparisons retain their stated obligations.
+
+## 2026-12-15 — Typed substitution through a computed restriction
+
+- Mounted Core `f64d32b` for the typed lift through one computed final restriction and the generalized comparison of its actual forgetful map. Recomputing the named prescription after a cube change remains open for #703. [Core #235 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/235#issuecomment-7728173626) · [#1560 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7728266453).
