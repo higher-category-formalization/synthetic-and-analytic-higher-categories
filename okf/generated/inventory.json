@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 416,
-      "lean_decl_count": 9825,
+      "lean_file_count": 418,
+      "lean_decl_count": 9880,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -23626,6 +23626,23 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean",
+          "decls": [
+            "SearchError",
+            "search",
+            "verify_split",
+            "search_verify",
+            "search_ok_iff",
+            "search_subst",
+            "Application",
+            "judgment",
+            "Error",
+            "Checked",
+            "check",
+            "check_sound"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/Functions/ContextReplay.lean",
           "decls": [
             "clearFP",
@@ -25840,6 +25857,54 @@
             "named",
             "law",
             "history"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/full-verify/ConditionalGuard.lean",
+          "decls": [
+            "L",
+            "square",
+            "Ξ",
+            "q",
+            "m",
+            "n",
+            "t",
+            "s",
+            "left",
+            "right",
+            "reversed",
+            "Φ",
+            "goal",
+            "leftPath",
+            "rightPath",
+            "splitCert",
+            "searchComputed",
+            "shift",
+            "triangle",
+            "inner",
+            "fiber",
+            "body",
+            "genericBound",
+            "instantiatedBound",
+            "fn",
+            "core",
+            "base",
+            "unitType",
+            "unitTerm",
+            "fiberProof",
+            "functionProof",
+            "app",
+            "fnJudgment",
+            "appJudgment",
+            "appProof",
+            "check",
+            "checked",
+            "appComputed",
+            "failsWith",
+            "otherBound",
+            "I",
+            "valuation",
+            "reversedSatisfiable"
           ]
         },
         {
