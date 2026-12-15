@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 412,
-      "lean_decl_count": 9756,
+      "lean_file_count": 414,
+      "lean_decl_count": 9796,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17695,6 +17695,24 @@
             "Rule.action",
             "retain",
             "lifted"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectRestrictionIntro.lean",
+          "decls": [
+            "P",
+            "Output.Leaf",
+            "Cut.var_on_face",
+            "Cut.introduce",
+            "Cut.leaf_unique",
+            "Cut.leaf_boundary",
+            "FaceAgreement",
+            "Introduction",
+            "introduce",
+            "transport_leaf",
+            "Cut.reindexLeaf",
+            "Cut.reindexLeaf_boundary",
+            "Introduction.action"
           ]
         },
         {
@@ -20191,6 +20209,38 @@
             "δ",
             "test_cast",
             "before"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectRestrictionIntro.lean",
+          "decls": [
+            "G",
+            "X",
+            "sx",
+            "sy",
+            "base",
+            "hints",
+            "points",
+            "onTop",
+            "atlas",
+            "whole",
+            "faces",
+            "c",
+            "env",
+            "typeRead",
+            "runTop",
+            "topRead",
+            "boundaryTop",
+            "first",
+            "second",
+            "trace_eq",
+            "table_eq",
+            "target",
+            "σ",
+            "square",
+            "pulledValue",
+            "mixed",
+            "wrongLeaf"
           ]
         },
         {
