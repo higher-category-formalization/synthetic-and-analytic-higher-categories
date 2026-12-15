@@ -16870,8 +16870,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
-      "lean_file_count": 410,
-      "lean_decl_count": 9706,
+      "lean_file_count": 412,
+      "lean_decl_count": 9756,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17695,6 +17695,53 @@
             "Rule.action",
             "retain",
             "lifted"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/RzkBridge/DirectShapes.lean",
+          "decls": [
+            "arrow",
+            "Regular",
+            "regular",
+            "Regular.map",
+            "Regular.image",
+            "Cell",
+            "restrict",
+            "column",
+            "realize",
+            "realizeMap",
+            "realizeMap_id",
+            "realizeMap_comp",
+            "domain",
+            "base",
+            "rows",
+            "points",
+            "root",
+            "realization",
+            "dropTo",
+            "chart",
+            "atlas",
+            "selected",
+            "available",
+            "over",
+            "tracks",
+            "cube",
+            "cubeRows",
+            "cancelCast",
+            "assignedRows",
+            "constantType",
+            "constantTypes",
+            "projects",
+            "change",
+            "interpretation",
+            "realized",
+            "equality",
+            "face",
+            "mono_face",
+            "named",
+            "cover",
+            "split",
+            "selects"
           ]
         },
         {
@@ -20144,6 +20191,19 @@
             "δ",
             "test_cast",
             "before"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/Bridge/tests/DirectShapes.lean",
+          "decls": [
+            "δ",
+            "flipped",
+            "tel",
+            "pair",
+            "atSlots",
+            "comparison",
+            "endpoint",
+            "incomplete"
           ]
         },
         {
