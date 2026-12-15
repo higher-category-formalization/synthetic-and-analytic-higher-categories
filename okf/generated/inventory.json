@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 229,
-      "lean_decl_count": 3325,
+      "lean_file_count": 232,
+      "lean_decl_count": 3352,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4000,6 +4000,23 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/QuillenTheoremA.lean",
+          "decls": [
+            "IsWeaklyContractible",
+            "isWeaklyContractible_iff_isIso_toKanHomotopyCategory_map",
+            "isWeaklyContractible_iff_shared",
+            "isWeaklyContractible_iff_of_simplicialGeometricWeakEquivalences",
+            "isWeaklyContractible_iff_of_iso",
+            "isWeaklyContractible_pullback_iff_of_iso",
+            "isCofinal_iff_isWeaklyContractible_pullback",
+            "isLeftCofinal_iff_isWeaklyContractible_pullback",
+            "simplicialGeometricWeakEquivalences_of_trivialKanFibrations",
+            "simplicialGeometricWeakEquivalences_of_isRightAnodyne",
+            "simplicialGeometricWeakEquivalences_of_isCofinal",
+            "simplicialGeometricWeakEquivalences_nerveMap_of_isWeaklyContractible"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/Filtered.lean",
           "decls": [
             "IsKappaFiltered",
@@ -4264,6 +4281,30 @@
             "diagram",
             "point",
             "extension"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/QuillenTheoremA.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/QuillenTheoremAImports.lean",
+          "decls": [
+            "vertex",
+            "point",
+            "point_zero_ne_one",
+            "collapse",
+            "not_isWeaklyContractible_of_isEmpty",
+            "isTerminal_simplicialUndercategory_point",
+            "isCofinal_collapse",
+            "not_isRightAnodyne_collapse",
+            "joinPoints_inl",
+            "joinPoints_inr",
+            "endpoint_of_initial",
+            "undercategoryProjection_one",
+            "isEmpty_comma_initialVertex",
+            "initial_of_endpoint",
+            "overcategoryProjection_zero"
           ]
         },
         {
