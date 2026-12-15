@@ -1470,3 +1470,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Cofinal composition and cancellation
 
 - Mounted Lean `8ee3041` for composition and one-sided cancellation of right and left cofinal maps in simplicial sets. Smooth base change and the internal comparison remain open. [Lean #688](https://github.com/higher-category-formalization/lean-formalizations/pull/688#pullrequestreview-6343148415) · [#1607](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1607).
+
+## 2026-12-15 — HTT Book Cartesian and filtered interfaces
+
+- Mounted Book `da6219f` with eight reviewed Cartesian items, six filteredness and exactness items, and the strict ledger field-count check. Planned rows keep their stated gaps. [#1681](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1681) · [#1689](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1689) · [#1697](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697).

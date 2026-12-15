@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 218,
-      "lean_decl_count": 3238,
+      "lean_file_count": 225,
+      "lean_decl_count": 3313,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2414,6 +2414,40 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianFibrations.lean",
+          "decls": [
+            "isCartesianEdge_of_isIso",
+            "isCartesianEdge_of_isPullback",
+            "isCartesianEdge_comp",
+            "pullbackComparisonMap",
+            "pullbackComparisonMap_fst",
+            "pullbackComparisonMap_snd",
+            "isPullback_pullbackComparisonMap",
+            "leftJoinExtensions_eqToHom_app_right",
+            "leftJoinExtensionsPostcomp_comp",
+            "sharedCartesianEdge_of_comp",
+            "isCartesianEdge_of_isCartesianEdge_comp",
+            "isPCartesianEdge_iff_isCartesianEdge_comp",
+            "isCartesianEdge_iff_hasLift_lastOuterHorn",
+            "isCartesianEdge_iff_isIso_homMk_of_isTerminal",
+            "isIso_homMk_iff_isPCartesianEdge_and_isIso_homMk_map",
+            "isPCartesianEdge_const",
+            "isPCartesianEdge_id",
+            "isPCartesianEdge_first_iff_long_of_isPCartesianEdge_last",
+            "IsCartesianFibration",
+            "IsCocartesianFibration",
+            "isCartesianFibration_iff_shared",
+            "isCocartesianFibration_iff_shared",
+            "IsCartesianFibration.innerFibration",
+            "isCartesianFibration_of_isIso",
+            "isCartesianFibration_of_isPullback",
+            "isCartesianFibration_comp",
+            "isRightFibration_iff_isCartesianFibration_and_isCartesianEdge",
+            "isRightFibration_iff_isCartesianFibration_and_kanComplex_fiber",
+            "isCartesianFibration_tfae"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CoherentDiagramKanReplacement.lean",
           "decls": [
             "kanReplacementFunctor",
@@ -3950,6 +3984,46 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/Filtered.lean",
+          "decls": [
+            "IsKappaFiltered",
+            "IsFiltered",
+            "isKappaFiltered_iff_shared",
+            "isFiltered_iff",
+            "isKappaFiltered_lift_iff",
+            "isKappaFiltered_iff_of_iso",
+            "hasCardinalLT_nonDegenerate_of_epi",
+            "isKappaFiltered_iff_subcomplex",
+            "isKappaFiltered_nerve_iff",
+            "isKappaFiltered_of_retraction",
+            "isKappaFiltered_idem",
+            "isKappaFiltered_iff_nonempty_simplicialUndercategory",
+            "isKappaFiltered_iff_of_categoricalEquivalence",
+            "IsFiltered.extend_boundaryToLastHorn",
+            "isKappaFiltered_of_isFinal",
+            "IsKappaFiltered.simplicialUndercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/RightExact.lean",
+          "decls": [
+            "IsKappaRightExact",
+            "IsRightExact",
+            "isKappaRightExact_iff_shared",
+            "isKappaRightExact_lift_iff",
+            "IsKappaCofiltered",
+            "IsKappaLeftExact",
+            "IsLeftExact",
+            "isKappaLeftExact_iff_shared",
+            "isKappaLeftExact_iff_op",
+            "IsKappaRightExact.comp",
+            "isKappaRightExact_of_isIso",
+            "isKappaFiltered_simplicialOvercategory_point",
+            "IsKappaRightExact.isKappaFiltered_pullback_simplicialOvercategoryProjection",
+            "IsKappaRightExact.isInitial_image"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory.lean",
           "decls": []
         },
@@ -3975,6 +4049,24 @@
             "vertex",
             "noDescendingEdge"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianFibrations.lean",
+          "decls": [
+            "toPoint",
+            "isCartesianFibration_toPoint",
+            "noDescendingEdge",
+            "not_isCartesianEdge_toPoint_id",
+            "not_isRightFibration_toPoint",
+            "delta_ne",
+            "no_section",
+            "not_isCartesianFibration_δ0",
+            "not_isCocartesianFibration_δ1"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CartesianFibrationsImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/Cofinality.lean",
@@ -4043,6 +4135,23 @@
         {
           "path": "external/higher-topos-theory/tests/EquivalenceCore.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/Filtered.lean",
+          "decls": [
+            "isFiltered_nerve_nat",
+            "not_kanComplex_nerve_nat",
+            "TwoPoints",
+            "not_isKappaFiltered_nerve_twoPoints",
+            "Nat'"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/FilteredImports.lean",
+          "decls": [
+            "isFiltered_nerve_nat",
+            "not_isKappaFiltered_twoPoints"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/FinalVertexSubcategory.lean",

@@ -167,6 +167,12 @@ For HTT Proposition 5.3.1.19, [Lean #557](https://github.com/higher-category-for
 
 **Horn descent.** The [horn audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1399#issuecomment-7701083048) retains the obstruction in 99b to the stronger uniform discrete test. The identity triangle does not factor through its inner horn. General descent remains **Unverified** pending the representable comparison for the whole horn, independently of the Quillen A comparison.
 
+## HTT Book filteredness and right exactness
+
+Book `da6219f441e4adc48c81073f89f7facd19e04b9a` records six reused items at the printed statements of HTT 5.3.1.7–9, 5.3.1.21 and 5.3.2.1–2. The comparisons use the actual right cone, undercategory and pullbacks along right fibrations. Their simplicial diagrams and test fibrations live in a fixed simplicial universe, while the regular cardinal can live in an independent universe. The source ledger retains ten planned comparisons with their missing implications, including the comparison with HTT 1.1.5.14 and the point-overcategory converse for right exactness. [Filteredness](https://github.com/higher-category-formalization/higher-topos-theory/blob/da6219f441e4adc48c81073f89f7facd19e04b9a/HigherToposTheory/Chapter5/Filtered.lean) · [Right exactness](https://github.com/higher-category-formalization/higher-topos-theory/blob/da6219f441e4adc48c81073f89f7facd19e04b9a/HigherToposTheory/Chapter5/RightExact.lean) · [#1689 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1689#issuecomment-7728648183).
+
+The source-index checker at this pin validates each CSV record against the eight-field header before matching the checksum-pinned April 2017 source. Its regression covers missing and surplus fields while retaining quoted commas and empty notes. This change supplies the verification gate in #1697. [Checker and regression](https://github.com/higher-category-formalization/higher-topos-theory/pull/195) · [#1697 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697#issuecomment-7728115218).
+
 ## Dependencies
 
 - **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md)
