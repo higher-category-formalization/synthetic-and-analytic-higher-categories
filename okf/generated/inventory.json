@@ -16871,7 +16871,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 408,
-      "lean_decl_count": 9620,
+      "lean_decl_count": 9643,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -17536,8 +17536,6 @@
             "OverlapAgreement",
             "OverlapAgreement.equal",
             "compatible",
-            "Rule",
-            "Rule.sound",
             "LocalConversion",
             "LocalConversion.raw",
             "Supports",
@@ -17545,6 +17543,13 @@
             "LocalConversion.agree",
             "Supports.meet",
             "Supports.face",
+            "Equality",
+            "Equality.raw",
+            "Supports.piece",
+            "Equality.equal",
+            "Equality.matching",
+            "Rule",
+            "Rule.sound",
             "Rule.ofConversion",
             "later",
             "model",
@@ -17572,8 +17577,11 @@
             "weaken",
             "Compatible",
             "denotes",
+            "Equality.common",
+            "Equality.valid",
             "LocalConversion.common",
             "conversion",
+            "Equality.valid_subst",
             "conversion_subst",
             "CubeRows",
             "CubeRows.find_eq",
@@ -17601,7 +17609,15 @@
             "assign_single",
             "Rule.single",
             "assign_cube",
-            "Images.of_replaces"
+            "Images.of_replaces",
+            "shared",
+            "mounted",
+            "readyAt",
+            "typeAt",
+            "denotesAt",
+            "atChart",
+            "termMiss",
+            "missingAt"
           ]
         },
         {
@@ -19995,7 +20011,14 @@
             "BothOrders",
             "atKeys",
             "assignExpand",
-            "compound"
+            "compound",
+            "plain",
+            "piecewise",
+            "compareBoth",
+            "eqAtPrefix",
+            "Together",
+            "onWorld",
+            "endpointAtlas"
           ]
         },
         {
