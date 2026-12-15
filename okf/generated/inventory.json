@@ -17430,7 +17430,7 @@
       "rzk_file_count": 4,
       "rzk_decl_count": 0,
       "lean_file_count": 462,
-      "lean_decl_count": 11626,
+      "lean_decl_count": 11642,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/finality/Ap.rzk.md",
@@ -18528,6 +18528,14 @@
             "transport_leaf",
             "Cut.reindexLeaf",
             "Cut.reindexLeaf_boundary",
+            "singleMap",
+            "singleMap_over",
+            "singleRead",
+            "single",
+            "single_forget",
+            "single_boundary",
+            "singleMap_change",
+            "single_images_table",
             "Introduction.action"
           ]
         },
@@ -21219,7 +21227,15 @@
             "square",
             "pulledValue",
             "mixed",
-            "wrongLeaf"
+            "wrongLeaf",
+            "ox",
+            "oy",
+            "singleMixed",
+            "singleColors",
+            "singleChange",
+            "ambientSlots",
+            "separated",
+            "singleControl"
           ]
         },
         {

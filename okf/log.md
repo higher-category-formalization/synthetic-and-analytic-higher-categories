@@ -1538,3 +1538,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-15 — Replay checked nullary D deductions in C1
 
 - Mounted Core `3c17bfb` for forward sharpening of directed nullary projection, shape reindexing and admitted evaluation to exact C1 typing. [Core #246 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/246#issuecomment-7733319988) · [#1675 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1675#issuecomment-7733380821).
+
+## 2026-12-15 — Interpret one checked replacement at a restricted binder
+
+- Mounted Core `9da24d6` for the typed single assignment, its ambient and face reads, and its selected pullback law in the ordinal Reedy model. [Core #247 reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/247#issuecomment-7733671617) · [Partial #1560 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560#issuecomment-7733850014).
