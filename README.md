@@ -103,12 +103,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 15, 2026 at 11:26 JST*
+*Updated Dec 15, 2026 at 12:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Right mapping spaces and straightening | [Proved that two maps in the marked straightening triangle are geometric weak equivalences](https://github.com/higher-category-formalization/higher-topos-theory/pull/175). | [Keima](https://github.com/Yonoha) |
-| Rzk–Lean model comparison | [Verified mixed substitution for local branches under checked hypotheses](https://github.com/higher-category-formalization/rzk-lean-core/pull/210) and [mounted typed local branch equality by descent](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1636). | [Keima](https://github.com/Yonoha) |
+| Rzk–Lean model comparison | [Mounted checked local assignments under binders](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1645) and [verified mixed substitution for local branches under checked hypotheses](https://github.com/higher-category-formalization/rzk-lean-core/pull/210). | [Keima](https://github.com/Yonoha) |
 | Limits and comma objects in ∞-cosmoi | [Proved that the comparison for an absolute right lift is a fibered equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/676) and [characterized full faithfulness by the interval-to-comma comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/679). | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Mounted exact annotated modal head comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1627) and [interchange of checked ordinary and cube substitutions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1621). | [Keima](https://github.com/Yonoha) |
 | Hub integration and automation | [Refreshed the formalization dashboard and its work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738). | [Ryoji](https://github.com/kotonagusi) |
