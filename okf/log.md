@@ -1660,3 +1660,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Individually eligible adjunction representatives
 
 - Mounted Lean `0f2470b6` for the Kan subspaces of eligible units and counits in DTT IV.3. Joint coherent restrictions and higher witnesses remain separate. [Lean #719](https://github.com/higher-category-formalization/lean-formalizations/pull/719) · [Hub #1920](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1920)
+
+## 2026-12-16 — Cofinality restriction and Quillen A quantifiers
+
+- Recorded the [reviewed #1598 comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598#issuecomment-7766370870) in DTT IV.7. Distinguished the actual native section restriction and smooth pullback from the generalized-flat weight and the interpreted C1 operation. [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752)
