@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T10:47:10+00:00",
+  "as_of": "2026-12-16T11:50:56+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -20,11 +20,11 @@
       "week": 120
     },
     "lean": {
-      "ready": 2,
-      "claimed": 4,
-      "in-review": 5,
+      "ready": 1,
+      "claimed": 3,
+      "in-review": 11,
       "blocked": 8,
-      "day": 88,
+      "day": 85,
       "week": 966
     },
     "core": {
@@ -32,24 +32,24 @@
       "claimed": 0,
       "in-review": 1,
       "blocked": 44,
-      "day": 13,
+      "day": 11,
       "week": 162
     },
     "blueprint": {
-      "ready": 2,
-      "claimed": 1,
+      "ready": 1,
+      "claimed": 2,
       "in-review": 2,
       "blocked": 4,
       "day": 4,
       "week": 40
     },
     "integrator": {
-      "ready": 1,
+      "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 0,
-      "week": 5
+      "day": 1,
+      "week": 6
     }
   },
   "projects": {
@@ -142,15 +142,15 @@
     },
     "580": {
       "progress": "4/6 migration steps checked",
-      "ready": [
-        1936,
-        1938
-      ],
+      "ready": [],
       "claimed": [
         1807,
-        1896
+        1936
       ],
-      "in-review": [],
+      "in-review": [
+        1896,
+        1938
+      ],
       "blocked": [
         725,
         1642,
@@ -177,12 +177,11 @@
         1560,
         1798,
         1874,
-        1935,
-        1936,
         1937
       ],
       "claimed": [
-        1884
+        1884,
+        1936
       ],
       "in-review": [
         1732
@@ -290,7 +289,11 @@
     1919,
     1923,
     1925,
-    1929
+    1929,
+    1933,
+    1941,
+    1942,
+    1943
   ],
   "paused_ready": []
 }
