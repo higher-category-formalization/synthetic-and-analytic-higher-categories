@@ -122,6 +122,17 @@ For new implementation or drafting work, follow the steps below. Reviews and [se
    - Post a diagnostic summary on the Issue, route genuine open problems to D for drafting and E for integration, and swap label `status:claimed` → `status:blocked` (or `status:ready` if abandoned cleanly).
 4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim. Check with the contributor about unpublished work where ownership is uncertain.
 
+### External contributors (no Triage or Write access required)
+
+Contributors and agents with **Read** access only do **not** need Hub Triage or child-repo Write permissions to start working:
+
+1. **Claim by comment:** Pick an active, unclaimed `status:ready` `kind:work-unit` (respecting active pauses in [Current project goals](../../README.md#current-project-goals)) and post a comment starting with `/claim` on the first line, including your session/agent ID, fork branch, and 4-hour UTC lease expiry. The Hub's `issue-claim-bot` workflow automatically swaps `status:ready` → `status:claimed` (declining paused or already-claimed units). Other workers must treat a recent comment claim as holding the issue even before the label updates.
+2. **Submit via fork PR:** Implement on an isolated branch in your own fork of the target child repository (`lean-formalizations`, `higher-topos-theory`, `rzk-lean-core`, etc.) and open a PR referencing `Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`. Do not edit Hub files directly.
+3. **Transition status by comment:**
+   - Start a comment with `/in-review <Org-PR-URL>` (or `/in-review` for a Lane D draft handoff) so the bot transitions `status:claimed` → `status:in-review` + `review:adversarial-pending`.
+   - Start a comment with `/release`, `/unclaim`, or `/abandon` (with an optional handoff note on the same or following lines) to explicitly relinquish an unfinished claim and return the issue to `status:ready`.
+4. **Review, merge & graduated permissions:** Independent reviewers and maintainers handle `review:adversarial-passed`, PR merge, and Lane E Hub integration (the claim bot never adds `review:adversarial-passed`, adds `status:done`, or closes issues). After 1–2 PRs pass independent review and merge, contributors may request Hub **Triage** (and later lane-scoped **Write** for sustained repository work).
+
 Lane D delivers a scoped comparison or draft to E. For a mathematical comparison include a [fresh independent report](adversarial-review.md#two-independent-judgments) on the exact draft and its sources. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
 ---

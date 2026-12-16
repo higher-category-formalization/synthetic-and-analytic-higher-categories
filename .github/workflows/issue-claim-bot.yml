@@ -1,0 +1,34 @@
+name: Issue claim bot
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: issue-claim-bot-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  claim-command:
+    if: >-
+      !github.event.issue.pull_request &&
+      github.event.comment.user.type != 'Bot' &&
+      (startsWith(github.event.comment.body, '/claim') ||
+       startsWith(github.event.comment.body, '/release') ||
+       startsWith(github.event.comment.body, '/unclaim') ||
+       startsWith(github.event.comment.body, '/abandon') ||
+       startsWith(github.event.comment.body, '/in-review'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Process claim command
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/claim_bot.py
