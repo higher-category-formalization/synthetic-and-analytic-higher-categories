@@ -7828,8 +7828,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 672,
-      "lean_decl_count": 6653,
+      "lean_file_count": 674,
+      "lean_decl_count": 6672,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12524,6 +12524,7 @@
             "discreteEvaluation_pre_endpointInclusion",
             "arrowEndpoints_eq_pre",
             "innerFibration_arrowEndpoints",
+            "quasicategoryIsofibrations_arrowEndpoints",
             "cylinderMappingFiber_quasicategory"
           ]
         },
@@ -12607,6 +12608,34 @@
             "cylinderMappingFiberHomEquiv",
             "cylinderMappingFiberHomEquiv_uncurry",
             "cylinderMappingFiberHomEquiv_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberEquivalence.lean",
+          "decls": [
+            "quasicategory_tensorSquare",
+            "arrowEndpoints_postcomp",
+            "equivalenceCore_inclusion_isIso_of_kanComplex",
+            "coreMap_square",
+            "hasSimplicialHomotopyInverse_cylinderMappingFiberMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CylinderMappingFiberEquivalenceTests.lean",
+          "decls": [
+            "liftFamily",
+            "p",
+            "collapse",
+            "collapseRepresentative",
+            "I",
+            "x",
+            "y",
+            "i",
+            "noEdge",
+            "emptyComparison",
+            "collapseArrowFails",
+            "E",
+            "coherentNerveComparison"
           ]
         },
         {
