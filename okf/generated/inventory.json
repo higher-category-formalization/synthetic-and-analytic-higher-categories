@@ -8083,8 +8083,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 674,
-      "lean_decl_count": 6672,
+      "lean_file_count": 676,
+      "lean_decl_count": 6707,
       "rzk_files": [],
       "lean_files": [
         {
@@ -12568,6 +12568,51 @@
             "componentSubcomplex_mem_range_mapπ₀_iff",
             "componentSubcomplexComponentsEquiv",
             "componentSubcomplexComponentsEquiv_val"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ComponentSubcomplexComparison.lean",
+          "decls": [
+            "componentSubcomplex_preimage",
+            "componentSubcomplexMap",
+            "componentSubcomplexMap_ι",
+            "componentSubcomplex_eq_preimage",
+            "isPullback_componentSubcomplexMap",
+            "hasSimplicialHomotopyInverse_componentSubcomplexMap",
+            "cylinderMappingFiberComponentSubcomplex",
+            "cylinderMappingFiberComponentSubcomplexMap",
+            "cylinderMappingFiberComponentSubcomplexMap_ι",
+            "hasSimplicialHomotopyInverse_cylinderMappingFiberComponentSubcomplexMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ComponentSubcomplexComparisonTests.lean",
+          "decls": [
+            "A",
+            "B",
+            "i",
+            "x",
+            "y",
+            "l",
+            "r",
+            "left_ne_right",
+            "equiv_i",
+            "notIso",
+            "P",
+            "Q",
+            "selectsLeft",
+            "selected",
+            "v",
+            "properSelection",
+            "sameComponent",
+            "F",
+            "allArrows",
+            "missingRight",
+            "preservationOnlyFails",
+            "imageSelection",
+            "selectedComparison",
+            "imageLeft",
+            "emptySelection"
           ]
         },
         {
