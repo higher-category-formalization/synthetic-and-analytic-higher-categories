@@ -7828,8 +7828,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 667,
-      "lean_decl_count": 6559,
+      "lean_file_count": 669,
+      "lean_decl_count": 6596,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10096,6 +10096,53 @@
             "isColimit_liftCocone",
             "createLimit",
             "createColimit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedArrowRepresentatives.lean",
+          "decls": [
+            "edgeTwoCell",
+            "twoCellEquiv_edgeTwoCell",
+            "encodeArrowEdge",
+            "homEquiv_encodeArrowEdge",
+            "familyEdge_encodeArrowEdge_edge",
+            "encodeArrowEdge_endpoint_zero",
+            "encodeArrowEdge_endpoint_one",
+            "homIso_encodeArrowEdge_vertex",
+            "edgeTwoCell_transport",
+            "encodeArrowEdge_genericArrow",
+            "genericArrowPasting_obj_encodeArrowEdge",
+            "ArrowVertexIsoOverId",
+            "edgeTwoCell_eq_iff_arrowVertexIsoOverId",
+            "edgeTwoCell_eq_iff_arrowFiberedIso",
+            "edgeComponent",
+            "strictMappingComponentsTwoCellEquiv",
+            "strictMappingComponentsTwoCellEquiv_edgeComponent",
+            "edgeTwoCell_eq_iff_edgeComponent_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiberedArrowRepresentativesTests.lean",
+          "decls": [
+            "point",
+            "parallel",
+            "i",
+            "x",
+            "y",
+            "l",
+            "r",
+            "f",
+            "g",
+            "endpoints_ne",
+            "represent",
+            "left_ne_right",
+            "recover",
+            "represented_ne",
+            "K",
+            "T",
+            "readBack",
+            "separated",
+            "sameCell"
           ]
         },
         {

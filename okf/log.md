@@ -1652,3 +1652,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Fixed-endpoint components of cylinder mapping fibers
 
 - Mounted Lean `15747f62` for the relation between homotopy classes and fixed-endpoint components, natural under maps of quasicategories. Recorded the scoped input for BR-5a and DTT IV.3. [Lean #717](https://github.com/higher-category-formalization/lean-formalizations/pull/717) · [Hub #1912](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1912)
+
+## 2026-12-16 — Parallel representatives in the interval cotensor
+
+- Mounted Lean `835e8049` for the actual interval-cotensor comparison of parallel representatives with two fixed ends. BR-5a and IV.3 distinguish the representative criterion from the eligible subspaces and coherent witness fibers. [Lean #718](https://github.com/higher-category-formalization/lean-formalizations/pull/718) · [Hub #1917](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1917)
