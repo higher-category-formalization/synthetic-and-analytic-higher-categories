@@ -37,10 +37,10 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
-| **Standalone C1 compiler (Lean 4)** (#1090, #1587) | Machine-checked Lean kernel slices (#1662–#1670, #1733, #1737), C1v1 CLI (#1671) and dependent display sharpening (#1746) | #1769 → #1777 → #1738 and #1798 → #1799 |
+| **Standalone C1 compiler (Lean 4)** (#1090, #1587) | Machine-checked Lean kernel slices (#1662–#1670, #1733, #1737), C1v1 CLI (#1671), dependent display sharpening (#1746), dependent-sum projection replay (#1769) and literal based J replay for one directed root (#1777) | General dependent replacement and congruence (#1738); #1798 → #1799 |
 | **Source-to-model soundness & first transfers** (#530, #31) | Machine-checked Lean components include the ordinal Reedy hierarchy (#1262), bounded direct soundness (#1560) and C1 guards, substitution and moving union (#1672–#1674, #1731). End-to-end comparisons remain conditional. | #1732 → #1742 / #1743 → #703 → #707 (finality), then #706 (Yoneda). Direct classifier #1835 |
 | **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580) | Machine-checked Lean ledger, {ledger} | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
-| **Directed type theory & transfer audits** (#1587, #1387) | Paper-only C1 specification frozen at `8c97f8ab` | Independent Lane D audits of companion papers (#1834, #1883, #1884) → #1885, #1887–#1889 |"""
+| **Directed type theory & transfer audits** (#1587, #1387) | Paper-only C1 specification frozen at `8c97f8ab`. Scoped Lean comparisons include native identity insertion (#1860) and prescribed-extension spaces (#1882, #1892, #1895); these do not establish the general theorem. | Independent Lane D audits of companion papers (#1834, #1883, #1884) → #1885, #1887–#1889 |"""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
 
