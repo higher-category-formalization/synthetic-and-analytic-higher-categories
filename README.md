@@ -115,7 +115,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 09:26 JST*
+*Updated Dec 16, 2026 at 10:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -126,7 +126,8 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Hub integration and automation | [Refreshed the pinned HTT ledger and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [forwarded project news to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory | Recorded [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [marked mode transfer with coherent promotion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7752576201) as reviewed research, not Lean formalization. | [Ryoji](https://github.com/kotonagusi) |
-| Right-fibration transport in Lean | [Drafted the reverse edge-fiber triangle](https://github.com/higher-category-formalization/lean-formalizations/pull/706) and [checked initial evaluation on a fixed edge](https://github.com/higher-category-formalization/lean-formalizations/pull/707). Neither draft establishes a global base-change theorem. | [Keima](https://github.com/Yonoha) |
+| Right-fibration transport and Kan base change | [Checked fixed-edge initial evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/707) and [drafted ordinary Kan anodyne preservation under pullback along a Kan fibration](https://github.com/higher-category-formalization/lean-formalizations/pull/708). These do not give Quillen B. | [Keima](https://github.com/Yonoha) |
+| Limits in the native ∞-cosmos | [Updated the specified limit-cone preservation draft](https://github.com/higher-category-formalization/lean-formalizations/pull/704), including the comparison of constant diagrams via the cotensor isomorphism. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
