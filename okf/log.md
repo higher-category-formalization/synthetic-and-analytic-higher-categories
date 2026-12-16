@@ -1695,4 +1695,4 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 ## 2026-12-17 — Record the analytic maps for the first HTT transports
 
-- Recorded the ordered incoming hom to the actual constant and the marked Yoneda evaluation on every vertical parameter. The model interpretations and specified-map comparisons for both transfers remain unverified. [Reviewed #1979 comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1979#issuecomment-7779005609)
+- Recorded the source-checking boundary, the ordered incoming hom to the actual constant, and marked Yoneda evaluation on every vertical parameter. Source-linked elaboration and the model interpretation and map comparison for each transfer remain unverified. [Reviewed #1978 audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1978#issuecomment-7780791328) · [Reviewed #1979 comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1979#issuecomment-7779005609)

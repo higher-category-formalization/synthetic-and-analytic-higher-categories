@@ -106,9 +106,11 @@ Read each implication separately; a proof at one stage may take the next stage's
 
 ---
 
-### Analytic targets for the first HTT transports
+### Source checking and analytic targets for the first HTT transports
 
-The [reviewed map comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1979#issuecomment-7779005609) fixes the targets in a single simplicial universe. Verified evidence covers the analytic maps and their tests. Both theorem transfers remain **Unverified**. The [source audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977) tracks checking and provenance.
+At Core `6224d79`, the installed C1v1 CLI checks a fixed directed-section signature and indexed clients over an ordered prefix of arbitrary finite length. Constant finality still needs checked elaboration of its ordinary dependent telescope, including the explicit FunExt input and its earlier uses. Yoneda still needs source-linked elaboration of the interval, both hom endpoints and evaluation at the identity under its dependent telescope. A port may use a fresh proof of the same theorem, with its actual dependencies and assumptions checked on the written input. Historical reader diagnostics belong to optional compatibility work. [Independent source review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1978#issuecomment-7780791328) · [Finality source unit #1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799) · [Yoneda source unit #1131](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1131) · [Source correspondence #708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708)
+
+The reviewed map comparison fixes the targets in a single simplicial universe. Verified evidence covers the analytic maps and their tests. Both theorem transfers remain **Unverified**. [Reviewed map comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1979#issuecomment-7779005609) · [Transfer evidence tracker #1977](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977)
 
 | Result and source hypotheses | Actual complete-Segal-space target | Open comparison |
 |---|---|---|
