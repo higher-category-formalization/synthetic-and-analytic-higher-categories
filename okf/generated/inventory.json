@@ -7385,8 +7385,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 649,
-      "lean_decl_count": 6339,
+      "lean_file_count": 657,
+      "lean_decl_count": 6418,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10105,6 +10105,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/NativeRightKanIdentityInsertion.lean",
+          "decls": [
+            "nativeIdentityInsertion",
+            "nativeIdentityInsertion_pasted",
+            "whisker_nativeIdentityInsertion",
+            "whiskerLeft_commaCone_at_nativeIdentityInsertion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/NativeRightKanIdentityInsertionTests.lean",
+          "decls": [
+            "walkingIso",
+            "point",
+            "projection",
+            "projection_not_isIso",
+            "whiskerLeft_identityCompetitor"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaChange.lean",
           "decls": [
             "oplaxCospanPastedCell_change",
@@ -10153,6 +10172,67 @@
             "oplaxCommaMap",
             "oplaxCommaMap_pastedCell",
             "commaFiberedIso_oplaxCommaMap_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionComparison.lean",
+          "decls": [
+            "extensionCore",
+            "extensionCoreRestriction",
+            "extensionCorePostcomp",
+            "extensionCoreRestriction_naturality",
+            "fibration_extensionCoreRestriction",
+            "prescribedExtensions",
+            "prescribedExtensionMap",
+            "prescribedExtensionMap_fst",
+            "prescribedExtensionMap_snd",
+            "hasSimplicialHomotopyInverse_prescribedExtensionMap",
+            "boundaryExtensionMap",
+            "hasSimplicialHomotopyInverse_boundaryExtensionMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionComparisonTests.lean",
+          "decls": [
+            "reverseBoundary",
+            "noReverseEdge",
+            "forwardVertex",
+            "prescribed",
+            "emptyReverseFiber",
+            "emptyReverseFiberAfterChange",
+            "nerveAtPoint",
+            "nerveTriangleFamily"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionTowers.lean",
+          "decls": [
+            "PrescribedExtensionTowerStep",
+            "pullbackMap",
+            "isoPullback_naturality",
+            "fibration_F",
+            "fibration_G",
+            "hasSimplicialHomotopyInverse_app",
+            "hasSimplicialHomotopyInverse_limMap_of_prescribedExtensionTowers"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionTowersTests.lean",
+          "decls": [
+            "Stage",
+            "comparison",
+            "comparison_snd",
+            "comparison_fst",
+            "addFiller",
+            "stages",
+            "sourceTower",
+            "targetTower",
+            "source_map",
+            "target_map",
+            "towerMap",
+            "step",
+            "compareFillers",
+            "nerveTriangleTower"
           ]
         },
         {
@@ -10544,6 +10624,45 @@
             "vertex_homIso",
             "vertex_actionHom",
             "actionHom_id"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimultaneousPrescribedExtensions.lean",
+          "decls": [
+            "fibration_piMap",
+            "kanComplex_pi",
+            "homotopy_piMap",
+            "hasSimplicialHomotopyInverse_piMap",
+            "simultaneousExtensionCoreRestriction",
+            "fibration_simultaneousExtensionCoreRestriction",
+            "simultaneousPrescribedExtensions",
+            "simultaneousExtensionCoreRestriction_naturality",
+            "simultaneousPrescriptions_naturality",
+            "simultaneousPrescribedExtensionMap",
+            "simultaneousPrescribedExtensionMap_snd",
+            "simultaneousPrescribedExtensionMap_fst_π",
+            "hasSimplicialHomotopyInverse_simultaneousPrescribedExtensionMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimultaneousPrescribedExtensionsTests.lean",
+          "decls": [
+            "dim",
+            "inclusion",
+            "face",
+            "param",
+            "diagrams",
+            "prescription",
+            "compatible",
+            "restrictBoth",
+            "chosen",
+            "chosen_snd",
+            "chosen_fst",
+            "compareBoth",
+            "compareChosen",
+            "compareEdgeAndTriangle",
+            "emptyProjection",
+            "compareEmpty"
           ]
         },
         {
