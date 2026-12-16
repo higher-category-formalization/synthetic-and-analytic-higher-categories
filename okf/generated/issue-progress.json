@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T14:46:47+00:00",
+  "as_of": "2026-12-16T16:48:29+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -21,22 +21,22 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 3,
-      "in-review": 24,
+      "claimed": 2,
+      "in-review": 23,
       "blocked": 8,
-      "day": 82,
-      "week": 966
+      "day": 92,
+      "week": 980
     },
     "core": {
       "ready": 2,
       "claimed": 0,
       "in-review": 1,
       "blocked": 44,
-      "day": 5,
+      "day": 4,
       "week": 162
     },
     "blueprint": {
-      "ready": 1,
+      "ready": 3,
       "claimed": 1,
       "in-review": 3,
       "blocked": 4,
@@ -45,11 +45,11 @@
     },
     "integrator": {
       "ready": 0,
-      "claimed": 0,
+      "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 1,
-      "week": 6
+      "day": 2,
+      "week": 7
     }
   },
   "projects": {
@@ -78,7 +78,9 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        1560
+        1560,
+        1978,
+        1979
       ],
       "claimed": [],
       "in-review": [
@@ -107,7 +109,9 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
-        1560
+        1560,
+        1978,
+        1979
       ],
       "claimed": [
         1884
@@ -145,17 +149,23 @@
       "ready": [],
       "claimed": [
         1807,
-        1957
+        1976
       ],
       "in-review": [
-        1896,
         1936,
-        1938,
         1949,
         1950,
         1952,
         1955,
-        1958
+        1957,
+        1958,
+        1960,
+        1963,
+        1964,
+        1968,
+        1970,
+        1972,
+        1975
       ],
       "blocked": [
         725,
@@ -289,24 +299,17 @@
     ]
   ],
   "unmatched": [
-    1903,
-    1913,
-    1915,
-    1919,
-    1923,
-    1925,
-    1929,
-    1933,
-    1941,
-    1942,
-    1943,
-    1945,
     1946,
     1947,
     1951,
     1953,
     1954,
-    1959
+    1959,
+    1961,
+    1962,
+    1969,
+    1971,
+    1973
   ],
   "paused_ready": []
 }
