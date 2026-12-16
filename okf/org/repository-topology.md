@@ -9,7 +9,7 @@ tags:
   - palomar
   - lake
   - rzk
-updated: "2026-12-16"
+updated: "2026-12-17"
 ---
 
 # Multi-Repository Organization Topology (Option A)
@@ -22,7 +22,7 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 
 | Repository (Org) | Mount Path in Hub | Role & Mathematical Scope | Toolchain / Dependencies | Palomar Unit |
 |---|---|---|---|---|
-| [directed-type-theory](https://github.com/higher-category-formalization/directed-type-theory) | `external/directed-type-theory` | Phase III C1, proof extraction and model reconstruction, with the earlier split and coherent papers and the companion reading editions `tiny`, `algorithms`, `transfer`, `cat-universe` and `presentability` (paper-level, audited separately). [Formalization routing](../blueprint/directed-type-theory/index.md) under [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) | Markdown / OKF, no build dependency | N/A (research) |
+| [directed-type-theory](https://github.com/higher-category-formalization/directed-type-theory) | `external/directed-type-theory` | Phase III C1, proof extraction and model reconstruction, with the earlier split and coherent papers and the companion reading editions `tiny`, `algorithms`, `transfer`, `cat-universe`, `presentability` and `operads` (paper-level, audited separately). [Formalization routing](../blueprint/directed-type-theory/index.md) under [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) | Markdown / OKF, no build dependency | N/A (research) |
 | `synthetic-and-analytic-higher-categories` *(this repo)* | *(root)* | Pure OKF Bilingual Blueprint (HTT/HA/Bridge), Open Problems, drift checker, LLM workspace | Python 3 (stdlib only) | N/A (meta-repo) |
 | `rzk-shott` | `external/rzk-shott` *(live, Public)* | Consolidated sHoTT foundation: HoTT, Segal/Rezk, covariant closures, `triangulated/` (`♭`/`ᵒᵖ`, tiny interval, directed univalence `S-is-rezk-II`) | `rzk` | N/A (Rzk) |
 | `rzk-formalizations` | `external/rzk-formalizations` *(live, Public)* | Synthetic $(\infty,1)$-categories, limits, Kan extensions, Fubini, fibrations, Quillen A/B, descent & marked localization | `rzk` + `sHoTT` | N/A (Rzk) |
