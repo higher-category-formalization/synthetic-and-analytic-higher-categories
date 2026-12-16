@@ -1632,3 +1632,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Sections over simplicial shapes and relative extension towers
 
 - Mounted Lean `38adfc5` for section evaluation at the last vertex ([#714](https://github.com/higher-category-formalization/lean-formalizations/pull/714)), limits of sections on slice colimits ([#715](https://github.com/higher-category-formalization/lean-formalizations/pull/715)) and relative fibers of presented extension towers ([#713](https://github.com/higher-category-formalization/lean-formalizations/pull/713)).
+
+## 2026-12-16 — Mount HTT #1871 necklace, categorical-interval, and category-of-simplices prerequisites (Book #253, #255–#259)
+
+- Mounted `higher-topos-theory` `32a242d` ([Book #253](https://github.com/higher-category-formalization/higher-topos-theory/pull/253) · [#255](https://github.com/higher-category-formalization/higher-topos-theory/pull/255)–[#259](https://github.com/higher-category-formalization/higher-topos-theory/pull/259)): `NecklaceRightMapping` (#1875), `CategoricalIntervals` (#1876), `NecklaceReplacement` (#1878), `CategoryOfSimplicesComma` (#1881), `IntervalMappingSpaces` (#1891), and `Necklaces` (#1893).
