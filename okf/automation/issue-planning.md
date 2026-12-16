@@ -79,6 +79,15 @@ On each run, review long-term trackers including #29 (HA), #30 (synthetic HTT), 
 
 After integration, revisit direct dependents before opening another Issue. Check the target branch, actual statements, tests and remaining blockers. Promote a blocked unit to ready only when its prerequisites hold and its work is active. Preserve claims and reviews. If a result needs several PRs, keep one integration theorem and link the smaller proof obligations.
 
+### New Rzk ports
+
+The [project roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982) separates mathematical milestones from executable work. Link each milestone to the existing owner and one downstream use. A milestone does not release a pause. Work from the theorem toward its prerequisites instead of migrating the entire library first.
+
+1. **Fix the mathematical target.** Cite the edition or older theorem when available. Record hypotheses, variance, binder modes, universe range, choices and the specified maps. A new proof may use different lemmas or definitions. Show how it implies the target, including comparisons of constructions where needed. Extra assumptions, smaller universes and missing coherence limit the claim until discharged.
+2. **Choose the simplest supported expression.** Prefer familiar Rzk notation where useful. Allow explicit levels, changed imports, new proof terms and complete rewrites. Do not require old syntax, the old proof graph or a verified old-to-new translator. For example, a Markdown heading can replace a titled code fence. Check that the active declaration is actually read. Schedule compatibility work only for an identified consumer.
+3. **Check the new declaration.** Record its revision, spans, actual ordered dependencies, assumptions and executable result. Check elaboration against the reviewed surface specification and verify explicit C1 evidence independently of search. Prove soundness for the same judgment. An explicit C1 fixture alone leaves surface correspondence open.
+4. **Check the application.** Distinguish mathematical fidelity, executable coverage, model validity and the downstream Lean comparison. For Yoneda, identify evaluation at the marked identity even if the inverse proof changes. Keep CSS and quasicategory conclusions separate. Track library-wide coverage independently under [#714](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714).
+
 ### Track 05 implementation and proof
 
 Start with a statement in [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) and the exact mathematical input it needs. Record the target in Lean, the necessary source declarations, the judgment to derive and the model assumptions. Identify the first missing operation or lemma on each path. Use [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) for executable coverage and [#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) for soundness.

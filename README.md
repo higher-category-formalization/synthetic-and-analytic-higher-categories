@@ -8,6 +8,10 @@ See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or
 
 ## Current project goals
 
+**[New Rzk on C1 · project policy and roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982)**. We aim for familiar Rzk notation and a versioned language that elaborates to explicit C1 derivations. Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
+
+We check the new source and its actual dependencies, prove soundness for that judgment, and compare the interpreted construction with the intended Lean result. See the [port criteria](okf/automation/issue-planning.md#new-rzk-ports) and [theorem tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977). The scheduling directives below remain in force.
+
 <details>
 <summary>Mathematical priorities, operational priorities and temporary directives</summary>
 
