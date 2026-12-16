@@ -175,6 +175,10 @@ Book `da6219f441e4adc48c81073f89f7facd19e04b9a` records six reused items at the 
 
 The source-index checker at this pin validates each CSV record against the eight-field header before matching the checksum-pinned April 2017 source. Its regression covers missing and surplus fields while retaining quoted commas and empty notes. This change supplies the verification gate in #1697. [Checker and regression](https://github.com/higher-category-formalization/higher-topos-theory/pull/195) · [#1697 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697#issuecomment-7728115218).
 
+## Joyal equivalence criterion
+
+A quasicategorical isofibration into a quasicategory lifts against every monomorphism if its homotopy-category map is essentially surjective and its right mapping-space maps admit simplicial homotopy inverses. For maps between quasicategories, the right mapping-space test is invariant under replacing either endpoint by an isomorphic vertex of the source homotopy category. These give the isofibration and endpoint steps for [the general criterion #1864](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1864). The Book converse of HTT 2.2.5.8 remains a separate adoption in [#2007](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2007). [Shared #738](https://github.com/higher-category-formalization/lean-formalizations/pull/738) · [Shared #739](https://github.com/higher-category-formalization/lean-formalizations/pull/739)
+
 ## Dependencies
 
 - **Depends on**: [01. Basic $(\infty,1)$-Categories](01-infty-categories-basics.md), [02. Fibrations & Straightening](02-fibrations-and-straightening.md)

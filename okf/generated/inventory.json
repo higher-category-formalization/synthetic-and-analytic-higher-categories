@@ -9501,8 +9501,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 688,
-      "lean_decl_count": 6792,
+      "lean_file_count": 699,
+      "lean_decl_count": 6868,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9511,6 +9511,7 @@
             "terminalArrow",
             "terminalCellAttachment",
             "terminalCellAttachmentUnit",
+            "terminalCellAttachmentUnitCells",
             "terminalCellAttachmentUnit_naturality",
             "terminalCellIndex",
             "terminalCell",
@@ -10413,6 +10414,24 @@
             "exampleTransition",
             "exampleTower"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/NativeRowwiseKanEquivalences.lean",
+          "decls": [
+            "rowKanEquivalences",
+            "rowKanEquivalences_iff",
+            "rowKanEquivalences_of_anodyne",
+            "verticalIntervalCylinder",
+            "verticalIntervalEndpoint",
+            "verticalIntervalProjection",
+            "verticalIntervalEndpoint_projection",
+            "verticalIntervalEndpoint_one_rowKanEquivalence",
+            "map_verticalIntervalEndpoints_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/NativeRowwiseKanEquivalencesTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/OrdinalGroupoidAdjunction.lean",
@@ -12532,10 +12551,6 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PullbackInvariance.lean",
           "decls": [
-            "map_comparison_square",
-            "isofibration_ihom_map",
-            "bijective_hoIsoClasses_of_pullbackMap",
-            "categoricalEquivalences_of_pullbackMap",
             "isRepresentableEquivalence_of_pullbackMap"
           ]
         },
@@ -12635,6 +12650,15 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryProducts.lean",
           "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryPullbackInvariance.lean",
+          "decls": [
+            "map_comparison_square",
+            "isofibration_ihom_map",
+            "bijective_hoIsoClasses_of_pullbackMap",
+            "categoricalEquivalences_of_pullbackMap"
+          ]
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryPullbacks.lean",
@@ -13280,6 +13304,8 @@
             "swapCoherentVertices_label",
             "swapCoherentVertices_involutive",
             "swap_source",
+            "coherentEndpointSwap",
+            "sourceInclusion_comp_coherentEndpointSwap",
             "leftAnodyneExtensions_coherentTarget",
             "innerFibration_leftJoinExtensionsPostcomp",
             "rlp_monomorphisms_relativeProjection_coherentEndpoints_iff",
@@ -13939,6 +13965,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentMappingSpaceTransport.lean",
+          "decls": [
+            "functionSpaceDiagramPoint_post",
+            "sectionMap",
+            "sectionMap_homEquiv",
+            "fiberMap",
+            "sectionMap_pointSectionEvaluation",
+            "rlp_monomorphisms_pointSectionEvaluation_coherent",
+            "isIso_sectionMap_iff",
+            "arrowEndpointsSquare",
+            "const_pair_postcomp",
+            "fiberMap_arrowEndpoints",
+            "isIso_cylinderMappingFiberMap_iff_of_coherentPaths",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_iff_cylinderMappingFiberMap",
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMap_iff_of_isomorphic_vertices"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRealizationInnerAnodyne.lean",
           "decls": [
             "smallCoherentNerve",
@@ -14393,6 +14437,7 @@
           "decls": [
             "quasicategory_tensorSquare",
             "arrowEndpoints_postcomp",
+            "cylinderMappingFiberMap_comp_fst",
             "equivalenceCore_inclusion_isIso_of_kanComplex",
             "coreMap_square",
             "hasSimplicialHomotopyInverse_cylinderMappingFiberMap"
@@ -15194,6 +15239,33 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitKanReplacement.lean",
+          "decls": [
+            "HornIndex",
+            "hornCell",
+            "replacementStage",
+            "replacementStep",
+            "replacementTower",
+            "stagesAt",
+            "filteredColimitKanReplacement",
+            "filteredColimitKanReplacementUnit",
+            "stagesAt_successor",
+            "kanComplex_filteredColimitKanReplacement",
+            "preservesColimitsOfShape_replacementStage",
+            "replacementUnitCells",
+            "anodyneExtensions_filteredColimitKanReplacementUnit",
+            "preservesColimitsOfShape_filteredColimitKanReplacement"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitKanReplacementTests.lean",
+          "decls": [
+            "collapseStage",
+            "collapseStep",
+            "collapseDiagram"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitMonoLifting.lean",
           "decls": [
             "hasLiftingProperty_colimitMap_of_finite",
@@ -15763,6 +15835,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/IsofibrationEquivalenceCriterion.lean",
+          "decls": [
+            "hasLiftingProperty_higherBoundary",
+            "hasLiftingProperty_edgeBoundary",
+            "vertexSurjective",
+            "hasLiftingProperty_pointBoundary",
+            "rlp_monomorphisms_of_isofibration_of_fullyFaithful_of_essSurj",
+            "categoricalEquivalence_of_isofibration_of_fullyFaithful_of_essSurj"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/Isofibrations.lean",
           "decls": [
             "coherentIso.sourceInclusion",
@@ -16191,6 +16274,12 @@
             "replacementStart",
             "hasInverse_comp_of_sections",
             "hasSimplicialHomotopyInverse_limMap_of_kanTowers"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanVertexFiberCriterion.lean",
+          "decls": [
+            "rlp_monomorphisms_of_fibration_of_trivial_vertexFibers"
           ]
         },
         {
@@ -17299,6 +17388,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeMappingSpacePullbacks.lean",
+          "decls": [
+            "vertex",
+            "sliceProjection",
+            "mappingProjection",
+            "sliceProjection_change",
+            "joinEquiv_change",
+            "joinEquiv",
+            "rightMappingSpaceHomEquiv_val",
+            "mappingProjection_postcomp",
+            "isPullback_rightMappingSpaceMap_relativeOvercategory",
+            "rlp_monomorphisms_leftJoinExtensionsRelativeProjection_of_rightMappingSpaceMap"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeOvercategoryCommonBase.lean",
           "decls": [
             "isPullback_relativeComparison_parameter",
@@ -17424,6 +17528,19 @@
             "rightAnodyneExtensions_terminalCylinderEndpoint",
             "exists_cylinderLift_of_rightFibrations",
             "exists_boundaryCylinderLift_of_rightFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightConeSeparatedLabels.lean",
+          "decls": [
+            "rightConeColor",
+            "rightCone_simplex_eq_of_color_eq_of_proj_eq",
+            "coneVertexCases",
+            "standardOne_map_ext_vertices",
+            "rightCone_color_eq_of_separated_labels",
+            "rightCone_mono_of_separated_labels",
+            "rightCone_apex_not_old",
+            "rightConeApex"
           ]
         },
         {
@@ -18963,6 +19080,19 @@
             "pointToSliceStraightening",
             "pointToRealizedHom",
             "straighteningTriangle"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/StrongFinalUndercategories.lean",
+          "decls": [
+            "exists_extend_rightCone_at_isFinal",
+            "inr_comp_associator",
+            "exists_fill_join_associated_fixed_apex",
+            "leftUncurry",
+            "leftUncurry_naturality",
+            "leftUncurry_injective",
+            "leftUncurry_const",
+            "isFinal_joinExtensions_of_isFinal_apex"
           ]
         },
         {
