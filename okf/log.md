@@ -1624,3 +1624,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Replay C1 identity and based elimination in one directed root
 
 - Mounted Core `6224d79` for homogeneous identity, reflexivity, two-binder typed motive substitution and literal J computation with a supplied proof forest. [Core #259](https://github.com/higher-category-formalization/rzk-lean-core/pull/259) · [#1777 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777#issuecomment-7763812950).
+
+## 2026-12-16 — Mount analytic comparison steps for specified Kan cones and extensions
+
+- Mounted Lean `2185596` for the specified right-Kan cone at the native identity insertion and total-space comparisons for single, countable and simultaneous prescribed extensions. Recorded the scoped #1601 review in DTT IV.8. [Lean #709](https://github.com/higher-category-formalization/lean-formalizations/pull/709) · [#710](https://github.com/higher-category-formalization/lean-formalizations/pull/710) · [#711](https://github.com/higher-category-formalization/lean-formalizations/pull/711) · [#712](https://github.com/higher-category-formalization/lean-formalizations/pull/712) · [#1601 review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601#issuecomment-7761568176).
