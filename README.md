@@ -115,7 +115,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 10:26 JST*
+*Updated Dec 16, 2026 at 11:29 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -123,11 +123,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Cartesian edges and mapping spaces in HTT | [Mounted the strict Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729) and [drafted the iterated-slice comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/219). Finality in HTT 2.4.1.9 remains open. | [Keima](https://github.com/Yonoha) |
 | Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Drafted the marked relative-union criterion for one terminal-index probe](https://github.com/higher-category-formalization/rzk-lean-core/pull/257) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed the pinned HTT ledger and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [forwarded project news to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [forwarded project news to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Recorded [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [marked mode transfer with coherent promotion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7752576201) as reviewed research, not Lean formalization. | [Ryoji](https://github.com/kotonagusi) |
+| Directed type theory | Recorded [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [marked mode transfer with coherent promotion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7752576201) as research, not Lean formalization. | [Ryoji](https://github.com/kotonagusi) |
 | Right-fibration transport and Kan base change | [Checked fixed-edge initial evaluation](https://github.com/higher-category-formalization/lean-formalizations/pull/707) and [drafted ordinary Kan anodyne preservation under pullback along a Kan fibration](https://github.com/higher-category-formalization/lean-formalizations/pull/708). These do not give Quillen B. | [Keima](https://github.com/Yonoha) |
-| Limits in the native ∞-cosmos | [Updated the specified limit-cone preservation draft](https://github.com/higher-category-formalization/lean-formalizations/pull/704), including the comparison of constant diagrams via the cotensor isomorphism. | [Keima](https://github.com/Yonoha) |
+| Limits in the native ∞-cosmos | [Updated specified limit-cone preservation](https://github.com/higher-category-formalization/lean-formalizations/pull/704), including comparison of constant diagrams via the cotensor isomorphism. Merged in the Lean repository, not yet mounted in the Hub. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
