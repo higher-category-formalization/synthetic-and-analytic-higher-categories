@@ -7828,8 +7828,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 669,
-      "lean_decl_count": 6596,
+      "lean_file_count": 672,
+      "lean_decl_count": 6653,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10046,6 +10046,61 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EligibleAdjunctionRepresentatives.lean",
+          "decls": [
+            "cylinderMappingFiberTwoCellEquiv",
+            "cylinderMappingFiberTwoCellEquiv_mk",
+            "cylinderMappingFiberTwoCellEquiv_edgeComponent",
+            "unitMappingFiber",
+            "counitMappingFiber",
+            "unitMappingComponentsEquiv",
+            "unitMappingComponentsEquiv_edgeComponent",
+            "eligibleUnitRepresentatives",
+            "mem_eligibleUnitRepresentatives_iff",
+            "factors_eligibleUnitRepresentatives_iff",
+            "eligibleUnitRepresentatives_fibration",
+            "eligibleUnitRepresentatives_kanComplex",
+            "eligibleUnitRepresentatives_mapπ₀_injective",
+            "eligibleUnitRepresentatives_mem_range_mapπ₀_iff",
+            "eligibleUnitComponentsEquiv",
+            "eligibleUnitComponentsEquiv_val",
+            "counitMappingComponentsEquiv",
+            "counitMappingComponentsEquiv_edgeComponent",
+            "eligibleCounitRepresentatives",
+            "mem_eligibleCounitRepresentatives_iff",
+            "factors_eligibleCounitRepresentatives_iff",
+            "eligibleCounitRepresentatives_fibration",
+            "eligibleCounitRepresentatives_kanComplex",
+            "eligibleCounitRepresentatives_mapπ₀_injective",
+            "eligibleCounitRepresentatives_mem_range_mapπ₀_iff",
+            "eligibleCounitComponentsEquiv",
+            "eligibleCounitComponentsEquiv_val"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EligibleAdjunctionRepresentativesTests.lean",
+          "decls": [
+            "point",
+            "interval",
+            "i",
+            "x",
+            "y",
+            "pick",
+            "p",
+            "unique",
+            "noReverse",
+            "noUnit",
+            "noAdjunction",
+            "representative",
+            "existsCounit",
+            "eq_bot_of_no_vertices",
+            "idI",
+            "identityVertices",
+            "excludedCounits",
+            "noParameterizedCounit"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EnrichedExponentialTransposition.lean",
           "decls": [
             "id_comp_app",
@@ -12241,6 +12296,23 @@
             "simplicialJoinInl_undercategoryCoconeDiagram",
             "simplicialJoinInr_undercategoryCoconeDiagram",
             "oppositeConeOfCocone_wholeDiagram"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ComponentSubcomplex.lean",
+          "decls": [
+            "componentSubcomplex",
+            "mem_componentSubcomplex_obj_zero",
+            "factors_componentSubcomplex_iff",
+            "stdSimplex_vertex_component_eq",
+            "mem_componentSubcomplex_iff",
+            "componentSubcomplex_fibration",
+            "componentSubcomplex_kanComplex",
+            "lift_vertex_components_eq",
+            "componentSubcomplex_mapπ₀_injective",
+            "componentSubcomplex_mem_range_mapπ₀_iff",
+            "componentSubcomplexComponentsEquiv",
+            "componentSubcomplexComponentsEquiv_val"
           ]
         },
         {

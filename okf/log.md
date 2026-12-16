@@ -1656,3 +1656,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Parallel representatives in the interval cotensor
 
 - Mounted Lean `835e8049` for the actual interval-cotensor comparison of parallel representatives with two fixed ends. BR-5a and IV.3 distinguish the representative criterion from the eligible subspaces and coherent witness fibers. [Lean #718](https://github.com/higher-category-formalization/lean-formalizations/pull/718) · [Hub #1917](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1917)
+
+## 2026-12-16 — Individually eligible adjunction representatives
+
+- Mounted Lean `0f2470b6` for the Kan subspaces of eligible units and counits in DTT IV.3. Joint coherent restrictions and higher witnesses remain separate. [Lean #719](https://github.com/higher-category-formalization/lean-formalizations/pull/719) · [Hub #1920](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1920)
