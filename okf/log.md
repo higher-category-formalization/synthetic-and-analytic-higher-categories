@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-16"
+updated: "2026-12-17"
 ---
 
 # Change Log
@@ -1684,3 +1684,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Mount reviewed HTT section, right-exactness and necklace results
 
 - Mounted shared Lean `261fbe0` for cocartesian source evaluation and the point-overcategory test, and Book `51e4f8e` for the HHR proof of HTT 2.2.4.1, its finality consequences (1.2.12.5 and 1.2.12.7), last-vertex cofinality (4.2.3.14), and the Book point-overcategory test (5.3.2.5). [Lean #722](https://github.com/higher-category-formalization/lean-formalizations/pull/722) · [Lean #723](https://github.com/higher-category-formalization/lean-formalizations/pull/723) · [Book #277](https://github.com/higher-category-formalization/higher-topos-theory/pull/277) · [Book #273](https://github.com/higher-category-formalization/higher-topos-theory/pull/273) · [Book #274](https://github.com/higher-category-formalization/higher-topos-theory/pull/274) · [Book #276](https://github.com/higher-category-formalization/higher-topos-theory/pull/276) · [Book #275](https://github.com/higher-category-formalization/higher-topos-theory/pull/275)
+
+## 2026-12-17 — Mount the directed-type-theory operads reading edition
+
+- Mounted `directed-type-theory` `f003b1d` (from `55890a7`): the reading edition [`operads`](https://github.com/higher-category-formalization/directed-type-theory/tree/f003b1d560874d6623759042babd2cec0be2ade6/okf/operads) (Stage 4b, HA Ch. 2–4, spec `e6a937e507cedaf8`) and the README reorganization ([directed-type-theory #2](https://github.com/higher-category-formalization/directed-type-theory/pull/2)). `okf/phase3` and C1 `8c97f8ab716bc372` unchanged. Paper-level only: no source audit is open yet; no formal, review or coverage credit. [#1966](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1966)
