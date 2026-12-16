@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 398,
-      "lean_decl_count": 5878,
+      "lean_file_count": 409,
+      "lean_decl_count": 6082,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5956,6 +5956,64 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/GrothendieckSimplices.lean",
+          "decls": [
+            "CategoryOfSimplices.eqToHom_mk_hom_left",
+            "CategoryOfSimplices.eqToHom_hom_left",
+            "categoryOfSimplicesFunctor",
+            "categoryOfSimplicesFunctor_comp_nerveFunctor",
+            "DiagramSimplices",
+            "mk",
+            "dim",
+            "simplex",
+            "homLeft",
+            "mk_dim",
+            "mk_simplex",
+            "homMk",
+            "homMk_base",
+            "homLeft_homMk",
+            "w",
+            "hom_ext",
+            "homLeft_id",
+            "homLeft_comp",
+            "diagramSimplicesForget",
+            "simplicialGeometricWeakEquivalences_nerveMap_diagramSimplicesForget",
+            "diagramSimplicesComparison",
+            "ComparisonFiberSimplices",
+            "comparisonFiberMap",
+            "comparisonFiberFunctor",
+            "comparisonFiberFunctor_map_coe",
+            "ComparisonFiber",
+            "comparisonFiberInclusion",
+            "comparisonFiberRestriction",
+            "comparisonFiberHomEquiv",
+            "comparisonFiberAdjunction",
+            "simplicialGeometricWeakEquivalences_nerveMap_comparisonFiberInclusion",
+            "isWeaklyContractible_nerve_structuredArrow_diagramSimplicesComparison_iff",
+            "simplicialGeometricWeakEquivalences_nerveMap_diagramSimplicesComparison",
+            "comparisonFiberToDiagramSimplices",
+            "comparisonFiberToDiagramSimplices_comp_diagramSimplicesComparison",
+            "comparisonFiberToFiber",
+            "DiagramSimplices.homLeft_eq_id_of_isHomLift",
+            "isWeaklyContractible_nerve_fiber_diagramSimplicesComparison_iff",
+            "simplicialGeometricWeakEquivalences_nerveMap_diagramSimplicesComparison_of_fiber",
+            "diagramSimplicesLastVertex",
+            "simplicialGeometricWeakEquivalences_diagramSimplicesLastVertex",
+            "simplicialGeometricWeakEquivalences_diagramSimplices_zigzag",
+            "diagramSimplicesZigzagIso",
+            "toKanHomotopyCategory_map_forget_comp_diagramSimplicesZigzagIso_hom",
+            "diagramSimplicesComparison_comp_const_map",
+            "diagramSimplicesLastVertex_comp_const_map",
+            "diagramSimplicesZigzagIso_hom_comp_toKanHomotopyCategory_map",
+            "diagramSimplicesMap",
+            "homLeft_diagramSimplicesMap_map",
+            "diagramSimplicesMap_comp_forget",
+            "diagramSimplicesMap_comp_diagramSimplicesComparison",
+            "nerveMap_diagramSimplicesMap_comp_diagramSimplicesLastVertex",
+            "diagramSimplicesZigzagIso_comp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/Idempotents.lean",
           "decls": [
             "WalkingRetract",
@@ -6128,6 +6186,7 @@
             "rightMappingIntervalSpaceIso_inv",
             "rightMappingIntervalSpaceIso_hom_naturality",
             "intervalShape",
+            "isCategoricalInterval_intervalShape",
             "isWeaklyContractible_nerve_shapedOver_intervalShape_rightMappingInterval",
             "simplexToIntervalShape",
             "simplexToIntervalShape_obj",
@@ -6139,6 +6198,139 @@
             "intervalShapeEquivalence_inverse",
             "isWeaklyContractible_nerve_shapedOver_intervalShape_of_rlp",
             "IsCategoricalInterval.isWeaklyContractible_nerve_shapedOver_intervalShape"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/IntervalNecklaceReplacement.lean",
+          "decls": [
+            "simplicialGeometricWeakEquivalences_nerveMap_necklaceRightForget_intervalShape",
+            "simplicialGeometricWeakEquivalences_nerveMap_necklaceRightForget_intervalShape'",
+            "simplicialGeometricWeakEquivalences_nerveMap_necklaceRightForget_necklaceShape"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/LastVertexMap.lean",
+          "decls": [
+            "lastVertexImage",
+            "lastVertexImage_comp",
+            "lastVertexImage_comp_le",
+            "toLast",
+            "map_comp_toLast",
+            "chainLastVertices",
+            "lastVertexSimplex",
+            "lastVertexSimplex_whiskerLeft",
+            "lastVertexSimplex_map",
+            "overLast",
+            "overLast_obj",
+            "overLast_map_hom_left",
+            "hom_heq_of_hom_left_heq",
+            "overLast_comp_map",
+            "overLast_map",
+            "isTerminalMkId",
+            "categoryOfSimplicesLastVertex",
+            "categoryOfSimplicesLastVertex_app",
+            "categoryOfSimplicesLastVertex_app_vertex",
+            "categoryOfSimplicesLastVertex_naturality",
+            "categoryOfSimplicesNerve",
+            "categoryOfSimplicesLastVertexNatTrans",
+            "categoryOfSimplicesWeights",
+            "categoryOfSimplicesNerveIsPointwiseLeftKanExtension",
+            "categoryOfSimplicesNerveIso",
+            "leftKanExtensionUnit_comp_categoryOfSimplicesNerveIso_hom",
+            "categoryOfSimplicesNerveAdjunction",
+            "categoryOfSimplicesWeightsLastVertex",
+            "categoryOfSimplicesNerveIso_hom_comp_lastVertex",
+            "isWeaklyContractible_nerve_categoryOfSimplices_stdSimplex",
+            "simplicialGeometricWeakEquivalences_categoryOfSimplicesLastVertex_stdSimplex",
+            "simplicialGeometricWeakEquivalences_categoryOfSimplicesLastVertex",
+            "isWeaklyContractible_nerve_categoryOfSimplices_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/NecklaceMaps.lean",
+          "decls": [
+            "IsNecklaceJoint",
+            "isNecklaceJoint_nil",
+            "isNecklaceJoint_cons",
+            "isNecklaceJoint_zero",
+            "isNecklaceJoint_sum",
+            "isNecklaceJoint_cons_add",
+            "IsNecklaceJoint.le_sum",
+            "InNecklaceBead",
+            "inNecklaceBead_self",
+            "inNecklaceBead_succ",
+            "InNecklaceBead.mono",
+            "InNecklaceBead.eq_or_eq_of_isNecklaceJoint",
+            "inNecklaceBead_nil",
+            "inNecklaceBead_cons_iff",
+            "inNecklaceBead_singleton",
+            "exists_isNecklaceJoint_inNecklaceBead",
+            "mem_necklaceSubcomplex_cons_iff",
+            "mem_necklaceSubcomplex_iff",
+            "obj₀Equiv_symm_mem_necklaceSubcomplex",
+            "necklaceVertex",
+            "necklaceVertex_zero",
+            "necklaceVertex_last",
+            "necklaceVertex_injective",
+            "necklace_map_const",
+            "necklaceEdge",
+            "necklaceEdge_coe_zero",
+            "necklaceEdge_coe_one",
+            "necklaceVertexFun",
+            "app_apply_eq_necklaceVertexFun",
+            "necklaceVertexFun_le_of_inNecklaceBead",
+            "necklaceVertexFun_monotone",
+            "necklaceVertexHom",
+            "necklaceVertexHom_apply",
+            "ι_comp_stdSimplex_map_necklaceVertexHom",
+            "necklaceVertexHom_injective",
+            "necklaceVertexHom_ι_comp_stdSimplex_map",
+            "necklaceVertexHom_ι",
+            "app_necklaceEdge",
+            "NecklaceVertexMap",
+            "coe_toOrderHom",
+            "monotone",
+            "apply_zero",
+            "apply_last",
+            "inNecklaceBead",
+            "ext",
+            "id",
+            "comp",
+            "id_apply",
+            "comp_apply",
+            "exists_castSucc_le_lt_succ",
+            "exists_isNecklaceJoint_apply_eq",
+            "toHom",
+            "toHom_hom_ι",
+            "ofHom",
+            "ofHom_apply",
+            "hom_app_necklaceVertex",
+            "hom_app_necklaceSubcomplexSrc",
+            "hom_app_necklaceSubcomplexTgt",
+            "hom_ι",
+            "ofHom_toHom",
+            "toHom_ofHom",
+            "ofHom_injective",
+            "ofHom_id",
+            "ofHom_comp",
+            "toHom_id",
+            "toHom_comp",
+            "exists_isNecklaceJoint_ofHom_eq",
+            "mono_hom_of_injective_ofHom",
+            "toBead",
+            "toBead_apply",
+            "necklaceShapeHomEquiv",
+            "necklaceShapeHomBeadEquiv",
+            "necklaceVertexFunctor",
+            "necklaceVertexFunctor_obj",
+            "necklaceVertexFunctor_map",
+            "necklaceInclusion_hom_naturality",
+            "necklaceFunctor",
+            "necklaceInclusionNatTrans",
+            "necklaceVertexHom_necklaceInclusion",
+            "necklaceToBead",
+            "ofHom_necklaceToBead_apply",
+            "necklaceToBead_hom_ι"
           ]
         },
         {
@@ -6470,6 +6662,7 @@
             "isWeaklyContractible_iff_isIso_toKanHomotopyCategory_map",
             "isWeaklyContractible_iff_shared",
             "isWeaklyContractible_iff_of_simplicialGeometricWeakEquivalences",
+            "simplicialGeometricWeakEquivalences_of_isWeaklyContractible",
             "isWeaklyContractible_iff_of_iso",
             "isWeaklyContractible_pullback_iff_of_iso",
             "isCofinal_iff_isWeaklyContractible_pullback",
@@ -7037,6 +7230,38 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/tests/GrothendieckSimplices.lean",
+          "decls": [
+            "terminalCocone",
+            "isTerminalComparisonFiber",
+            "isWeaklyContractible_comparisonFiber",
+            "vertexDiagram",
+            "isWeaklyContractible_vertexDiagram",
+            "pointDiagram",
+            "degenerateEdge",
+            "collapse",
+            "VeePoset",
+            "not_b_le_c",
+            "veeProjection",
+            "veeProjection_monotone",
+            "eq_c_of_veeProjection",
+            "veeDiagram",
+            "veeMap",
+            "veeCocone",
+            "vertexZero",
+            "no_forward_lift",
+            "edgeAC",
+            "vertexA",
+            "edgeAC_comp_veeMap",
+            "commaObj",
+            "restriction_commaObj"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/GrothendieckSimplicesImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/HFinalContractibility.lean",
           "decls": [
             "v",
@@ -7202,10 +7427,25 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/IntervalNecklaceReplacementImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/LabeledCubicalPrism.lean",
           "decls": [
             "repeated"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LastVertexMap.lean",
+          "decls": [
+            "face",
+            "chain"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/LastVertexMapImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/LeftFibrationContractibleFibers.lean",
@@ -7434,15 +7674,30 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/NecklaceMaps.lean",
+          "decls": [
+            "spine",
+            "simplex",
+            "edge",
+            "isNecklaceJoint_spine_one",
+            "isNecklaceJoint_simplex_iff",
+            "not_inNecklaceBead_spine",
+            "spineInclusion",
+            "collapseFirst",
+            "collapseSecond"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/NecklaceMapsImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/NecklaceReplacement.lean",
           "decls": [
             "idReplacement",
             "isWeaklyContractible_fibre",
             "edgeShape",
-            "intervalShape",
             "isCategoricalInterval_edgeShape",
-            "isCategoricalInterval_intervalShape",
-            "isWeaklyContractible_nerve_intervalShape",
             "v₀",
             "v₁"
           ]

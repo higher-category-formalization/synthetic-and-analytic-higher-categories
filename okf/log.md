@@ -1668,3 +1668,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Ambient fixed-endpoint mapping fibers
 
 - Mounted Lean `7aa8e278` for the simplicial homotopy equivalence of the actual fixed-endpoint postcomposition map. DTT IV.8 and BR-5a record the ambient comparison. Transport on the separately eligible components is tracked in [#1927](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1927). [Lean #720](https://github.com/higher-category-formalization/lean-formalizations/pull/720) · [#1924 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1924#issuecomment-7766602487)
+
+## 2026-12-16 — Mount HTT #1871 last-vertex equivalence, El-lemma, necklace maps, and unconditional Prop 6.9 (Book #260–#262, #264)
+
+- Mounted `higher-topos-theory` `19e49b0` ([Book #260](https://github.com/higher-category-formalization/higher-topos-theory/pull/260) · [#261](https://github.com/higher-category-formalization/higher-topos-theory/pull/261) · [#262](https://github.com/higher-category-formalization/higher-topos-theory/pull/262) · [#264](https://github.com/higher-category-formalization/higher-topos-theory/pull/264)): `LastVertexMap` (#1902), `NecklaceMaps` (#1904), `IntervalNecklaceReplacement` (#1909), and `GrothendieckSimplices` (#1911).
