@@ -1644,3 +1644,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Frozen C1 algorithms and transfer source audit
 
 - Recorded the reviewed scope of the two candidate papers on frozen C1. The blueprint links directed conversion and evidence-preserving extraction to their implementation gates, and subterminal promotion and matched marked transfer to their model and witness requirements. [#1883 report](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883#issuecomment-7764998934) · [Independent review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883#issuecomment-7765004577)
+
+## 2026-12-16 — Relative right Kan exact-square comparison
+
+- Recorded the scoped [#1599 audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1599#issuecomment-7764659111) in DTT IV.5–6. The mounted limit restriction and native counit calculations pass within their stated scope. The all-apex mate comparison and the generalized-flat C1 interpretation remain open. [#1768](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1768) · [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752)
