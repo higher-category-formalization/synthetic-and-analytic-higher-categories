@@ -115,7 +115,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 08:26 JST*
+*Updated Dec 16, 2026 at 09:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -123,10 +123,10 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | Cartesian edges and mapping spaces in HTT | [Mounted the strict Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729) and [drafted the iterated-slice comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/219). Finality in HTT 2.4.1.9 remains open. | [Keima](https://github.com/Yonoha) |
 | Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
 | Rzk Core and semantics | [Drafted the marked relative-union criterion for one terminal-index probe](https://github.com/higher-category-formalization/rzk-lean-core/pull/257) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed mounted HTT coverage and the dashboard work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [wired the project news thread to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the pinned HTT ledger and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [forwarded project news to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory | Recorded [tiny-interval models](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [marked mode transfer with coherent promotion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530#issuecomment-7752576201) as reviewed research, not Lean formalization. | [Ryoji](https://github.com/kotonagusi) |
-| Right-fibration transport in Lean | [Drafted the localized reverse edge-fiber triangle](https://github.com/higher-category-formalization/lean-formalizations/pull/706) for right-fibrant representatives. This does not give general derived base change. | [Keima](https://github.com/Yonoha) |
+| Right-fibration transport in Lean | [Drafted the reverse edge-fiber triangle](https://github.com/higher-category-formalization/lean-formalizations/pull/706) and [checked initial evaluation on a fixed edge](https://github.com/higher-category-formalization/lean-formalizations/pull/707). Neither draft establishes a global base-change theorem. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
