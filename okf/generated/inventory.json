@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 442,
-      "lean_decl_count": 6810,
+      "lean_file_count": 451,
+      "lean_decl_count": 6834,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5915,6 +5915,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalNerve.lean",
+          "decls": [
+            "isCofinal_categoryOfSimplicesLastVertex_stdSimplex",
+            "isCofinal_categoryOfSimplicesLastVertex",
+            "exists_isCofinal_nerve"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalUndercategories.lean",
           "decls": [
             "exists_isRightAnodyne_section",
@@ -7273,6 +7281,20 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/RightMappingComparisonConsequences.lean",
+          "decls": [
+            "forall_simplicialGeometricWeakEquivalences_rightMappingComparison",
+            "simplicialGeometricWeakEquivalences_fiberToStraightening_sliceProjection",
+            "isHFinal_iff_isFinal",
+            "isHFinal_of_isFinal",
+            "isHInitial_of_isInitial",
+            "isHFinal_nerve_iff_nonempty_isTerminal'",
+            "isHInitial_nerve_iff_nonempty_isInitial'",
+            "of_categoricalEquivalences",
+            "of_rlp_monomorphisms"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/RightMappingComparisonSquare.lean",
           "decls": [
             "diagramSimplicesReindex",
@@ -7381,6 +7403,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/SkeletalCofinality.lean",
+          "decls": [
+            "mono_map_sigmaMap",
+            "isRightCofinal_of_isIso",
+            "isRightCofinal_app_sigma",
+            "emptyInclusion",
+            "mono_map_skeletonInclusion",
+            "isRightCofinal_app_skeleton",
+            "isRightCofinal_app_of_isRightCofinal_app_stdSimplex",
+            "isCofinal_app_of_isCofinal_app_stdSimplex"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/Filtered.lean",
           "decls": [
             "IsKappaFiltered",
@@ -7438,6 +7473,7 @@
             "isKappaRightExact_of_isIso",
             "isKappaFiltered_simplicialOvercategory_point",
             "IsKappaRightExact.isKappaFiltered_pullback_simplicialOvercategoryProjection",
+            "isKappaRightExact_of_isKappaFiltered_pullback_simplicialOvercategoryProjection",
             "IsKappaRightExact.isInitial_image"
           ]
         },
@@ -7708,6 +7744,14 @@
             "isCofinal_point_one",
             "point_zero_ne_point_one"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CofinalNerve.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CofinalNerveImports.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/CofinalUndercategories.lean",
@@ -8745,6 +8789,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/tests/RightMappingComparisonConsequences.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/RightMappingComparisonConsequencesImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/RightMappingComparisonImports.lean",
           "decls": []
         },
@@ -8904,6 +8956,18 @@
         },
         {
           "path": "external/higher-topos-theory/tests/SimultaneousGridPrism.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SkeletalCofinality.lean",
+          "decls": [
+            "projection",
+            "isIso_fst_stdSimplex_zero",
+            "isCofinal_projection_stdSimplex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/SkeletalCofinalityImports.lean",
           "decls": []
         },
         {
