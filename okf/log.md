@@ -1664,3 +1664,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Cofinality restriction and Quillen A quantifiers
 
 - Recorded the [reviewed #1598 comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1598#issuecomment-7766370870) in DTT IV.7. Distinguished the actual native section restriction and smooth pullback from the generalized-flat weight and the interpreted C1 operation. [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752)
+
+## 2026-12-16 — Ambient fixed-endpoint mapping fibers
+
+- Mounted Lean `7aa8e278` for the simplicial homotopy equivalence of the actual fixed-endpoint postcomposition map. DTT IV.8 and BR-5a record the ambient comparison. Transport on the separately eligible components is tracked in [#1927](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1927). [Lean #720](https://github.com/higher-category-formalization/lean-formalizations/pull/720) · [#1924 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1924#issuecomment-7766602487)
