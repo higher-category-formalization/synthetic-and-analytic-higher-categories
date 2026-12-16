@@ -50,17 +50,17 @@ Only Complete results count at their stated scope. [Source comparisons](../bluep
 
 ## Work queues
 
-**2026-12-16 11:47 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
+**2026-12-16 12:51 JST** · Issue labels by lane. Done counts use rolling windows. Ready can include paused work. Lane E can integrate without a separate Issue.
 
 | Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [A · Rzk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Arzk+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 1 | 0 | 120 |
-| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 1 | 1 | 20 | 4 | 56 | 921 |
-| [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 2 | 0 | 3 | 42 | 27 | 159 |
+| [B · Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Alean+label%3Akind%3Awork-unit) | 1 | 1 | 21 | 4 | 56 | 921 |
+| [C · Core](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Acore+label%3Akind%3Awork-unit) | 2 | 0 | 3 | 42 | 26 | 159 |
 | [D · Blueprint](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Ablueprint+label%3Akind%3Awork-unit) | 0 | 0 | 2 | 7 | 4 | 36 |
 | [E · Integration](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Alane%3Aintegrator+label%3Akind%3Awork-unit) | 0 | 0 | 0 | 0 | 0 | 5 |
 
-**Outside the tracked projects** [#1852](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1852), [#1858](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1858), [#1860](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1860), [#1861](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1861)
+**Outside the tracked projects** [#1852](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1852), [#1858](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1858), [#1860](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1860), [#1861](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1861), [#1872](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1872)
 
 ### Long-term projects
 
