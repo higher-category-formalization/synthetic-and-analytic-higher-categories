@@ -20,62 +20,178 @@ from typing import Callable
 ORG = "higher-category-formalization"
 API = "https://api.github.com"
 PRIVILEGED_ASSOCIATIONS = frozenset({"OWNER", "MEMBER", "COLLABORATOR"})
+ALL_LANE_LABELS = frozenset({"lane:rzk", "lane:lean", "lane:core", "lane:blueprint", "lane:integrator"})
+BOOTSTRAP_ALLOWED_LANES = frozenset({"lane:lean", "lane:core", "lane:blueprint"})
+CONFLICTING_KIND_LABELS = frozenset({"kind:policy", "kind:debt", "kind:book-proposal", "source:erratum"})
+STATUS_LABELS = frozenset({"status:ready", "status:claimed", "status:in-review", "status:blocked", "status:done"})
+LANE_LETTER_TO_LABEL = {
+    "A": "lane:rzk",
+    "B": "lane:lean",
+    "C": "lane:core",
+    "D": "lane:blueprint",
+    "E": "lane:integrator",
+}
 PR_URL_RE = re.compile(
     rf"^https://github\.com/{re.escape(ORG)}/[A-Za-z0-9._-]+/pull/\d+(?:#[A-Za-z0-9._-]+)?$"
 )
 CLAIM_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:claim:([A-Za-z0-9-]+) -->")
 RELEASE_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:release:([A-Za-z0-9-]+) -->")
 IN_REVIEW_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:in-review:([A-Za-z0-9-]+) -->")
-COMMAND_RE = re.compile(r"^/(claim|release|unclaim|abandon|in-review)(?:\s+(\S+))?(?:\s+.*)?$")
+DECLINE_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:declined:([A-Za-z0-9-]+) -->")
+COMMAND_RE = re.compile(
+    r"^/(claim|release|unclaim|abandon|in-review)(?:\s+(\S+))?(?:\s+.*)?$",
+    re.IGNORECASE,
+)
+NL_CLAIM_START_RE = re.compile(r"^claiming(?:\b|:)", re.IGNORECASE)
+NL_CLAIM_PROSE_RE = re.compile(r"^claiming\s+that\b", re.IGNORECASE)
+NL_CLAIM_EXACT_RE = re.compile(
+    r"^claiming(?:\s+(?:this(?:\s+(?:issue|unit|work\s*unit|task))?|#\d+))?[.!]?$",
+    re.IGNORECASE,
+)
+NL_CLAIM_METADATA_RE = re.compile(
+    r"(?:\blease\b|\buntil\s+\d{4}-\d{2}-\d{2}|\bbranch\b|"
+    r"\bagent/(?:rzk|lean|core|blueprint|integrator)/|\bfork\b|"
+    r"\blane\s+[a-e]\b|\bsession\b|\b\d+\s*h(?:ours?)?\b)",
+    re.IGNORECASE,
+)
+TITLE_BRACKET_RE = re.compile(r"^\s*\[([^\]]+)\]")
+LANE_MULTI_SLASH_RE = re.compile(r"\blane\s+[a-e]\s*/\s*[a-e]\b", re.IGNORECASE)
+LANE_SINGLE_RE = re.compile(r"\blane\s+([a-e])\b", re.IGNORECASE)
+PART_OF_RE = re.compile(r"^Part of (#\d+(?: (?:·|and|under) #\d+)*)", re.MULTILINE)
+TARGET_SECTION_RE = re.compile(r"^##\s+Target\b(.*?)(?=^##\s+|\Z)", re.MULTILINE | re.DOTALL | re.IGNORECASE)
+ACCEPTANCE_HEADING_RE = re.compile(r"^##\s+Acceptance\b", re.MULTILINE | re.IGNORECASE)
 
 
 def parse_command(body: str) -> tuple[str, str | None] | None:
-    """Parse a slash command from the first non-empty line of a comment."""
-    for raw_line in (body or "").splitlines():
+    """Parse a slash command or unambiguous natural-language claim from the first non-empty line."""
+    text = body or ""
+    for raw_line in text.splitlines():
         line = raw_line.strip()
         if not line:
             continue
         match = COMMAND_RE.match(line)
-        if not match:
-            return None
-        return match.group(1), match.group(2)
+        if match:
+            return match.group(1).lower(), match.group(2)
+        if NL_CLAIM_START_RE.match(line) and not NL_CLAIM_PROSE_RE.match(line):
+            if NL_CLAIM_EXACT_RE.match(line) or NL_CLAIM_METADATA_RE.search(text):
+                return "claim", None
+        return None
     return None
+
+
+def _extract_single_lane(text: str) -> str | None:
+    if not text or LANE_MULTI_SLASH_RE.search(text):
+        return None
+    letters = {m.upper() for m in LANE_SINGLE_RE.findall(text)}
+    if len(letters) == 1:
+        return LANE_LETTER_TO_LABEL[next(iter(letters))]
+    return None
+
+
+def infer_lane(issue: dict) -> str | None:
+    """Infer a single owning lane from a `[Lane X / ...]` title prefix or `## Target` section."""
+    title = issue.get("title") or ""
+    bracket = TITLE_BRACKET_RE.match(title)
+    if bracket:
+        lane = _extract_single_lane(bracket.group(1))
+        if lane:
+            return lane
+        if LANE_SINGLE_RE.search(bracket.group(1)) or LANE_MULTI_SLASH_RE.search(bracket.group(1)):
+            return None
+    body = issue.get("body") or ""
+    target = TARGET_SECTION_RE.search(body)
+    if target:
+        return _extract_single_lane(target.group(1))
+    return None
+
+
+def is_work_unit_shaped(issue: dict, label_names: set[str]) -> bool:
+    """Return True if an issue has clear work-unit structure (not an arbitrary question/discussion)."""
+    if "kind:work-unit" in label_names or bool(label_names & ALL_LANE_LABELS):
+        return True
+    title = issue.get("title") or ""
+    bracket = TITLE_BRACKET_RE.match(title)
+    if bracket and _extract_single_lane(bracket.group(1)):
+        return True
+    body = issue.get("body") or ""
+    if PART_OF_RE.search(body):
+        return True
+    if TARGET_SECTION_RE.search(body) and ACCEPTANCE_HEADING_RE.search(body):
+        return True
+    return False
 
 
 def pause_reason(issue: dict, label_names: set[str]) -> str | None:
     """Return a non-empty reason if claiming this issue is currently paused."""
     body = (issue.get("body") or "").lstrip()
+    title = issue.get("title") or ""
     if body.lower().startswith("> **paused"):
         return "this issue is explicitly marked paused"
     if "lane:rzk" in label_names:
         return "Lane A (`lane:rzk`) library work is currently paused under #30"
-    if "track:04-ha" in label_names and "lane:blueprint" not in label_names:
+    part_of = PART_OF_RE.search(body)
+    parent_nums = set(re.findall(r"#(\d+)", part_of.group(1))) if part_of else set()
+    is_ha = ("track:04-ha" in label_names) or ("HA-W" in title) or ("29" in parent_nums)
+    if is_ha and "lane:blueprint" not in label_names:
         return "Track 04 (`track:04-ha`) implementation is currently paused under #29"
     return None
 
 
 def active_claimant(comments: list[dict]) -> str | None:
-    """Return the login of the most recent active bot claim, or None if released/absent."""
-    claimant: str | None = None
+    """Return the login of the most recent active claim, or None if released/absent.
+
+    Prefers explicit bot claim markers. If no bot claim marker exists after the last
+    release/in-review (e.g. a claim predating the bot or labeled manually), falls back
+    to the earliest non-declined human claim comment in that window.
+    """
+    bot_claimant: str | None = None
+    fallback_claimant: str | None = None
     for comment in comments:
         body = comment.get("body") or ""
+        user = comment.get("user") or {}
+        login = user.get("login", "")
+        is_bot = user.get("type") == "Bot" or login.endswith("[bot]")
+
         if RELEASE_MARKER_RE.search(body) or IN_REVIEW_MARKER_RE.search(body):
-            claimant = None
+            bot_claimant = None
+            fallback_claimant = None
             continue
         match = CLAIM_MARKER_RE.search(body)
         if match:
-            claimant = match.group(1)
-    return claimant
+            bot_claimant = match.group(1)
+            fallback_claimant = None
+            continue
+        if is_bot:
+            declined = DECLINE_MARKER_RE.search(body)
+            if declined and fallback_claimant and declined.group(1).lower() == fallback_claimant.lower():
+                fallback_claimant = None
+            elif fallback_claimant and f"@{fallback_claimant}".lower() in body.lower() and "declined" in body.lower():
+                fallback_claimant = None
+            continue
+        if bot_claimant is None and fallback_claimant is None and login:
+            parsed = parse_command(body)
+            if parsed and parsed[0] == "claim":
+                fallback_claimant = login
+    return bot_claimant or fallback_claimant
 
 
 def is_authorized_for_transition(comment: dict, comments: list[dict]) -> bool:
-    """Allow either the active bot claimant or a repository member/collaborator."""
+    """Allow either the active claimant or a repository member/collaborator."""
     login = (comment.get("user") or {}).get("login", "")
     assoc = (comment.get("author_association") or "").upper()
     if assoc in PRIVILEGED_ASSOCIATIONS:
         return True
     owner = active_claimant(comments)
     return bool(owner and login and owner.lower() == login.lower())
+
+
+def _decline_claim(login: str, reason: str) -> dict:
+    return {
+        "action": "reply",
+        "remove": [],
+        "add": [],
+        "reply": f"<!-- hcf-claim-bot:declined:{login} -->\n@{login} `/claim` declined: {reason}",
+    }
 
 
 def decide_action(
@@ -102,33 +218,99 @@ def decide_action(
                 "reply": f"@{login} `/{cmd}` ignored: this issue is not open."}
 
     label_names = {label["name"] for label in issue.get("labels", [])}
-    if "kind:work-unit" not in label_names:
-        return {"action": "reply", "remove": [], "add": [],
-                "reply": f"@{login} `/{cmd}` ignored: only `kind:work-unit` issues can be claimed via bot."}
 
     if cmd == "claim":
-        paused = pause_reason(issue, label_names)
+        conflicting_kinds = label_names & CONFLICTING_KIND_LABELS
+        if conflicting_kinds:
+            kinds = ", ".join(sorted(conflicting_kinds))
+            return _decline_claim(login, f"issues labeled `{kinds}` cannot be claimed via bot.")
+
+        existing_lanes = label_names & ALL_LANE_LABELS
+        if len(existing_lanes) > 1:
+            lanes_str = ", ".join(sorted(existing_lanes))
+            return _decline_claim(
+                login,
+                f"issue has multiple owning lane labels ({lanes_str}); ask a maintainer to keep one `lane:*` label.",
+            )
+
+        other_states = label_names & (STATUS_LABELS - {"status:ready"})
+        if other_states:
+            current = ", ".join(sorted(other_states))
+            return _decline_claim(login, f"issue must have only `status:ready` (found: `{current}`).")
+
+        needs_bootstrap = ("kind:work-unit" not in label_names) or ("status:ready" not in label_names)
+        inferred_lane = next(iter(existing_lanes)) if existing_lanes else infer_lane(issue)
+
+        if needs_bootstrap:
+            issue_author = ((issue.get("user") or {}).get("login") or "").lower()
+            assoc = (comment.get("author_association") or "").upper()
+            is_author_or_maint = (bool(issue_author) and issue_author == login.lower()) or (
+                assoc in PRIVILEGED_ASSOCIATIONS
+            )
+            if not is_author_or_maint:
+                return _decline_claim(
+                    login,
+                    "this issue is not yet labeled `kind:work-unit` + `status:ready` "
+                    "(only the issue author or a maintainer can bootstrap-claim a newly self-filed work unit).",
+                )
+            if not inferred_lane:
+                return _decline_claim(
+                    login,
+                    "could not determine a single owning lane (`lane:lean`, `lane:core`, or `lane:blueprint`). "
+                    "Prefix the issue title with `[Lane B / ...]`, `[Lane C / ...]`, or `[Lane D / ...]` "
+                    "(or name the lane under `## Target`) and try `/claim` again.",
+                )
+            if not is_work_unit_shaped(issue, label_names):
+                return _decline_claim(
+                    login,
+                    "self-filed work units must include a `[Lane B/C/D / ...]` title prefix, "
+                    "`Part of #<parent>`, or `## Target` / `## Acceptance` sections before claiming.",
+                )
+
+        effective_labels = set(label_names)
+        if inferred_lane:
+            effective_labels.add(inferred_lane)
+
+        paused = pause_reason(issue, effective_labels)
         if paused:
-            return {"action": "reply", "remove": [], "add": [],
-                    "reply": f"@{login} `/claim` declined: {paused}."}
-        other_states = label_names & {"status:claimed", "status:in-review", "status:blocked", "status:done"}
-        if "status:ready" not in label_names or other_states:
-            current = ", ".join(sorted(other_states or (label_names & {"status:ready"}))) or "no status label"
-            return {"action": "reply", "remove": [], "add": [],
-                    "reply": f"@{login} `/claim` declined: issue must have only `status:ready` (found: `{current}`)."}
+            return _decline_claim(login, f"{paused}.")
+
+        if needs_bootstrap and inferred_lane not in BOOTSTRAP_ALLOWED_LANES:
+            return _decline_claim(login, f"`{inferred_lane}` cannot be bootstrapped via self-filed claim.")
+
+        if not existing_lanes and not inferred_lane:
+            return _decline_claim(login, "issue is missing an owning `lane:*` label.")
+
+        add_labels: list[str] = []
+        if "kind:work-unit" not in label_names:
+            add_labels.append("kind:work-unit")
+        if not existing_lanes and inferred_lane:
+            add_labels.append(inferred_lane)
+        add_labels.append("status:claimed")
+        remove_labels = ["status:ready"] if "status:ready" in label_names else []
+
         expiry = ((now or datetime.now(timezone.utc)).replace(microsecond=0) + timedelta(hours=4))
         expiry_str = expiry.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if remove_labels:
+            transition = "`status:ready` → `status:claimed`"
+        else:
+            added_str = ", ".join(f"`{lbl}`" for lbl in add_labels)
+            transition = f"self-filed work unit initialized with {added_str}"
         return {
             "action": "mutate",
-            "remove": ["status:ready"],
-            "add": ["status:claimed"],
+            "remove": remove_labels,
+            "add": add_labels,
             "reply": (
                 f"<!-- hcf-claim-bot:claim:{login} -->\n"
-                f"Claimed by @{login} (`status:ready` → `status:claimed`; lease through `{expiry_str}`).\n\n"
+                f"Claimed by @{login} ({transition}; lease through `{expiry_str}`).\n\n"
                 "Open a PR from your fork of the target repository, then comment `/in-review <PR-URL>` "
                 "(or `/in-review` for a Lane D draft handoff) when ready, or `/release` to return this issue to `status:ready`."
             ),
         }
+
+    if "kind:work-unit" not in label_names:
+        return {"action": "reply", "remove": [], "add": [],
+                "reply": f"@{login} `/{cmd}` ignored: only `kind:work-unit` issues can be claimed via bot."}
 
     if cmd in ("release", "unclaim", "abandon"):
         if "status:claimed" not in label_names or (label_names & {"status:in-review", "status:done"}):
