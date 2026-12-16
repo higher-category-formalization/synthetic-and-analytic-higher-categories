@@ -1648,3 +1648,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Relative right Kan exact-square comparison
 
 - Recorded the scoped [#1599 audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1599#issuecomment-7764659111) in DTT IV.5–6. The mounted limit restriction and native counit calculations pass within their stated scope. The all-apex mate comparison and the generalized-flat C1 interpretation remain open. [#1768](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1768) · [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752)
+
+## 2026-12-16 — Fixed-endpoint components of cylinder mapping fibers
+
+- Mounted Lean `15747f62` for the relation between homotopy classes and fixed-endpoint components, natural under maps of quasicategories. Recorded the scoped input for BR-5a and DTT IV.3. [Lean #717](https://github.com/higher-category-formalization/lean-formalizations/pull/717) · [Hub #1912](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1912)
