@@ -1640,3 +1640,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Prescribed adjunction eligibility
 
 - Mounted Lean `740e69c1` for the prescribed unit, counit and joint eligibility criteria in the homotopy 2-category. DTT IV.8 records the scope and the remaining walking-adjunction comparison. [Lean #716](https://github.com/higher-category-formalization/lean-formalizations/pull/716) · [Hub #1906](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1906)
+
+## 2026-12-16 — Frozen C1 algorithms and transfer source audit
+
+- Recorded the reviewed scope of the two candidate papers on frozen C1. The blueprint links directed conversion and evidence-preserving extraction to their implementation gates, and subterminal promotion and matched marked transfer to their model and witness requirements. [#1883 report](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883#issuecomment-7764998934) · [Independent review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883#issuecomment-7765004577)
