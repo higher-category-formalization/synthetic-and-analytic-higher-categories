@@ -49,7 +49,7 @@ PAUSED_TRACKS = """\
 
 **Lane A · Synthetic Rzk** (`rzk-formalizations`, `rzk-shott`, #30) stays paused until a maintainer explicitly lifts or narrows the pause. Read-only audits (#1387) and minimal C1 compiler examples remain in scope. Lean HTT (#580) continues.
 
-The [pause rationale]({issues}/1772#issuecomment-7748468982) prioritizes the stratified C1 compiler (#1090), soundness (#530) and first transfers (#31) while source-fidelity gaps (#1387) are resolved. The [narrow pilot]({issues}/30#issuecomment-7747821431) for #1088 is a **proposal only**. It neither claims the issue nor restarts Lane A.
+The [pause rationale]({issues}/1772#issuecomment-7748468982) prioritizes the stratified C1 compiler (#1090), soundness (#530) and first transfers (#31) while source-fidelity gaps (#1387) are resolved. The [narrow pilot]({issues}/30#issuecomment-7747821431) for #1088 was retracted. It neither claims the issue nor restarts Lane A.
 
 **Paper-level dependencies** vary by result. The [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) draft at `e22dd61e` needs audit (#1834). Related work covers the erratum (#1833), non-tiny direct classifier (#1835), cubical `rar` comparison (#709) and post-C1 powered locks (#1836). These carry no Lean completion credit and impose no blanket prerequisite for restarting Lane A.
 

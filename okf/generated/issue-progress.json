@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T06:46:37+00:00",
+  "as_of": "2026-12-16T07:53:19+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -22,25 +22,25 @@
     "lean": {
       "ready": 2,
       "claimed": 2,
-      "in-review": 4,
-      "blocked": 4,
+      "in-review": 8,
+      "blocked": 7,
       "day": 71,
       "week": 943
     },
     "core": {
-      "ready": 3,
-      "claimed": 0,
+      "ready": 2,
+      "claimed": 1,
       "in-review": 1,
-      "blocked": 41,
-      "day": 21,
+      "blocked": 44,
+      "day": 18,
       "week": 161
     },
     "blueprint": {
-      "ready": 0,
+      "ready": 2,
       "claimed": 0,
       "in-review": 3,
       "blocked": 6,
-      "day": 4,
+      "day": 3,
       "week": 36
     },
     "integrator": {
@@ -55,10 +55,14 @@
   "projects": {
     "29": {
       "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
-      "ready": [],
+      "ready": [
+        1884
+      ],
       "claimed": [],
       "in-review": [],
-      "blocked": [],
+      "blocked": [
+        1890
+      ],
       "discrepancies": []
     },
     "30": {
@@ -78,7 +82,9 @@
       ],
       "claimed": [],
       "in-review": [
-        1795
+        1795,
+        1882,
+        1892
       ],
       "blocked": [
         696,
@@ -103,7 +109,9 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
-        1560
+        1560,
+        1883,
+        1884
       ],
       "claimed": [],
       "in-review": [
@@ -127,7 +135,10 @@
         1131,
         1563,
         1835,
-        1836
+        1836,
+        1886,
+        1887,
+        1888
       ],
       "discrepancies": []
     },
@@ -140,7 +151,8 @@
       "in-review": [],
       "blocked": [
         725,
-        1642
+        1642,
+        1889
       ],
       "discrepancies": []
     },
@@ -160,14 +172,19 @@
       "progress": "0/6 areas checked",
       "ready": [
         1560,
-        1777,
         1798,
-        1874
+        1874,
+        1883,
+        1884
       ],
-      "claimed": [],
+      "claimed": [
+        1777
+      ],
       "in-review": [
         1601,
-        1732
+        1732,
+        1882,
+        1892
       ],
       "blocked": [
         1563,
@@ -203,7 +220,13 @@
         1767,
         1768,
         1799,
-        1835
+        1835,
+        1885,
+        1886,
+        1887,
+        1888,
+        1889,
+        1890
       ],
       "discrepancies": []
     }
@@ -266,7 +289,11 @@
     1876,
     1878,
     1879,
-    1881
+    1881,
+    1891,
+    1893
   ],
-  "paused_ready": []
+  "paused_ready": [
+    1884
+  ]
 }
