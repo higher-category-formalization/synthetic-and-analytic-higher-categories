@@ -9,6 +9,7 @@ Checks:
 5. Lean declaration existence for every `lean_refs` entry (`path::decl`).
 6. Lean Palomar hygiene (`sorry` / custom `axiom`) across any mounted Lean
    submodules under external/ (e.g. external/lean-*, external/rzk-lean-*).
+7. HTT ledger links against the Hub HEAD pin.
 """
 
 from __future__ import annotations
@@ -18,6 +19,7 @@ import re
 import sys
 from typing import Dict, List, Set, Tuple
 
+import sync_progress
 from lean_scan import LEAN_DECL_RE, lean_code, LEAN_AXIOM_RE
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -95,6 +97,24 @@ def load_lean_decls(path: pathlib.Path, cache: Dict[pathlib.Path, Set[str]]) -> 
     return cache[path]
 
 
+def check_dashboard_pins() -> List[str]:
+    pin = sync_progress.hub_pins().get("higher-topos-theory")
+    errors = []
+    for path in (sync_progress.OUT, sync_progress.README):
+        text = path.read_text(encoding="utf-8") if path.is_file() else ""
+        if path == sync_progress.README:
+            start, end = sync_progress.README_START, sync_progress.README_END
+            if text.count(start) == text.count(end) == 1 and text.index(start) < text.index(end):
+                text = text.partition(start)[2].partition(end)[0]
+            else:
+                text = ""
+        revisions = set(re.findall(r"higher-topos-theory/blob/([^/\s]+)/docs/ledger\.csv\)", text))
+        if not pin or revisions != {pin}:
+            errors.append(f"{path.name}: missing or stale HTT ledger link for Hub HEAD ({pin}). "
+                          "Run python scripts/sync_progress.py")
+    return errors
+
+
 def main() -> int:
     errors: List[str] = []
     checked_okf = 0
@@ -105,6 +125,8 @@ def main() -> int:
     if not OKF_ROOT.is_dir():
         print(f"ERROR: OKF directory missing: {OKF_ROOT}", file=sys.stderr)
         return 1
+
+    errors.extend(check_dashboard_pins())
 
     # 1. Enforce strict OKF separation
     for bad in list(OKF_ROOT.rglob("*.rzk.md")) + list(OKF_ROOT.rglob("*.lean")):

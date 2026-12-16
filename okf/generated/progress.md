@@ -1,30 +1,45 @@
 ---
 type: progress-dashboard
 title: Formalization Progress
-description: Selected milestones, book coverage, project queues, proof advice and Rzk verification evidence.
+description: Active priorities, book coverage, project queues, proof advice and Rzk verification evidence.
 ---
 
 # Formalization Progress
 
-[HTT ledger](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
+[Active priorities](#active-priorities) · [Paused tracks](#paused-tracks) · [Paper tracks](#paper-level-research-tracks) · [HTT ledger](#higher-topos-theory-in-lean) · [Work queues](#work-queues) · [Research notes](#informal-mathematical-research) · [Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)
 
-## Organization roadmap
+## Active priorities
 
-`█████▉░░░░░░░░░░░░░░` **29.6%** (8 / 27)
+See the [current project goals](../../README.md#current-project-goals). Machine-checked Lean results cover the stated scope. [Conditional comparisons](../blueprint/index.md#source-applicability) depend on extra premises or unresolved source matches. Paper-only claims await formalization.
 
-Only Complete results count at their stated scope. [Source comparisons](../blueprint/index.md#source-applicability) marked Conditional or Unverified remain outside the score. Book coverage and verification evidence are separate.
+| Priority | Evidence | Next steps |
+| --- | --- | --- |
+| **Standalone C1 compiler (Lean 4)** ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587)) | Machine-checked Lean kernel slices ([#1662](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1662)–[#1670](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670), [#1733](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1733), [#1737](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1737)), C1v1 CLI ([#1671](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671)) and dependent display sharpening ([#1746](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1746)) | [#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769) → [#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777) → [#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738) and [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) → [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799) |
+| **Source-to-model soundness & first transfers** ([#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)) | Machine-checked Lean components include the ordinal Reedy hierarchy ([#1262](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1262)), bounded direct soundness ([#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560)) and C1 guards, substitution and moving union ([#1672](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1672)–[#1674](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1674), [#1731](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1731)). End-to-end comparisons remain conditional. | [#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) / [#1743](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1743) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703) → [#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707) (finality), then [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) (Yoneda). Direct classifier [#1835](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1835) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Machine-checked Lean ledger, 140 proved · 45 reused / 1,730 at [`d3a242d`](https://github.com/higher-category-formalization/higher-topos-theory/blob/d3a242d43d85958e976cff9a2fe950bf95106ea9/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **Directed type theory & transfer audits** ([#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587), [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) | Paper-only C1 specification frozen at `8c97f8ab` | Independent Lane D audits of companion papers ([#1834](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1834), [#1883](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883), [#1884](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1884)) → [#1885](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1885), [#1887](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1887)–[#1889](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1889) |
 
-| Project | Complete |
-| --- | ---: |
-| sHoTT foundations (Rzk) | 0/2 |
-| Higher Topos Theory in Rzk | 0/5 |
-| Quasicategories and fibrations in Lean | 3/4 |
-| Filtered colimits and presentability in Lean | 1/3 |
-| Higher Algebra in Rzk | 1/3 |
-| Higher Algebra in Lean | 0/2 |
-| Algebraic K-theory | 0/2 |
-| Rzk–Lean model comparison | 2/3 |
-| Rzk Core and Path 2 semantics | 1/3 |
+## Paused tracks
+
+**Lane A · Synthetic Rzk** (`rzk-formalizations`, `rzk-shott`, [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) stays paused until a maintainer explicitly lifts or narrows the pause. Read-only audits ([#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) and minimal C1 compiler examples remain in scope. Lean HTT ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) continues.
+
+The [pause rationale](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1772#issuecomment-7748468982) prioritizes the stratified C1 compiler ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090)), soundness ([#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530)) and first transfers ([#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)) while source-fidelity gaps ([#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) are resolved. The [narrow pilot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30#issuecomment-7747821431) for [#1088](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1088) is a **proposal only**. It neither claims the issue nor restarts Lane A.
+
+**Paper-level dependencies** vary by result. The [`okf/tiny/`](https://github.com/higher-category-formalization/directed-type-theory/tree/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) draft at `e22dd61e` needs audit ([#1834](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1834)). Related work covers the erratum ([#1833](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1833)), non-tiny direct classifier ([#1835](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1835)), cubical `rar` comparison ([#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709)) and post-C1 powered locks ([#1836](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1836)). These carry no Lean completion credit and impose no blanket prerequisite for restarting Lane A.
+
+**Track 04 · Higher Algebra** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) [remains paused](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011). The staged paper gateways ([#1885](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1885) / [#1886](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1886) and [#1890](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1890)) do not resume implementation.
+
+## Paper-level research tracks
+
+These drafts are paper-only. Lean verification of their full claims remains open.
+
+| Draft | Revision | Specification | Tracker, audit and follow-ups |
+| --- | --- | --- | --- |
+| [Phase III C1](https://github.com/higher-category-formalization/directed-type-theory/tree/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3) | `d63a8df` | `8c97f8ab716bc372` | [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) |
+| [`okf/tiny/`](https://github.com/higher-category-formalization/directed-type-theory/tree/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) | `e22dd61` | `23b28d8e6b81d5cc` | Audit [#1834](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1834) → [#1833](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1833), [#1835](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1835), [#709](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/709), [#1836](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1836) |
+| [`okf/algorithms/`](https://github.com/higher-category-formalization/directed-type-theory/tree/e29d3a2445c8544dc0c0e83cde4cfe0422611ade/okf/algorithms) | `e29d3a2` | `6b5ad07df004fc34` | Audit [#1883](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883) → [#1740](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1740), [#1741](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1741), [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751) |
+| [`okf/transfer/`](https://github.com/higher-category-formalization/directed-type-theory/tree/7a0ae24627fe0f15a52fc45ab6db8d088fce571f/okf/transfer) | `7a0ae24` | `416eeb2270439cfe` | Audit [#1883](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883) → [#1885](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1885), [#1887](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1887), [#1886](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1886), [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752), [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) |
+| [`okf/cat-universe/`](https://github.com/higher-category-formalization/directed-type-theory/tree/1aad1b5e5a3e143eae257990fb7673c70acecc49/okf/cat-universe) | `1aad1b5` | `d0a4379b7c9c3d7f` | Audit [#1884](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1884) → [#1888](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1888), [#1889](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1889), [#1890](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1890) (paused under [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)) |
 
 ## Higher Topos Theory in Lean
 
@@ -244,87 +259,6 @@ Partial stages have checked components or prerequisites. These counts are separa
 | MW-2 | Internal Yoneda, adjunctions and Kan extensions | Partial | [Track 03](../blueprint/03-presentability-and-htt.md) |
 | MW-3 | Internal presentability and localizations | Open | — |
 | MW-4 | Interpretation in an ambient ∞-topos | Open | — |
-
-</details>
-
-## Blueprint milestones by project
-
-<details>
-<summary>All 27 milestones and their status</summary>
-
-Complete credits the named result only. Conditional flags a variant or an extra premise. Unverified flags a missing comparison. Partial covers components or prerequisites. Specified means a documented target. Open means the result is outstanding.
-
-### sHoTT foundations (Rzk)
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Segal and Rezk foundations | Unverified | [00](../blueprint/00-foundations-and-models.md) |
-| Covariant closures and directed univalence | Conditional | [00](../blueprint/00-foundations-and-models.md) |
-
-### Higher Topos Theory in Rzk
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Pointwise limits and Kan extensions | Conditional | [01](../blueprint/01-infty-categories-basics.md) |
-| Synthetic Yoneda lemma | Unverified | [02](../blueprint/02-fibrations-and-straightening.md) |
-| Quillen B for fibration base change | Conditional | [02](../blueprint/02-fibrations-and-straightening.md) |
-| Descent, flattening and marked localization constructions | Unverified | [03](../blueprint/03-presentability-and-htt.md) |
-| Presheaf universal property and the Giraud characterization | Partial | [03](../blueprint/03-presentability-and-htt.md) |
-
-### Quasicategories and fibrations in Lean
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Quasicategory foundations | Complete | [00](../blueprint/00-foundations-and-models.md) |
-| Strong finality and contractible spaces of final vertices | Complete | [01](../blueprint/01-infty-categories-basics.md) |
-| Left and right fibrations under composition and base change | Complete | [02](../blueprint/02-fibrations-and-straightening.md) |
-| Straightening and unstraightening | Partial | [02](../blueprint/02-fibrations-and-straightening.md) |
-
-### Filtered colimits and presentability in Lean
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Strict κ-filtered colimits of κ-filtered quasicategories | Complete | [03](../blueprint/03-presentability-and-htt.md) |
-| Accessibility, presentability and the adjoint functor theorem | Partial | [03](../blueprint/03-presentability-and-htt.md) |
-| Presheaf universal property and Giraud characterization in Lean | Open | [03](../blueprint/03-presentability-and-htt.md) |
-
-### Higher Algebra in Rzk
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Zero morphisms in a Segal type with a specified zero object (ExtExt for absorption) | Complete | [04](../blueprint/04-higher-algebra.md) |
-| Pointed and stable ∞-categories (HA-1) | Partial | [04](../blueprint/04-higher-algebra.md) |
-| ∞-Operads, monadicity and presentable stable algebra (HA-2–4) | Open | [04](../blueprint/04-higher-algebra.md) |
-
-### Higher Algebra in Lean
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Pointed and stable ∞-categories (HA-1) | Partial | [04](../blueprint/04-higher-algebra.md) |
-| ∞-Operads, monadicity and presentable stable algebra (HA-2–4) | Open | [04](../blueprint/04-higher-algebra.md) |
-
-### Algebraic K-theory
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Exact and Waldhausen ∞-categories and connective K-theory | Specified | [04](../blueprint/04-higher-algebra.md) |
-| Additivity and BGT corepresentability | Specified | [04](../blueprint/04-higher-algebra.md) |
-
-### Rzk–Lean model comparison
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Coherent nerve and realization adjunction | Complete | [00](../blueprint/00-foundations-and-models.md) |
-| Cosmological biequivalences of CSS and quasicategories (Riehl–Verity E.2.2) | Complete | [00](../blueprint/00-foundations-and-models.md) |
-| End-to-end transport of covariant Yoneda evaluation | Partial | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
-
-### Rzk Core and Path 2 semantics
-
-| Milestone | Status | Blueprint |
-| --- | --- | --- |
-| Cube substitution and sound tope certificate checking | Complete | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
-| Verifier for full universe-stratified Rzk | Partial | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
-| Direct CCTT restriction semantics and concrete bisimplicial soundness | Partial | [05](../blueprint/05-rzk-core-and-cctt-semantics.md) |
 
 </details>
 

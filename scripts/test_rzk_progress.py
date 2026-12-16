@@ -4,7 +4,6 @@ import unittest
 from unittest.mock import patch
 
 import rzk_progress as report
-import sync_progress
 
 
 class RzkEvidenceTest(unittest.TestCase):
@@ -28,10 +27,6 @@ class RzkEvidenceTest(unittest.TestCase):
                 self.assertNotIn(report.CHECK, rows[0])
 
     def test_unresolved_source_comparisons_are_not_complete(self):
-        milestones = {name: status for rows in sync_progress.PROJECTS.values()
-                      for _, name, status in rows}
-        for name in ("Pointwise limits and Kan extensions", "Quillen B for fibration base change"):
-            self.assertEqual(milestones[name], "Conditional")
         page = "\n".join(report.rzk_evidence({"rzk-shott": report.CORPUS}))
         self.assertIn(f"{report.ISSUES}/1392", page)
         self.assertIn("Rezk completeness of S", page)
