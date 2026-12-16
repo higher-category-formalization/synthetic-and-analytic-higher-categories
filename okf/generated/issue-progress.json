@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T04:45:38+00:00",
+  "as_of": "2026-12-16T05:53:55+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -21,10 +21,10 @@
     },
     "lean": {
       "ready": 2,
-      "claimed": 1,
-      "in-review": 22,
+      "claimed": 2,
+      "in-review": 23,
       "blocked": 4,
-      "day": 56,
+      "day": 49,
       "week": 921
     },
     "core": {
@@ -32,7 +32,7 @@
       "claimed": 0,
       "in-review": 3,
       "blocked": 42,
-      "day": 25,
+      "day": 23,
       "week": 159
     },
     "blueprint": {
@@ -290,7 +290,9 @@
     1860,
     1861,
     1872,
-    1873
+    1873,
+    1875,
+    1876
   ],
   "paused_ready": []
 }
