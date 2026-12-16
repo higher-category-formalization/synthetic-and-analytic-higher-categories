@@ -7828,8 +7828,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 663,
-      "lean_decl_count": 6477,
+      "lean_file_count": 665,
+      "lean_decl_count": 6504,
       "rzk_files": [],
       "lean_files": [
         {
@@ -9734,6 +9734,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean",
           "decls": [
+            "liftAdjunctionOfFullyFaithful",
+            "mapAdjunction_liftAdjunctionOfFullyFaithful",
             "liftAdjunction",
             "map₂_liftAdjunction_unit",
             "map₂_liftAdjunction_counit",
@@ -9834,6 +9836,7 @@
             "mapHom_obj_comp",
             "mapHom_hComp",
             "mapEnriched",
+            "isEquivalence_mapEnriched_mapFunctor",
             "IsBiequivalence",
             "homotopyTwoFunctor",
             "homotopyTwoFunctor_obj",
@@ -10615,6 +10618,40 @@
             "oplaxCommaMap",
             "oplaxCommaMap_pastedCell",
             "commaFiberedIso_oplaxCommaMap_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAdjunctionEligibility.lean",
+          "decls": [
+            "mapEnrichedUnit",
+            "mapEnrichedCounit",
+            "mapEnrichedUnit_injective",
+            "mapEnrichedCounit_injective",
+            "fullyFaithful_mapEnriched",
+            "liftEnrichedAdjunction",
+            "mapAdjunction_liftEnrichedAdjunction",
+            "liftEnrichedAdjunction_unit",
+            "liftEnrichedAdjunction_counit",
+            "exists_adjunction_with_unit_iff",
+            "exists_adjunction_with_counit_iff",
+            "exists_adjunction_with_unit_counit_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAdjunctionEligibilityTests.lean",
+          "decls": [
+            "N",
+            "E",
+            "unitImage",
+            "counitImage",
+            "localEquivalence",
+            "nerveEligibility",
+            "nerveRecovery",
+            "sameLabel",
+            "C",
+            "xor_swap",
+            "twisted",
+            "separateButIncompatible"
           ]
         },
         {

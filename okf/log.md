@@ -1636,3 +1636,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Mount HTT #1871 necklace, categorical-interval, and category-of-simplices prerequisites (Book #253, #255–#259)
 
 - Mounted `higher-topos-theory` `32a242d` ([Book #253](https://github.com/higher-category-formalization/higher-topos-theory/pull/253) · [#255](https://github.com/higher-category-formalization/higher-topos-theory/pull/255)–[#259](https://github.com/higher-category-formalization/higher-topos-theory/pull/259)): `NecklaceRightMapping` (#1875), `CategoricalIntervals` (#1876), `NecklaceReplacement` (#1878), `CategoryOfSimplicesComma` (#1881), `IntervalMappingSpaces` (#1891), and `Necklaces` (#1893).
+
+## 2026-12-16 — Prescribed adjunction eligibility
+
+- Mounted Lean `740e69c1` for the prescribed unit, counit and joint eligibility criteria in the homotopy 2-category. DTT IV.8 records the scope and the remaining walking-adjunction comparison. [Lean #716](https://github.com/higher-category-formalization/lean-formalizations/pull/716) · [Hub #1906](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1906)
