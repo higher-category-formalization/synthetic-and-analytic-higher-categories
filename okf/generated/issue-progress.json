@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T08:45:14+00:00",
+  "as_of": "2026-12-16T09:52:34+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -21,27 +21,27 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 2,
-      "in-review": 9,
+      "claimed": 1,
+      "in-review": 2,
       "blocked": 7,
-      "day": 71,
-      "week": 947
+      "day": 82,
+      "week": 959
     },
     "core": {
       "ready": 2,
       "claimed": 0,
       "in-review": 1,
       "blocked": 44,
-      "day": 18,
+      "day": 16,
       "week": 162
     },
     "blueprint": {
-      "ready": 1,
-      "claimed": 2,
-      "in-review": 2,
-      "blocked": 5,
-      "day": 1,
-      "week": 37
+      "ready": 0,
+      "claimed": 1,
+      "in-review": 3,
+      "blocked": 4,
+      "day": 3,
+      "week": 39
     },
     "integrator": {
       "ready": 0,
@@ -80,12 +80,11 @@
       "ready": [
         1560
       ],
-      "claimed": [
-        1906
-      ],
+      "claimed": [],
       "in-review": [
         1795,
-        1897
+        1920,
+        1924
       ],
       "blocked": [
         696,
@@ -110,8 +109,7 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [
-        1560,
-        1883
+        1560
       ],
       "claimed": [
         1884
@@ -175,21 +173,19 @@
       "ready": [
         1560,
         1798,
-        1874,
-        1883
+        1874
       ],
       "claimed": [
-        1599,
-        1884,
-        1906
+        1884
       ],
       "in-review": [
+        1598,
         1732,
-        1897
+        1920,
+        1924
       ],
       "blocked": [
         1563,
-        1598,
         1600,
         1602,
         1603,
@@ -283,15 +279,6 @@
       "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
     ]
   ],
-  "unmatched": [
-    1875,
-    1876,
-    1878,
-    1879,
-    1881,
-    1891,
-    1893,
-    1901
-  ],
+  "unmatched": [],
   "paused_ready": []
 }
