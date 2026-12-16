@@ -8,11 +8,13 @@ import claim_bot as bot
 NOW = datetime(2026, 12, 16, 8, 0, 0, tzinfo=timezone.utc)
 
 
-def make_issue(labels, state="open", body="", number=1884, is_pr=False):
+def make_issue(labels, state="open", body="", number=1884, is_pr=False, title="", author="kotonagusi"):
     issue = {
         "number": number,
         "state": state,
+        "title": title,
         "body": body,
+        "user": {"login": author, "type": "User"},
         "labels": [{"name": name} for name in labels],
     }
     if is_pr:
@@ -103,8 +105,151 @@ class ClaimBotTest(unittest.TestCase):
         issue = make_issue(["kind:work-unit", "lane:lean", "status:ready"])
         self.assertEqual(bot.decide_action(issue, make_comment("/claim", user_type="Bot"), [])["action"], "ignore")
         self.assertEqual(bot.decide_action(issue, make_comment("Please run /claim later"), [])["action"], "ignore")
+        self.assertEqual(
+            bot.decide_action(
+                issue,
+                make_comment("Claiming that rightMappingComparison is a weak equivalence fails on branch main."),
+                [],
+            )["action"],
+            "ignore",
+        )
+        self.assertEqual(
+            bot.decide_action(
+                issue,
+                make_comment("Claiming this issue has a typo in the statement."),
+                [],
+            )["action"],
+            "ignore",
+        )
         pr = make_issue(["kind:work-unit", "lane:lean", "status:ready"], is_pr=True)
         self.assertEqual(bot.decide_action(pr, make_comment("/claim"), [])["action"], "ignore")
+
+    def test_natural_language_claim_matches_1929_and_case_insensitive_slash(self):
+        issue = make_issue(["kind:work-unit", "lane:lean", "status:ready"], number=1929)
+        nl_comment = make_comment(
+            "Claiming for Lane B (HTT Book) until 2026-12-17T15:00Z. "
+            "Branch agent/lean/1929-square on the fork, stacked on Book #267. "
+            "This account can't edit labels.",
+            login="Dharmavati213",
+        )
+        res = bot.decide_action(issue, nl_comment, [], now=NOW)
+        self.assertEqual(res["action"], "mutate")
+        self.assertEqual(res["remove"], ["status:ready"])
+        self.assertEqual(res["add"], ["status:claimed"])
+        self.assertIn("<!-- hcf-claim-bot:claim:Dharmavati213 -->", res["reply"])
+
+        res_upper = bot.decide_action(issue, make_comment("\n  /CLAIM\nLease 4h"), [], now=NOW)
+        self.assertEqual(res_upper["action"], "mutate")
+        self.assertEqual(res_upper["add"], ["status:claimed"])
+
+    def test_self_filed_external_work_unit_bootstrap_with_existing_lane_like_1929(self):
+        issue = make_issue(
+            ["lane:lean", "track:02-fibrations"],
+            number=1929,
+            author="Dharmavati213",
+            title="[Lane B / HTT Book] HHR §6.2 square (#1871 unit H2, conditional)",
+            body="Part of #1871\n\n## Target\nLane B · higher-topos-theory\n\n## Acceptance\nChecks.",
+        )
+        comment = make_comment(
+            "Claiming for Lane B (HTT Book) until 2026-12-17T15:00Z. Branch agent/lean/1929-square on the fork.",
+            login="Dharmavati213",
+        )
+        res = bot.decide_action(issue, comment, [], now=NOW)
+        self.assertEqual(res["action"], "mutate")
+        self.assertEqual(res["remove"], [])
+        self.assertEqual(res["add"], ["kind:work-unit", "status:claimed"])
+        self.assertIn("<!-- hcf-claim-bot:claim:Dharmavati213 -->", res["reply"])
+
+    def test_self_filed_external_work_unit_bootstrap_with_zero_labels(self):
+        issue = make_issue(
+            [],
+            number=1930,
+            author="Dharmavati213",
+            title="[Lane B / HTT Book] Strict fibre lemma",
+            body="Part of #1871\n\n## Target\nLane B · higher-topos-theory\n\n## Acceptance\nChecks.",
+        )
+        res = bot.decide_action(issue, make_comment("/claim\nBranch agent/lean/1930-foo", login="Dharmavati213"), [], now=NOW)
+        self.assertEqual(res["action"], "mutate")
+        self.assertEqual(res["remove"], [])
+        self.assertEqual(res["add"], ["kind:work-unit", "lane:lean", "status:claimed"])
+
+        # Lane C inferred from ## Target when title lacks [Lane C ...]
+        issue_c = make_issue(
+            [],
+            number=1931,
+            author="ochachacha",
+            title="C1 import resolver edge case",
+            body="Part of #1090\n\n## Target\nLane C · rzk-lean-core\n\n## Acceptance\nChecks.",
+        )
+        res_c = bot.decide_action(issue_c, make_comment("/claim", login="ochachacha"), [], now=NOW)
+        self.assertEqual(res_c["action"], "mutate")
+        self.assertEqual(res_c["add"], ["kind:work-unit", "lane:core", "status:claimed"])
+
+    def test_self_filed_bootstrap_enforces_author_pauses_and_invariants(self):
+        # Non-author external user cannot bootstrap someone else's unlabeled issue
+        unlabeled = make_issue(
+            ["lane:lean"],
+            author="Dharmavati213",
+            title="[Lane B / HTT Book] Unit H2",
+            body="Part of #1871",
+        )
+        stranger = bot.decide_action(unlabeled, make_comment("/claim", login="stranger"), [], now=NOW)
+        self.assertEqual(stranger["action"], "reply")
+        self.assertEqual(stranger["add"], [])
+
+        # Author cannot bootstrap paused Lane A, paused Track 04 HA, Lane E, conflicting kind, or plain discussion
+        for bad_issue in (
+            make_issue([], author="alice", title="[Lane A / Rzk] New lemma", body="Part of #30"),
+            make_issue([], author="alice", title="[Lane B / HA] HA-W1 step", body="Part of #29"),
+            make_issue([], author="alice", title="[Lane E / Sync] Integrate PRs", body="Part of #580"),
+            make_issue([], author="alice", title="Question about Lake build", body="How do I build this?"),
+            make_issue(["kind:policy"], author="alice", title="[Lane B] Policy", body="Part of #580"),
+            make_issue(["source:erratum"], author="alice", title="[Lane B] Erratum", body="Part of #580"),
+            make_issue(["lane:lean", "lane:core"], author="alice", title="[Lane B] Dual", body="Part of #580"),
+            make_issue([], author="alice", title="[Lane B/C] Mixed", body="Part of #580"),
+        ):
+            res = bot.decide_action(bad_issue, make_comment("/claim", login="alice"), [], now=NOW)
+            self.assertEqual(res["action"], "reply", msg=f"Expected decline for {bad_issue['title']}")
+            self.assertEqual(res["add"], [])
+
+        # Author CAN bootstrap a read-only Lane D audit touching #29
+        ha_audit = make_issue([], author="alice", title="[Lane D / HA audit] Check statement", body="Part of #29")
+        res_d = bot.decide_action(ha_audit, make_comment("/claim", login="alice"), [], now=NOW)
+        self.assertEqual(res_d["action"], "mutate")
+        self.assertEqual(res_d["add"], ["kind:work-unit", "lane:blueprint", "status:claimed"])
+
+    def test_retroactive_manual_claim_allows_original_claimant_in_review_but_blocks_stranger(self):
+        issue = make_issue(["kind:work-unit", "lane:lean", "status:claimed"], number=1929, author="Dharmavati213")
+        history = [
+            make_comment(
+                "Claiming for Lane B (HTT Book) until 2026-12-17T15:00Z. Branch agent/lean/1929-square on the fork.",
+                login="Dharmavati213",
+            ),
+        ]
+        ok = bot.decide_action(
+            issue,
+            make_comment(
+                "/in-review https://github.com/higher-category-formalization/higher-topos-theory/pull/268",
+                login="Dharmavati213",
+            ),
+            history,
+            now=NOW,
+        )
+        self.assertEqual(ok["action"], "mutate")
+        self.assertEqual(ok["add"], ["status:in-review", "review:adversarial-pending"])
+
+        denied = bot.decide_action(issue, make_comment("/release", login="stranger"), history, now=NOW)
+        self.assertEqual(denied["action"], "reply")
+        self.assertEqual(denied["add"], [])
+
+        # Declined claim by a stranger on a manually claimed issue does NOT make stranger the active claimant
+        declined_history = [
+            make_comment("/claim", login="stranger"),
+            make_comment("<!-- hcf-claim-bot:declined:stranger -->\n@stranger `/claim` declined: already claimed.", login="github-actions[bot]", user_type="Bot"),
+        ]
+        denied2 = bot.decide_action(issue, make_comment("/release", login="stranger"), declined_history, now=NOW)
+        self.assertEqual(denied2["action"], "reply")
+        self.assertEqual(denied2["add"], [])
 
     def test_run_event_refetches_live_state(self):
         calls = []

@@ -17,11 +17,12 @@ jobs:
     if: >-
       !github.event.issue.pull_request &&
       github.event.comment.user.type != 'Bot' &&
-      (startsWith(github.event.comment.body, '/claim') ||
-       startsWith(github.event.comment.body, '/release') ||
-       startsWith(github.event.comment.body, '/unclaim') ||
-       startsWith(github.event.comment.body, '/abandon') ||
-       startsWith(github.event.comment.body, '/in-review'))
+      (contains(github.event.comment.body, '/claim') ||
+       contains(github.event.comment.body, '/release') ||
+       contains(github.event.comment.body, '/unclaim') ||
+       contains(github.event.comment.body, '/abandon') ||
+       contains(github.event.comment.body, '/in-review') ||
+       startsWith(github.event.comment.body, 'claiming'))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
