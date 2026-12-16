@@ -117,12 +117,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 17:33 JST*
+*Updated Dec 16, 2026 at 18:27 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Added a [/claim workflow for read-only contributors](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) and [refreshed the formalization dashboard and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738). | [Ryoji](https://github.com/kotonagusi) |
-| Prescribed extensions in Lean | Merged the [comparison of countable extension towers](https://github.com/higher-category-formalization/lean-formalizations/pull/711) in the Lean repository. The [relative-fiber comparison for simultaneous extensions](https://github.com/higher-category-formalization/lean-formalizations/pull/713) was submitted separately. | [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | Added a [/claim workflow for read-only contributors](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) and [updated the dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) with the mounted C1 identity and prescribed-extension evidence. | [Ryoji](https://github.com/kotonagusi) |
+| Prescribed extensions in Lean | Merged the [comparison of countable extension towers](https://github.com/higher-category-formalization/lean-formalizations/pull/711) in the Lean repository. The [relative-fiber comparison for simultaneous extensions](https://github.com/higher-category-formalization/lean-formalizations/pull/713) was merged separately in the Lean repository. | [Keima](https://github.com/Yonoha) |
 | Directed type theory | Added paper-level work on the [cocartesian classifier and its HTT/HA applications](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1884) and [marked mode transfer and coherent promotion](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883). These are not Lean formalizations. | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | [Mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794) for the model-comparison track. | [Ryoji](https://github.com/kotonagusi) |
 | Rzk–Lean model comparison | [Mounted single replacement at a checked restricted binder](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1760). General restricted assignments and simultaneous substitution remain open. | [Keima](https://github.com/Yonoha) |
