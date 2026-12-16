@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T01:49:17+00:00",
+  "as_of": "2026-12-16T02:47:02+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -21,8 +21,8 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 2,
-      "in-review": 17,
+      "claimed": 1,
+      "in-review": 20,
       "blocked": 4,
       "day": 56,
       "week": 921
@@ -32,7 +32,7 @@
       "claimed": 0,
       "in-review": 3,
       "blocked": 42,
-      "day": 28,
+      "day": 27,
       "week": 159
     },
     "blueprint": {
@@ -137,8 +137,7 @@
       "progress": "4/6 migration steps checked",
       "ready": [],
       "claimed": [
-        1807,
-        1866
+        1807
       ],
       "in-review": [
         1704,
@@ -152,7 +151,10 @@
         1859,
         1862,
         1863,
-        1865
+        1865,
+        1866,
+        1867,
+        1868
       ],
       "blocked": [
         725,
