@@ -7385,8 +7385,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 657,
-      "lean_decl_count": 6418,
+      "lean_file_count": 663,
+      "lean_decl_count": 6477,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10213,6 +10213,7 @@
             "fibration_F",
             "fibration_G",
             "hasSimplicialHomotopyInverse_app",
+            "hasSimplicialHomotopyInverse_limMap_of_kanTowerSteps",
             "hasSimplicialHomotopyInverse_limMap_of_prescribedExtensionTowers"
           ]
         },
@@ -10409,6 +10410,51 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ReflectAbsoluteLiftingTests.lean",
           "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RelativePrescribedExtensionTowers.lean",
+          "decls": [
+            "SimultaneousPrescribedExtensionTowerStep",
+            "pullbackMap",
+            "isoPullback_naturality",
+            "fibration_F",
+            "fibration_G",
+            "hasSimplicialHomotopyInverse_app",
+            "hasSimplicialHomotopyInverse_limMap_of_simultaneousPrescribedExtensionTowers",
+            "fibration_limitProjection_of_kanTower",
+            "fibration_limitProjection_of_simultaneousPrescribedExtensionTowers",
+            "relativePrescribedExtensionTowerMap",
+            "relativePrescribedExtensionTowerMap_fst",
+            "relativePrescribedExtensionTowerMap_snd",
+            "hasSimplicialHomotopyInverse_relativePrescribedExtensionTowerMap",
+            "hasSimplicialHomotopyInverse_relativePrescribedExtensionTowerMap_point"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RelativePrescribedExtensionTowersTests.lean",
+          "decls": [
+            "Stage",
+            "twice",
+            "restrictPair",
+            "project",
+            "pairMap",
+            "pairMap_project",
+            "advance",
+            "stages",
+            "sourceTower",
+            "targetTower",
+            "source_map",
+            "target_map",
+            "towerMap",
+            "pairPullback",
+            "liftInitial",
+            "fiberInhabited_iff",
+            "step",
+            "comparePairs",
+            "ends",
+            "repeatTarget",
+            "nervePairs"
+          ]
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RepresentableEquivalenceOfInverse.lean",
@@ -11674,7 +11720,10 @@
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ConeApexLeftAnodyne.lean",
           "decls": [
             "rlp_joinExtensionsPostcomp_point_of_leftFibration",
-            "leftAnodyneExtensions_simplicialJoinInl_point"
+            "leftAnodyneExtensions_simplicialJoinInl_point",
+            "opJoinPointIso",
+            "opJoinPointIso_inr",
+            "rightAnodyneExtensions_simplicialJoinInr_point"
           ]
         },
         {
@@ -15312,6 +15361,30 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SectionSpaceLimits.lean",
+          "decls": [
+            "restrict_family",
+            "sectionSpaceFunctor",
+            "sectionSpaceHomEquiv_comp_map",
+            "sectionSpacePostcomposeNatTrans",
+            "sectionFamilies",
+            "sectionFamily_over",
+            "isLimit_sectionSpaceFunctor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SectionSpaceLimitsTests.lean",
+          "decls": [
+            "I",
+            "P",
+            "endpoints",
+            "p",
+            "family",
+            "sections",
+            "L"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SectionSpacePostcomposition.lean",
           "decls": [
             "vertexFiberMap",
@@ -16501,6 +16574,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TerminalSimplexEvaluation.lean",
+          "decls": [
+            "rightAnodyneExtensions_stdSimplex_lastVertex",
+            "rlp_monomorphisms_pointSectionEvaluation_lastVertex",
+            "hasSimplicialHomotopyInverse_sectionSpacePostcompose_of_rightAnodyne",
+            "hasSimplicialHomotopyInverse_sectionSpacePostcompose_of_lastVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TerminalSimplexEvaluationTests.lean",
+          "decls": [
+            "P",
+            "B",
+            "v",
+            "p",
+            "projection_iso"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TriangleEndpointEvaluation.lean",
           "decls": [
             "edgeSectionEvaluationToTotal",
@@ -16940,9 +17032,6 @@
             "joinedSimplexMap_naturality",
             "twistedArrowOfJoinMap",
             "twistedArrowOfJoinMap_section",
-            "opJoinPointIso",
-            "opJoinPointIso_inr",
-            "rightAnodyneExtensions_simplicialJoinInr_point",
             "exists_leftCone_of_isInitial",
             "exists_joined_factorization_from_cones",
             "joinedLongEdgeMap",

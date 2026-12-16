@@ -1628,3 +1628,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-16 — Mount analytic comparison steps for specified Kan cones and extensions
 
 - Mounted Lean `2185596` for the specified right-Kan cone at the native identity insertion and total-space comparisons for single, countable and simultaneous prescribed extensions. Recorded the scoped #1601 review in DTT IV.8. [Lean #709](https://github.com/higher-category-formalization/lean-formalizations/pull/709) · [#710](https://github.com/higher-category-formalization/lean-formalizations/pull/710) · [#711](https://github.com/higher-category-formalization/lean-formalizations/pull/711) · [#712](https://github.com/higher-category-formalization/lean-formalizations/pull/712) · [#1601 review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1601#issuecomment-7761568176).
+
+## 2026-12-16 — Sections over simplicial shapes and relative extension towers
+
+- Mounted Lean `38adfc5` for section evaluation at the last vertex ([#714](https://github.com/higher-category-formalization/lean-formalizations/pull/714)), limits of sections on slice colimits ([#715](https://github.com/higher-category-formalization/lean-formalizations/pull/715)) and relative fibers of presented extension towers ([#713](https://github.com/higher-category-formalization/lean-formalizations/pull/713)).
