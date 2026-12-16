@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T11:50:56+00:00",
+  "as_of": "2026-12-16T12:53:56+00:00",
   "milestones": {
     "M3": {
       "ready": [
@@ -21,10 +21,10 @@
     },
     "lean": {
       "ready": 1,
-      "claimed": 3,
-      "in-review": 11,
+      "claimed": 2,
+      "in-review": 16,
       "blocked": 8,
-      "day": 85,
+      "day": 83,
       "week": 966
     },
     "core": {
@@ -32,13 +32,13 @@
       "claimed": 0,
       "in-review": 1,
       "blocked": 44,
-      "day": 11,
+      "day": 7,
       "week": 162
     },
     "blueprint": {
       "ready": 1,
-      "claimed": 2,
-      "in-review": 2,
+      "claimed": 1,
+      "in-review": 3,
       "blocked": 4,
       "day": 4,
       "week": 40
@@ -145,10 +145,11 @@
       "ready": [],
       "claimed": [
         1807,
-        1936
+        1949
       ],
       "in-review": [
         1896,
+        1936,
         1938
       ],
       "blocked": [
@@ -180,11 +181,11 @@
         1937
       ],
       "claimed": [
-        1884,
-        1936
+        1884
       ],
       "in-review": [
-        1732
+        1732,
+        1936
       ],
       "blocked": [
         1563,
@@ -293,7 +294,10 @@
     1933,
     1941,
     1942,
-    1943
+    1943,
+    1945,
+    1946,
+    1947
   ],
   "paused_ready": []
 }
