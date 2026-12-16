@@ -131,7 +131,7 @@ Contributors and agents with **Read** access only do **not** need Hub Triage or 
 3. **Transition status by comment:**
    - Start a comment with `/in-review <Org-PR-URL>` (or `/in-review` for a Lane D draft handoff) so the bot transitions `status:claimed` → `status:in-review` + `review:adversarial-pending`.
    - Start a comment with `/release`, `/unclaim`, or `/abandon` (with an optional handoff note on the same or following lines) to explicitly relinquish an unfinished claim and return the issue to `status:ready`.
-4. **Review, merge & graduated permissions:** Independent reviewers and maintainers handle `review:adversarial-passed`, PR merge, and Lane E Hub integration (the claim bot never adds `review:adversarial-passed`, adds `status:done`, or closes issues). After 1–2 PRs pass independent review and merge, contributors may request Hub **Triage** (and later lane-scoped **Write** for sustained repository work).
+4. **Review & integration:** Independent reviewers and maintainers handle `review:adversarial-passed`, PR merge, and Lane E Hub integration (the claim bot never adds `review:adversarial-passed`, adds `status:done`, or closes issues).
 
 Lane D delivers a scoped comparison or draft to E. For a mathematical comparison include a [fresh independent report](adversarial-review.md#two-independent-judgments) on the exact draft and its sources. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
