@@ -117,13 +117,13 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 17, 2026 at 02:33 JST*
+*Updated Dec 17, 2026 at 06:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Updated the work queues in the [progress dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
 | HTT necklace comparison | Prepared the [mount of four Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1931), including a last-vertex weak equivalence and a Grothendieck-construction lemma. | [Ryoji](https://github.com/kotonagusi) |
-| Cartesian edges and mapping spaces in HTT | Worked on [Cartesian-lift finality in the strict fiber](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1807). | [Keima](https://github.com/Yonoha) |
+| HTT Book tests | Proposed [cached test builds and an automatic axiom audit](https://github.com/higher-category-formalization/higher-topos-theory/pull/302). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | Clarified [cofinality quantifiers and the remaining comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1928). | [Keima](https://github.com/Yonoha) |
 | Directed type theory | Published the [paper-level Stage 4b reading edition for ∞-operads](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) in the child repository and compared [relative fibers of countable extension towers](https://github.com/higher-category-formalization/lean-formalizations/pull/713) in Lean. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Prescribed adjunction representatives | Aligned the blueprint with [Kan subspaces for individual eligible unit and counit representatives](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1926); coherent witness fibers remain open. | [Keima](https://github.com/Yonoha) |
@@ -140,7 +140,7 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- formalization-progress:start -->
 - [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 154 proved · 46 reused / 1,730 (11.6%) at [`2b342c2`](https://github.com/higher-category-formalization/higher-topos-theory/blob/2b342c226f620f28e3b43fa0ba740f8769a18193/docs/ledger.csv).
+- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 154 proved · 46 reused / 1,730 (11.6%) at [`fe57985`](https://github.com/higher-category-formalization/higher-topos-theory/blob/fe579852443a99ec13fef9d12a854e7917002997/docs/ledger.csv).
 - [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
 - [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
 <!-- formalization-progress:end -->

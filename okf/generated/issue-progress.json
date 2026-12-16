@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-16T16:48:29+00:00",
+  "as_of": "2026-12-16T21:47:25+00:00",
   "milestones": {
     "M3": {
-      "ready": [
+      "in-review": [
         1798
       ],
       "blocked": [
@@ -23,33 +23,33 @@
       "ready": 1,
       "claimed": 2,
       "in-review": 23,
-      "blocked": 8,
-      "day": 92,
-      "week": 980
+      "blocked": 9,
+      "day": 93,
+      "week": 998
     },
     "core": {
-      "ready": 2,
+      "ready": 0,
       "claimed": 0,
-      "in-review": 1,
-      "blocked": 44,
+      "in-review": 4,
+      "blocked": 46,
       "day": 4,
       "week": 162
     },
     "blueprint": {
-      "ready": 3,
+      "ready": 1,
       "claimed": 1,
-      "in-review": 3,
-      "blocked": 4,
+      "in-review": 9,
+      "blocked": 5,
       "day": 4,
       "week": 40
     },
     "integrator": {
       "ready": 0,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 2,
-      "week": 7
+      "day": 3,
+      "week": 8
     }
   },
   "projects": {
@@ -77,14 +77,13 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1560,
-        1978,
-        1979
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [
-        1795
+        1560,
+        1795,
+        1978,
+        1979
       ],
       "blocked": [
         696,
@@ -108,17 +107,16 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        1560,
-        1978,
-        1979
-      ],
+      "ready": [],
       "claimed": [
         1884
       ],
       "in-review": [
+        1560,
         1795,
-        1834
+        1834,
+        1978,
+        1979
       ],
       "blocked": [
         696,
@@ -148,59 +146,64 @@
       "progress": "4/6 migration steps checked",
       "ready": [],
       "claimed": [
-        1807,
-        1976
+        1807
       ],
       "in-review": [
         1936,
-        1949,
-        1950,
-        1952,
-        1955,
-        1957,
-        1958,
-        1960,
-        1963,
-        1964,
+        1965,
         1968,
         1970,
         1972,
-        1975
+        1975,
+        1976,
+        1980,
+        2010,
+        2012,
+        2014,
+        2016
       ],
       "blocked": [
         725,
         1642,
         1889,
-        1939
+        1939,
+        2003
       ],
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 11/13 child boxes checked",
-      "ready": [
+      "progress": "0/5 acceptance criteria checked · 11/14 child boxes checked",
+      "ready": [],
+      "claimed": [],
+      "in-review": [
         1798
       ],
-      "claimed": [],
-      "in-review": [],
       "blocked": [
-        1799
+        1799,
+        1993
       ],
       "discrepancies": []
     },
     "1587": {
       "progress": "0/6 areas checked",
       "ready": [
-        1560,
-        1798,
-        1874,
-        1937
+        1937,
+        2011
       ],
       "claimed": [
         1884
       ],
       "in-review": [
+        1560,
         1732,
-        1936
+        1798,
+        1874,
+        1936,
+        1996,
+        1997,
+        1998,
+        2001,
+        2004
       ],
       "blocked": [
         1563,
@@ -241,7 +244,9 @@
         1888,
         1889,
         1890,
-        1939
+        1939,
+        2000,
+        2005
       ],
       "discrepancies": []
     }
@@ -299,17 +304,18 @@
     ]
   ],
   "unmatched": [
-    1946,
-    1947,
-    1951,
-    1953,
-    1954,
-    1959,
-    1961,
-    1962,
     1969,
-    1971,
-    1973
+    1973,
+    1984,
+    1991,
+    1992,
+    1999,
+    2006,
+    2007,
+    2008,
+    2009,
+    2015,
+    2017
   ],
   "paused_ready": []
 }
