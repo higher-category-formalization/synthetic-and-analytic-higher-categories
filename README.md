@@ -117,11 +117,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 21:30 JST*
+*Updated Dec 16, 2026 at 22:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Refreshed the [progress dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Updated the work queues in the [progress dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
 | HTT necklace comparison | Prepared the [mount of four Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1931), including a last-vertex weak equivalence and a Grothendieck-construction lemma. | [Ryoji](https://github.com/kotonagusi) |
 | Cartesian edges and mapping spaces in HTT | Worked on [Cartesian-lift finality in the strict fiber](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1807). | [Keima](https://github.com/Yonoha) |
 | Source and model audits | Clarified [cofinality quantifiers and the remaining comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1928) and [mapped potential reuse from Rasekh and SynthLean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
