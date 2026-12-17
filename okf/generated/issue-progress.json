@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T18:47:56+00:00",
+  "as_of": "2026-12-17T19:45:49+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,15 +14,15 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 116
+      "week": 112
     },
     "lean": {
       "ready": 0,
-      "claimed": 5,
-      "in-review": 20,
+      "claimed": 6,
+      "in-review": 10,
       "blocked": 9,
-      "day": 70,
-      "week": 1024
+      "day": 83,
+      "week": 1006
     },
     "core": {
       "ready": 0,
@@ -30,7 +30,7 @@
       "in-review": 1,
       "blocked": 46,
       "day": 5,
-      "week": 167
+      "week": 166
     },
     "blueprint": {
       "ready": 1,
@@ -38,15 +38,15 @@
       "in-review": 9,
       "blocked": 5,
       "day": 2,
-      "week": 40
+      "week": 38
     },
     "integrator": {
       "ready": 0,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 5,
-      "week": 13
+      "day": 6,
+      "week": 14
     }
   },
   "projects": {
@@ -138,31 +138,21 @@
       "claimed": [
         1807,
         2051,
-        2054
+        2054,
+        2115
       ],
       "in-review": [
         1936,
         1968,
         2052,
         2068,
-        2085,
-        2086,
-        2088,
-        2089,
-        2090,
-        2094,
-        2095,
-        2096,
-        2097,
-        2099,
-        2100,
-        2101,
-        2102,
         2104,
         2107,
         2108,
         2109,
-        2110
+        2110,
+        2111,
+        2114
       ],
       "blocked": [
         725,
@@ -303,7 +293,7 @@
   ],
   "unmatched": [
     2063,
-    2105
+    2113
   ],
   "paused_ready": []
 }
