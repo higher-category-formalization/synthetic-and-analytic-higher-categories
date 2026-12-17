@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T09:50:23+00:00",
+  "as_of": "2026-12-17T10:48:50+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -19,9 +19,9 @@
     "lean": {
       "ready": 2,
       "claimed": 4,
-      "in-review": 5,
+      "in-review": 10,
       "blocked": 9,
-      "day": 98,
+      "day": 91,
       "week": 1057
     },
     "core": {
@@ -29,15 +29,15 @@
       "claimed": 0,
       "in-review": 1,
       "blocked": 46,
-      "day": 4,
-      "week": 166
+      "day": 5,
+      "week": 167
     },
     "blueprint": {
       "ready": 1,
       "claimed": 1,
       "in-review": 8,
       "blocked": 5,
-      "day": 3,
+      "day": 2,
       "week": 42
     },
     "integrator": {
@@ -45,8 +45,8 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 5,
-      "week": 10
+      "day": 6,
+      "week": 11
     }
   },
   "projects": {
@@ -140,7 +140,7 @@
         1807,
         2051,
         2054,
-        2073
+        2082
       ],
       "in-review": [
         1936,
@@ -149,7 +149,12 @@
         2066,
         2068,
         2070,
-        2071
+        2071,
+        2073,
+        2074,
+        2075,
+        2076,
+        2078
       ],
       "blocked": [
         725,
