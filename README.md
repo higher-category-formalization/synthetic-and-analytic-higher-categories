@@ -117,11 +117,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 17, 2026 at 16:34 JST*
+*Updated Dec 17, 2026 at 17:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Refreshed the [progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) after the latest Book, Shared Lean and Rzk Core pin updates and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Refreshed the [progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) against the mounted Book, Shared Lean and Rzk Core revisions. | [Ryoji](https://github.com/kotonagusi) |
 | HTT necklace comparison | Prepared the [mount of four Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1931), including a last-vertex weak equivalence and a Grothendieck-construction lemma. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book tests | Cached the [test build and automated the axiom audit](https://github.com/higher-category-formalization/higher-topos-theory/pull/302) in the Book, then [mounted the change in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2018). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | Clarified [cofinality quantifiers and the remaining comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1928). | [Keima](https://github.com/Yonoha) |
