@@ -117,18 +117,14 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 17, 2026 at 18:34 JST*
+*Updated Dec 17, 2026 at 19:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed the [progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) against the mounted Book, Shared Lean and Rzk Core revisions. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Kan replacement | Reconciled the [Ex∞ functor with the Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
-| HTT necklace comparison | Prepared the [mount of four Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1931), including a last-vertex weak equivalence and a Grothendieck-construction lemma. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book tests | Cached the [test build and automated the axiom audit](https://github.com/higher-category-formalization/higher-topos-theory/pull/302) in the Book, then [mounted the change in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2018). | [Ryoji](https://github.com/kotonagusi) |
-| Source and model audits | Clarified [cofinality quantifiers and the remaining comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1928). | [Keima](https://github.com/Yonoha) |
 | Directed type theory | Published the [paper-level Stage 4b reading edition for ∞-operads and Higher Algebra Chapters 2–4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587). | [Ryoji](https://github.com/kotonagusi) |
-| Prescribed adjunction representatives | Aligned the blueprint with [Kan subspaces for individual eligible unit and counit representatives](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1926); coherent witness fibers remain open. | [Keima](https://github.com/Yonoha) |
-| HTT coherent realization | Drafted the [comparison with enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315), reversing endpoints and composition without reversing simplicial Hom degrees. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
