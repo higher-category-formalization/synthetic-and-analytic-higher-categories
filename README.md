@@ -116,14 +116,14 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 18, 2026 at 06:35 JST*
+*Updated Dec 18, 2026 at 07:27 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed [the progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and added [advisory claim expiry notices and short review records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2093). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 13 reviewed Book and Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2112), bringing the Lean HTT ledger to 223 covered entries. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted 13 reviewed Book and Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2112), then [added Cartesian boundary lifting and fiber-initial vertex results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2125) for HTT 2.4.4.8 and parts of 2.4.4.9. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Kan replacement | Reconciled the [Ex∞ functor with the Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book examples and tests | Moved 97 mathematical examples into [narrow-import modules](https://github.com/higher-category-formalization/higher-topos-theory/pull/332), passed the full warnings-fatal build, and [mounted the revision in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2121). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book examples and tests | Moved 97 mathematical examples into [narrow-import modules](https://github.com/higher-category-formalization/higher-topos-theory/pull/332) and [mounted the follow-up extraction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2129), keeping five public-root checks in the default build. | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski section spaces | Drafted [right- and Kan-fibration results for section-space postcomposition](https://github.com/higher-category-formalization/lean-formalizations/pull/779). | [Keima](https://github.com/Yonoha) |
 | HTT coherent realization | Drafted [the comparison between native coherent realization and enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315). | [Keima](https://github.com/Yonoha) |
 
