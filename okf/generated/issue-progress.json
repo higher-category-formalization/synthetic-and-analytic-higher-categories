@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T12:52:06+00:00",
+  "as_of": "2026-12-17T13:54:10+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -19,7 +19,7 @@
     "lean": {
       "ready": 2,
       "claimed": 3,
-      "in-review": 5,
+      "in-review": 7,
       "blocked": 9,
       "day": 101,
       "week": 1067
@@ -34,8 +34,8 @@
     },
     "blueprint": {
       "ready": 1,
-      "claimed": 1,
-      "in-review": 8,
+      "claimed": 0,
+      "in-review": 9,
       "blocked": 5,
       "day": 2,
       "week": 42
@@ -45,18 +45,18 @@
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 6,
-      "week": 12
+      "day": 7,
+      "week": 13
     }
   },
   "projects": {
     "29": {
       "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
       "ready": [],
-      "claimed": [
+      "claimed": [],
+      "in-review": [
         1884
       ],
-      "in-review": [],
       "blocked": [
         1890
       ],
@@ -102,12 +102,11 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
       "ready": [],
-      "claimed": [
-        1884
-      ],
+      "claimed": [],
       "in-review": [
         1795,
-        1834
+        1834,
+        1884
       ],
       "blocked": [
         696,
@@ -148,7 +147,9 @@
         2068,
         2085,
         2086,
-        2088
+        2088,
+        2089,
+        2090
       ],
       "blocked": [
         725,
@@ -178,11 +179,10 @@
         1937,
         2011
       ],
-      "claimed": [
-        1884
-      ],
+      "claimed": [],
       "in-review": [
         1732,
+        1884,
         1936,
         1996,
         1997,
