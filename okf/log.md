@@ -1732,3 +1732,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-18 — Isolate the remaining HTT mathematical examples
 
 - Mounted Book `e4a2c5b` ([#337](https://github.com/higher-category-formalization/higher-topos-theory/pull/337)). The default build now checks 44 more witness modules with individual imports. Five tests still import the Book root for the axiom audit, public names, proof dependencies and join API checks.
+
+## 2026-12-18 — Separate mathematical witnesses from individual import checks
+
+- Mounted Book `347c54c` ([#340](https://github.com/higher-category-formalization/higher-topos-theory/pull/340)). The audit of 123 individual-import tests moved 13 files in full and split or consolidated 34 more. The default build covers 177 example modules and 115 Lean test modules, including five public-root checks.
