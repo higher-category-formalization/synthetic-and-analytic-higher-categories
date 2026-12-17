@@ -29,7 +29,6 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 | `lean-formalizations` | `external/lean-formalizations` *(live, Public)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories, Complete Segal Spaces, model comparisons | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
 | `rzk-lean-core` | `external/rzk-lean-core` *(live, Public)* | [Standalone Rzk compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) + universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** |
 | `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(live, Public)* | Full-book formalization of Lurie's *Higher Topos Theory* (IAS April 9, 2017 edition, Ch. 1–7 & App. A, 1,730-item ledger) | Lean 4 (`v4.36.0`) + Mathlib | Book-level formalization repo |
-| `hcf-status-service` *(infra)* | *(standalone service; not a proof submodule)* | Live Cloudflare Workers + Durable Object status & atomic lease service (`https://hcf-status-service.evenstar.workers.dev`) | TypeScript / Wrangler | N/A (Infra) |
 
 ### Dependency Direction (`Foundational Formalizations → Book Repos`)
 
