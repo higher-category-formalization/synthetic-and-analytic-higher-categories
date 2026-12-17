@@ -116,11 +116,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 18, 2026 at 02:30 JST*
+*Updated Dec 18, 2026 at 04:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed the [progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and added [advisory claim expiry notices and short review records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2093). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | Merged 13 reviewed Book and Shared PRs and [mounted both revisions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2112), bringing the Lean HTT ledger to 223 covered entries. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Kan replacement | Reconciled the [Ex∞ functor with the Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book tests | Cached the [test build and automated the axiom audit](https://github.com/higher-category-formalization/higher-topos-theory/pull/302) in the Book, then [mounted the change in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2018). | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski section spaces | Drafted [right- and Kan-fibration results for section-space postcomposition](https://github.com/higher-category-formalization/lean-formalizations/pull/779). | [Keima](https://github.com/Yonoha) |
