@@ -117,17 +117,17 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 17, 2026 at 08:33 JST*
+*Updated Dec 17, 2026 at 09:35 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Updated the work queues in the [progress dashboard](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Refreshed the [progress dashboard queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) after the latest Book, Shared Lean and Rzk Core pin updates and documented the [comment-based claim workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1899) for read-only contributors. | [Ryoji](https://github.com/kotonagusi) |
 | HTT necklace comparison | Prepared the [mount of four Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1931), including a last-vertex weak equivalence and a Grothendieck-construction lemma. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book tests | Cached the [test build and automated the axiom audit](https://github.com/higher-category-formalization/higher-topos-theory/pull/302) in the Book, then [mounted the change in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2018). | [Ryoji](https://github.com/kotonagusi) |
 | Source and model audits | Clarified [cofinality quantifiers and the remaining comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1928). | [Keima](https://github.com/Yonoha) |
 | Directed type theory | Published the [paper-level Stage 4b reading edition for ∞-operads](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) in the child repository and compared [relative fibers of countable extension towers](https://github.com/higher-category-formalization/lean-formalizations/pull/713) in Lean. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | Prescribed adjunction representatives | Aligned the blueprint with [Kan subspaces for individual eligible unit and counit representatives](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1926); coherent witness fibers remain open. | [Keima](https://github.com/Yonoha) |
-| Right-fibration transport and Kan base change | [Detected trivial initial evaluation on a fixed edge](https://github.com/higher-category-formalization/lean-formalizations/pull/707) and [proved ordinary Kan anodyne preservation under pullback along a Kan fibration](https://github.com/higher-category-formalization/lean-formalizations/pull/708). | [Keima](https://github.com/Yonoha) |
+| Right-fibration transport and Kan base change | [Proved ordinary Kan anodyne preservation under pullback along a Kan fibration](https://github.com/higher-category-formalization/lean-formalizations/pull/708). | [Keima](https://github.com/Yonoha) |
 | Limits in the native ∞-cosmos | [Proved preservation of specified limiting cones](https://github.com/higher-category-formalization/lean-formalizations/pull/704) by cosmological functors. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
