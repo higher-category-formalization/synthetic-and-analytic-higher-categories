@@ -1724,3 +1724,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-18 — Separate HTT examples from public import checks
 
 - Mounted Book `8e4bed6`. The default build checks 97 mathematical examples with individual imports and keeps public name and proof dependency checks in the test suite. [Book #332](https://github.com/higher-category-formalization/higher-topos-theory/pull/332) · [#2113](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2113)
+
+## 2026-12-18 — Cartesian boundary lifting and fiber-initial vertices
+
+- Mounted Book `704a222` ([#331](https://github.com/higher-category-formalization/higher-topos-theory/pull/331), [#333](https://github.com/higher-category-formalization/higher-topos-theory/pull/333), [#334](https://github.com/higher-category-formalization/higher-topos-theory/pull/334)). Lemma 2.4.4.8 gives Cartesian boundary lifts. For 2.4.4.9 the Book constructs the fiber-initial subcomplex, handles degree zero and positive boundary restriction, and transfers fiber initiality between initial sections. Existence and initiality of a fiberwise-initial section remain open.

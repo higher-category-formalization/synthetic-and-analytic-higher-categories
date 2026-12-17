@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 582,
-      "lean_decl_count": 8246,
+      "lean_file_count": 589,
+      "lean_decl_count": 8288,
       "rzk_files": [],
       "lean_files": [
         {
@@ -388,6 +388,18 @@
         {
           "path": "external/higher-topos-theory/Examples/FatUndercategoryFibres.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/FiberInitialSubcomplex.lean",
+          "decls": [
+            "A",
+            "B",
+            "p",
+            "x₀",
+            "x₁",
+            "initial_iff",
+            "x₀_mem"
+          ]
         },
         {
           "path": "external/higher-topos-theory/Examples/Filtered.lean",
@@ -3609,6 +3621,15 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianBoundaryLifting.lean",
+          "decls": [
+            "isInitial_map_iso",
+            "isInitial_firstStdSimplexVertex",
+            "IsCartesianFibration.hasLift_boundary_of_isInitial_strictFiber",
+            "IsCartesianFibration.hasLift_boundary_of_isHInitial_strictFiber"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianCriterionCounterexample.lean",
           "decls": [
             "stronglyCartesian_iff_greatest",
@@ -4324,6 +4345,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FiberInitialSubcomplex.lean",
+          "decls": [
+            "IsFiberInitial",
+            "isFiberInitial_iff",
+            "fiberInitialSubcomplex",
+            "mem_fiberInitialSubcomplex_zero",
+            "fiberInitialProjection",
+            "exists_fiberInitialVertex_over",
+            "hasLiftingProperty_boundary_zero_fiberInitialProjection",
+            "exists_fiberInitialBoundaryLift_of_ambient"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FinalVertexSubcategory.lean",
           "decls": [
             "stronglyFinal",
@@ -4571,6 +4605,7 @@
             "iso_inv_app_eq",
             "isInitial_of_invStruct",
             "exists_edge_invStruct_of_isInitial",
+            "isInitial_app_iff_of_isInitial",
             "isInfinityColimit_postcomp_of_isInfinityColimit",
             "isInfinityColimit_iff_isInfinityColimit_postcomp",
             "isColimitDiagram_iff_isColimitDiagram_comp_projection"
@@ -4662,6 +4697,15 @@
             "not_quasicategory",
             "nonempty_iso",
             "exists_not_quasicategory_iso_isFinal_not_isFinal"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/InitialSectionEvaluation.lean",
+          "decls": [
+            "strictFiberSectionEvaluation",
+            "comp_strictFiberSectionEvaluation_fst",
+            "strictFiberSectionEvaluation_snd",
+            "isInitial_strictFiberSectionEvaluation_iff"
           ]
         },
         {
@@ -9986,6 +10030,17 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/CartesianBoundaryLifting.lean",
+          "decls": [
+            "edge",
+            "edgeSquare",
+            "reverseBoundary",
+            "toPoint",
+            "reverseSquare",
+            "reverseSquare_noLift"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/tests/CartesianCriterionCounterexample.lean",
           "decls": [
             "F"
@@ -10308,6 +10363,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/FiberInitialSubcomplexImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/FilteredBoundaryHornsImports.lean",
           "decls": [
             "rightCone_boundary_nerve_fin_two"
@@ -10450,6 +10509,23 @@
         {
           "path": "external/higher-topos-theory/tests/InitialObjectDualityImports.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/InitialSectionEvaluation.lean",
+          "decls": [
+            "A",
+            "X",
+            "p",
+            "Sections",
+            "s",
+            "v",
+            "pCartesian",
+            "point",
+            "initial",
+            "evaluated",
+            "evaluated_second",
+            "initial_in_fiber"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/InitialSimplexUndercategoryImports.lean",
