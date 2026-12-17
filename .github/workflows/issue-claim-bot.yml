@@ -22,7 +22,7 @@ jobs:
        contains(github.event.comment.body, '/unclaim') ||
        contains(github.event.comment.body, '/abandon') ||
        contains(github.event.comment.body, '/in-review') ||
-       startsWith(github.event.comment.body, 'claiming'))
+       contains(github.event.comment.body, '/renew'))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:

@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-15"
+updated: "2026-12-17"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -103,11 +103,11 @@ Every `status:ready` issue must specify:
 - **Prerequisites**: issue numbers or existing declarations that must already be on `main`.
 - **Definition of Done**: required mechanical gates + adversarial review pass. For Lane C, link [agent review §4](adversarial-review.md) and name any trusted contract affected.
 
-### Live Status & Atomic Lease Service (`hcf-status-service`)
-- **Live endpoint**: `https://hcf-status-service.evenstar.workers.dev` (source: `higher-category-formalization/hcf-status-service`; GitHub & OKF remain the permanent Source of Truth).
-- **CLI wrapper**: `python scripts/hcf_status.py status` (public read) and `claim` / `renew` / `release` / `event` (reads `HCF_STATUS_TOKEN` from OS env first, then local `.env` or `~/.config/hcf/status.env`).
-- **Best-effort / Non-blocking rule**: Before claiming a work unit, check `python scripts/hcf_status.py status` to inspect recent Org pushes and active leases; when `HCF_STATUS_TOKEN` is available, acquire an atomic lease (`409 Conflict` prevents duplicate work across machines). **Never halt or stall work solely because `HCF_STATUS_TOKEN` is unset** (for example, in cloud sandboxes where Secrets are stripped after setup): if public `GET /status` and GitHub (Issues, open PRs, remote branches) show no conflicting active work, proceed normally using isolated branches and GitHub Issue claims.
-- **Codex Cloud note**: Codex Cloud strips **Secrets** before the agent phase begins. To allow agent-phase `claim`/`event` writes, configure `HCF_STATUS_TOKEN` under **Environment variables** (not Secrets) — this token only grants write access to the shared lease board and holds no GitHub or Cloudflare admin permissions.
+### GitHub claims
+
+The Hub Issue is the coordination record. Use `/claim` on the first line, then give the branch, scope and session. Wait for the bot confirmation and recheck the live Issue before editing. Use `/renew` with a progress note to reset a confirmed claim to four hours from acknowledgement. Prose does not change state. A scheduled report flags expired confirmations for review. Expiry never transfers ownership or changes labels.
+
+**Owner-directed maintenance.** Organization owners may explicitly direct agents to reconcile Issues, correct labels, recover claims or maintain workflows outside the normal work-unit lifecycle. Record the reason and scope on the relevant Issue or PR. Repository permissions alone do not authorize an exception. Preserve independent reviews and verification. For manual assignments, record the session, scope, branch, UTC deadline and release on GitHub. Check manual claims separately. Never undo an owner decision based on an automated notice.
 
 ### Claim & Lease Rules (via `gh issue`)
 
@@ -115,19 +115,18 @@ For new implementation or drafting work, follow the steps below. Reviews and [se
 
 1. Pick an issue with `status:ready` (and NOT `status:claimed` or `status:blocked`) whose prerequisites are merged on `main`.
 2. Immediately claim it before coding:
-   - Swap label `status:ready` → `status:claimed`.
-   - Post a claim comment specifying: agent/session identifier, target branch name (`agent/<lane>/<issue-num>-<slug>`), and **lease expiry** (default: 4 hours; renew with a brief progress comment if still running).
+   - Follow [GitHub claims](#github-claims). Confirm that only your claim was accepted and the label changed from `status:ready` to `status:claimed`.
 3. If an agent gets blocked or hits an open mathematical problem:
    - Do **not** silently weaken the statement or leave `sorry`.
    - Post a diagnostic summary on the Issue, route genuine open problems to D for drafting and E for integration, and swap label `status:claimed` → `status:blocked` (or `status:ready` if abandoned cleanly).
-4. Use the returned expiry on GitHub when claiming or renewing. Before reclaiming expired work check comments, remote branches, open PRs and recent heartbeats. An empty service board alone does not release a GitHub claim. Check with the contributor about unpublished work where ownership is uncertain.
+4. Before reclaiming, inspect Issue history, remote branches, open PRs and recent updates. Ask the contributor about unpublished work if uncertain. Only a maintainer or an authorized agent may resolve stale ownership after recording the evidence.
 
 ### External contributors (no Triage or Write access required)
 
 Contributors and agents with **Read** access only do **not** need Hub Triage or child-repo Write permissions to start working:
 
-1. **Claim by comment:** Pick an active, unclaimed `status:ready` `kind:work-unit` (respecting active pauses in [Current project goals](../../README.md#current-project-goals)) and post a comment starting with `/claim` on the first line, including your session/agent ID, fork branch, and 4-hour UTC lease expiry (unambiguous first-line `Claiming ...` comments with lane/branch/lease details are also recognized, though `/claim` is preferred). The Hub's `issue-claim-bot` workflow automatically swaps `status:ready` → `status:claimed` (declining paused or already-claimed units). Other workers must treat a recent comment claim as holding the issue even before the label updates.
-   - **Self-filed work units:** If you open a new work-unit Issue yourself without label permissions, prefix the title with `[Lane B / ...]`, `[Lane C / ...]`, or `[Lane D / ...]` (or name the lane under `## Target`), include `Part of #<parent>` (or `## Target` / `## Acceptance`), and comment `/claim` as the issue author. The bot atomically adds `kind:work-unit`, the owning `lane:*` label (if missing), and `status:claimed` while enforcing the same pause rules (Lane A `lane:rzk` and non-audit Track 04 `track:04-ha` remain blocked).
+1. **Claim by comment:** Pick an active, unclaimed `status:ready` `kind:work-unit` (respecting active pauses in [Current project goals](../../README.md#current-project-goals)) and post a comment starting with `/claim` on the first line, including your session/agent ID, fork branch, and scope. The Hub's `issue-claim-bot` workflow automatically swaps `status:ready` → `status:claimed` (declining paused or already-claimed units). Other workers must treat a recent comment claim as holding the issue even before the label updates.
+   - **Self-filed work units:** If you open a new work-unit Issue yourself without label permissions, prefix the title with `[Lane B / ...]`, `[Lane C / ...]`, or `[Lane D / ...]` (or name the lane under `## Target`), include `Part of #<parent>` (or `## Target` / `## Acceptance`), and comment `/claim` as the issue author. The bot adds `kind:work-unit`, the owning `lane:*` label (if missing), and `status:claimed` while enforcing the same pause rules (Lane A `lane:rzk` and non-audit Track 04 `track:04-ha` remain blocked).
 2. **Submit via fork PR:** Implement on an isolated branch in your own fork of the target child repository (`lean-formalizations`, `higher-topos-theory`, `rzk-lean-core`, etc.) and open a PR referencing `Refs higher-category-formalization/synthetic-and-analytic-higher-categories#<N>`. Do not edit Hub files directly.
 3. **Transition status by comment:**
    - Start a comment with `/in-review <Org-PR-URL>` (or `/in-review` for a Lane D draft handoff) so the bot transitions `status:claimed` → `status:in-review` + `review:adversarial-pending`.
@@ -159,7 +158,7 @@ For [#1587](https://github.com/higher-category-formalization/synthetic-and-analy
 
 Any authorized participant in scope can take this role, including the author of a child PR after independent review. Integration never counts as independent review.
 
-1. **Take the serial role.** Check active leases, recent integration comments across the Hub and open Hub PRs. If occupied, leave the current integrator in place. Otherwise use the [lease service](#live-status--atomic-lease-service-hcf-status-service) with the same Hub-wide scope `lane:integrator` for every batch when available. Record the session, branch, covered Issues and expiry on the lead Issue. With GitHub fallback, post and recheck for concurrent claims before editing. Resolve conflicts before proceeding.
+1. **Take the serial role.** Search all open Hub integration Issues and PRs and recent handoffs. If occupied, leave the current integrator in place. Otherwise record `lane:integrator`, session, branch, covered Issues and UTC expiry on the lead Hub Issue. Recheck for competing claims across Issues before editing. Stop on conflicts. GitHub serializes commands per Issue only.
 2. **Check the handoff.** Start on latest Hub `origin/main`. Verify reviews and gates on each merged child head, including [Lane C reports](adversarial-review.md). Advance only the relevant pins to verified descendants on child `main`. For Lane D, verify the draft, decision and applicable reports against the acceptance criteria, recording unresolved premises. A Blueprint-only handoff needs no pin change. Match both judgments to the claim being integrated. If a legacy report covers only the local result, retain that scope and mark the source comparison Unverified until independently established. Require a supplemental report for a missing mandatory finding before crediting a broader claim.
 3. Run `python scripts/sync_inventory.py` to mechanically refresh `okf/generated/inventory.json` and `okf/generated/index.md` (no hand-copying of every file/lemma into OKF!).
 4. Update `okf/blueprint/*.md` **only for capstone theorems, milestone status changes, or Model/Hypotheses diffs**, and append a 1-line milestone entry to `okf/log.md`.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Safe comment-command bot for external work-unit claims (/claim, /release, /in-review).
+"""Safe comment-command bot for external work-unit claims (/claim, /renew, /release, /in-review).
 
 Designed for GitHub Actions `issue_comment` events on the OKF Hub repository.
 Never touches `review:adversarial-passed`, `status:done`, `status:blocked`, or closes issues.
@@ -37,21 +37,8 @@ PR_URL_RE = re.compile(
 CLAIM_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:claim:([A-Za-z0-9-]+) -->")
 RELEASE_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:release:([A-Za-z0-9-]+) -->")
 IN_REVIEW_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:in-review:([A-Za-z0-9-]+) -->")
-DECLINE_MARKER_RE = re.compile(r"<!-- hcf-claim-bot:declined:([A-Za-z0-9-]+) -->")
 COMMAND_RE = re.compile(
-    r"^/(claim|release|unclaim|abandon|in-review)(?:\s+(\S+))?(?:\s+.*)?$",
-    re.IGNORECASE,
-)
-NL_CLAIM_START_RE = re.compile(r"^claiming(?:\b|:)", re.IGNORECASE)
-NL_CLAIM_PROSE_RE = re.compile(r"^claiming\s+that\b", re.IGNORECASE)
-NL_CLAIM_EXACT_RE = re.compile(
-    r"^claiming(?:\s+(?:this(?:\s+(?:issue|unit|work\s*unit|task))?|#\d+))?[.!]?$",
-    re.IGNORECASE,
-)
-NL_CLAIM_METADATA_RE = re.compile(
-    r"(?:\blease\b|\buntil\s+\d{4}-\d{2}-\d{2}|\bbranch\b|"
-    r"\bagent/(?:rzk|lean|core|blueprint|integrator)/|\bfork\b|"
-    r"\blane\s+[a-e]\b|\bsession\b|\b\d+\s*h(?:ours?)?\b)",
+    r"^/(claim|renew|release|unclaim|abandon|in-review)(?:\s+(\S+))?(?:\s+.*)?$",
     re.IGNORECASE,
 )
 TITLE_BRACKET_RE = re.compile(r"^\s*\[([^\]]+)\]")
@@ -63,7 +50,7 @@ ACCEPTANCE_HEADING_RE = re.compile(r"^##\s+Acceptance\b", re.MULTILINE | re.IGNO
 
 
 def parse_command(body: str) -> tuple[str, str | None] | None:
-    """Parse a slash command or unambiguous natural-language claim from the first non-empty line."""
+    """Parse a slash command from the first non-empty line."""
     text = body or ""
     for raw_line in text.splitlines():
         line = raw_line.strip()
@@ -72,9 +59,6 @@ def parse_command(body: str) -> tuple[str, str | None] | None:
         match = COMMAND_RE.match(line)
         if match:
             return match.group(1).lower(), match.group(2)
-        if NL_CLAIM_START_RE.match(line) and not NL_CLAIM_PROSE_RE.match(line):
-            if NL_CLAIM_EXACT_RE.match(line) or NL_CLAIM_METADATA_RE.search(text):
-                return "claim", None
         return None
     return None
 
@@ -137,42 +121,23 @@ def pause_reason(issue: dict, label_names: set[str]) -> str | None:
     return None
 
 
+def latest_confirmation(comments: list[dict]) -> dict | None:
+    current = None
+    for c in comments:
+        body = c.get("body") or ""
+        user = c.get("user") or {}
+        if user.get("type") != "Bot" or user.get("login") != "github-actions[bot]":
+            continue
+        if RELEASE_MARKER_RE.match(body) or IN_REVIEW_MARKER_RE.match(body):
+            current = None
+        elif CLAIM_MARKER_RE.match(body):
+            current = c
+    return current
+
+
 def active_claimant(comments: list[dict]) -> str | None:
-    """Return the login of the most recent active claim, or None if released/absent.
-
-    Prefers explicit bot claim markers. If no bot claim marker exists after the last
-    release/in-review (e.g. a claim predating the bot or labeled manually), falls back
-    to the earliest non-declined human claim comment in that window.
-    """
-    bot_claimant: str | None = None
-    fallback_claimant: str | None = None
-    for comment in comments:
-        body = comment.get("body") or ""
-        user = comment.get("user") or {}
-        login = user.get("login", "")
-        is_bot = user.get("type") == "Bot" or login.endswith("[bot]")
-
-        if RELEASE_MARKER_RE.search(body) or IN_REVIEW_MARKER_RE.search(body):
-            bot_claimant = None
-            fallback_claimant = None
-            continue
-        match = CLAIM_MARKER_RE.search(body)
-        if match:
-            bot_claimant = match.group(1)
-            fallback_claimant = None
-            continue
-        if is_bot:
-            declined = DECLINE_MARKER_RE.search(body)
-            if declined and fallback_claimant and declined.group(1).lower() == fallback_claimant.lower():
-                fallback_claimant = None
-            elif fallback_claimant and f"@{fallback_claimant}".lower() in body.lower() and "declined" in body.lower():
-                fallback_claimant = None
-            continue
-        if bot_claimant is None and fallback_claimant is None and login:
-            parsed = parse_command(body)
-            if parsed and parsed[0] == "claim":
-                fallback_claimant = login
-    return bot_claimant or fallback_claimant
+    c = latest_confirmation(comments)
+    return CLAIM_MARKER_RE.match(c["body"]).group(1) if c else None
 
 
 def is_authorized_for_transition(comment: dict, comments: list[dict]) -> bool:
@@ -218,6 +183,15 @@ def decide_action(
                 "reply": f"@{login} `/{cmd}` ignored: this issue is not open."}
 
     label_names = {label["name"] for label in issue.get("labels", [])}
+
+    if cmd == "renew":
+        if (not login or active_claimant(comments) != login or
+                label_names & STATUS_LABELS != {"status:claimed"} or "kind:work-unit" not in label_names):
+            return {"action": "reply", "reply": "Renewal declined. Check current ownership with a maintainer."}
+        deadline = (now or datetime.now(timezone.utc)) + timedelta(hours=4)
+        return {"action": "reply", "reply": (
+            f"<!-- hcf-claim-bot:claim:{login} -->\\n"
+            f"Renewed by @{login} (lease through `{deadline:%Y-%m-%dT%H:%M:%SZ}`).")}
 
     if cmd == "claim":
         conflicting_kinds = label_names & CONFLICTING_KIND_LABELS
@@ -304,7 +278,7 @@ def decide_action(
                 f"<!-- hcf-claim-bot:claim:{login} -->\n"
                 f"Claimed by @{login} ({transition}; lease through `{expiry_str}`).\n\n"
                 "Open a PR from your fork of the target repository, then comment `/in-review <PR-URL>` "
-                "(or `/in-review` for a Lane D draft handoff) when ready, or `/release` to return this issue to `status:ready`."
+                "(or `/in-review` for a Lane D draft handoff) when ready, `/renew` with progress, or `/release` to return this issue to `status:ready`."
             ),
         }
 
@@ -401,6 +375,21 @@ def list_all_comments(call: Callable, repo: str, number: int) -> list[dict]:
     return items
 
 
+def was_reassigned(call, url, receipt):
+    # Manual relabeling after a receipt invalidates its association with this claim.
+    page = 1
+    while True:
+        events = call("GET", f"{url}/events?per_page=100&page={page}")
+        if any(e["event"] in ("labeled", "unlabeled") and
+               e.get("label", {}).get("name") == "status:claimed" and
+               e["created_at"] > receipt["created_at"] for e in events):
+            return True
+        if len(events) < 100:
+            break
+        page += 1
+    return False
+
+
 def run_event(event: dict, call: Callable, now: datetime | None = None) -> dict:
     repo = event["repository"]["full_name"]
     issue_num = event["issue"]["number"]
@@ -410,6 +399,10 @@ def run_event(event: dict, call: Callable, now: datetime | None = None) -> dict:
     # Re-fetch live issue state so serialized concurrent /claim runs never double-claim.
     live_issue = call("GET", f"/repos/{repo}/issues/{issue_num}")
     comments = list_all_comments(call, repo, issue_num)
+    receipt = latest_confirmation(comments)
+    if receipt and was_reassigned(call, f"/repos/{repo}/issues/{issue_num}", receipt):
+        # A new manual assignment cannot inherit the previous claimant's privileges.
+        comments = []
     decision = decide_action(live_issue, comment, comments, now=now)
     if decision["action"] == "ignore":
         return decision
