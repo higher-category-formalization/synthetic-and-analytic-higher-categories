@@ -137,7 +137,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["530"]["ready"], [1100])
         self.assertEqual(snap["projects"]["31"]["ready"], [])
         self.assertEqual(snap["lanes"]["core"]["ready"], 3)
-        self.assertIn("Standalone Rzk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
+        self.assertIn("Standalone mRsk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
 
     def test_language_design_appears_in_both_queues_while_parser_is_blocked(self):
         design = dict(unit(1100, "blueprint", "Binding"), body="Part of #1090 · #530")

@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 615,
-      "lean_decl_count": 8355,
+      "lean_file_count": 619,
+      "lean_decl_count": 8387,
       "rzk_files": [],
       "lean_files": [
         {
@@ -48,7 +48,11 @@
             "edgeOneZero",
             "not_isCartesianEdge_edgeOneZero",
             "vertexZero",
-            "not_isBifibration_vertexZero"
+            "not_isBifibration_vertexZero",
+            "reversedEdge",
+            "reversedEdge_snd",
+            "pointOpTerminal",
+            "reversedEdge_target"
           ]
         },
         {
@@ -1017,6 +1021,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/JoyalFibrationCriterion.lean",
+          "decls": [
+            "I",
+            "A",
+            "P",
+            "sourcePoint",
+            "forward"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/KappaClosed.lean",
           "decls": [
             "extendIntoCoherentIso",
@@ -1484,6 +1498,18 @@
             "gc_top",
             "topInclusion",
             "isWeaklyContractible_nerve_structuredArrow"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/OuterHornCategoricalEquivalence.lean",
+          "decls": [
+            "p",
+            "invEdge",
+            "targetTriangle",
+            "h₀",
+            "f₀",
+            "triangle_base",
+            "initial_edge"
           ]
         },
         {
@@ -4369,6 +4395,23 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/BifibrationOpposite.lean",
+          "decls": [
+            "bifibrationOpBaseIso",
+            "bifibrationOp",
+            "bifibrationOp_fst",
+            "bifibrationOp_snd",
+            "initialEdge_op",
+            "finalEdge_op",
+            "isDegenerateEdge_op_iff",
+            "forall_hasLift_op_iff",
+            "initialDegenerate_op",
+            "finalDegenerate_op",
+            "opHornIsoAt",
+            "isBifibration_iff_bifibrationOp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/Bifibrations.lean",
           "decls": [
             "stdSimplexInitialEdge",
@@ -5599,7 +5642,8 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/JoyalFibrancy.lean",
           "decls": [
             "quasicategory_iff_lifts_mono_categoricalEquivalence",
-            "SimplicialMap.IsCategoricalEquivalence.exists_retraction"
+            "SimplicialMap.IsCategoricalEquivalence.exists_retraction",
+            "lifts_mono_categoricalEquivalence_iff_innerFibration_and_liftsEquivalenceEdges"
           ]
         },
         {
@@ -6536,6 +6580,14 @@
             "fibration_iff_isLeftFibration_and_isRightFibration",
             "anodyneExtensions_eq_saturation_oneSidedAnodyne",
             "anodyneExtensions_pushoutProduct"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OuterHornCategoricalEquivalence.lean",
+          "decls": [
+            "_root_.HigherToposTheory.firstOuterHornBaseBoundary",
+            "_root_.HigherToposTheory.firstOuterHornBaseBoundary_ι",
+            "_root_.HigherToposTheory.exists_firstOuterHornExtension_of_categoricalEquivalence"
           ]
         },
         {
@@ -11317,8 +11369,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 787,
-      "lean_decl_count": 7600,
+      "lean_file_count": 789,
+      "lean_decl_count": 7607,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15510,6 +15562,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceOpposite.lean",
+          "decls": [
+            "categoricalEquivalences_op_of_quasicategory",
+            "categoricalEquivalences_op",
+            "categoricalEquivalences_op_iff"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalEquivalenceSequential.lean",
           "decls": [
             "nextHom",
@@ -17908,6 +17968,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceRestrictionIsomorphisms.lean",
+          "decls": [
+            "evaluation_precomposition",
+            "reflectsIsomorphisms_mapHomotopyCategory_pre_of_surjective_vertices",
+            "reflectsIsomorphisms_mapHomotopyCategory_boundary_pre"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FunctionSpaceVertices.lean",
           "decls": [
             "functionSpaceVertexEquiv",
@@ -18049,6 +18117,7 @@
             "lowerEndpoint_ι",
             "whiskerLeft_lowerEndpoint",
             "standardCylinderInitialPrism",
+            "existsUnique_standardCylinderInitialPrism_desc",
             "exists_initialPrismLift_of_rightFibrations",
             "hasLiftingProperty_boundaryZero_of_nonempty_fibers"
           ]
