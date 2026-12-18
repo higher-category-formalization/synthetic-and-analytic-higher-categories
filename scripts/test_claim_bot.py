@@ -133,10 +133,7 @@ class ClaimBotTest(unittest.TestCase):
             login="Dharmavati213",
         )
         res = bot.decide_action(issue, nl_comment, [], now=NOW)
-        self.assertEqual(res["action"], "mutate")
-        self.assertEqual(res["remove"], ["status:ready"])
-        self.assertEqual(res["add"], ["status:claimed"])
-        self.assertIn("<!-- hcf-claim-bot:claim:Dharmavati213 -->", res["reply"])
+        self.assertEqual(res["action"], "ignore")
 
         res_upper = bot.decide_action(issue, make_comment("\n  /CLAIM\nLease 4h"), [], now=NOW)
         self.assertEqual(res_upper["action"], "mutate")
@@ -151,7 +148,7 @@ class ClaimBotTest(unittest.TestCase):
             body="Part of #1871\n\n## Target\nLane B · higher-topos-theory\n\n## Acceptance\nChecks.",
         )
         comment = make_comment(
-            "Claiming for Lane B (HTT Book) until 2026-12-17T15:00Z. Branch agent/lean/1929-square on the fork.",
+            "/claim Branch agent/lean/1929-square on the fork.",
             login="Dharmavati213",
         )
         res = bot.decide_action(issue, comment, [], now=NOW)
@@ -218,11 +215,11 @@ class ClaimBotTest(unittest.TestCase):
         self.assertEqual(res_d["action"], "mutate")
         self.assertEqual(res_d["add"], ["kind:work-unit", "lane:blueprint", "status:claimed"])
 
-    def test_retroactive_manual_claim_allows_original_claimant_in_review_but_blocks_stranger(self):
+    def test_manual_claim_requires_maintainer_without_confirmation(self):
         issue = make_issue(["kind:work-unit", "lane:lean", "status:claimed"], number=1929, author="Dharmavati213")
         history = [
             make_comment(
-                "Claiming for Lane B (HTT Book) until 2026-12-17T15:00Z. Branch agent/lean/1929-square on the fork.",
+                "/claim Branch agent/lean/1929-square on the fork.",
                 login="Dharmavati213",
             ),
         ]
@@ -235,9 +232,7 @@ class ClaimBotTest(unittest.TestCase):
             history,
             now=NOW,
         )
-        self.assertEqual(ok["action"], "mutate")
-        self.assertEqual(ok["add"], ["status:in-review", "review:adversarial-pending"])
-
+        self.assertEqual(ok["action"], "reply")
         denied = bot.decide_action(issue, make_comment("/release", login="stranger"), history, now=NOW)
         self.assertEqual(denied["action"], "reply")
         self.assertEqual(denied["add"], [])

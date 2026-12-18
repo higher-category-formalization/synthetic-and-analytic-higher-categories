@@ -8,12 +8,21 @@ tags:
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-15"
+updated: "2026-12-17"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
 
 Every PR in Lanes A, B and C needs independent adversarial review. Try to refute the mathematical claim and to find a caller who meets the source hypotheses but cannot use the result. Review the exact revision. A Lane D comparison or a change promoting a mathematical claim in the Hub also needs independent evidence for that claim. Routine pin updates can reuse the corresponding reports.
+
+Record each required independent verdict on the Hub work unit, even when the detailed report lives elsewhere. Use one short comment per reviewer. Include the exact revision, the two judgments and the first unresolved premise. Link detailed evidence where required. Preserve all lane-specific reports, roles and escalation rules. Recheck after a push. A partial result cannot close the general claim.
+
+```text
+PR or deliverable URL | full head SHA | reviewer/session and role
+Local correctness: PASS / FAIL / UNVERIFIED
+Source applicability: PASS / PARTIAL / FAIL / UNVERIFIED / N/A (explain)
+Scope, remaining premise or action, evidence link:
+```
 
 ## 1. Independence Requirements
 
