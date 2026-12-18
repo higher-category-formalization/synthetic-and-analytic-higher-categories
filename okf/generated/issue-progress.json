@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T13:54:01+00:00",
+  "as_of": "2026-12-18T14:54:20+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -19,26 +19,26 @@
     "lean": {
       "ready": 0,
       "claimed": 8,
-      "in-review": 44,
+      "in-review": 49,
       "blocked": 14,
       "day": 57,
-      "week": 681
+      "week": 666
     },
     "core": {
-      "ready": 3,
+      "ready": 2,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 2,
       "blocked": 53,
       "day": 0,
       "week": 166
     },
     "blueprint": {
-      "ready": 3,
+      "ready": 4,
       "claimed": 0,
       "in-review": 9,
-      "blocked": 5,
+      "blocked": 4,
       "day": 0,
-      "week": 38
+      "week": 37
     },
     "integrator": {
       "ready": 0,
@@ -75,12 +75,12 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        2175,
-        2176
+        2175
       ],
       "claimed": [],
       "in-review": [
-        1795
+        1795,
+        2176
       ],
       "blocked": [
         696,
@@ -107,14 +107,13 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        2176
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [
         1795,
         1834,
-        1884
+        1884,
+        2176
       ],
       "blocked": [
         696,
@@ -150,7 +149,7 @@
         1807,
         2051,
         2054,
-        2237
+        2242
       ],
       "in-review": [
         1936,
@@ -198,7 +197,12 @@
         2233,
         2234,
         2235,
-        2236
+        2236,
+        2237,
+        2238,
+        2239,
+        2240,
+        2241
       ],
       "blocked": [
         725,
@@ -217,6 +221,7 @@
     "1090": {
       "progress": "0/5 acceptance criteria checked · 12/14 child boxes checked",
       "ready": [
+        1993,
         2175,
         2177,
         2178
@@ -225,7 +230,6 @@
       "in-review": [],
       "blocked": [
         1799,
-        1993,
         2179,
         2183,
         2185
