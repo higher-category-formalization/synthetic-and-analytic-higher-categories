@@ -13,7 +13,9 @@ See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or
 
 **[mRsk · project policy and roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982)**
 
-mRsk (from Japanese *murasaki*) is a variant of Rzk that replaces its single universe with a hierarchy of universes. We aim to keep [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation) while making each proof independently checkable in Lean. The compiler is designed to translate each declaration into an explicit derivation in C1, the directed type theory we use to specify the rules of mRsk.
+mRsk (from Japanese *murasaki*) is a variant of Rzk designed for synthetic higher category theory. It replaces Rzk’s single universe with a hierarchy of universes and distinguishes flat and directed contexts, with explicit rules for moving between them. It also adds fixed and moving marks to extension types. For a family of arrows, the fixed check tests each arrow separately. The moving check also tests edges along which the parameter varies.
+
+We aim to keep [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation). The compiler is designed to translate each declaration into an explicit derivation in C1, the directed type theory underlying mRsk, so that an independent verifier in Lean can check it.
 
 Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
 
