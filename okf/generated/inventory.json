@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 609,
-      "lean_decl_count": 8308,
+      "lean_file_count": 615,
+      "lean_decl_count": 8355,
       "rzk_files": [],
       "lean_files": [
         {
@@ -580,6 +580,22 @@
         },
         {
           "path": "external/higher-topos-theory/Examples/EquivalenceCore.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/EquivalenceCylinderBoundaryReduction.lean",
+          "decls": [
+            "edge",
+            "inputCylinder",
+            "p",
+            "g",
+            "inputCylinder_equivalence",
+            "source_eq",
+            "target_eq"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/EquivalencePrismStages.lean",
           "decls": []
         },
         {
@@ -1497,6 +1513,14 @@
             "noBackward",
             "noPairs",
             "emptyCylinderMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/PointEquivalenceCylinder.lean",
+          "decls": [
+            "g",
+            "p",
+            "H₀"
           ]
         },
         {
@@ -5122,6 +5146,51 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/EquivalenceCylinderBoundaryReduction.lean",
+          "decls": [
+            "IsEquivalenceCylinder",
+            "isIso_homMk_mk'_iff",
+            "isEquivalenceCylinder_iff",
+            "ArrowSpace",
+            "cylinderArrow",
+            "arrowCylinder",
+            "cylinderArrow_arrowCylinder",
+            "arrowCylinder_cylinderArrow",
+            "arrowCylinder_natural",
+            "cylinderArrow_source",
+            "cylinderArrow_target",
+            "arrowVertexEdge",
+            "arrowVertexEdge_app",
+            "equivalenceArrows",
+            "range_le_equivalenceArrows_iff",
+            "equivalenceCylinderObject",
+            "liftDiagram",
+            "liftArrow",
+            "cylinderSource",
+            "liftArrow_target",
+            "liftArrow_range",
+            "cylinderObject_hom_ext",
+            "cylinderObjectLift",
+            "cylinderObjectLift_diagram",
+            "cylinderObjectLift_arrow",
+            "HasEquivalenceCylinderExtension",
+            "extension_iff_lifting",
+            "hasEquivalenceCylinderExtension_of_boundaries"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/EquivalencePrismStages.lean",
+          "decls": [
+            "initialPrismToStageOne",
+            "initialPrismToStageOne_ι",
+            "exists_extension_initialPrism_stageOne",
+            "prismAttachingMap_comp_inclusion",
+            "prismAttachingMap_zero_initialEdge",
+            "prismSimplex_zero_topFace",
+            "exists_extension_prism_of_stageOne"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FiberInitialSubcomplex.lean",
           "decls": [
             "IsFiberInitial",
@@ -6561,6 +6630,13 @@
             "pointBaseStraighteningComparison_generator",
             "pointBaseStraighteningFunctor",
             "pointBaseStraighteningFunctorIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/PointEquivalenceCylinder.lean",
+          "decls": [
+            "boundaryZero_obj_false",
+            "exists_equivalenceCylinder_boundaryZero"
           ]
         },
         {
