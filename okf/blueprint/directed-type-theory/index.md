@@ -17,7 +17,7 @@ updated: "2026-12-17"
 
 The [early Lean export](implementation-roadmap.md#first-usable-lean-theorem) checks a limited mRsk theorem in a separate Lake project. It does not establish general soundness or discharge a Phase III theorem.
 
-The optional [#2001](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2001) comparison concerns only directed hom and evaluation at the identity in RSTT and sHoTT. It has no prerequisite edge with paper verification in either direction. The mRsk surface-language task [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) remains paused.
+The optional [#2001](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2001) comparison concerns only directed hom and evaluation at the identity in RSTT and sHoTT. It has no prerequisite edge with paper verification in either direction. The mRsk surface-language task [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) tracks the separate source specification.
 
 ## Coverage
 
