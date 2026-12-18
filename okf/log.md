@@ -1736,3 +1736,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-18 — Separate mathematical witnesses from individual import checks
 
 - Mounted Book `347c54c` ([#340](https://github.com/higher-category-formalization/higher-topos-theory/pull/340)). The audit of 123 individual-import tests moved 13 files in full and split or consolidated 34 more. The default build covers 177 example modules and 115 Lean test modules, including five public-root checks.
+
+## 2026-12-18 — HTT Chapter 2 and Lean import checks
+
+- Integrated HTT [2.4.4.5](https://github.com/higher-category-formalization/higher-topos-theory/pull/335), [2.4.4.9(1)](https://github.com/higher-category-formalization/higher-topos-theory/pull/336) and the [point case of 2.4.5.1](https://github.com/higher-category-formalization/higher-topos-theory/pull/338). [Book tests](https://github.com/higher-category-formalization/higher-topos-theory/pull/343) now group name checks and keep typed regressions narrow. [Shared Lean](https://github.com/higher-category-formalization/lean-formalizations/pull/794) separates public criteria from test imports.

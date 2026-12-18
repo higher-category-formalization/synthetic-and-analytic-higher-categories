@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 613,
-      "lean_decl_count": 8282,
+      "lean_file_count": 601,
+      "lean_decl_count": 8299,
       "rzk_files": [],
       "lean_files": [
         {
@@ -57,6 +57,12 @@
             "gc_bottom",
             "bottomInclusion",
             "collapse"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianBaseChangeEquivalence.lean",
+          "decls": [
+            "projection"
           ]
         },
         {
@@ -620,7 +626,9 @@
             "x₀",
             "x₁",
             "initial_iff",
-            "x₀_mem"
+            "x₀_mem",
+            "initialInIdentityFiber",
+            "boundaryInIdentityFiberInitial"
           ]
         },
         {
@@ -1032,6 +1040,18 @@
             "ι₀_maxCylinder",
             "ι₁_maxCylinder",
             "isLeftFibration_id"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/LeftMappingSpaceFullFaithfulness.lean",
+          "decls": [
+            "C",
+            "D",
+            "inclusion",
+            "inclusion_fullyFaithful",
+            "collapse",
+            "one",
+            "zero"
           ]
         },
         {
@@ -4353,6 +4373,13 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianBaseChangeEquivalence.lean",
+          "decls": [
+            "hasSimplicialHomotopyInverse_rightMappingSpaceMapTo",
+            "isCategoricalEquivalence_pullback_fst_of_isCartesianFibration"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianBoundaryLifting.lean",
           "decls": [
             "isInitial_map_iso",
@@ -5086,7 +5113,9 @@
             "fiberInitialProjection",
             "exists_fiberInitialVertex_over",
             "hasLiftingProperty_boundary_zero_fiberInitialProjection",
-            "exists_fiberInitialBoundaryLift_of_ambient"
+            "exists_fiberInitialBoundaryLift_of_ambient",
+            "IsCartesianFibration.mem_fiberInitialSubcomplex_zero_iff_isHInitial",
+            "IsCartesianFibration.trivialKanFibrations_fiberInitialProjection"
           ]
         },
         {
@@ -5576,10 +5605,17 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftMappingSpaceFullFaithfulness.lean",
+          "decls": [
+            "isFullyFaithful_iff_hasSimplicialHomotopyInverse_leftMappingSpacePostcomp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftMappingSpaces.lean",
           "decls": [
             "simplicialUndercategoryPointFiberIsoLeftMappingSpace",
             "leftMappingSpacePostcomp",
+            "leftMappingSpacePostcomp_eq_leftMappingSpaceMap",
             "simplicialUndercategoryPointFiberIsoLeftMappingSpace_postcomp",
             "isIso_classOf_iso",
             "simplicialUndercategoryPointFiberChange_hasSimplicialHomotopyInverse_iff_leftMappingSpace"
@@ -7082,6 +7118,7 @@
             "sharedUndercategoryFiberPostcomp",
             "simplicialUndercategoryFiberIsoShared_postcomp",
             "sharedUndercategoryFiberPostcompTo",
+            "sharedUndercategoryFiberPostcompTo_joinMap",
             "simplicialUndercategoryFiberIsoShared_postcompTo"
           ]
         },
@@ -10790,14 +10827,6 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/CategoricalEquivalenceClosureImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/CategoricalEquivalenceComparisonImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/CategoricalEquivalenceConverseImports.lean",
           "decls": []
         },
@@ -10811,6 +10840,18 @@
         },
         {
           "path": "external/higher-topos-theory/tests/CategoryOfSimplicesImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/Chapter2Imports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/Chapter4Imports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/Chapter5Imports.lean",
           "decls": []
         },
         {
@@ -10834,15 +10875,7 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/CofinalityImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/CoherentNerveCounitEquivalenceImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/CoherentNerveUnitEquivalenceImports.lean",
           "decls": []
         },
         {
@@ -10912,10 +10945,6 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/FatJoinSimplicesImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/FatUndercategoryEquivalenceImports.lean",
           "decls": []
         },
@@ -10925,26 +10954,6 @@
         },
         {
           "path": "external/higher-topos-theory/tests/FatUndercategoryImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/FiberInitialSubcomplexImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/FilteredBoundaryHornsImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/FilteredContractibleImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/FilteredHFinalImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/FilteredImports.lean",
           "decls": []
         },
         {
@@ -10992,10 +11001,6 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/InitialObjectDualityImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/InitialSimplexUndercategoryImports.lean",
           "decls": []
         },
@@ -11005,10 +11010,6 @@
         },
         {
           "path": "external/higher-topos-theory/tests/IntervalMappingSpacesImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/IntervalNecklaceReplacementImports.lean",
           "decls": []
         },
         {
@@ -11121,10 +11122,6 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/NecklaceNormalFormImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/NecklaceReplacementImports.lean",
           "decls": []
         },
@@ -11161,27 +11158,11 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/RightAnodyneJoinsImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/RightExactColimitsImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/RightExactHInitialImports.lean",
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/RightExactInvarianceImports.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/RightExactUniverseImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/RightMappingComparisonConsequencesImports.lean",
           "decls": []
         },
         {
@@ -11201,19 +11182,11 @@
           "decls": []
         },
         {
-          "path": "external/higher-topos-theory/tests/SimplicialJoin.lean",
-          "decls": []
-        },
-        {
           "path": "external/higher-topos-theory/tests/SimplicialJoinStructure.lean",
           "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/SkeletalCofinalityImports.lean",
-          "decls": []
-        },
-        {
-          "path": "external/higher-topos-theory/tests/StrongInitialityImports.lean",
           "decls": []
         }
       ]
@@ -11222,7 +11195,7 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 761,
+      "lean_file_count": 764,
       "lean_decl_count": 7512,
       "rzk_files": [],
       "lean_files": [
@@ -14422,13 +14395,17 @@
           ]
         },
         {
-          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean",
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean",
           "decls": [
             "CategoryTheory.isomorphismClasses.bijective_map_of_isEquivalence",
             "categoricalEquivalences_iff_isEquivalence_hoFunctor_pre",
             "categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom",
             "QCat.categoricalEquivalences_iff_hoRepresentable"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryInfinityCosmos.lean",
@@ -18344,7 +18321,7 @@
           ]
         },
         {
-          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexTests.lean",
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexCriterion.lean",
           "decls": [
             "mono_map_sigmaMap",
             "kanTest_coproduct",
@@ -18352,6 +18329,10 @@
             "kanTest_skeleton",
             "isIso_toKanHomotopyCategory_map_iff_simplex_tests"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanTowerHomotopyEquivalence.lean",
@@ -21073,7 +21054,7 @@
           ]
         },
         {
-          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonSimplexTests.lean",
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonSimplexCriterion.lean",
           "decls": [
             "skeletonInclusion",
             "skeletonOver",
@@ -21084,6 +21065,10 @@
             "comparisonEquivalence_skeleton",
             "categoricalEquivalences_simplicialPullbackComparison_iff_simplex_tests"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialPullbackComparisonSimplexTests.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialSiftedColimitProducts.lean",
