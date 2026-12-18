@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T19:49:17+00:00",
+  "as_of": "2026-12-18T21:50:36+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,15 +14,15 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 16
+      "week": 15
     },
     "lean": {
-      "ready": 0,
+      "ready": 1,
       "claimed": 8,
-      "in-review": 5,
-      "blocked": 14,
-      "day": 125,
-      "week": 688
+      "in-review": 10,
+      "blocked": 15,
+      "day": 137,
+      "week": 680
     },
     "core": {
       "ready": 2,
@@ -30,23 +30,23 @@
       "in-review": 2,
       "blocked": 53,
       "day": 0,
-      "week": 145
+      "week": 137
     },
     "blueprint": {
       "ready": 4,
       "claimed": 0,
-      "in-review": 9,
+      "in-review": 8,
       "blocked": 4,
-      "day": 0,
-      "week": 34
+      "day": 1,
+      "week": 35
     },
     "integrator": {
       "ready": 0,
-      "claimed": 0,
+      "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 10,
-      "week": 22
+      "day": 12,
+      "week": 24
     }
   },
   "projects": {
@@ -75,11 +75,11 @@
     "31": {
       "progress": "BR-1 checked (1/5)",
       "ready": [
-        2175
+        2175,
+        2309
       ],
       "claimed": [],
       "in-review": [
-        1795,
         2176
       ],
       "blocked": [
@@ -106,11 +106,12 @@
       "discrepancies": []
     },
     "530": {
-      "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [],
+      "progress": "0/6 acceptance criteria checked · 59/75 child boxes checked",
+      "ready": [
+        2309
+      ],
       "claimed": [],
       "in-review": [
-        1795,
         1834,
         1884,
         2176
@@ -148,17 +149,22 @@
       "claimed": [
         1807,
         2054,
-        2288,
-        2289
+        2311,
+        2313
       ],
       "in-review": [
         1936,
         2052,
         2068,
-        2268,
-        2282,
-        2283,
-        2287
+        2300,
+        2301,
+        2302,
+        2303,
+        2305,
+        2306,
+        2307,
+        2308,
+        2310
       ],
       "blocked": [
         725,
@@ -170,7 +176,8 @@
         2193,
         2197,
         2202,
-        2211
+        2211,
+        2294
       ],
       "discrepancies": []
     },
@@ -312,7 +319,8 @@
     2147,
     2148,
     2181,
-    2182
+    2182,
+    2312
   ],
   "paused_ready": []
 }
