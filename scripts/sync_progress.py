@@ -210,8 +210,6 @@ def main():
     page = "okf/generated/progress.md"
     summary = [
         "",
-        "![HTT proved and reused entries over time](okf/generated/htt.svg)",
-        "",
         f"- [Active priorities]({page}#active-priorities) track machine-checked Lean results, "
         "conditional comparisons and paper-level drafts separately.",
         f"- [HTT in Lean]({page}#higher-topos-theory-in-lean) — {counts} ({covered / total:.1%}) {pin}.",
