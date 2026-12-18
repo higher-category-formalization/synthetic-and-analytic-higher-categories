@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-14"
+updated: "2026-12-16"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -338,14 +338,14 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::actionHom_comp_app
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::actionHom_id
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/SimplicialExponentialAction.lean::vertex_actionHom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean::equivalenceOfRepresentableEquivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryEquivalence.lean::equivalenceOfRepresentableEquivalence_hom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::homotopyTwoFunctor
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::IsBiequivalence.toHomotopyTwoCategory
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryRepresentables.lean::equivalenceOfRepresentableEquivalence
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/HomotopyTwoCategoryRepresentables.lean::equivalenceOfRepresentableEquivalence_hom
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoFunctor.lean::homotopyTwoFunctor
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoFunctor.lean::IsBiequivalence.toHomotopyTwoCategory
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::rowZeroHomotopyTwoFunctor_isBiequivalence
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalHomotopyTwoCategory.lean::coherentNerveHomotopyTwoFunctor_isBiequivalence
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::adjunctionEquiv
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::mapAdjunction_reflectAdjunction
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::adjunctionEquiv
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransportCore.lean::mapAdjunction_reflectAdjunction
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::rowZero_nonempty_adjunction_iff
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionTransport.lean::coherentNerve_nonempty_adjunction_iff
   - external/lean-formalizations/LeanFormalizations/InfinityCosmos/CosmologicalAdjunctionCreation.lean::createRightAdjoint
@@ -704,6 +704,14 @@ For vertically discrete models, `SSet.fibration_of_const` proves that maps betwe
 For a cartesian closed ∞-cosmos, enriched transposition descends to the homotopy 2-category with simultaneous 2-naturality. Quasicategories realize the exponentials by cotensors and preserve coherent isofibrations at fixed exponent. For internally indexed diagrams, fully faithful functors reflect limits and colimits via absolute liftings ([Elements 2.4.7](https://github.com/higher-category-formalization/lean-formalizations/pull/615)).
 
 The interval cotensor represents arrows in the weak sense of Elements 3.2.5. The generic arrow induces a smothering pasting functor, so each transformation admits a representative and prescribed squares lift ([Lean #627](https://github.com/higher-category-formalization/lean-formalizations/pull/627)). Transformations correspond to fiberwise isomorphism classes of representatives. When both ordered endpoint projections are isofibrations and both pasting functors are smothering at every test object, the weak arrow objects are equivalent in the homotopy 2-category of the enriched slice over the endpoint product ([Elements 3.2.10 converse and Exercise 3.2.ii](https://github.com/higher-category-formalization/lean-formalizations/pull/635)). The comparison with complete Segal spaces and transfer of Rzk proofs remain separate goals.
+
+For parallel edges of a quasicategory, [Lean #717](https://github.com/higher-category-formalization/lean-formalizations/pull/717) identifies equality of homotopy classes with isomorphism of the arrow objects over both endpoint identities. The same criterion detects a single edge and equality of components in the strict cylinder mapping fiber. Evaluation gives the component equivalence, natural for every simplicial map of quasicategories. In the one-object order-two group, the identity and transposition are isomorphic as arrow objects but lie in distinct fixed-endpoint components. This is **Source-faithful** for *Elements* Exercise 3.2.i(i). [Exact child review](https://github.com/higher-category-formalization/lean-formalizations/pull/717#issuecomment-7765364407)
+
+For any ∞-cosmos, [Lean #718](https://github.com/higher-category-formalization/lean-formalizations/pull/718) encodes a representative edge as a map to the actual interval cotensor, computes both endpoint evaluations, and identifies the generic-arrow pasting with its native 2-cell after endpoint transport. Two parallel representatives give the same 2-cell exactly when the encoded maps are fiberwise isomorphic over the two endpoint identities. The strict fixed-endpoint components also correspond to the native 2-cells. The walking parallel pair tests both nonidentity representatives at distinct endpoints. This is **Source-faithful** for *Elements* Exercise 3.2.i(ii)–(iii). [Exact child review](https://github.com/higher-category-formalization/lean-formalizations/pull/718#issuecomment-7765746126)
+
+For a quasicategory the actual simultaneous endpoint evaluation is an isofibration. Under a categorical equivalence the induced map of strict fixed-endpoint cylinder mapping fibers admits a simplicial homotopy inverse over any ordered pair and its image. The projection from the walking isomorphism gives a comparison with coincident image endpoints. This is **Source-faithful** for the ambient fixed-endpoint comparison in DTT IV.8. [Endpoint isofibration](https://github.com/higher-category-formalization/lean-formalizations/blob/7aa8e2784d919947ce9acf3e4c7135e02303dc6b/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean#L168) · [Lean #720](https://github.com/higher-category-formalization/lean-formalizations/pull/720)
+
+Fixed-endpoint postcomposition restricts to the full subcomplexes determined by parallel morphism-class predicates that it preserves. If it also reflects the predicates, the inclusion square is a pullback and a categorical equivalence induces a simplicial homotopy equivalence on the selected fibers. This is **Source-faithful** for the generic component restriction in DTT IV.8. [Lean #721](https://github.com/higher-category-formalization/lean-formalizations/pull/721) · [Independent review](https://github.com/higher-category-formalization/lean-formalizations/pull/721#issuecomment-7766915768)
 
 ### Pullbacks and comma objects (BR-5a)
 

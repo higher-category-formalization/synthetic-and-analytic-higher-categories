@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+<title>Higher Topos Theory in Lean — share of ledger entries</title>
+<rect width="900" height="410" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#52657a">
+<text x="32" y="40" font-size="24" font-weight="bold" fill="#172943">Higher Topos Theory in Lean</text>
+<text x="32" y="72">2026-12-10 – 2026-12-19 · JST</text>
+<text x="32" y="397">Share of all HTT ledger entries at the last revision of each active day</text>
+<path d="M70 336.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="341.0" text-anchor="end">0%</text>
+<path d="M70 292.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="297.0" text-anchor="end">20%</text>
+<path d="M70 248.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="253.0" text-anchor="end">40%</text>
+<path d="M70 204.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="209.0" text-anchor="end">60%</text>
+<path d="M70 160.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="165.0" text-anchor="end">80%</text>
+<path d="M70 116.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="121.0" text-anchor="end">100%</text>
+<text x="70.0" y="363" text-anchor="middle">12-10</text>
+<text x="152.2" y="363" text-anchor="middle">12-11</text>
+<text x="234.4" y="363" text-anchor="middle">12-12</text>
+<text x="316.7" y="363" text-anchor="middle">12-13</text>
+<text x="398.9" y="363" text-anchor="middle">12-14</text>
+<text x="563.3" y="363" text-anchor="middle">12-16</text>
+<text x="645.6" y="363" text-anchor="middle">12-17</text>
+<text x="727.8" y="363" text-anchor="middle">12-18</text>
+<text x="810.0" y="363" text-anchor="middle">12-19</text>
+<polygon points="70.0,336.0 152.2,331.2 234.4,327.9 316.7,327.0 398.9,326.6 481.1,322.0 563.3,311.8 645.6,308.5 727.8,306.6 810.0,304.5 810.0,310.9 727.8,313.0 645.6,314.5 563.3,317.7 481.1,326.7 398.9,328.2 316.7,328.6 234.4,329.4 152.2,331.5 70.0,336.0" fill="#e8f1fd"/>
+<g stroke="#155bc4" stroke-width="3" stroke-dasharray="none" fill="none">
+<path d="M490 66 h36"/>
+<polyline points="70.0,336.0 152.2,331.2 234.4,327.9 316.7,327.0 398.9,326.6 481.1,322.0 563.3,311.8 645.6,308.5 727.8,306.6 810.0,304.5"/></g>
+<text x="534" y="72" fill="#155bc4">Proved + reused</text>
+<circle cx="70.0" cy="336.0" r="2.5" fill="#155bc4"/>
+<circle cx="152.2" cy="331.2" r="2.5" fill="#155bc4"/>
+<circle cx="234.4" cy="327.9" r="2.5" fill="#155bc4"/>
+<circle cx="316.7" cy="327.0" r="2.5" fill="#155bc4"/>
+<circle cx="398.9" cy="326.6" r="2.5" fill="#155bc4"/>
+<circle cx="481.1" cy="322.0" r="2.5" fill="#155bc4"/>
+<circle cx="563.3" cy="311.8" r="2.5" fill="#155bc4"/>
+<circle cx="645.6" cy="308.5" r="2.5" fill="#155bc4"/>
+<circle cx="727.8" cy="306.6" r="2.5" fill="#155bc4"/>
+<circle cx="810.0" cy="304.5" r="2.5" fill="#155bc4"/>
+<text x="822.0" y="309.5" fill="#155bc4" font-weight="bold">14.3%</text>
+<g stroke="#08796f" stroke-width="3" stroke-dasharray="8 5" fill="none">
+<path d="M716 66 h36"/>
+<polyline points="70.0,336.0 152.2,331.5 234.4,329.4 316.7,328.6 398.9,328.2 481.1,326.7 563.3,317.7 645.6,314.5 727.8,313.0 810.0,310.9"/></g>
+<text x="760" y="72" fill="#08796f">Proved</text>
+<circle cx="70.0" cy="336.0" r="2.5" fill="#08796f"/>
+<circle cx="152.2" cy="331.5" r="2.5" fill="#08796f"/>
+<circle cx="234.4" cy="329.4" r="2.5" fill="#08796f"/>
+<circle cx="316.7" cy="328.6" r="2.5" fill="#08796f"/>
+<circle cx="398.9" cy="328.2" r="2.5" fill="#08796f"/>
+<circle cx="481.1" cy="326.7" r="2.5" fill="#08796f"/>
+<circle cx="563.3" cy="317.7" r="2.5" fill="#08796f"/>
+<circle cx="645.6" cy="314.5" r="2.5" fill="#08796f"/>
+<circle cx="727.8" cy="313.0" r="2.5" fill="#08796f"/>
+<circle cx="810.0" cy="310.9" r="2.5" fill="#08796f"/>
+<text x="822.0" y="329.5" fill="#08796f" font-weight="bold">11.4%</text>
+</g></svg>

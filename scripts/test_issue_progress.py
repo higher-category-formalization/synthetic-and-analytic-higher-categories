@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
+import check_okf
 import issue_progress as queue
 import sync_progress as report
 
@@ -136,7 +137,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["530"]["ready"], [1100])
         self.assertEqual(snap["projects"]["31"]["ready"], [])
         self.assertEqual(snap["lanes"]["core"]["ready"], 3)
-        self.assertIn("Standalone Rzk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
+        self.assertIn("Standalone mRsk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
 
     def test_language_design_appears_in_both_queues_while_parser_is_blocked(self):
         design = dict(unit(1100, "blueprint", "Binding"), body="Part of #1090 · #530")
@@ -197,6 +198,38 @@ class QueueTest(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         report.main()
                 self.assertEqual(expected, [p.read_bytes() for p in (cache, out, readme)])
+
+    def test_dashboard_sections_and_pins(self):
+        pin = report.hub_pins()["higher-topos-theory"]
+        outside = f"[Other link](https://example.org/higher-topos-theory/blob/{pin}/docs/ledger.csv)\n"
+        with TemporaryDirectory() as root:
+            out, readme = Path(root) / "progress.md", Path(root) / "README.md"
+            prefix = outside + report.README_START
+            suffix = report.README_END + "\nTrailing text"
+            readme.write_text(prefix + "\n" + suffix, encoding="utf-8")
+            with patch.multiple(report, OUT=out, README=readme), patch("sys.argv", ["sync_progress.py"]):
+                report.main()
+                page = out.read_text(encoding="utf-8")
+                summary = readme.read_text(encoding="utf-8")
+                self.assertTrue(summary.startswith(prefix))
+                self.assertTrue(summary.endswith(suffix))
+                self.assertIn("okf/generated/progress.md#paused-tracks", summary)
+                self.assertNotIn("Organization roadmap", page + summary)
+                headings = re.findall(r"^## (.+)$", page, re.MULTILINE)
+                for title in ("Active priorities", "Paused tracks", "Higher Topos Theory in Lean",
+                              "Paper-level research tracks"):
+                    self.assertEqual(headings.count(title), 1)
+
+                self.assertEqual(check_okf.check_dashboard_pins(), [])
+                for path, original in ((out, page), (readme, summary)):
+                    with self.subTest(path=path):
+                        before, _, after = original.rpartition(pin)
+                        path.write_text(before + "0" * 40 + after, encoding="utf-8")
+                        errors = check_okf.check_dashboard_pins()
+                        self.assertEqual(len(errors), 1)
+                        self.assertIn(path.name, errors[0])
+                        self.assertIn("python scripts/sync_progress.py", errors[0])
+                        path.write_text(original, encoding="utf-8")
 
     def test_book_must_match_pin(self):
         with self.assertRaisesRegex(SystemExit, "differs"):

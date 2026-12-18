@@ -14,7 +14,7 @@ updated: "2026-12-15"
 
 # `synthetic-and-analytic-higher-categories` — OKF Knowledge Hub
 
-This repository is a **pure OKF + integration hub (Option A)** for a multi-repository GitHub Organization aiming to formalize large-scale higher mathematics—**Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and their foundations—across both **synthetic** (Rzk / sHoTT) and **analytic** (Lean 4 / Mathlib) formalizations, connected by a **stratified Rzk Core verifier and Path 2 (CCTT) direct semantics**. Track 05 also aims to deliver a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) with a proof of soundness for accepted source declarations.
+This repository is a **pure OKF + integration hub (Option A)** for a multi-repository GitHub Organization aiming to formalize large-scale higher mathematics—**Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and their foundations—across both **synthetic** (mRsk and the existing Rzk / sHoTT libraries) and **analytic** (Lean 4 / Mathlib) formalizations, connected by a **stratified Rzk Core verifier and Path 2 (CCTT) direct semantics**. Track 05 also aims to deliver a [standalone mRsk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) with a proof of soundness for accepted source declarations.
 
 ## Core Architectural Principle
 

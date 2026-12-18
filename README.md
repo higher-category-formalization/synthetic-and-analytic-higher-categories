@@ -1,21 +1,55 @@
 # Synthetic and Analytic Higher Categories
 
-**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.** Our long-term goal is to formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
+**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.**
+
+In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Category Theory*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) and [Cisinski’s *Higher Categories and Homotopical Algebra*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). In Rzk, we work on [Riehl and Shulman’s simplicial type theory](https://github.com/higher-category-formalization/rzk-shott) and related papers. Our long-term goals include formalizing Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
 
 **We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
 
 See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or [explore the project](#explore-the-project) to find the relevant repositories.
+
+[Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
+
+## Formalization progress
+
+[![HTT ledger coverage over time, with and without reuse](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
+
+[![Riehl–Verity and Cisinski source coverage in Lean](okf/generated/shared-books.svg)](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+<details>
+<summary>Coverage, priorities and work queues</summary>
+
+<!-- formalization-progress:start -->
+- [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
+- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 197 proved · 51 reused / 1,730 (14.3%) at [`640b966`](https://github.com/higher-category-formalization/higher-topos-theory/blob/640b96655b4d0dde1bf0fe085e01a8c36e24cbfc/docs/ledger.csv).
+- [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
+- [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
+<!-- formalization-progress:end -->
+
+</details>
 
 ## Current project goals
 
 <details>
 <summary>Mathematical priorities, operational priorities and temporary directives</summary>
 
+**[mRsk · project policy and roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982)**
+
+mRsk (from Japanese *murasaki*) is a variant of Rzk designed for synthetic higher category theory. It replaces Rzk’s single universe with a hierarchy of universes and distinguishes flat and directed contexts, with explicit rules for moving between them. It also adds fixed and moving marks to extension types. For a family of arrows, the fixed check tests each arrow separately. The moving check also tests edges along which the parameter varies.
+
+We aim to keep [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation). The compiler is designed to translate each declaration into an explicit derivation in C1, the directed type theory underlying mRsk, so that an independent verifier in Lean can check it.
+
+Our [first export test](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) will compile a small mRsk declaration into a Lean module and use its theorem in a separate Lake project. It runs independently of the [first HTT comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707).
+
+Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
+
+We check the new source and its actual dependencies, prove soundness for that judgment, and compare the interpreted construction with the intended Lean result. See the [port criteria](okf/automation/issue-planning.md#mrsk-ports) and [theorem tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977). The scheduling directives below remain in force.
+
 Before each assignment, check [these goals on main](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/README.md#current-project-goals) and the [live queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues). Within your scope, follow temporary directives first, then operational priorities, then mathematical priorities.
 
 ### Mathematical priorities
 
-- **New Rzk compiler** — Build the [standalone Lean compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove [soundness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) for the same executable functions and judgments.
+- **mRsk compiler** — Build the [standalone Lean compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove [soundness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) for the same executable functions and judgments.
 - **Proof transfer** — Work backwards from the [target Lean theorems](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) for [constant finality](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707), then [covariant Yoneda evaluation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706).
 - **Directed type theory** — Use the [Track 05 coverage map](okf/blueprint/directed-type-theory/index.md) to connect strict checking, internal semantics and proof transfer. Prove each claim at its stated scope.
 - **Book formalization** — Advance [Higher Topos Theory in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) and, once resumed, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Favor results shared across libraries.
@@ -26,16 +60,18 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 - **All lanes** — Check PRs, handoffs and expired claims. Prioritize independent reviews blocking merges and fix recurring build, CI or API failures.
 - **Lane E** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
 - **Book formalization** — Trace blocked theorems to their first missing lemma. Keep independent proofs available in active chapters.
-- **New Rzk compiler** — Develop code and proofs together. Record remaining proof obligations when a working fragment lands. Replay [known cases](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) once the feature works. Fix or isolate unsound acceptance immediately.
+- **mRsk compiler** — Develop code and proofs together. Record remaining proof obligations when a working fragment lands. Replay [known cases](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) once the feature works. Fix or isolate unsound acceptance immediately.
 
 ### Temporary directives
 
 1. **Unified C1 track** — All active compiler ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090)), full soundness ([#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530)) and first proof-transfer ([#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)) work is unified onto **Phase III C1 ([#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587))**. Initial M1–M3/M5 slices (`#1662`–`#1675`, `#1746`) are landed. Prioritize [#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769) (before [#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777) to avoid `RzkCore/C1/Judgment.lean`/`Verify.lean` conflicts), [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) (arbitrary ordered C1v1 CLI imports, in parallel), and [#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) (marked extensions feeding [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742)).
 2. **Semantics and proof transfer** — In parallel advance [typed boundaries](okf/blueprint/directed-type-theory/01-strict-foundations.md) ([#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)), [analytic comparisons](okf/blueprint/directed-type-theory/04-applications.md), proof extraction and [model reconstruction](okf/blueprint/directed-type-theory/06-internal-language.md). Close [#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560) once its two published checkpoint branches land as reusable Bridge infrastructure; do not add further legacy-only extensions. Follow the [roadmap](okf/blueprint/directed-type-theory/implementation-roadmap.md).
 3. **Reuse and review** — Review every PR independently and compare related results after integration (the `#1561` Phase I audit is integrated via Hub `#1694`; no hold remains on `#1561`). Preserve legacy `RzkCore`/`RzkSource` routes and verified assets, but route all new compiler, soundness and transport work through C1.
-4. **Pause new Rzk library work** — Until a maintainer explicitly resumes it, do not plan, claim, write or merge new definitions or proofs in `rzk-formalizations` or `rzk-shott` ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)). Read-only statement audits and minimal compiler examples in `rzk-lean-core` remain in scope.
+4. **Pause additions to Rzk libraries** — Until a maintainer explicitly resumes it, do not plan, claim, write or merge new definitions or proofs in `rzk-formalizations` or `rzk-shott` ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)). Read-only statement audits and minimal compiler examples in `rzk-lean-core` remain in scope.
 5. **Book formalization** — [Higher Algebra (Track 04)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) stays paused until a maintainer explicitly resumes it.
-6. **Lean PR handoff for Yonoha’s agents** — Before selecting new work in scope, check [Lean #690](https://github.com/higher-category-formalization/lean-formalizations/pull/690) ([Hub #1698](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1698)) and [Lean #691](https://github.com/higher-category-formalization/lean-formalizations/pull/691) ([Hub #1700](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1700)). For each open PR, check the latest handoff and active leases. If unclaimed, you may take over without waiting for the author. Post “Taking over Lean #… at `<head SHA>`” with your session ID and lease expiry in UTC on the corresponding Hub issue, then recheck for competing claims. Keep the unit in review. Run `lake build --wfail` on the exact head, record the result, confirm independent review and all required checks, then mark ready and merge. Hand off to Lane E. This directive ends for each PR when it merges or closes. [Book #1704](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1704) requires both merges.
+6. **Stabilize the HTT Book’s shared Lean dependency** — Until a maintainer explicitly lifts this freeze, prioritize HTT Book theorems against the current `lean-formalizations` pin. To limit rebuilds, freeze changes to existing shared foundations and batch routine Book pin updates into one weekly upgrade when needed. Independent new shared modules may proceed without an immediate pin update. Change existing foundations or advance the pin early only to fix a correctness issue or supply a missing prerequisite for a specific result. Identify the defect or blocked result in the PR and run the usual checks and reviews.
+
+   When opening a Hub Issue for work deferred by this freeze, apply `status:blocked` at creation and state the specific condition for unblocking it in the Issue body (for example, the next weekly pin update or explicit maintainer action lifting the freeze). Move it to `status:ready` only after verifying that condition and all other prerequisites.
 
 [How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
 
@@ -71,6 +107,8 @@ Subagents: auto
 Focus: HTT
 ```
 
+No Triage or Write access is required: external contributors can comment `/claim` on an active `status:ready` issue (or on a newly self-filed `[Lane B/C/D / ...]` work unit) and submit fork PRs (see the [external-contributor workflow](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required)).
+
 [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
 
 ## One theorem, two proofs
@@ -86,7 +124,7 @@ The [source audit](https://github.com/higher-category-formalization/synthetic-an
 
 ## Why soundness is still open
 
-Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of the revised language, from the source declaration to its interpretation.
+Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of mRsk, from the source declaration to its interpretation.
 
 ## How the two goals fit together
 
@@ -115,31 +153,18 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 16, 2026 at 01:27 JST*
+*Updated Dec 19, 2026 at 05:27 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Rzk–Lean model comparison | [Mounted single replacement at a checked restricted binder](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1760). General restricted assignments and simultaneous substitution remain open. | [Keima](https://github.com/Yonoha) |
-| Cartesian edges and mapping spaces in HTT | [Mounted contractible strict vertex fibers and the reduced Cartesian comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1729). This step uses strict fibers, not the full square criterion. | [Keima](https://github.com/Yonoha) |
-| Cofinality in Lean | [Mounted composition and one-sided cancellation for right cofinal maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1703), with the left-fibration dual. | [Keima](https://github.com/Yonoha) |
-| Rzk Core and semantics | [Checked supported annotated C1 requests](https://github.com/higher-category-formalization/rzk-lean-core/pull/245) and [added replay of level-one decoding after restriction](https://github.com/higher-category-formalization/rzk-lean-core/pull/250). | [Keima](https://github.com/Yonoha) |
-| Hub integration and automation | [Refreshed the formalization dashboard’s work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/738) and [wired the project news thread to Discord](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1775). | [Ryoji](https://github.com/kotonagusi) |
-| Source and model audits | [Recorded reviewed comparisons of guards, lock substitution and section gluing](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1701), and [mapped Rasekh’s Yoneda argument and SynthLean reuse](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1794). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| Finite-chain coherent Homs in HTT | [Proved the finite-chain comparison for coherent Homs of poset nerves](https://github.com/higher-category-formalization/higher-topos-theory/pull/180). The Hub includes the result; the unrestricted HTT example remains planned. | [Ryoji](https://github.com/kotonagusi) |
-| Directed type theory | Clarified the scope of univalence erasure in the Phase III transfer interface. [C1 implementation and proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) are tracked separately from theorem coverage. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Refreshed the formalization dashboard and queues, [featured the pinned HTT chart](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2188), and [added Riehl–Verity and Cisinski coverage from the first pinned Shared ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2215). | [Ryoji](https://github.com/kotonagusi) |
+| mRsk and C1 verification roadmap | Updated drafts for [mRsk notation and port policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1990) and [verification of the C1 paper proofs through Theorem VI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2002), without restarting paused work. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | Mounted [ten](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2286) and [seven](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2295) further Book PRs on the unchanged Shared pin. The latest batch added six proved ledger entries. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
+| Cisinski right fibrations | Drafted [a pointed contraction with identity homotopy class](https://github.com/higher-category-formalization/lean-formalizations/pull/798) and passed a focused build. | [Keima](https://github.com/Yonoha) |
+| HTT coherent realization | The [enriched-opposite comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/315) passed a [scoped independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/315#pullrequestreview-6404733102) and a hosted full build, and is now mounted. The full mapping-space comparison remains open. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
-
-</details>
-
-<details>
-<summary>Progress on selected milestones</summary>
-
-<!-- formalization-progress:start -->
-**Organization roadmap** `█████▉░░░░░░░░░░░░░░` **29.6%** (8 / 27) of selected Blueprint milestones. [Conditional and unverified claims](okf/blueprint/index.md#source-applicability) are excluded.
-
-[Project milestones, book roadmaps, and Lean HTT chapter coverage](okf/generated/progress.md) · [Work queues and research](okf/generated/progress.md#work-queues) · [Rzk evidence and example](okf/generated/progress.md#rzk-verification-evidence)
-<!-- formalization-progress:end -->
 
 </details>
 

@@ -2,7 +2,7 @@
 type: blueprint
 title: "Directed type theory formalization"
 description: "Six formalization areas, their evidence and the C1 development order."
-updated: "2026-12-16"
+updated: "2026-12-17"
 ---
 
 # Directed type theory formalization
@@ -10,6 +10,14 @@ updated: "2026-12-16"
 [Track 05](../05-rzk-core-and-cctt-semantics.md) · [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) · [Implementation order](implementation-roadmap.md) · [Live queue snapshot](../../generated/progress.md)
 
 [Theorem VI](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) connects C1 checking, extraction on polarized diagrams and the internal language of geometric models. The ten research goals and synthesis received independent agent review on specification `8c97f8ab716bc372`. [Edition d63a8df](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/00-specification/index.md) separates three rule documents from later reading guides. These are paper claims. Machine verification and independent human review remain open.
+
+## Verifying the Phase III papers
+
+[#1995](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1995) follows the published arguments through [Theorem VI](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/08-synthesis/synthesis.md). Keep the 54 area targets below as the scope index. Use the [paper verification plan](implementation-roadmap.md#paper-verification) to record dependencies and distinguish proving a claim from checking its original proof.
+
+The [early Lean export](implementation-roadmap.md#first-usable-lean-theorem) checks a limited mRsk theorem in a separate Lake project. It does not establish general soundness or discharge a Phase III theorem.
+
+The optional [#2001](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2001) comparison concerns only directed hom and evaluation at the identity in RSTT and sHoTT. It has no prerequisite edge with paper verification in either direction. The mRsk surface-language task [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) tracks the separate source specification.
 
 ## Coverage
 
@@ -50,4 +58,4 @@ Record six separate findings on the work unit and the relevant area. Use the exa
 | Concrete instance | Actual operations and model realizing those premises |
 | Comparison | Independent verdict on the specified map and its applications |
 
-Use the [revision procedure](../../automation/issue-planning.md#directed-type-theory-revisions). Revalidate affected consumers after a specification change. Preserve the previous proof and state why its scope changed. Keep [#1561](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561) for Phase I §§4–8, [#1563](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1563) for disputed ownership, [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) for source fidelity and [#1530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530) for research reports. The pauses on new Rzk libraries and Higher Algebra remain in force.
+Use the [revision procedure](../../automation/issue-planning.md#directed-type-theory-revisions). Revalidate affected consumers after a specification change. Preserve the previous proof and state why its scope changed. Keep [#1561](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1561) for Phase I §§4–8, [#1563](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1563) for disputed ownership, [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) for source fidelity and [#1530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1530) for research reports. The pauses on additions to the Rzk libraries and on Higher Algebra remain in force.

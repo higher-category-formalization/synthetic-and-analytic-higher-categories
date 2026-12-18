@@ -1,0 +1,33 @@
+name: Hub checks pilot
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hub-pilot-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify mounted revisions before scanning
+        run: |
+          git submodule status > "$RUNNER_TEMP/mounts"
+          cat "$RUNNER_TEMP/mounts"
+          if grep -q '^[+U-]' "$RUNNER_TEMP/mounts"; then exit 1; fi
+      - run: python3 -m unittest discover -s scripts
+      - name: Verify dashboard and book histories against Hub pins
+        run: |
+          python3 scripts/sync_progress.py
+          git ls-files --error-unmatch okf/generated/htt.svg okf/generated/shared-books.svg
+          git diff --exit-code -- README.md okf/generated/progress.md okf/generated/htt.svg okf/generated/shared-books.svg
+      - run: python3 scripts/sync_inventory.py
+      - run: python3 scripts/check_okf.py
