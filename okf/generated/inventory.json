@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 742,
-      "lean_decl_count": 9308,
+      "lean_file_count": 761,
+      "lean_decl_count": 9504,
       "rzk_files": [],
       "lean_files": [
         {
@@ -272,7 +272,10 @@
             "cylinder",
             "projection_cartesian",
             "identity_cartesian",
-            "marked_cylinder"
+            "cylinder_over",
+            "marked_cylinder",
+            "cylinder_endpoints_distinct",
+            "markedEndpoint"
           ]
         },
         {
@@ -287,6 +290,54 @@
             "vertical",
             "vertex_comp_degeneracy",
             "forward_endpoints_ne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianInversePreservation.lean",
+          "decls": [
+            "base",
+            "walk",
+            "p",
+            "q",
+            "hp",
+            "hq",
+            "exchange",
+            "comparison",
+            "inverseMap",
+            "strictFibers"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianInverseSimplexTests.lean",
+          "decls": [
+            "base",
+            "point",
+            "edge",
+            "projectionIso",
+            "f",
+            "q",
+            "p",
+            "Data",
+            "dataOn",
+            "strictFibers",
+            "extend",
+            "face"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianInverseSkeleton.lean",
+          "decls": [
+            "interval",
+            "vertex",
+            "firstEndpoint",
+            "lastEndpoint",
+            "p",
+            "comm",
+            "Data",
+            "identityData",
+            "identityData_unique",
+            "firstVertex",
+            "vertexIn"
           ]
         },
         {
@@ -644,6 +695,34 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/CoherentRealizationOpposite.lean",
+          "decls": [
+            "V4",
+            "v0",
+            "v1",
+            "v2",
+            "v3",
+            "samplePath",
+            "start",
+            "finish",
+            "sample",
+            "reflected",
+            "fold",
+            "v0'",
+            "v2'",
+            "folded"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CoherentRealizationOppositeComposition.lean",
+          "decls": [
+            "postcompose",
+            "precompose",
+            "map_postcompose",
+            "postcompose_opposite"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CoherentRealizationProducts.lean",
           "decls": [
             "x",
@@ -862,6 +941,12 @@
         {
           "path": "external/higher-topos-theory/Examples/EquivalencePrismStages.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/ExtendibleSkeletalDiagrams.lean",
+          "decls": [
+            "constantDiagram"
+          ]
         },
         {
           "path": "external/higher-topos-theory/Examples/FatJoin.lean",
@@ -2014,6 +2099,17 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/NonpositiveCategoryReflection.lean",
+          "decls": [
+            "square",
+            "leftEnd",
+            "rightEnd",
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/OrdinalStraighteningEquivalence.lean",
           "decls": []
         },
@@ -2082,6 +2178,13 @@
             "noBackward",
             "noPairs",
             "emptyCylinderMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/PathSpaceTruncation.lean",
+          "decls": [
+            "source",
+            "target"
           ]
         },
         {
@@ -2492,6 +2595,16 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/SkeletalCellGluing.lean",
+          "decls": [
+            "I",
+            "step",
+            "edge",
+            "vertices",
+            "cell"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/SkeletalCofinality.lean",
           "decls": [
             "projection",
@@ -2547,7 +2660,8 @@
             "projection_naturality",
             "inverse_compatible",
             "cylinder_compatible",
-            "local_endpoints_ne"
+            "local_endpoints_ne",
+            "projection_has_no_strict_leftInverse"
           ]
         },
         {
@@ -2911,6 +3025,45 @@
             "not_homsSubterminal_triangle",
             "coherentRealizationJoin_not_nonempty_iso",
             "coherentRealizationJoinComparison_not_isIso"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentRealizationOpposite.lean",
+          "decls": [
+            "O",
+            "opHom",
+            "enrichedOp",
+            "opOpHom",
+            "toOpOpHom",
+            "involution",
+            "opEquiv",
+            "I",
+            "rev",
+            "revPath",
+            "revPaths",
+            "revForward",
+            "revBack",
+            "revrev",
+            "doubleRevPath_I",
+            "rev_comm",
+            "revForward_map_obj",
+            "revBack_map_obj",
+            "pathCast_I",
+            "rev_inv_obj",
+            "rev_hom_obj",
+            "stdOppositeIso",
+            "rev_map_twisted",
+            "stdOpposite_natural",
+            "stdOpOrdinal",
+            "std",
+            "simplexOppositeIso",
+            "L",
+            "M",
+            "Lstd",
+            "Mstd",
+            "extensionExists",
+            "sizeZeroHom",
+            "coherentRealizationOpIso"
           ]
         },
         {
@@ -6127,6 +6280,38 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/ExtendibleSkeletalDiagrams.lean",
+          "decls": [
+            "exists_extension_iff_of_equivalenceCylinder",
+            "uncurry_const_diagram",
+            "uncurry_face_source",
+            "uncurry_face_target",
+            "cylinderInCore",
+            "core_cylinder_ι",
+            "exists_relative_cylinder_of_common_source",
+            "homotopicRel_terminal_common_source",
+            "IsHomotopicRelOver.symm_terminal",
+            "IsHomotopicRelOver.trans_terminal",
+            "skeletonInclusion",
+            "ExtendibleSkeletalDiagram",
+            "ExtendibleSkeletalDiagram.Rel",
+            "extendibleSkeletalDiagramSetoid",
+            "SkeletalDiagramClasses",
+            "ExtendibleSkeletalDiagram.classOf",
+            "ExtendibleSkeletalDiagram.classOf_eq_iff",
+            "mapSkeleton",
+            "mapSkeleton_ι",
+            "mapSkeleton_comm",
+            "mapSkeleton_id",
+            "mapSkeleton_comp",
+            "ExtendibleSkeletalDiagram.restrict",
+            "ExtendibleSkeletalDiagram.Rel.restrict",
+            "restrictSkeletalDiagramClasses",
+            "restrictSkeletalDiagramClasses_id",
+            "restrictSkeletalDiagramClasses_comp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/FiberInitialSections.lean",
           "decls": [
             "sectionVertex",
@@ -7262,6 +7447,32 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NonpositiveCategoryReflection.lean",
+          "decls": [
+            "edgePreorder",
+            "vertexValue",
+            "vertexValue_edge_le",
+            "toPosetNerve",
+            "vertexValue_toPosetNerve",
+            "posetNerve_hom_ext",
+            "ZeroVertices",
+            "vertexClass",
+            "vertexClass_edge_le",
+            "zeroCategoryReflection",
+            "zeroCategoryReflectionUnit",
+            "zeroUnit_vertex",
+            "zeroCategoryReflectionUnit_vertex_eq_iff",
+            "productEdge",
+            "vertexRepresentative",
+            "zero_precomp_nerve_bijective",
+            "zero_precomp_bijective",
+            "exists_nonpositive_unit",
+            "precomp_bijective_of_tensor_right_unit",
+            "isIso_pre_of_bijective_on_products",
+            "exists_nonpositiveCategoryReflection"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OneSidedFibrationDuality.lean",
           "decls": [
             "IsRightFibration",
@@ -7631,6 +7842,14 @@
             "simplicialOvercategoryPullbackIsoShared_hom_snd",
             "isRightFibration_simplicialOvercategoryProjection",
             "quasicategory_simplicialOvercategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/PathSpaceTruncation.lean",
+          "decls": [
+            "rightMappingSpaceToCylinderMappingFiber",
+            "rightMappingSpaceToCylinderMappingFiber_geometricWeakEquivalence",
+            "isHomotopyTruncated_rightMappingSpace_iff_cylinderMappingFiber"
           ]
         },
         {
@@ -8171,6 +8390,28 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SkeletalCellGluing.lean",
+          "decls": [
+            "emptyInclusion",
+            "Cell",
+            "nondegenerateCell",
+            "absoluteSkeletonIso",
+            "absoluteSkeletonIso_hom_ι",
+            "skeletalStep",
+            "attachBoundary",
+            "attachSimplex",
+            "skeletalCellBoundary",
+            "skeletalCell",
+            "skeletalCell_ι",
+            "skeletalCellPushout",
+            "skeletalCell_boundary",
+            "cellBoundary_eq",
+            "cellSimplex_eq",
+            "exists_skeletal_extension_iff",
+            "isHomotopicRelOver_skeletalStep_iff"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SliceCategoricalEquivalences.lean",
           "decls": [
             "simplicialOvercategoryPostcomp",
@@ -8463,6 +8704,13 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianCylinderStrongHomotopy.lean",
+          "decls": [
+            "flatVertex_of_cylinder",
+            "stronglyHomotopic_of_cartesianCylinder"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianEquivalences.lean",
           "decls": [
             "IsCartesianEquivalence"
@@ -8539,6 +8787,39 @@
             "lastFace_targetDegeneracy",
             "target_longFace",
             "IsCartesianFibration.exists_cartesian_comparison_triangles"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianInversePreservation.lean",
+          "decls": [
+            "isCartesianEdge_comp_of_cartesianLeftInverse",
+            "exists_markedInverse_of_cartesianLeftInverse"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianInverseSimplexTests.lean",
+          "decls": [
+            "isCategoricalEquivalence_comparison",
+            "isPullback_preimage_comp",
+            "vertex_comp",
+            "exists_inverseData_of_cylinder",
+            "preimageIsoPullback_comp_restriction",
+            "exists_sliceLeftInverseCylinder_extension_of_vertexFibers"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianInverseSkeleton.lean",
+          "decls": [
+            "CartesianLeftInverseCylinder",
+            "restrict",
+            "restrict_id",
+            "restrict_comp",
+            "exists_of_isColimit",
+            "eq_of_restrict_eq",
+            "exists_of_isInitial",
+            "exists_of_isCofan",
+            "exists_of_isPushout",
+            "nonempty_of_boundaryExtensions"
           ]
         },
         {
@@ -9487,7 +9768,12 @@
             "SliceLeftInverseCylinder",
             "endpoint_naturality",
             "pullback_map_snd",
-            "exists_of_isColimit"
+            "ext",
+            "restrict",
+            "restrict_id",
+            "restrict_comp",
+            "exists_of_isColimit",
+            "exists_cartesianCylinder_of_identityTest"
           ]
         },
         {
@@ -12587,6 +12873,10 @@
           "decls": [
             "actual"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CoherentRealizationOpposite.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/tests/CoherentRelativeFirstFiberNaturalityImports.lean",
