@@ -15,6 +15,8 @@ updated: "2026-12-17"
 
 [#1995](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1995) follows the published arguments through [Theorem VI](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/08-synthesis/synthesis.md). Keep the 54 area targets below as the scope index. Use the [paper verification plan](implementation-roadmap.md#paper-verification) to record dependencies and distinguish proving a claim from checking its original proof.
 
+The [early Lean export](implementation-roadmap.md#first-usable-lean-theorem) checks a limited mRsk theorem in a separate Lake project. It does not establish general soundness or discharge a Phase III theorem.
+
 The optional [#2001](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2001) comparison concerns only directed hom and evaluation at the identity in RSTT and sHoTT. It has no prerequisite edge with paper verification in either direction. The mRsk surface-language task [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) remains paused.
 
 ## Coverage
