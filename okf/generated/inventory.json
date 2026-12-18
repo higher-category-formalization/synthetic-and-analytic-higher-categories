@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 712,
-      "lean_decl_count": 9081,
+      "lean_file_count": 729,
+      "lean_decl_count": 9209,
       "rzk_files": [],
       "lean_files": [
         {
@@ -102,6 +102,30 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/CartesianBoundaryInverseExtension.lean",
+          "decls": [
+            "base",
+            "walk",
+            "source",
+            "projection",
+            "q",
+            "sourceBoundary",
+            "targetBoundary",
+            "edge",
+            "projection_right",
+            "boundaryProjection_equivalence",
+            "rBoundary",
+            "firstCoord",
+            "secondCoord",
+            "parameter",
+            "HBoundary",
+            "parameter_zero",
+            "parameter_one",
+            "HBoundary_zero",
+            "HBoundary_one"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CartesianBoundaryLifting.lean",
           "decls": [
             "edge",
@@ -110,6 +134,16 @@
             "toPoint",
             "reverseSquare",
             "reverseSquare_noLift"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianCategoricalFibrations.lean",
+          "decls": [
+            "walk",
+            "interval",
+            "projection",
+            "projection_cartesian",
+            "terminalIntervalVertex"
           ]
         },
         {
@@ -181,6 +215,22 @@
         {
           "path": "external/higher-topos-theory/Examples/CartesianFiberwiseCounterexample.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianFiberwiseEquivalence.lean",
+          "decls": [
+            "base",
+            "point",
+            "walk",
+            "projection",
+            "q",
+            "testEdge",
+            "origin",
+            "projection_cartesian",
+            "projection_preserves",
+            "projection_fiber",
+            "fiberPoint"
+          ]
         },
         {
           "path": "external/higher-topos-theory/Examples/CartesianFibrationEquivalence.lean",
@@ -463,6 +513,14 @@
           "decls": [
             "vertex",
             "point"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CoherentBoundaryPaths.lean",
+          "decls": [
+            "modelHom",
+            "cubeMap",
+            "firstVertex"
           ]
         },
         {
@@ -1004,6 +1062,10 @@
             "const_ne",
             "cubeVertex"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/GridSimplexComparison.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/Examples/GrothendieckSimplices.lean",
@@ -1683,6 +1745,16 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/NCategoryMappingBoundaries.lean",
+          "decls": [
+            "I",
+            "first",
+            "last",
+            "interval_isNCategory",
+            "forward"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/NecklaceColimit.lean",
           "decls": [
             "pt",
@@ -2018,6 +2090,20 @@
             "pairOverOne",
             "fiberCylinder",
             "cylinderHeight"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/RelativeKanHomotopy.lean",
+          "decls": [
+            "interval",
+            "point",
+            "K",
+            "product",
+            "leftEndpoint",
+            "projection",
+            "secondProjection",
+            "corner",
+            "no_strict_factorization"
           ]
         },
         {
@@ -2409,6 +2495,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/StrictGridRepresentatives.lean",
+          "decls": [
+            "circleSpace",
+            "K",
+            "baseVertex"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/StrictOvercategory.lean",
           "decls": [
             "CG",
@@ -2463,6 +2557,19 @@
         {
           "path": "external/higher-topos-theory/Examples/TriangleInterval.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/TruncatedKanCubeExtensions.lean",
+          "decls": [
+            "K",
+            "hWeak",
+            "hTruncated",
+            "endpointFunctor",
+            "boundaryToK",
+            "lowVertex",
+            "highVertex",
+            "extend_distinct_endpoints"
+          ]
         },
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/AugmentedOrdinalCuts.lean",
@@ -2540,6 +2647,40 @@
             "le_of_hom_homotopyCategory_stdSimplex",
             "not_isCategoricalEquivalence_stdSimplex_δ_one",
             "not_isCategoricalEquivalence_stdSimplex_one_toPoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CoherentBoundaryPaths.lean",
+          "decls": [
+            "Vertices",
+            "PathCategory",
+            "pathModel",
+            "pathInclusion",
+            "interiorVertex",
+            "interiorVertex_bounds",
+            "interiorVertex_injective",
+            "exists_interiorVertex",
+            "ofInterior",
+            "endpointPathEquiv",
+            "pathToCoordinates",
+            "coordinatesToPath",
+            "endpointCubeIso",
+            "endpointCubeIso_app_mem",
+            "endpoint_boundary_preimage",
+            "endpointBoundaryIso",
+            "endpointBoundaryIso_ι",
+            "boundaryLabel",
+            "boundaryLabel_map_le",
+            "boundarySimplex",
+            "boundarySimplex_comp",
+            "map_cast_comp",
+            "pathInclusion_post_injective",
+            "boundaryToNerve",
+            "fromCoherentBoundary",
+            "fromCoherentBoundary_unitVertex",
+            "ordinal_adjunct",
+            "fromCoherentBoundary_comp",
+            "exists_extension_of_endpoint_cube"
           ]
         },
         {
@@ -3296,6 +3437,22 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/GridSimplexComparison.lean",
+          "decls": [
+            "IsUpper",
+            "isUpper_mono",
+            "isUpper_endpoint",
+            "cubeChain",
+            "gridToBooleanCube",
+            "gridToBooleanCube_preservesGridFaces",
+            "gridToSimplex",
+            "gridBoundaryToSimplexBoundary",
+            "gridBoundaryToSimplexBoundary_ι",
+            "gridToSimplex_isIso_kanClass",
+            "gridBoundaryToSimplexBoundary_isIso_kanClass"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/HomotopyClassUnits.lean",
           "decls": [
             "EndpointHomotopic.of_reparam",
@@ -3478,6 +3635,9 @@
             "approximationSimplex",
             "approximationSimplex_map",
             "approximationMap",
+            "simplexOnRecord_eq_of_realizationPoint",
+            "chartPos_boundary_val",
+            "approximationMap_boundary",
             "chartWeights",
             "chartWeights_map",
             "chartHomotopy",
@@ -3490,6 +3650,7 @@
             "realizedApproximationHomotopy_one",
             "realizedApproximationHomotopy_boundary",
             "exists_labeledRepresentative",
+            "exists_simplicialRepresentative_const_boundary",
             "exists_simplicialRepresentative"
           ]
         },
@@ -4242,6 +4403,15 @@
             "isCompact_cube_boundary",
             "RelativeGridLabels",
             "exists_relativeGridLabels"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RelativeKanHomotopy.lean",
+          "decls": [
+            "diagramPoint_injective",
+            "exists_homotopy_relative_of_kanClass_pair",
+            "realizeHomotopyRelative",
+            "exists_realizedHomotopyRel_of_kanClass_pair"
           ]
         },
         {
@@ -5243,6 +5413,14 @@
             "exists_hasSimplicialHomotopyInverse_of_isLocallyPCartesianEdge",
             "isHomotopyCartesian_locallyCartesianFiberSequence",
             "exists_isHomotopyCartesian_of_isLocallyPCartesianEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianFiberwiseEquivalence.lean",
+          "decls": [
+            "categoricalEquivalence_baseChangeMap_of_cartesianFibration_vertexFibers_of_quasicategory",
+            "categoricalEquivalence_of_cartesianFibration_vertexFibers",
+            "categoricalEquivalence_baseChangeMap_of_cartesianFibration_vertexFibers"
           ]
         },
         {
@@ -6835,6 +7013,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NCategoryMappingBoundaries.lean",
+          "decls": [
+            "rightMappingSpace_zero_faces",
+            "IsNCategory.rightMappingSpace_boundary_injective",
+            "IsNCategory.rightMappingSpace_boundary_surjective"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NCategoryNoninvariance.lean",
           "decls": [
             "twoLabels",
@@ -7989,6 +8175,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/TruncatedKanCubeExtensions.lean",
+          "decls": [
+            "exists_extension_of_categoricalEquivalence",
+            "exists_simplicialCube_extension_of_subsingleton_homotopyGroup",
+            "IsHomotopyTruncated.exists_simplicialCube_extension"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/UndercategoryFiberHomotopy.lean",
           "decls": [
             "simplicialUndercategoryChange_comp",
@@ -8108,6 +8302,23 @@
             "quasicategory_simplicialUndercategory",
             "isLeftFibration_simplicialUndercategoryRestrict",
             "trivialKanFibrations_simplicialUndercategoryRestrict"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianBoundaryInverseExtension.lean",
+          "decls": [
+            "exists_boundaryCylinderPushout",
+            "exists_cartesianInverseExtension_of_boundary"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianCategoricalFibrations.lean",
+          "decls": [
+            "IsCartesianFibration.hasLiftingProperty_coherentSource_cartesianEdgeSubcomplex",
+            "IsCartesianFibration.quasicategoryIsofibrations",
+            "IsCartesianFibration.categoricalFibrations",
+            "isCartesianFibration_of_quasicategoryIsofibrations_of_kanComplex",
+            "isCartesianFibration_iff_categoricalFibrations_of_kanComplex"
           ]
         },
         {
@@ -9102,6 +9313,7 @@
             "terminalFaceIsTerminal",
             "terminalFactor",
             "terminalFactor_hom_time",
+            "timeOne_eq_iff_terminalFace",
             "terminalIn",
             "terminalIn_ι",
             "isPushout_terminalPrism",
