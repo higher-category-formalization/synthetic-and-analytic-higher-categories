@@ -1740,3 +1740,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-18 — HTT Chapter 2 and Lean import checks
 
 - Integrated HTT [2.4.4.5](https://github.com/higher-category-formalization/higher-topos-theory/pull/335), [2.4.4.9(1)](https://github.com/higher-category-formalization/higher-topos-theory/pull/336) and the [point case of 2.4.5.1](https://github.com/higher-category-formalization/higher-topos-theory/pull/338). [Book tests](https://github.com/higher-category-formalization/higher-topos-theory/pull/343) now group name checks and keep typed regressions narrow. [Shared Lean](https://github.com/higher-category-formalization/lean-formalizations/pull/794) separates public criteria from test imports.
+
+## 2026-12-18 — HTT slice and overcategory results
+
+- Integrated [slice invariance](https://github.com/higher-category-formalization/higher-topos-theory/pull/342), [Joyal fibrancy and retracts](https://github.com/higher-category-formalization/higher-topos-theory/pull/339), [essential image](https://github.com/higher-category-formalization/higher-topos-theory/pull/344) and the [source outer-horn extension](https://github.com/higher-category-formalization/higher-topos-theory/pull/345) for the overcategory comparison.

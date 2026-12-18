@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 601,
-      "lean_decl_count": 8299,
+      "lean_file_count": 609,
+      "lean_decl_count": 8308,
       "rzk_files": [],
       "lean_files": [
         {
@@ -995,6 +995,12 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/JoyalFibrancy.lean",
+          "decls": [
+            "sourceEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/KappaClosed.lean",
           "decls": [
             "extendIntoCoherentIso",
@@ -1465,6 +1471,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/OvercategoryEssentialImage.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/OvercategoryOuterHornExtension.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/Examples/ParametrizedFatUndercategory.lean",
           "decls": [
             "I",
@@ -1747,6 +1761,10 @@
             "isIso_fst_stdSimplex_zero",
             "isCofinal_projection_stdSimplex"
           ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/SliceCategoricalEquivalences.lean",
+          "decls": []
         },
         {
           "path": "external/higher-topos-theory/Examples/SliceEquivalences.lean",
@@ -5509,6 +5527,13 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/JoyalFibrancy.lean",
+          "decls": [
+            "quasicategory_iff_lifts_mono_categoricalEquivalence",
+            "SimplicialMap.IsCategoricalEquivalence.exists_retraction"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/LeftAnodynePrism.lean",
           "decls": [
             "initialEndpoint",
@@ -6457,6 +6482,12 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryEssentialImage.lean",
+          "decls": [
+            "exists_overcategoryJoin_equivalence_to_postcomp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryFiberPushouts.lean",
           "decls": [
             "simplicialOvercategoryRestrict",
@@ -6468,6 +6499,14 @@
             "simplicialOvercategoryFiberRestrict_snd",
             "overcategoryRestrictOver",
             "isPullback_simplicialOvercategoryFiberRestrict_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/OvercategoryOuterHornExtension.lean",
+          "decls": [
+            "boundaryConeInitialEdge",
+            "boundaryConeInitialEdge_comp_prefixPointJoinBoundaryIso",
+            "exists_overcategoryJoin_extension_of_image_initialEquivalence"
           ]
         },
         {
@@ -6935,6 +6974,13 @@
             "markedShape",
             "markedFunctorEquiv",
             "markedFunctorEquiv_apply"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SliceCategoricalEquivalences.lean",
+          "decls": [
+            "simplicialOvercategoryPostcomp",
+            "simplicialUndercategoryChange"
           ]
         },
         {
