@@ -8,7 +8,7 @@ JST = timezone(timedelta(hours=9))
 
 def daily_counts(git, revision, ledger):
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
-        raise SystemExit("Fetch full HTT history with git -C external/higher-topos-theory fetch --unshallow")
+        raise SystemExit(f"Fetch full submodule history for {ledger} with git fetch --unshallow")
     log = git("log", "--first-parent", "--format=%ct %H", revision, "--", ledger)
     days = {}
     for line in log.splitlines():
@@ -16,14 +16,14 @@ def daily_counts(git, revision, ledger):
         day = datetime.fromtimestamp(int(stamp), JST).date()
         days.setdefault(day, sha)  # Newest first, including merge commits.
     if not days:
-        raise SystemExit("No HTT ledger history found.")
+        raise SystemExit(f"No history found for {ledger}")
     rows = []
     for day, sha in sorted(days.items()):
         data = git("show", f"{sha}:{ledger}")
         counts = Counter(row["status"] for row in csv.DictReader(data.splitlines(True)))
         total = sum(counts.values())
         if not total:
-            raise SystemExit(f"Empty HTT ledger at {sha}")
+            raise SystemExit(f"Empty {ledger} at {sha}")
         rows.append((day, counts["proved"], counts["proved"] + counts["reused"], total))
     return rows
 

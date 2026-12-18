@@ -11369,7 +11369,7 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 789,
+      "lean_file_count": 790,
       "lean_decl_count": 7607,
       "rzk_files": [],
       "lean_files": [
@@ -22910,6 +22910,10 @@
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations.lean",
+          "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/tools/CheckLedger.lean",
           "decls": []
         }
       ]

@@ -14,6 +14,8 @@ See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or
 
 [![HTT ledger coverage over time, with and without reuse](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
+[![Riehl–Verity and Cisinski source coverage in Lean](okf/generated/shared-books.svg)](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
 <details>
 <summary>Coverage, priorities and work queues</summary>
 

@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import htt_chart
+import shared_books
 import issue_progress
 from rzk_progress import rzk_evidence
 
@@ -204,6 +205,7 @@ def main():
     if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     chart = htt_chart.render(history)
+    shared_lines, shared_chart = shared_books.dashboard(pins["lean-formalizations"])
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,}"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
@@ -259,6 +261,7 @@ def main():
         total = sum(counts.values())
         lines.append(f"| {label} | {done}/{total} ({done / total:.1%}) | {counts['proved']} | {counts['reused']} |")
     lines += ["", "</details>", ""]
+    lines += shared_lines
     lines += issue_progress.render(snapshot)
     lines += rzk_evidence(pins)
     lines += book_roadmaps()
@@ -267,6 +270,7 @@ def main():
     if args.refresh_issues:
         SNAPSHOT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT.with_name("htt.svg").write_bytes(chart.encode("utf-8"))
+    OUT.with_name("shared-books.svg").write_bytes(shared_chart.encode("utf-8"))
     OUT.write_text("\n".join(lines), encoding="utf-8")
     README.write_bytes(before + newline.join(line.encode("utf-8") for line in summary) + after)
 
