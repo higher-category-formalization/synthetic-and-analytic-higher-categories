@@ -17,6 +17,8 @@ mRsk (from Japanese *murasaki*) is a variant of Rzk designed for synthetic highe
 
 We aim to keep [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation). The compiler is designed to translate each declaration into an explicit derivation in C1, the directed type theory underlying mRsk, so that an independent verifier in Lean can check it.
 
+Our [first export test](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) will compile a small mRsk declaration into a Lean module and use its theorem in a separate Lake project. It runs independently of the [first HTT comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707).
+
 Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
 
 We check the new source and its actual dependencies, prove soundness for that judgment, and compare the interpreted construction with the intended Lean result. See the [port criteria](okf/automation/issue-planning.md#mrsk-ports) and [theorem tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977). The scheduling directives below remain in force.
