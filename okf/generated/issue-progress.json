@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T02:49:23+00:00",
+  "as_of": "2026-12-18T04:54:37+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,15 +14,15 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 66
+      "week": 51
     },
     "lean": {
       "ready": 0,
       "claimed": 8,
-      "in-review": 8,
-      "blocked": 9,
-      "day": 94,
-      "week": 863
+      "in-review": 2,
+      "blocked": 10,
+      "day": 104,
+      "week": 830
     },
     "core": {
       "ready": 0,
@@ -42,11 +42,11 @@
     },
     "integrator": {
       "ready": 0,
-      "claimed": 1,
+      "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 6,
-      "week": 15
+      "day": 8,
+      "week": 17
     }
   },
   "projects": {
@@ -139,31 +139,26 @@
         1807,
         2051,
         2054,
-        2161
+        2170
       ],
       "in-review": [
         1936,
         2052,
         2068,
-        2149,
-        2151,
-        2153,
-        2154,
-        2155,
-        2156,
-        2158
+        2167
       ],
       "blocked": [
         725,
         1642,
         1889,
         1939,
-        2003
+        2003,
+        2162
       ],
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 11/14 child boxes checked",
+      "progress": "0/5 acceptance criteria checked · 12/14 child boxes checked",
       "ready": [],
       "claimed": [],
       "in-review": [],
@@ -171,9 +166,7 @@
         1799,
         1993
       ],
-      "discrepancies": [
-        1798
-      ]
+      "discrepancies": []
     },
     "1587": {
       "progress": "0/6 areas checked",
@@ -293,8 +286,7 @@
   "unmatched": [
     2063,
     2147,
-    2148,
-    2160
+    2148
   ],
   "paused_ready": []
 }
