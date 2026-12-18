@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 761,
-      "lean_decl_count": 9504,
+      "lean_file_count": 768,
+      "lean_decl_count": 9648,
       "rzk_files": [],
       "lean_files": [
         {
@@ -276,6 +276,23 @@
             "marked_cylinder",
             "cylinder_endpoints_distinct",
             "markedEndpoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianIntervalNerves.lean",
+          "decls": [
+            "label",
+            "F",
+            "good",
+            "bad",
+            "good_cartesian",
+            "bad_not_cartesian",
+            "projection",
+            "projection_functor",
+            "edge",
+            "yonedaEquiv_edge",
+            "edge_projection",
+            "edge_isCartesian_iff"
           ]
         },
         {
@@ -1903,6 +1920,12 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/NCategoryTruncation.lean",
+          "decls": [
+            "walkingIso_rightMappingSpace_contractible"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/NecklaceColimit.lean",
           "decls": [
             "pt",
@@ -2610,6 +2633,13 @@
             "projection",
             "isIso_fst_stdSimplex_zero",
             "isCofinal_projection_stdSimplex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/SkeletalDiagramRepresentability.lean",
+          "decls": [
+            "triangleBoundary",
+            "boundaryDiagram"
           ]
         },
         {
@@ -5397,7 +5427,10 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/BifibrationBaseChangeEquivalence.lean",
           "decls": [
             "isPullback_snd_tensorHom_of_isIso",
-            "IsBifibration.isCategoricalEquivalence_pullback_fst_of_isIso_fst"
+            "IsBifibration.isCategoricalEquivalence_pullback_fst_of_isIso_fst",
+            "isPullback_fst_tensorHom_of_isIso",
+            "IsBifibration.isCategoricalEquivalence_pullback_fst_of_isIso_snd",
+            "IsBifibration.isCategoricalEquivalence_pullback_fst"
           ]
         },
         {
@@ -5703,6 +5736,17 @@
             "rlp_terminal_from_rightMappingSpaceMapFiber",
             "IsCartesianFibration.isInitial_of_isInitial_strictFiber",
             "IsCartesianFibration.isHInitial_of_isHInitial_strictFiber"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/CartesianIntervalNerves.lean",
+          "decls": [
+            "intervalFunctorOfNerveMap",
+            "nerveMap_intervalFunctorOfNerveMap",
+            "innerFibration_nerveToInterval",
+            "isStronglyCartesian_iff_isCartesian_of_interval_source",
+            "intervalFunctorOfNerveMap_source",
+            "isCartesianEdge_nerveToInterval_iff_isCartesian"
           ]
         },
         {
@@ -6304,9 +6348,12 @@
             "mapSkeleton_comm",
             "mapSkeleton_id",
             "mapSkeleton_comp",
+            "mapSkeleton_app",
             "ExtendibleSkeletalDiagram.restrict",
+            "ExtendibleSkeletalDiagram.restrict_val",
             "ExtendibleSkeletalDiagram.Rel.restrict",
             "restrictSkeletalDiagramClasses",
+            "restrictSkeletalDiagramClasses_classOf",
             "restrictSkeletalDiagramClasses_id",
             "restrictSkeletalDiagramClasses_comp"
           ]
@@ -7327,6 +7374,29 @@
             "cofreeSimplexLabels_rlp",
             "not_isNCategory_cofreeSimplexLabels",
             "exists_categoricalEquivalence_point_not_isNCategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/NCategoryTruncation.lean",
+          "decls": [
+            "null_of_simplex_boundary_injective",
+            "positive_rightMappingGroup_subsingleton",
+            "rightMappingSpace_terminal_of_neg_one",
+            "rightMappingSpace_truncated_of_nCategory",
+            "coherentBoundaryModel_map_mono",
+            "coherentBoundaryModel_obj_bijective",
+            "coherentBoundaryModel_map_surjective",
+            "coherentBoundaryModel_map_isIso",
+            "coherentBoundaryModel_isIso",
+            "coherentBoundaryModelIso",
+            "coherentBoundary_actual_extension",
+            "coherentNerve_boundary_extension_of_truncated_homs",
+            "truncated_rightMappings_of_categoricalEquivalence",
+            "truncated_homs_of_truncated_nerve_rightMappings",
+            "simplex_boundary_extension_of_truncated_rightMappings",
+            "exists_minimal_nCategory_of_truncated_rightMappings",
+            "tfae_categoricalEquivalence_isNCategory",
+            "functorSimplicialSet_rightMappingSpace_isHomotopyTruncated"
           ]
         },
         {
@@ -8407,8 +8477,102 @@
             "skeletalCell_boundary",
             "cellBoundary_eq",
             "cellSimplex_eq",
+            "exists_skeletal_extension_with_cells",
             "exists_skeletal_extension_iff",
             "isHomotopicRelOver_skeletalStep_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter2/SkeletalDiagramRepresentability.lean",
+          "decls": [
+            "simplexMap_comp",
+            "RestrictedSimplexAssignment",
+            "presentation_value",
+            "exists_value",
+            "value",
+            "value_eq",
+            "desc",
+            "desc_app",
+            "hom_ext_below",
+            "skeletalHomotopyCategory",
+            "simplex_yonedaEquiv_map",
+            "skeletalClassMap",
+            "skeletalClassMap_naturality",
+            "simplexTop",
+            "simplexTop_map",
+            "evalDiagram",
+            "evalDiagram_congr",
+            "evalDiagram_restrict",
+            "evalDiagram_naturality",
+            "simplexRepresentative",
+            "simplexRepresentative_class",
+            "simplexRepresentative_naturality",
+            "lowerSkeletalDiagram",
+            "skeleton_nonDegenerate_lt",
+            "standardTopCell",
+            "standardTopCell_map",
+            "skeletalDiagramClasses_ext",
+            "skeletalClassMap_injective",
+            "hom_ext_below_nondegenerate",
+            "yonedaEquiv_app_top",
+            "compare_localClass",
+            "lowerSkeletalDiagram_app",
+            "lowerSkeletalDiagram_naturality",
+            "lowerSkeletalDiagram_classMap",
+            "standardTopCell_boundary_map",
+            "exists_glue_skeletalClasses",
+            "fullSkeletonSection",
+            "fullSkeletonSection_ι",
+            "ι_fullSkeletonSection",
+            "extendibleSkeletalDiagramOfMap",
+            "ofMap_restrict",
+            "skeletalDiagramUnit",
+            "skeletalDiagramUnit_eq",
+            "skeletalDiagramUnit_naturality",
+            "class_eq_of_lower",
+            "map_eq_on_low",
+            "standardTopCell_ι",
+            "skeletalDiagramUnit_glue",
+            "skeletalCellBoundary_ι",
+            "exists_map_of_extendibleSkeletalDiagram",
+            "exists_cylinder_of_class_eq",
+            "extendible_of_glued",
+            "hom_ext_skeletalHomotopyCategory",
+            "skeletalClassMap_surjective",
+            "skeletalDiagramClassesEquiv",
+            "skeletalDiagramClassesEquiv_apply",
+            "skeletalDiagramClassesEquiv_symm_naturality",
+            "skeleton_hasDimensionLT",
+            "skeletonSubcomplexSection",
+            "skeletonSubcomplexSection_ι_ι",
+            "skeletonSubcomplexSection_left",
+            "skeletonSubcomplexSection_step",
+            "restrictSkeletalDiagramClasses_surjective",
+            "homotopyCategory_hornFilling",
+            "quasicategory_skeletalHomotopyCategory",
+            "isHomotopicRelOver_of_skeletalClass_eq",
+            "class_eq_of_isHomotopicRelOver",
+            "homotopyCategory_horn_unique_succ",
+            "isNCategory_skeletalHomotopyCategory",
+            "skeletalHomotopyUnit",
+            "comp_skeletalHomotopyUnit",
+            "skeletalHomotopyUnit_surj_below",
+            "eq_of_skeletalDiagramUnit_eq",
+            "mono_skeletalHomotopyUnit",
+            "exists_lift_of_nondegenerate_in_range",
+            "isIso_skeletalHomotopyUnit",
+            "ExtendibleSkeletalDiagram.postcomp",
+            "ExtendibleSkeletalDiagram.postcomp_restrict",
+            "postcompSkeletalDiagramClasses",
+            "postcompSkeletalDiagramClasses_classOf",
+            "postcompSkeletalDiagramClasses_restrict",
+            "skeletalHomotopyMap",
+            "skeletalClassMap_postcomp",
+            "skeletalHomotopyUnit_naturality",
+            "bijective_comp_skeletalHomotopyUnit",
+            "functorSimplexCurry",
+            "functorSimplexCurry_naturality",
+            "isIso_pre_skeletalHomotopyUnit"
           ]
         },
         {
@@ -8812,6 +8976,7 @@
           "decls": [
             "CartesianLeftInverseCylinder",
             "restrict",
+            "restrict_val",
             "restrict_id",
             "restrict_comp",
             "exists_of_isColimit",
@@ -8841,6 +9006,8 @@
             "flatMapOverVertexEquiv_precomp",
             "flatMapOverVertexEquiv_postcomp",
             "stronglyHomotopic_postcomp",
+            "stronglyHomotopic_precomp",
+            "stronglyHomotopic_right_of_successive_leftInverses",
             "vertexObject",
             "mapHomotopyCategory_precomp_obj",
             "exists_strongInverse_of_isCartesianEquivalence",
@@ -8850,6 +9017,13 @@
             "functionSpaceIsoClass_precomp_eq_of_stronglyHomotopic",
             "isCartesianEquivalence_of_strongInverse",
             "isCartesianEquivalence_iff_exists_strongInverse"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianStrongLeftInverse.lean",
+          "decls": [
+            "exists_cartesianLeftInverseCylinder_of_vertexFibers",
+            "exists_strongLeftInverse_of_vertexFibers"
           ]
         },
         {
@@ -8874,7 +9048,9 @@
             "baseChange_fst",
             "baseChange_snd",
             "baseChange_endpoint",
+            "functionSpaceIsoClass_pullback_comp_eq_id",
             "isCategoricalEquivalence_pullback_of_coherentInverse",
+            "isCategoricalEquivalence_pullback_inverse_of_coherentLeftInverse",
             "isCategoricalEquivalence_vertexFiber_of_coherentInverse"
           ]
         },
@@ -9770,6 +9946,7 @@
             "pullback_map_snd",
             "ext",
             "restrict",
+            "restrict_eq_of_maps",
             "restrict_id",
             "restrict_comp",
             "exists_of_isColimit",
@@ -9781,7 +9958,9 @@
           "decls": [
             "exists_coherentCylinder_forgetOver",
             "isCategoricalEquivalence_baseChangeMap_of_strongInverse",
-            "isCategoricalEquivalence_vertexFiber_of_strongInverse"
+            "isCategoricalEquivalence_vertexFiber_of_strongInverse",
+            "isCategoricalEquivalence_inverseBaseChange_of_strongLeftInverse",
+            "isCategoricalEquivalence_inverseVertexFiber_of_strongLeftInverse"
           ]
         },
         {
