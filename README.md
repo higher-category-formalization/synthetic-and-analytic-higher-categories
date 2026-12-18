@@ -153,12 +153,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 19, 2026 at 07:31 JST*
+*Updated Dec 19, 2026 at 08:28 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed the formalization dashboard and queues, [featured the pinned HTT chart](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2188), and [added Riehl–Verity and Cisinski coverage from the first pinned Shared ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2215). | [Ryoji](https://github.com/kotonagusi) |
-| mRsk and C1 verification roadmap | Merged [mRsk notation and port policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1990) and [verification of the C1 paper proofs through Theorem VI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2002), without restarting paused work. | [Ryoji](https://github.com/kotonagusi) |
+| mRsk and C1 verification roadmap | Adopted the mRsk port policy and C1 roadmap. Merged [native Lean interpretation for two selectors](https://github.com/higher-category-formalization/rzk-lean-core/pull/265) and [checking and replay from the written source](https://github.com/higher-category-formalization/rzk-lean-core/pull/266) on Core main. Hub integration and an independent client are still pending. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | Mounted [two batches of seven Book PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2295), [the latest reaching `640b966`](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2304) on the unchanged Shared pin. The latest batch added three proved ledger entries; the corrected flat-fibration comparison did not credit the printed statement. | [Ryoji](https://github.com/kotonagusi) |
 | Covariant Yoneda bridge | [Integrated the reviewed ICERM initial-vertex hypothesis comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1812). The [Lean arrow comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2309) remains open; no evaluation equivalence was established. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
