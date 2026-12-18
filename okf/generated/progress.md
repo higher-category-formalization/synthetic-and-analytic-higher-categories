@@ -45,6 +45,8 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 `██▋░░░░░░░░░░░░░░░░░` **13.4%** (231 / 1,730)
 
+![HTT proved and reused entries over time](htt.svg)
+
 181 proved · 50 reused · [HTT ledger at `4c7d1e1`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4c7d1e1ea51b3bf455bdcbec2a6b55e35794afe1/docs/ledger.csv)
 
 <details>
