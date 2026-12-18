@@ -71,8 +71,8 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 Each numbered item counts once per book. Partial results are excluded. The initial search may have missed reusable results.
 
-- [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/397b8f85c52b2d047381093ccf0756bb42b52f7b/docs/ledgers/rv.csv) — 72 proved · 52 reused / 1,097 (11.30%)
-- [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/397b8f85c52b2d047381093ccf0756bb42b52f7b/docs/ledgers/cisinski.csv) — 2 proved · 42 reused / 848 (5.19%)
+- [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/261b324878d4094a59c195e56b38ccee32a28aba/docs/ledgers/rv.csv) — 72 proved · 52 reused / 1,097 (11.30%)
+- [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/261b324878d4094a59c195e56b38ccee32a28aba/docs/ledgers/cisinski.csv) — 2 proved · 42 reused / 848 (5.19%)
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 
