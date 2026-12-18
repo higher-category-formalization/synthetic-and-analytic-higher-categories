@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T12:56:08+00:00",
+  "as_of": "2026-12-18T13:54:01+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,15 +14,15 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 17
+      "week": 16
     },
     "lean": {
       "ready": 0,
-      "claimed": 7,
-      "in-review": 41,
+      "claimed": 8,
+      "in-review": 44,
       "blocked": 14,
-      "day": 56,
-      "week": 696
+      "day": 57,
+      "week": 681
     },
     "core": {
       "ready": 3,
@@ -43,10 +43,10 @@
     "integrator": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 1,
+      "in-review": 0,
       "blocked": 0,
       "day": 7,
-      "week": 19
+      "week": 20
     }
   },
   "projects": {
@@ -149,7 +149,8 @@
       "claimed": [
         1807,
         2051,
-        2054
+        2054,
+        2237
       ],
       "in-review": [
         1936,
@@ -193,7 +194,11 @@
         2229,
         2230,
         2231,
-        2232
+        2232,
+        2233,
+        2234,
+        2235,
+        2236
       ],
       "blocked": [
         725,
@@ -347,9 +352,7 @@
     2147,
     2148,
     2181,
-    2182,
-    2212,
-    2213
+    2182
   ],
   "paused_ready": []
 }
