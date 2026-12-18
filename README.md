@@ -11,7 +11,11 @@ See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or
 <details>
 <summary>Mathematical priorities, operational priorities and temporary directives</summary>
 
-**[mRsk on C1 · project policy and roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982)**. mRsk (from Japanese *murasaki*) is our source language based on Phase III C1. We aim for [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation) and a versioned language that elaborates to explicit C1 derivations. Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
+**[mRsk · project policy and roadmap](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982)**
+
+mRsk (from Japanese *murasaki*) is a variant of Rzk that replaces its single universe with a hierarchy of universes. We aim to keep [familiar Rzk notation](okf/blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation) while making each proof independently checkable in Lean. The compiler is designed to translate each declaration into an explicit derivation in C1, the directed type theory we use to specify the rules of mRsk.
+
+Authors may rewrite complete proofs, change definitions and reorganize imports. Preserve the mathematical claim, hypotheses, universe generality and the maps used downstream. Justify any change of definition. Unchanged compilation of historical Rzk files is optional.
 
 We check the new source and its actual dependencies, prove soundness for that judgment, and compare the interpreted construction with the intended Lean result. See the [port criteria](okf/automation/issue-planning.md#mrsk-ports) and [theorem tracker](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977). The scheduling directives below remain in force.
 
