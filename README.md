@@ -136,14 +136,13 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 18, 2026 at 17:33 JST*
+*Updated Dec 18, 2026 at 18:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed the formalization dashboard and queues, [added a chart from the pinned HTT ledger](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2173), and [moved it below the Hub introduction with a fixed percentage scale](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2188). | [Ryoji](https://github.com/kotonagusi) |
 | mRsk and C1 verification roadmap | Updated drafts for [mRsk notation and port policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1990) and [verification of the C1 paper proofs through Theorem VI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2002), without restarting paused work. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | [Integrated 17 reviewed Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2157), then [mounted the next Book and Shared results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2169), including the first outer horn extension, Joyal’s fibration criterion, and bifibration duality. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Kan replacement | Reconciled the [Ex∞ functor with Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski right fibrations | Drafted [section-space postcomposition lifts](https://github.com/higher-category-formalization/lean-formalizations/pull/779) and [a pointed contraction with identity homotopy class](https://github.com/higher-category-formalization/lean-formalizations/pull/798); the latter passed a focused build. | [Keima](https://github.com/Yonoha) |
 | HTT coherent realization | The [draft on enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315) passed a [scoped independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/315#pullrequestreview-6404733102) on the hosted-pilot head. The full mapping-space comparison remains outside its scope. | [Keima](https://github.com/Yonoha) |
