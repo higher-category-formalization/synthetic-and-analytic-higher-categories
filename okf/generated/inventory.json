@@ -11241,10 +11241,26 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 764,
-      "lean_decl_count": 7512,
+      "lean_file_count": 787,
+      "lean_decl_count": 7600,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CardinalFilteredColimitProducts.lean",
+          "decls": [
+            "colimMap_ι_apply",
+            "preservesLimitsOfShape_colim_types_of_isCardinalFiltered",
+            "preservesLimitsOfShape_colim_sSet_of_isCardinalFiltered"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CardinalFilteredColimitProductsTests.lean",
+          "decls": [
+            "threshold",
+            "thresholds",
+            "nonempty_colimit_limit_thresholds"
+          ]
+        },
         {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/FilteredColimitCellAttachment.lean",
           "decls": [
@@ -15105,6 +15121,7 @@
             "IsKappaSmall.of_mono",
             "hasCardinalLT_nonDegenerate_of_epi",
             "IsKappaSmall.subcomplex",
+            "IsKappaSmall.iSup",
             "IsKappaSmall.vertices",
             "IsKappaSmall.vertexRange"
           ]
@@ -15184,6 +15201,12 @@
             "cartesianFibrations_of_ambient_iso",
             "cartesianFibrations_iff_ambient_iso",
             "cartesianFibrations_iff_op_cocartesianFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CartesianFibrationEquivalence.lean",
+          "decls": [
+            "categoricalEquivalences_iff_rlp_monomorphisms_of_cartesianFibrations"
           ]
         },
         {
@@ -15637,6 +15660,20 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CodiscreteNerveProjection.lean",
+          "decls": [
+            "rlp_terminal_from_nerveCodiscrete",
+            "trivialKanFibration_fst_nerveCodiscrete"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CodiscreteNerveProjectionTests.lean",
+          "decls": [
+            "edgeProjection",
+            "labeledBoundary"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CodiscreteNerveVertexLabels.lean",
           "decls": [
             "codiscreteNerveHomEquivVertices",
@@ -15875,6 +15912,13 @@
             "lastLabel",
             "reverse_order",
             "actual_reverse_map_isIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/CoherentRelativeRetraction.lean",
+          "decls": [
+            "exists_coherentHomotopy_relative_of_categoricalAnodyneExtension",
+            "exists_coherentDeformationRetraction_of_categoricalAnodyneExtension"
           ]
         },
         {
@@ -16239,6 +16283,7 @@
             "arrowEndpoints_eq_pre",
             "innerFibration_arrowEndpoints",
             "quasicategoryIsofibrations_arrowEndpoints",
+            "fibration_arrowEndpoints",
             "cylinderMappingFiber_quasicategory"
           ]
         },
@@ -16315,6 +16360,7 @@
             "ι₀_braiding_eq_leftCylinderEndpoint",
             "ι₁_braiding_eq_leftCylinderEndpoint",
             "arrowEndpoint",
+            "arrowEndpoint_postcomp",
             "curry_arrowEndpoint",
             "arrowEndpoints",
             "cylinderMappingFiber",
@@ -16895,9 +16941,25 @@
             "enrichedFunctorTransport_map",
             "enrichedFunctorTransport_id",
             "enrichedFunctorTransport_comp",
+            "enrichedFunctorTransportEquiv",
+            "enrichedFunctorTransportEquiv_symm_obj",
+            "enrichedFunctorTransportEquiv_symm_map",
             "transport",
             "transportOfPreserves",
             "existsUnique_transportedSimplicialNerveJoinIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/EnrichedJoinTransportTests.lean",
+          "decls": [
+            "EdgeThickening",
+            "TriangleThickening",
+            "left",
+            "right",
+            "skipMiddle",
+            "transportEquiv",
+            "recovered",
+            "recoveredPath"
           ]
         },
         {
@@ -17014,6 +17076,11 @@
             "hasLift_coreMap_higherHorn",
             "orientedCoherentIsoEdge",
             "hasLift_coreMap_oneHorn",
+            "LiftsEquivalenceEdges",
+            "liftsEquivalenceEdges_of_hasLiftingProperty_coherentSource",
+            "leftFibrations_equivalenceCoreMap_of_liftsEquivalenceEdges",
+            "hasLiftingProperty_coherentSource_of_liftsEquivalenceEdges",
+            "quasicategoryIsofibrations_iff_innerFibration_and_liftsEquivalenceEdges",
             "fibration_equivalenceCoreMap_of_quasicategoryIsofibrations"
           ]
         },
@@ -17282,6 +17349,39 @@
             "exists_extension_of_functionSpaceIsoClass_eq",
             "mono_rightConeInclusion",
             "isKappaFiltered_iff_of_categoricalEquivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitFiniteCotensor.lean",
+          "decls": [
+            "evaluationIhomIso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitFiniteCotensorTests.lean",
+          "decls": [
+            "simplexSequence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitKanHomotopyEquivalences.lean",
+          "decls": [
+            "kanComplex_colimit_of_filtered",
+            "evaluatePath",
+            "constantPaths",
+            "constantPaths_evaluatePath",
+            "fibration_pathProjection",
+            "homotopyInverse_section_comp_iff",
+            "hasSimplicialHomotopyInverse_colimMap_of_filtered"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FilteredColimitKanHomotopyEquivalencesTests.lean",
+          "decls": [
+            "growingPath",
+            "collapsePath",
+            "emptyComplex",
+            "emptyComplex_kan"
           ]
         },
         {
@@ -17917,7 +18017,8 @@
             "categoricalAnodyneExtensions.categoricalEquivalence_leibnizCotensor",
             "quasicategoryIsofibrations.rlp_equivalenceCoreMap_leibnizCotensor",
             "categoricalFibrations_of_quasicategoryIsofibrations",
-            "categoricalFibrations_iff_quasicategoryIsofibrations"
+            "categoricalFibrations_iff_quasicategoryIsofibrations",
+            "categoricalFibrations_iff_innerFibration_and_liftsEquivalenceEdges"
           ]
         },
         {
@@ -17927,6 +18028,7 @@
             "hasLiftingProperty_edgeBoundary",
             "vertexSurjective",
             "hasLiftingProperty_pointBoundary",
+            "rlp_monomorphisms_of_innerFibration_of_fullyFaithful_of_surjective",
             "rlp_monomorphisms_of_isofibration_of_fullyFaithful_of_essSurj",
             "categoricalEquivalence_of_isofibration_of_fullyFaithful_of_essSurj"
           ]
@@ -18015,6 +18117,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinEndpointExtension.lean",
+          "decls": [
+            "exists_extension_join_terminalEndpoint"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinExtensions.lean",
           "decls": [
             "joinExtensions",
@@ -18075,6 +18183,14 @@
           "decls": [
             "innerAnodyneExtensions_of_isPushout_join_of_leftAnodyne",
             "innerAnodyneExtensions_of_isPushout_of_rightAnodyne_join"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/JoinTriangleEquivalence.lean",
+          "decls": [
+            "joinTriangle_leftCoface",
+            "joinTriangle_lastCoface",
+            "nonempty_invStruct_join_secondEndpoint"
           ]
         },
         {
@@ -19664,10 +19780,35 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PrescribedEquivalenceExtension.lean",
+          "decls": [
+            "exists_coherentCylinder_extension_of_mono",
+            "exists_equivalenceCylinder_extension_of_mono"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PresheafSlicePullback.lean",
           "decls": [
             "presheafSlicePullbackIso",
             "presheafSlicePullback_isLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ProductBoundaryFirstVertex.lean",
+          "decls": [
+            "hasLift_of_firstVertices_of_cells",
+            "hasLift_productBoundary_of_firstVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ProductBoundaryFirstVertexTests.lean",
+          "decls": [
+            "A",
+            "edge",
+            "boundaryInclusion",
+            "top",
+            "projection",
+            "bottom"
           ]
         },
         {
@@ -19700,6 +19841,13 @@
             "leftComma_iff_fiber",
             "leftComma_iff_factor",
             "isLeftCofinal_iff_weaklyContractible"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RelativeEquivalenceComposition.lean",
+          "decls": [
+            "exists_lift_triangle_of_equivalenceEdges",
+            "exists_comp_equivalenceEdges_of_degenerate_image"
           ]
         },
         {
@@ -21053,11 +21201,49 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerve/OrdinalThickeningUniverse.lean",
+          "decls": [
+            "relabelPath",
+            "relabelOrdinal",
+            "ordinalPaths",
+            "ordinalPaths_roundtrip",
+            "uliftOrdinalHomIso",
+            "uliftOrdinalHomIso_hom_app_obj_I",
+            "uliftOrdinalHomIso_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerve/OrdinalThickeningUniverseTests.lean",
+          "decls": [
+            "fullPath",
+            "collapse"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerve/Quasicategory.lean",
           "decls": [
             "exists_hornThickening_desc",
             "map",
             "innerFibration_map"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveEndpointObjects.lean",
+          "decls": [
+            "existsUnique_standardJoinExtension",
+            "nerve_map_id",
+            "nervePoint_comp_constant",
+            "isIso_leftJoinExtensionsProjection_nervePoint_of_isTerminal",
+            "isIso_joinExtensionsProjection_nervePoint_of_isTerminal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialNerveEndpointObjectsTests.lean",
+          "decls": [
+            "SmallKan",
+            "constantKan",
+            "empty",
+            "point"
           ]
         },
         {
@@ -21239,6 +21425,23 @@
             "markedFunctorEquiv",
             "markedFunctorEquiv_apply",
             "markedFunctorEquiv_precomp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmallFinalSubcomplexes.lean",
+          "decls": [
+            "SmallFinalSubcomplex",
+            "IsKappaFiltered.exists_le_smallFinalSubcomplex",
+            "IsKappaFiltered.nerve_smallFinalSubcomplex",
+            "IsKappaFiltered.exists_mem_smallFinalSubcomplex",
+            "IsKappaFiltered.iSup_smallFinalSubcomplex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmallFinalSubcomplexesTests.lean",
+          "decls": [
+            "Product",
+            "labeledArrow"
           ]
         },
         {
