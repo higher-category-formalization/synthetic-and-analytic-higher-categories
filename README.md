@@ -8,7 +8,7 @@ In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Cate
 
 See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or [explore the project](#explore-the-project) to find the relevant repositories.
 
-**Can you check a passage against your edition?** Our [findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md#statements-and-proofs) explain possible typos, missing assumptions and differences between editions. Please share the edition, page and your reasoning on the [corresponding issue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue%20label%3Asource%3Aerratum).
+[Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
 
 ## Formalization progress
 
