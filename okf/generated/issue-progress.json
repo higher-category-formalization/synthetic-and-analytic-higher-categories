@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T09:53:35+00:00",
+  "as_of": "2026-12-18T10:48:51+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,22 +14,22 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 19
+      "week": 17
     },
     "lean": {
       "ready": 0,
       "claimed": 7,
-      "in-review": 25,
+      "in-review": 31,
       "blocked": 14,
       "day": 66,
-      "week": 744
+      "week": 726
     },
     "core": {
       "ready": 3,
       "claimed": 0,
       "in-review": 1,
       "blocked": 53,
-      "day": 1,
+      "day": 0,
       "week": 166
     },
     "blueprint": {
@@ -45,7 +45,7 @@
       "claimed": 0,
       "in-review": 1,
       "blocked": 0,
-      "day": 9,
+      "day": 8,
       "week": 19
     }
   },
@@ -177,7 +177,13 @@
         2207,
         2208,
         2210,
-        2214
+        2214,
+        2216,
+        2217,
+        2218,
+        2219,
+        2220,
+        2221
       ],
       "blocked": [
         725,
