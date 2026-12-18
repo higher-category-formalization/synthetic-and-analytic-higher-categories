@@ -201,7 +201,7 @@ def main():
     )
     covered = book_total["proved"] + book_total["reused"]
     history = htt_chart.daily_counts(git_book, revision, LEDGER)
-    if history[-1][1:] != (book_total["proved"], covered):
+    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     chart = htt_chart.render(history)
     total = sum(book_total.values())
@@ -209,8 +209,6 @@ def main():
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
     summary = [
-        "",
-        "![HTT proved and reused entries over time](okf/generated/htt.svg)",
         "",
         f"- [Active priorities]({page}#active-priorities) track machine-checked Lean results, "
         "conditional comparisons and paper-level drafts separately.",
@@ -245,7 +243,7 @@ def main():
         "",
         progress(covered, total),
         "",
-        "![HTT proved and reused entries over time](htt.svg)",
+        "![HTT ledger coverage over time, with and without reuse](htt.svg)",
         "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",

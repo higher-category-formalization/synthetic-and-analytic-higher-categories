@@ -1,10 +1,30 @@
 # Synthetic and Analytic Higher Categories
 
-**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.** Our long-term goal is to formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
+**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.**
+
+In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Category Theory*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) and [Cisinski’s *Higher Categories and Homotopical Algebra*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). In Rzk, we work on [Riehl and Shulman’s simplicial type theory](https://github.com/higher-category-formalization/rzk-shott) and related papers. Our long-term goals include formalizing Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
 
 **We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
 
 See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or [explore the project](#explore-the-project) to find the relevant repositories.
+
+[Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
+
+## Formalization progress
+
+[![HTT ledger coverage over time, with and without reuse](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
+
+<details>
+<summary>Coverage, priorities and work queues</summary>
+
+<!-- formalization-progress:start -->
+- [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
+- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 181 proved · 50 reused / 1,730 (13.4%) at [`4c7d1e1`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4c7d1e1ea51b3bf455bdcbec2a6b55e35794afe1/docs/ledger.csv).
+- [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
+- [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
+<!-- formalization-progress:end -->
+
+</details>
 
 ## Current project goals
 
@@ -129,20 +149,6 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 | HTT coherent realization | The [draft on enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315) passed a [scoped independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/315#pullrequestreview-6404733102) on the hosted-pilot head. The full mapping-space comparison remains outside its scope. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
-
-</details>
-
-<details>
-<summary>Formalization progress</summary>
-
-<!-- formalization-progress:start -->
-![HTT proved and reused entries over time](okf/generated/htt.svg)
-
-- [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 181 proved · 50 reused / 1,730 (13.4%) at [`4c7d1e1`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4c7d1e1ea51b3bf455bdcbec2a6b55e35794afe1/docs/ledger.csv).
-- [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
-- [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
-<!-- formalization-progress:end -->
 
 </details>
 
