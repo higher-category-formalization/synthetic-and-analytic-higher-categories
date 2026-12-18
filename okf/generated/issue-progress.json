@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T08:53:49+00:00",
+  "as_of": "2026-12-18T09:53:35+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,22 +14,22 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 25
+      "week": 19
     },
     "lean": {
       "ready": 0,
       "claimed": 7,
-      "in-review": 19,
-      "blocked": 13,
-      "day": 104,
-      "week": 760
+      "in-review": 25,
+      "blocked": 14,
+      "day": 66,
+      "week": 744
     },
     "core": {
       "ready": 3,
       "claimed": 0,
       "in-review": 1,
       "blocked": 53,
-      "day": 2,
+      "day": 1,
       "week": 166
     },
     "blueprint": {
@@ -37,15 +37,15 @@
       "claimed": 0,
       "in-review": 9,
       "blocked": 5,
-      "day": 2,
+      "day": 0,
       "week": 38
     },
     "integrator": {
       "ready": 0,
       "claimed": 0,
-      "in-review": 0,
+      "in-review": 1,
       "blocked": 0,
-      "day": 10,
+      "day": 9,
       "week": 19
     }
   },
@@ -172,7 +172,12 @@
         2201,
         2203,
         2204,
-        2205
+        2205,
+        2206,
+        2207,
+        2208,
+        2210,
+        2214
       ],
       "blocked": [
         725,
@@ -183,7 +188,8 @@
         2162,
         2193,
         2197,
-        2202
+        2202,
+        2211
       ],
       "discrepancies": []
     },
@@ -325,7 +331,9 @@
     2147,
     2148,
     2181,
-    2182
+    2182,
+    2212,
+    2213
   ],
   "paused_ready": []
 }
