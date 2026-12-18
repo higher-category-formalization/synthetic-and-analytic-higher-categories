@@ -8,6 +8,7 @@ import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import htt_chart
 import issue_progress
 from rzk_progress import rzk_evidence
 
@@ -199,11 +200,17 @@ def main():
         f"blob/{revision}/{LEDGER}"
     )
     covered = book_total["proved"] + book_total["reused"]
+    history = htt_chart.daily_counts(git_book, revision, LEDGER)
+    if history[-1][1:] != (book_total["proved"], covered):
+        raise SystemExit("Latest HTT history point differs from pinned ledger.")
+    chart = htt_chart.render(history)
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,}"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
     summary = [
+        "",
+        "![HTT proved and reused entries over time](okf/generated/htt.svg)",
         "",
         f"- [Active priorities]({page}#active-priorities) track machine-checked Lean results, "
         "conditional comparisons and paper-level drafts separately.",
@@ -238,6 +245,8 @@ def main():
         "",
         progress(covered, total),
         "",
+        "![HTT proved and reused entries over time](htt.svg)",
+        "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",
         "<details>",
@@ -259,6 +268,7 @@ def main():
               "Use `--refresh-issues` with authenticated GitHub CLI to replace the dated queue snapshot.", ""]
     if args.refresh_issues:
         SNAPSHOT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUT.with_name("htt.svg").write_bytes(chart.encode("utf-8"))
     OUT.write_text("\n".join(lines), encoding="utf-8")
     README.write_bytes(before + newline.join(line.encode("utf-8") for line in summary) + after)
 
