@@ -11,8 +11,8 @@ LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
          "blueprint": "D · Blueprint", "integrator": "E · Integration"}
 STATES = ("ready", "claimed", "in-review", "blocked")
 TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
-            530: "Full Rzk verification", 580: "HTT library reuse",
-            1090: "Standalone Rzk compiler in Lean 4", 1587: "Directed type theory"}
+            530: "Full mRsk verification", 580: "HTT library reuse",
+            1090: "Standalone mRsk compiler in Lean 4", 1587: "Directed type theory"}
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.

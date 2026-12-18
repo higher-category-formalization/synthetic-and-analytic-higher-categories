@@ -1,7 +1,7 @@
 ---
 type: blueprint-topic
 title: 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
-description: Capstone summary and model/hypothesis map for the standalone Lean 4 C1 compiler, Mathlib-free RzkCore verifier, Path 2 / Phase III directed semantics, bisimplicial model, and synthetic-to-analytic theorem transport.
+description: Capstone summary and model/hypothesis map for the standalone Lean 4 mRsk compiler, Mathlib-free RzkCore verifier, Path 2 / Phase III directed semantics, bisimplicial model, and synthetic-to-analytic theorem transport.
 track: metatheory-bridge
 status: in-progress
 tags:
@@ -12,7 +12,7 @@ tags:
   - tope-certificates
   - transport-bridge
   - c1
-updated: "2026-12-16"
+updated: "2026-12-17"
 rzk_refs: []
 lean_refs:
   - external/rzk-lean-core/RzkSource.lean::parse_sound
@@ -31,14 +31,16 @@ lean_refs:
 
 ## Purpose & Target Repository
 
-[Soundness of stratified Rzk (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), the [standalone Lean 4 compiler (#1090)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [directed type theory (#1587)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share `external/rzk-lean-core`. Each has its own completion criteria.
+[mRsk on C1](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982) permits a fresh synthetic proof of the intended theorem. Compare the mathematics with the cited statement, then check the actual new source through elaboration, explicit verification and interpretation. Historical manifests remain evidence for their own revisions. The [port criteria](../automation/issue-planning.md#mrsk-ports) and [transfer register](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977) keep both judgments visible.
+
+[Soundness of mRsk (#530)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), the [standalone Lean 4 compiler (#1090)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [directed type theory (#1587)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) and [the first theorem transports (#31)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) share `external/rzk-lean-core`. Each has its own completion criteria.
 
 > **Unified C1 Track (2026-12-16):** All active compiler ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090)), full soundness ([#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530)), and first proof-transfer ([#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)) development is unified onto **Phase III C1** ([#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587), specification `8c97f8ab716bc372`, edition `d63a8df`). See the [DTT coverage map](directed-type-theory/index.md) and [C1 implementation roadmap](directed-type-theory/implementation-roadmap.md). Earlier legacy `RzkCore`/`RzkSource` (`G0.1`–`G0.16`) and Bridge `Ordinal*`/`DirectSoundness` modules remain preserved as reusable infrastructure and verified historical assets, without further legacy-only feature expansion.
 
 | Result | Evidence required |
 |---|---|
 | Initial core | [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5) proves the fundamental theorem for the bounded rules under the evaluation and realization laws; [#1402](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1402) showed unrestricted pointwise realization fails for horizontal restrictions, motivating direct compatible-section semantics and C1. |
-| Standalone compiler | Install a Lean 4 CLI that reads and parses ordinary and literate Rzk/C1 projects, resolves arbitrary ordered imports ([#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798)), elaborates terms and checks the full admitted profile without external parsers or prepared certificates. Prove that acceptance on the actual input yields a derivation of the written claim with its checked dependencies and assumptions ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799)). |
+| Standalone compiler | Install a Lean 4 CLI that reads and parses ordinary and literate mRsk projects, resolves arbitrary ordered imports ([#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798)), elaborates terms and checks the full admitted profile without external parsers or prepared certificates. Prove that acceptance on the actual input yields a derivation of the written claim with its checked dependencies and assumptions ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799)). |
 | First transports | BR-1 checks a bounded derivation and its dependencies. BR-2 supplies the concrete C1 Reedy model interpretation ([#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) / [#1743](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1743) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703)). BR-3 identifies the checked source judgment with an analytic final-object ([#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707)) or Yoneda ([#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706)) statement. |
 | Full language | For every admitted rule of the versioned C1 language, connect source elaboration ([#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708)), certificate replay and validity in a compatible model at the same judgment ([#710](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/710)–[#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712)). |
 | Library use | Check the mathematical ports of the two libraries separately ([#714](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714)) and export validated HTT and HA statements to downstream Lean consumers ([#715](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/715)). |
@@ -70,9 +72,78 @@ To keep this Blueprint file concise and capstone-focused (`AGENTS.md` §2.6), de
 - **Foundational design decisions (`J0.1`, `L0.1`, `G0.1`)**: `#1100` fixed level, schematic, and object binder separation; `#1101` fixed natural-number level expressions (`Zero`, `Param`, `Succ`, `Max`), inside-out classifier computation `J(l,k)`, and strict finite height bounds; `#1102` adopted the first byte-exact source grammar and literate `rzk` fence masking rules.
 - **Standalone legacy CLI progression (`G0.1`–`G0.16` & `#1659`)**: Progressed from single-file identity checking (`#1091`–`#1093`, `#1374`) and two-file literate projects (`#1094`, `#1410`) through local functions, identity types, based `J`, `Π`/`Σ` universe codes, and ordered multi-dependency clients (`Core #173`–`#176`, `#221`, `#224`), checking `hasSectionOpen`/`hasRetractionOpen` against `#699` entries 9–10 with exact proof/conversion ledgers.
 - **Conditional order guards (`Core #205`, `#218`)**: Finite interval-order certificate search and disjunction-splitting guard discharge (`ConditionalGuard.search_ok_iff`, `Application.check_sound`) handle resolved shape applications (including the pinned `Δ²` fixture).
-- **Handoff to C1**: Further source/CLI growth now runs on the **C1v1 CLI** mounted in `#1671` (`Core #248`), next generalizing to arbitrary ordered import lists in [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) (`status:ready`) and the full constant-finality root with explicit `FunExt` in [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799).
+- **Handoff to C1**: Further source/CLI growth now runs on the **C1v1 CLI** mounted in `#1671` (`Core #248`), with arbitrary ordered import lists delivered in [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) and the remaining full constant-finality root with explicit `FunExt` in [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799).
 
 ---
+
+### mRsk notation
+
+mRsk is the surface language for C1. These are design decisions for the next source profile under [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993). Existing C1v1 files retain their versioned grammar, including `section s [j le i] : P (w j)` and `s [i]`. The examples below are prospective notation. They confer no parser, typing or model coverage.
+
+Use directed mode by default and `dir` when explicit. A lock determines the next mode. Use `U` in both styles with an explicit level such as `U 0` or `U u`. Parentheses bind terms and square brackets bind shape coordinates. The latter form an extension, even when written with Pi and no boundary. The following pairs show canonical output.
+
+```text
+Unicode                         ASCII
+♭                               flat
+⊟ A                             const A
+ev₀ X                           ev0 X
+⧄ X                             diag X
+op X                            op X
+Π (x : A), B x                  Pi (x : A), B x
+Π [j ≤ i], P (w j)              Pi [j <= i], P (w j)
+Π [j : 𝕀 | j ≤ i], P (w j)      Pi [j : II | j <= i], P (w j)
+Σ (x : A), B x                  Sigma (x : A), B x
+A → B                           A -> B
+λ [i : 𝕀] ⇒ t                   \ [i : II] => t
+s @ i                           s @ i
+t[i ↦ j ∨ k]                    t[i |-> j \/ k]
+i ∧ j                           i /\ j
+⟨ Π [i : 𝕀], D ⟩ᶠ               < Pi [i : II], D >^f
+⟨ Π [i : 𝕀], D ⟩ᵐ               < Pi [i : II], D >^m
+```
+
+The four operations above follow C, H, Q, R in order. Their context actions are flat to directed, directed to flat, directed to flat and directed to directed. Keep the direction of modal type formation explicit. Use 0 and 1 for endpoints. Use the same join and meet symbols in conditions, distinguished by syntactic role. Separate evaluation from capture-avoiding substitution. Parenthesize mixed applications until precedence is specified.
+
+```text
+⟨ Π [i : 𝕀], D | i ≡ 0 ↦ a, i ≡ 1 ↦ b ⟩
+< Pi [i : II], D | i === 0 |-> a, i === 1 |-> b >
+
+⟨ Π [i : 𝕀], Σ (x : A), D ⟩ᵐ(y ↦ snd y)
+< Pi [i : II], Sigma (x : A), D >^m(y |-> snd y)
+```
+
+The literal separator is ASCII U+007C. Read `|->` as one token. A postfix tag attaches to the whole extension. Untagged means plain. Omit the observer on a tagged extension only when the identity observer checks at D. Record it explicitly in evidence. Fixed tests hold the base parameter fixed. Moving tests cover all domain edges and license the corresponding Safe judgment after evaluation. A fixed tag alone cannot supply it. Preserve the [frozen rules](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/judgments.md#L32-L34).
+
+#### Mixed input and formatting
+
+Accept aliases independently within an expression. For example `Π [j <= i], P (w j)` and `Pi [j ≤ i], P (w j)` must yield the same syntax as both canonical forms, modulo spelling and locations. Keep raw bytes, UTF-8 spans, ordered imports and revision identity for each input. A shared syntax tree does not authorize reusing a stale source certificate.
+
+For each supported fragment, [#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) tracks two formatter outputs and [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708) tracks the connection to checked C1. Convert only recognized built-ins. Preserve identifiers, comments, literal text and literate prose even in ASCII mode. Avoid global compatibility normalization. Check parse after printing in either style, both round trips and idempotence per style. Compare scopes, levels, endpoints, patch order, tags and observers. Exercise collisions involving `II`, `const`, `<`, `<=`, `>`, `>^m`, `|` and `|->`. Record unresolved name and precedence rules, optional dependent-arrow input and lock syntax before claiming support. Formatting is outside the trusted verifier.
+
+### Early mRsk export to a second Lean project
+
+Run this small compiler milestone now, independently of the [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) finality and Yoneda specification. Keep [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) paused. The following is an acceptance fixture for development, not a shipped command.
+
+```text
+#define pick (A : U 0) (x : A) (y : A) : A := x
+```
+
+1. [#2175](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2175) checks the written bytes, binds A as a code and x,y at El₀ A, and obtains a replayable closed C1 term. Preserve the exact binder selected. In parallel [#2176](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2176) proves the native meaning of this restricted term shape, at least for Bool.
+2. [#2179](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2179) joins those results. An installed CLI emits deterministic Lean source with a source-bound certificate, checked definition and named theorem such as `Generated.pick_eq (x y : Bool) : Generated.pick x y = x`. The proof must use the checked correspondence and interpretation. Returning a certificate alone or proving an unrelated tautology fails.
+3. [#2183](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2183) runs a clean Lake package with a separate root and declared dependencies. Import the generated module and use that theorem to prove `∀ x : Bool, Generated.pick x (!x) = x`. Audit assumptions and proof dependencies. Change only the last x to y. Both programs typecheck. Regeneration must change the theorem, break the old consumer and pass with the adapted consumer. Reject stale manifests and tampered evidence. Publish the commands, versions, source and module digests and downstream proof in [#1977](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977).
+
+No dependency on a general solver, formatter, full model, D extraction or CSS. This bounded result gives no credit for those milestones. [#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707) then [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) remain the first HTT comparisons.
+
+### Explicit input and checked elaboration
+
+- [#2178](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2178) specifies level variables, declarations and section closure. Require `#universe u v`, `U 0`, `U u`, `U (u + 1)`, `U (max u v)` and explicit use-site arguments such as `f.{u,v}` as appropriate. Bare U is missing a level in the initial profile. Keep levels external to C1 object binders. Check every El/quote insertion and require explicit Lift. [#2180](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2180) covers each supplied valuation. [#2184](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2184) separately asks whether checking once suffices for every admissible valuation.
+- [#2181](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2181) specifies an independent elaboration relation and checks proposed insertions against written binders, scope, imports, omitted arguments, universe constraints and all assumptions. The producer may use heuristics. Preserve a fully explicit fallback. Distinguish unsupported syntax, ambiguity and resource exhaustion from invalidity. Agents choose and document unambiguous grammar and precedence within these rules.
+- [#2177](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2177) compares scoped `#lock μ … #end`, `box μ { t }` and `open[μ, A] g` with checked shorthand. No child-local escape or unrestricted parent lookup. [#2182](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2182) checks line, moving and fixed-only base instructions. Permit limited reconstruction per K §7.2. No general proof search requirement.
+- [#2185](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2185) tests mixed aliases, round trips, idempotence and preservation of comments and prose as software properties. No Lean proof of formatter correctness is required. Recheck edited bytes. Keep [#708](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/708) source fidelity, [#705](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) verification and [#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712) interpretation as mathematical obligations.
+
+### Lean export beyond the pilot
+
+[#2186](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2186) packages two independent routes. Apply [#712](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/712) to the actual checked declaration with explicit model and assumption witnesses, then compare the interpreted definitions and maps to the native Lean API. For eligible inputs use [#1751](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1751) to extract a D deduction and comparison, then interpret D and apply [#1752](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1752). Respect polarity, levels and strict versus based comparison. Neither route licenses an unconditional native theorem without the required comparisons. Export names, source revisions, dependencies and a downstream use in [#1977](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977).
 
 ## Layered Architecture (`rzk-lean-core`)
 
@@ -80,9 +151,9 @@ To keep this Blueprint file concise and capstone-focused (`AGENTS.md` §2.6), de
 
 1. **`RzkCore` (strictly Mathlib-free — minimal TCB)**
    - **Legacy core & replay kernel**: Predicative universe levels, cube typing (`2`, `1`, products), tope entailment and 16-rule certificate verifier (`verifyTopeCert_sound`), 3-layer contexts `Ξ | Φ | Γ`, `Π`/`Σ`/`Id`/`shapePi`/single-face restrictions, ordered/modal/point/face/boundary replay planes, and finite-height level-trace audits.
-   - **Active Phase III C1 & DiagramCalculus (`RzkCore/C1/*`, `RzkCore/DiagramCalculus/*`)**: Scoped C1 syntax, monotone Boolean chains, positive tope entailment decision (`Core #230`), raw and typed simultaneous substitution across binders/locks/patches (`Core #231`, `#232`, `#252`), dependent C1 products and typed `β` (`Core #249`), level-zero/level-one forced decoding (`Core #238`, `#243`, `#250`), explicit proof-tree verifier and annotated checker with footprint/height accounting (`#1667`–`#1670`, `Core #236`–`#245`), and polarized/dependent finite display sharpening (`#1675`, `#1746`, `Core #246`, `#253`). Next serialized kernel steps: `Σ` ([#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769)) → `Id`/based `J` ([#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777)) → preservation ([#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738)).
+   - **Active Phase III C1 & DiagramCalculus (`RzkCore/C1/*`, `RzkCore/DiagramCalculus/*`)**: Scoped C1 syntax, monotone Boolean chains, positive tope entailment decision (`Core #230`), raw and typed simultaneous substitution across binders/locks/patches (`Core #231`, `#232`, `#252`), dependent C1 products and typed `β` (`Core #249`), level-zero/level-one forced decoding (`Core #238`, `#243`, `#250`), explicit proof-tree verifier and annotated checker with footprint/height accounting (`#1667`–`#1670`, `Core #236`–`#245`), and polarized/dependent finite display sharpening (`#1675`, `#1746`, `Core #246`, `#253`). Landed fragments include `Σ` ([#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769)) and `Id`/based `J` ([#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777)). The general preservation target remains ([#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738)).
 2. **`RzkSource` (standalone Lean 4 CLI)**
-   - Byte-exact lexing/parsing, literate fence extraction, ordered import resolution, and source-correspondence theorems (`RzkSource.checkFile_sound`, `Project.check_sound`, and C1v1 ordered checking in `#1671` / `Core #248`). Next: [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) (`status:ready`).
+   - Byte-exact lexing/parsing, literate fence extraction, ordered import resolution, and source-correspondence theorems (`RzkSource.checkFile_sound`, `Project.check_sound`, and C1v1 ordered checking in `#1671` / `Core #248`). Ordered lists landed in [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798).
 3. **`Semantics` (abstract Path 2 / CCTT model contracts)**
    - Split comprehension categories (`SplitComprehensionCat`, `CCTTWithShapes`, `UniverseStack`), decoded universe lifts, lower-coherence normalization, fundamental soundness (`Semantics/Fundamental.lean`), and `FinalitySection.run_section` (`#1372`).
 4. **`Bridge/RzkBridge` (concrete bisimplicial Reedy model — Mathlib + `lean-formalizations`)**
