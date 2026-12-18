@@ -116,12 +116,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 18, 2026 at 12:25 JST*
+*Updated Dec 18, 2026 at 13:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed [the formalization dashboard and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and [added advisory claim expiry notices and compact review records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2093). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted Book slice invariance, Joyal fibrancy, and overcategory steps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2150), then [integrated 17 reviewed Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2157), including the categorical-fibration criterion and relative-extension prerequisites. The Book’s Shared dependency has not advanced. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Integrated 17 reviewed Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2157), including relative-extension prerequisites, then [mounted the Book’s prism and cylinder steps and advanced its Shared lock](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2166) to the already-mounted Shared revision. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Kan replacement | Reconciled the [Ex∞ functor with Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski right fibrations | Drafted [section-space postcomposition lifts](https://github.com/higher-category-formalization/lean-formalizations/pull/779) and [a pointed contraction with identity homotopy class](https://github.com/higher-category-formalization/lean-formalizations/pull/798); the latter passed a focused build. | [Keima](https://github.com/Yonoha) |
