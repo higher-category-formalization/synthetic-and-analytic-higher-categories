@@ -141,13 +141,13 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 19, 2026 at 04:34 JST*
+*Updated Dec 19, 2026 at 05:27 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed the formalization dashboard and queues, [featured the pinned HTT chart](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2188), and [added Riehl–Verity and Cisinski coverage from the first pinned Shared ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2215). | [Ryoji](https://github.com/kotonagusi) |
 | mRsk and C1 verification roadmap | Updated drafts for [mRsk notation and port policy](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1990) and [verification of the C1 paper proofs through Theorem VI](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2002), without restarting paused work. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | Mounted [eight](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2281) and [ten](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2286) further Book PRs on the unchanged Shared pin. The two batches added three proved ledger entries. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | Mounted [ten](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2286) and [seven](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2295) further Book PRs on the unchanged Shared pin. The latest batch added six proved ledger entries. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski right fibrations | Drafted [a pointed contraction with identity homotopy class](https://github.com/higher-category-formalization/lean-formalizations/pull/798) and passed a focused build. | [Keima](https://github.com/Yonoha) |
 | HTT coherent realization | The [enriched-opposite comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/315) passed a [scoped independent review](https://github.com/higher-category-formalization/higher-topos-theory/pull/315#pullrequestreview-6404733102) and a hosted full build, and is now mounted. The full mapping-space comparison remains open. | [Keima](https://github.com/Yonoha) |
