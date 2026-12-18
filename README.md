@@ -21,7 +21,7 @@ See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or
 
 <!-- formalization-progress:start -->
 - [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 181 proved · 50 reused / 1,730 (13.4%) at [`4c7d1e1`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4c7d1e1ea51b3bf455bdcbec2a6b55e35794afe1/docs/ledger.csv).
+- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 185 proved · 51 reused / 1,730 (13.6%) at [`4352acb`](https://github.com/higher-category-formalization/higher-topos-theory/blob/4352acb3983bd621decbcfadc8f19547c809cbec/docs/ledger.csv).
 - [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
 - [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
 <!-- formalization-progress:end -->
