@@ -569,7 +569,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSequentialGluing.lean::isIso_toKanHomotopyCategory_map_of_isColimit_sequence
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCoproductGluing.lean::isIso_toKanHomotopyCategory_map_sigmaMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCoproductGluing.lean::isIso_toKanHomotopyCategory_map_of_isColimit_discrete
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexTests.lean::isIso_toKanHomotopyCategory_map_iff_simplex_tests
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanSimplexCriterion.lean::isIso_toKanHomotopyCategory_map_iff_simplex_tests
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLeftAdjointMonomorphisms.lean::preservesMonomorphisms_iff_mono_map_boundary_one
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SimplicialLeftAdjointMonomorphisms.lean::preservesMonomorphisms_of_projection
   - external/lean-formalizations/LeanFormalizations/Quasicategories/SubdivisionLastVertex.lean::subdivisionLastVertex
@@ -628,9 +628,9 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/NerveRightMapping.lean::isIso_map_rightMappingComparison_counit
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::categoricalEquivalences_iff_kanComplex_and_isIso
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanCategoricalEquivalences.lean::categoricalEquivalences_kanReplacementUnit_iff
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_pre
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom
-  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyTests.lean::QCat.categoricalEquivalences_iff_hoRepresentable
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_pre
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::categoricalEquivalences_iff_isEquivalence_hoFunctor_ihom
+  - external/lean-formalizations/LeanFormalizations/InfinityCosmos/QuasicategoryHomotopyCriterion.lean::QCat.categoricalEquivalences_iff_hoRepresentable
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::isIso_map_iff_categoricalEquivalences
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::categoricalLocalization_map_eq_iff
   - external/lean-formalizations/LeanFormalizations/Quasicategories/CategoricalLocalizationHoms.lean::categoricalLocalization_map_surjective

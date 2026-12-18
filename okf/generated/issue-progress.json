@@ -1,10 +1,7 @@
 {
-  "as_of": "2026-12-16T16:48:29+00:00",
+  "as_of": "2026-12-18T02:49:23+00:00",
   "milestones": {
     "M3": {
-      "ready": [
-        1798
-      ],
       "blocked": [
         1799
       ]
@@ -17,49 +14,49 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 120
+      "week": 66
     },
     "lean": {
-      "ready": 1,
-      "claimed": 2,
-      "in-review": 23,
-      "blocked": 8,
-      "day": 92,
-      "week": 980
+      "ready": 0,
+      "claimed": 8,
+      "in-review": 8,
+      "blocked": 9,
+      "day": 94,
+      "week": 863
     },
     "core": {
-      "ready": 2,
+      "ready": 0,
       "claimed": 0,
       "in-review": 1,
-      "blocked": 44,
-      "day": 4,
-      "week": 162
+      "blocked": 46,
+      "day": 2,
+      "week": 166
     },
     "blueprint": {
-      "ready": 3,
-      "claimed": 1,
-      "in-review": 3,
-      "blocked": 4,
-      "day": 4,
-      "week": 40
+      "ready": 1,
+      "claimed": 0,
+      "in-review": 9,
+      "blocked": 5,
+      "day": 2,
+      "week": 38
     },
     "integrator": {
       "ready": 0,
       "claimed": 1,
       "in-review": 0,
       "blocked": 0,
-      "day": 2,
-      "week": 7
+      "day": 6,
+      "week": 15
     }
   },
   "projects": {
     "29": {
       "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
       "ready": [],
-      "claimed": [
+      "claimed": [],
+      "in-review": [
         1884
       ],
-      "in-review": [],
       "blocked": [
         1890
       ],
@@ -77,11 +74,7 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
-        1560,
-        1978,
-        1979
-      ],
+      "ready": [],
       "claimed": [],
       "in-review": [
         1795
@@ -108,17 +101,12 @@
     },
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/74 child boxes checked",
-      "ready": [
-        1560,
-        1978,
-        1979
-      ],
-      "claimed": [
-        1884
-      ],
+      "ready": [],
+      "claimed": [],
       "in-review": [
         1795,
-        1834
+        1834,
+        1884
       ],
       "blocked": [
         696,
@@ -149,58 +137,60 @@
       "ready": [],
       "claimed": [
         1807,
-        1976
+        2051,
+        2054,
+        2161
       ],
       "in-review": [
         1936,
-        1949,
-        1950,
-        1952,
-        1955,
-        1957,
-        1958,
-        1960,
-        1963,
-        1964,
-        1968,
-        1970,
-        1972,
-        1975
+        2052,
+        2068,
+        2149,
+        2151,
+        2153,
+        2154,
+        2155,
+        2156,
+        2158
       ],
       "blocked": [
         725,
         1642,
         1889,
-        1939
+        1939,
+        2003
       ],
       "discrepancies": []
     },
     "1090": {
-      "progress": "0/5 acceptance criteria checked · 11/13 child boxes checked",
-      "ready": [
-        1798
-      ],
+      "progress": "0/5 acceptance criteria checked · 11/14 child boxes checked",
+      "ready": [],
       "claimed": [],
       "in-review": [],
       "blocked": [
-        1799
+        1799,
+        1993
       ],
-      "discrepancies": []
+      "discrepancies": [
+        1798
+      ]
     },
     "1587": {
       "progress": "0/6 areas checked",
       "ready": [
-        1560,
-        1798,
-        1874,
         1937
       ],
       "claimed": [
-        1884
+        2011
       ],
       "in-review": [
         1732,
-        1936
+        1884,
+        1936,
+        1996,
+        1997,
+        1998,
+        2001
       ],
       "blocked": [
         1563,
@@ -241,7 +231,9 @@
         1888,
         1889,
         1890,
-        1939
+        1939,
+        2000,
+        2005
       ],
       "discrepancies": []
     }
@@ -299,17 +291,10 @@
     ]
   ],
   "unmatched": [
-    1946,
-    1947,
-    1951,
-    1953,
-    1954,
-    1959,
-    1961,
-    1962,
-    1969,
-    1971,
-    1973
+    2063,
+    2147,
+    2148,
+    2160
   ],
   "paused_ready": []
 }
