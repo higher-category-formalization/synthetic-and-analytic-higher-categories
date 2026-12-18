@@ -78,7 +78,7 @@ To keep this Blueprint file concise and capstone-focused (`AGENTS.md` §2.6), de
 
 ### mRsk notation
 
-mRsk is the surface language for C1. These are design decisions for the next source profile under [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993). The task remains paused. Existing C1v1 files retain their versioned grammar, including `section s [j le i] : P (w j)` and `s [i]`. The examples below are prospective notation. They confer no parser, typing or model coverage.
+mRsk is the surface language for C1. These are design decisions for the next source profile under [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993). Existing C1v1 files retain their versioned grammar, including `section s [j le i] : P (w j)` and `s [i]`. The examples below are prospective notation. They confer no parser, typing or model coverage.
 
 Use directed mode by default and `dir` when explicit. A lock determines the next mode. Use `U` in both styles with an explicit level such as `U 0` or `U u`. Parentheses bind terms and square brackets bind shape coordinates. The latter form an extension, even when written with Pi and no boundary. The following pairs show canonical output.
 
@@ -122,7 +122,7 @@ For each supported fragment, [#1090](https://github.com/higher-category-formaliz
 
 ### Early mRsk export to a second Lean project
 
-Run this small compiler milestone now, independently of the paused [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) finality and Yoneda specification. Keep [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) paused. The following is an acceptance fixture for development, not a shipped command.
+Run this small compiler milestone now, independently of the [#1993](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993) finality and Yoneda specification. Keep [#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) and [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) paused. The following is an acceptance fixture for development, not a shipped command.
 
 ```text
 #define pick (A : U 0) (x : A) (y : A) : A := x

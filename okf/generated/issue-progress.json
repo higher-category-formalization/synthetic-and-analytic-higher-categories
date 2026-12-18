@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T04:54:37+00:00",
+  "as_of": "2026-12-18T19:49:17+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,39 +14,39 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 51
+      "week": 16
     },
     "lean": {
       "ready": 0,
       "claimed": 8,
-      "in-review": 2,
-      "blocked": 10,
-      "day": 104,
-      "week": 830
+      "in-review": 5,
+      "blocked": 14,
+      "day": 125,
+      "week": 688
     },
     "core": {
-      "ready": 0,
+      "ready": 2,
       "claimed": 0,
-      "in-review": 1,
-      "blocked": 46,
-      "day": 2,
-      "week": 166
+      "in-review": 2,
+      "blocked": 53,
+      "day": 0,
+      "week": 145
     },
     "blueprint": {
-      "ready": 1,
+      "ready": 4,
       "claimed": 0,
       "in-review": 9,
-      "blocked": 5,
-      "day": 2,
-      "week": 38
+      "blocked": 4,
+      "day": 0,
+      "week": 34
     },
     "integrator": {
       "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 8,
-      "week": 17
+      "day": 10,
+      "week": 22
     }
   },
   "projects": {
@@ -74,10 +74,13 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [],
+      "ready": [
+        2175
+      ],
       "claimed": [],
       "in-review": [
-        1795
+        1795,
+        2176
       ],
       "blocked": [
         696,
@@ -95,7 +98,10 @@
         715,
         1131,
         1563,
-        1799
+        1799,
+        2179,
+        2183,
+        2186
       ],
       "discrepancies": []
     },
@@ -106,7 +112,8 @@
       "in-review": [
         1795,
         1834,
-        1884
+        1884,
+        2176
       ],
       "blocked": [
         696,
@@ -128,7 +135,10 @@
         1836,
         1886,
         1887,
-        1888
+        1888,
+        2180,
+        2184,
+        2186
       ],
       "discrepancies": []
     },
@@ -137,15 +147,18 @@
       "ready": [],
       "claimed": [
         1807,
-        2051,
         2054,
-        2170
+        2288,
+        2289
       ],
       "in-review": [
         1936,
         2052,
         2068,
-        2167
+        2268,
+        2282,
+        2283,
+        2287
       ],
       "blocked": [
         725,
@@ -153,18 +166,29 @@
         1889,
         1939,
         2003,
-        2162
+        2162,
+        2193,
+        2197,
+        2202,
+        2211
       ],
       "discrepancies": []
     },
     "1090": {
       "progress": "0/5 acceptance criteria checked · 12/14 child boxes checked",
-      "ready": [],
+      "ready": [
+        1993,
+        2175,
+        2177,
+        2178
+      ],
       "claimed": [],
       "in-review": [],
       "blocked": [
         1799,
-        1993
+        2179,
+        2183,
+        2185
       ],
       "discrepancies": []
     },
@@ -286,7 +310,9 @@
   "unmatched": [
     2063,
     2147,
-    2148
+    2148,
+    2181,
+    2182
   ],
   "paused_ready": []
 }
