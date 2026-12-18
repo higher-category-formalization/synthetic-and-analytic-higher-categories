@@ -116,16 +116,16 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 18, 2026 at 09:34 JST*
+*Updated Dec 18, 2026 at 10:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Refreshed [the formalization dashboard and work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/738) and [added advisory claim expiry notices and compact review records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2093). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted Cartesian boundary lifting and fiber-initial vertex results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2125), then [integrated additional Chapter 2 results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), including the strict point-fiber comparison; the arbitrary-diagram case remains open. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Integrated Cartesian base change and strict point comparisons](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), then [mounted slice invariance, Joyal fibrancy, and two overcategory construction steps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2150). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Kan replacement | Reconciled the [Ex∞ functor with Shared root imports](https://github.com/higher-category-formalization/lean-formalizations/pull/769) and [mounted the resulting Shared revision](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2072). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134), then [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
-| Cisinski section spaces | Drafted [right- and Kan-fibration results for section-space postcomposition](https://github.com/higher-category-formalization/lean-formalizations/pull/779). | [Keima](https://github.com/Yonoha) |
-| HTT coherent realization | Added a focused [draft example for composition in enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315); the full build and independent review remain pending. | [Keima](https://github.com/Yonoha) |
+| HTT Book and Shared import checks | [Audited 123 individual-import tests](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2134) and [mounted consolidated Book checks and the Shared root-import cleanup](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2145), preserving concrete and negative examples. | [Ryoji](https://github.com/kotonagusi) |
+| Cisinski right fibrations | Drafted [section-space postcomposition lifts](https://github.com/higher-category-formalization/lean-formalizations/pull/779) and [a pointed contraction with identity homotopy class](https://github.com/higher-category-formalization/lean-formalizations/pull/798); the latter passed a focused build. | [Keima](https://github.com/Yonoha) |
+| HTT coherent realization | Added a [draft example for composition in enriched opposites](https://github.com/higher-category-formalization/higher-topos-theory/pull/315); a [one-off hosted pilot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2148) passed the full build and axiom audit on that exact draft head. Independent review remains pending. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
