@@ -1807,6 +1807,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 [Core daf8699](https://github.com/higher-category-formalization/rzk-lean-core/blob/daf8699a4c768ee17d64b332f01a5745875567e0/RzkSource/C1/UniverseInstance.lean) links [instantiated constraints and C1 replay](blueprint/directed-type-theory/02-computational-metatheory.md#checking-a-resolved-mrsk-universe-instance-dtt-ii8-and-ii9) for [#2180](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2180), retaining the height of the checked proof.
 
+## 2026-12-19 — Check ordinary application of forced function endpoints
+
+[Core 6383830](https://github.com/higher-category-formalization/rzk-lean-core/blob/6383830682456dc94d645d98b0f1074d20bce01c/RzkCore/C1/Judgment.lean) checks [the two endpoint equations](blueprint/directed-type-theory/02-computational-metatheory.md#applying-a-forced-function-endpoint) for the components map in [#2361](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2361), including typed β at the constant endpoint.
+
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
 - Recorded the [reviewed comparison in #1795](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1795#issuecomment-7742533113) for Reedy fibrations over Reedy-fibrant bases. No pin changes, machine-checked bridge, or additional proof-transfer credit for #706.
