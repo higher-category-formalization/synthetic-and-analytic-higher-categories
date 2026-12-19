@@ -28978,8 +28978,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 6,
       "rzk_decl_count": 0,
-      "lean_file_count": 505,
-      "lean_decl_count": 12687,
+      "lean_file_count": 506,
+      "lean_decl_count": 12713,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/c1/ChainClient.rzk.md",
@@ -39996,6 +39996,37 @@
             "withOverlapSection",
             "overlapSectionLabel",
             "overlapNeutral"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/c1/LevelDecoding.lean",
+          "decls": [
+            "leaf",
+            "prepend",
+            "rootBlock",
+            "frame",
+            "code",
+            "frameProof",
+            "decoded",
+            "checkedVariable",
+            "inner",
+            "outer",
+            "identity",
+            "identityProof",
+            "quoted",
+            "cut",
+            "compute",
+            "computation",
+            "codes",
+            "applied",
+            "codeProduct",
+            "codeTyping",
+            "quoteTyping",
+            "beta",
+            "byApplication",
+            "detour",
+            "congruence",
+            "viaConversion"
           ]
         },
         {

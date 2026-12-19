@@ -2,7 +2,7 @@
 type: blueprint
 title: "Computational metatheory"
 description: "DTT II · Phase III target, earlier Lean evidence and the next comparison."
-updated: "2026-12-15"
+updated: "2026-12-19"
 ---
 
 # Computational metatheory
@@ -128,7 +128,20 @@ Core `c6f4dfd5a201a73cd33ab75dc56c9e26531d5d61` adds level-zero decoding formati
 | Local Lean proof | `Form.el` forms the decoding from its typed code. `Rule.sound` reconstructs that judgment from the checked child. The mutual structural proof transports the child typing at the substituted code and keeps both levels. [Judgments and transport](https://github.com/higher-category-formalization/rzk-lean-core/blob/c6f4dfd5a201a73cd33ab75dc56c9e26531d5d61/RzkCore/C1/Judgment.lean) |
 | General Lean theorem | `verifyDecoding_sound` returns `CheckedForm` for the exact decoding. `verifyDecoding_complete` replays erasure of an independently decorated proof. `verifyDecoding_iff_decorated` characterizes acceptance of the supplied forest by a decoration with that exact erasure. [Replay theorems](https://github.com/higher-category-formalization/rzk-lean-core/blob/c6f4dfd5a201a73cd33ab75dc56c9e26531d5d61/RzkCore/C1/Verify.lean) |
 | Concrete instance | Weaken a code variable from an empty shape context, check its display, adjoin it and recover the typed last projection. The regression tests a false contradiction on a live overlap separately in ambient validity and the code lookup. A mismatched code or universe is ill-indexed. [Decoding regression](https://github.com/higher-category-formalization/rzk-lean-core/blob/c6f4dfd5a201a73cd33ab75dc56c9e26531d5d61/tests/c1/Decoding.lean) |
-| Comparison | The mounted rule supplies formation and verification at the nullary frame used by #1675. Quotation and decoding computation, higher decoding, conversion, full D sharpening, equality reflection, installed C1 checking and semantics retain separate obligations. [Proof-extraction evidence](05-proof-extraction.md#nullary-frame-for-d-sharpening-dtt-v3) |
+| Comparison | The mounted rule supplies formation and verification at the nullary frame used by #1675. The generalization below preserves this instance. Full D sharpening, equality reflection and semantics remain open. [Proof-extraction evidence](05-proof-extraction.md#nullary-frame-for-d-sharpening-dtt-v3) |
+
+### Quotation and decoding at a supplied level
+
+[Core #271](https://github.com/higher-category-formalization/rzk-lean-core/pull/271) extends directed-root replay to each natural level ℓ. [Primary](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2349#issuecomment-7858602742) and [consumer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2349#issuecomment-7858619873) reviews passed locally and found this fragment source-faithful.
+
+| Evidence | Mounted result |
+| --- | --- |
+| Paper | Frozen C1 `8c97f8ab716bc372` [forms Uℓ at ℓ+1](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/judgments.md#L27) and [computes Elℓ(quoteℓ A)](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/equality-policy.md#L12-L16) at ℓ. |
+| Executable | [Explicit rules](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/RzkCore/C1/Verify.lean#L196-L264) retain the exact code and level. Congruence uses a term equality at Uℓ. |
+| Local Lean proof | [Form.elTyping](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/RzkCore/C1/Judgment.lean#L427-L429) recovers code typing. Both endpoint formations follow from the congruence premise. Typed substitution preserves the judgments. |
+| General Lean theorem | [verifyDecoding_iff_decorated](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/RzkCore/C1/Verify.lean#L799-L816) characterizes acceptance by decoration of the supplied forest, including block validity. |
+| Concrete instance | [Tests](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/tests/c1/LevelDecoding.lean) check identity at 0 and 1, substitution of quote₁(U₀), live β under El₁ and rejection of a false premise inside conversion. A detour via U₁ raises the maximum proof level from 1 to 2. |
+| Comparison | [#2349](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2349) supplies a rule needed by [#2180](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2180) and the named FunExt input. Level instantiation, practical readback at higher levels and model validity are separate. |
 
 ## Restriction-aware conversion certificates (DTT-II.5–II.6)
 
