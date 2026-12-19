@@ -1803,6 +1803,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 [Core 54440c2](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/RzkCore/C1/Judgment.lean) preserves [both annotated computations](blueprint/directed-type-theory/02-computational-metatheory.md#explicit-lifts-and-both-composites) under typed substitution for [#2353](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2353).
 
+## 2026-12-19 — Check one supplied mRsk universe assignment
+
+[Core daf8699](https://github.com/higher-category-formalization/rzk-lean-core/blob/daf8699a4c768ee17d64b332f01a5745875567e0/RzkSource/C1/UniverseInstance.lean) links [instantiated constraints and C1 replay](blueprint/directed-type-theory/02-computational-metatheory.md#checking-a-resolved-mrsk-universe-instance-dtt-ii8-and-ii9) for [#2180](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2180), retaining the height of the checked proof.
+
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
 - Recorded the [reviewed comparison in #1795](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1795#issuecomment-7742533113) for Reedy fibrations over Reedy-fibrant bases. No pin changes, machine-checked bridge, or additional proof-transfer credit for #706.
