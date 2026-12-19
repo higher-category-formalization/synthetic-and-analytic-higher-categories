@@ -1,5 +1,30 @@
 # Synthetic and Analytic Higher Categories
 
+**We formalize higher category theory in Lean and Rzk. Our goal is to write a proof in Rzk and reuse it as a Lean theorem about a concrete model.**
+
+- **Lean:** Formalize [Lurie’s *Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and results from [Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) and [Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8).
+- **Rzk → Lean:** Check synthetic proofs with an independent Lean verifier, interpret them in a concrete model, and compare the result with the intended Lean theorem. The [first end-to-end transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707) is still open.
+
+## Help move the project forward
+
+- **Formalize a theorem:** Pick an unclaimed [ready issue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Astatus%3Aready) in Lean, or find an existing lemma that supplies a missing step.
+- **Check the mathematics:** Compare a statement, proof, or formalization with its source. If you find a gap, share the edition, exact location, and missing hypothesis or counterexample.
+- **Work on the bridge:** Help check or interpret a specific Rzk declaration, or review how it matches the intended Lean theorem.
+
+[Contribute with an AI agent](#contribute-with-an-ai-agent) · [See what is already formalized](#formalization-progress) · [Read a worked example](#one-theorem-two-proofs)
+
+```mermaid
+graph LR
+  A["Rzk proof"] --> B["Check in Lean"]
+  B -.-> C["Interpret in a model"]
+  C -.-> D["Target Lean theorem"]
+```
+
+The dashed arrows show the remaining steps for the [first end-to-end example](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707).
+
+<details>
+<summary>More about the two goals</summary>
+
 **We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.**
 
 In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Category Theory*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) and [Cisinski’s *Higher Categories and Homotopical Algebra*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). In Rzk, we work on [Riehl and Shulman’s simplicial type theory](https://github.com/higher-category-formalization/rzk-shott) and related papers. Our long-term goals include formalizing Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
@@ -7,6 +32,8 @@ In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Cate
 **We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
 
 See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or [explore the project](#explore-the-project) to find the relevant repositories.
+
+</details>
 
 [Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
 
