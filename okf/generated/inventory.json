@@ -14,10 +14,18 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1341,
-      "lean_decl_count": 17542,
+      "lean_file_count": 1400,
+      "lean_decl_count": 18493,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/higher-topos-theory/Examples/AccessibleSubcategories.lean",
+          "decls": [
+            "subsetsOfFalse",
+            "subsetsOfFalse_accessible",
+            "emptyToFalse"
+          ]
+        },
         {
           "path": "external/higher-topos-theory/Examples/AdjointColimitLemmas.lean",
           "decls": [
@@ -84,6 +92,20 @@
             "α_zero",
             "α_one",
             "α_cartesian"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/AugmentedSimplicialObjects.lean",
+          "decls": [
+            "WalkingArrow",
+            "zeroVertex",
+            "oneVertex",
+            "arrowAugmentationFunctor",
+            "arrowAugmentation",
+            "degreeZeroIndex",
+            "emptyOrdinalIndex",
+            "degreeZeroToAugmentation",
+            "degreeZeroAugmentationSimplex"
           ]
         },
         {
@@ -561,6 +583,87 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexApproximation.lean",
+          "decls": [
+            "I",
+            "p",
+            "terminalCartesian",
+            "projectionCartesian",
+            "family",
+            "vertical",
+            "leftVertex",
+            "rightVertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexBaseChange.lean",
+          "decls": [
+            "interval",
+            "diagram",
+            "q",
+            "quasi"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexComparison.lean",
+          "decls": [
+            "point",
+            "interval",
+            "collapse",
+            "reverseIndex",
+            "diagram",
+            "projection",
+            "overBase",
+            "quasiEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexFinalEdge.lean",
+          "decls": [
+            "reversedWalkingArrow",
+            "lower",
+            "upper",
+            "collapse",
+            "diagram",
+            "y",
+            "x",
+            "collapse_app_vertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexFunctoriality.lean",
+          "decls": [
+            "reversedWalkingArrow",
+            "point",
+            "intervalCollapse",
+            "sourceDiagram",
+            "targetDiagram",
+            "inclusion"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMappingSimplexOpposite.lean",
+          "decls": [
+            "reversedWalkingArrow",
+            "diagram",
+            "upperVertex",
+            "intervalUpper",
+            "markedEdge",
+            "unmarkedEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CartesianMonoidalChoices.lean",
+          "decls": [
+            "reversedProduct",
+            "usual",
+            "reversed",
+            "boolComparison",
+            "terminalComparison",
+            "tensorComparison_swaps"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CartesianOvercategories.lean",
           "decls": [
             "toPoint",
@@ -877,6 +980,18 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/CofinalPointedColimits.lean",
+          "decls": [
+            "K",
+            "L",
+            "cofinalPoint",
+            "cofinal_cofinalPoint",
+            "K_not_small",
+            "q",
+            "P"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CofinalPosetUniverseBound.lean",
           "decls": [
             "D",
@@ -1062,6 +1177,17 @@
             "botN",
             "via",
             "actualVia"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CoherentRealizationCobaseChange.lean",
+          "decls": [
+            "hornSource",
+            "oldComparison",
+            "oldComparison_isGeometric",
+            "emptyBoundary",
+            "attach",
+            "i"
           ]
         },
         {
@@ -1310,6 +1436,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/CompactUnderAttachments.lean",
+          "decls": [
+            "receiver",
+            "newRoot",
+            "attached",
+            "attachingMap",
+            "generator",
+            "attachAtZero",
+            "cellLeg",
+            "actualPushout"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/CompactlyGeneratedExponentials.lean",
           "decls": [
             "realSpace",
@@ -1402,6 +1541,33 @@
             "vertical",
             "leftVertex",
             "rightVertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CovariantMappingSimplexComparisons.lean",
+          "decls": [
+            "V",
+            "I",
+            "J",
+            "collapse",
+            "A",
+            "q",
+            "hOver",
+            "qQuasi",
+            "T",
+            "edge",
+            "y"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CovariantMappingSimplexMixedHoms.lean",
+          "decls": [
+            "diagram",
+            "x",
+            "y",
+            "collapse",
+            "collapseDiagram",
+            "collapseTarget"
           ]
         },
         {
@@ -1690,6 +1856,13 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/EnrichedHomWordComparison.lean",
+          "decls": [
+            "attachingBoundary",
+            "oldComparison"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/EnrichedNaturalTransformations.lean",
           "decls": [
             "idFunctor",
@@ -1924,6 +2097,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/FilteredGeometricWeakEquivalences.lean",
+          "decls": [
+            "innerHorn",
+            "collapse",
+            "source",
+            "target",
+            "comparison",
+            "collapse_not_mono",
+            "horn_not_iso",
+            "comparison_isGeometric"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/FilteredHFinal.lean",
           "decls": []
         },
@@ -2131,6 +2317,17 @@
             "modelEdge",
             "circleEdge",
             "circleEdge_endpoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/FinitePartialCellAttachments.lean",
+          "decls": [
+            "discreteNaturals",
+            "emptyInclusion",
+            "attachment",
+            "vertex",
+            "stageVertex",
+            "stageVertex_label"
           ]
         },
         {
@@ -2661,6 +2858,7 @@
             "colimit_constant_point",
             "walkingArrowColimit",
             "restrict_walkingArrowColimit",
+            "walkingArrow_isFilteredColimit",
             "point_has_filtered_colimits"
           ]
         },
@@ -2916,6 +3114,19 @@
             "square",
             "cartesian",
             "total"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/MarkedCartesianMappingSimplexEquivalence.lean",
+          "decls": [
+            "point",
+            "interval",
+            "collapse",
+            "reverseIndex",
+            "diagram",
+            "projection",
+            "overBase",
+            "quasiEquivalence"
           ]
         },
         {
@@ -3820,6 +4031,32 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/ParametrizedFatUndercategoryCartesian.lean",
+          "decls": [
+            "I",
+            "T",
+            "H",
+            "q",
+            "e₀",
+            "e₁",
+            "qCartesian",
+            "D",
+            "b",
+            "pointShape",
+            "interval",
+            "point",
+            "sourceDiagram",
+            "collapse",
+            "finalVertex",
+            "finalParameter",
+            "finalParameter_no_initial_fiber",
+            "walkingArrowBase",
+            "walkingArrowProduct",
+            "walkingArrowProductProjection",
+            "finalParameterDiagram"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/ParametrizedFatUndercategoryInnerFibration.lean",
           "decls": [
             "S",
@@ -3870,6 +4107,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/PointedLimitSectionCriterion.lean",
+          "decls": [
+            "TwoPoints",
+            "interval",
+            "twoPointCone"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/PointedMappingFiberComparison.lean",
           "decls": [
             "point",
@@ -3886,6 +4131,8 @@
             "K",
             "i",
             "coneNerve_isColimit",
+            "pointedConeProjection",
+            "enlargedConeProjection",
             "emptyConeNerve",
             "emptyConeNerve_not_colimiting"
           ]
@@ -4580,6 +4827,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/RetractsOfCompactPushouts.lean",
+          "decls": [
+            "cell",
+            "old",
+            "retained",
+            "oldPushout",
+            "oldRetract"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/RightAnodyneFilteredColimits.lean",
           "decls": [
             "point",
@@ -4830,6 +5087,32 @@
             "targetIso",
             "otherVertex",
             "otherFiberVertex"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/SimplicialCategoryCoproducts.lean",
+          "decls": [
+            "K",
+            "L",
+            "A",
+            "B",
+            "f",
+            "hf",
+            "oldSource",
+            "firstIsolated",
+            "secondIsolated"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/SimplicialCategoryFilteredColimits.lean",
+          "decls": [
+            "initialFaces",
+            "stages",
+            "stages_injective",
+            "arrowEndpoint",
+            "sumStage",
+            "grid",
+            "grid_injective"
           ]
         },
         {
@@ -5194,6 +5477,15 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/SmallLowerSets.lean",
+          "decls": [
+            "smallPredecessors",
+            "seed",
+            "seedSmall",
+            "support"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/SmallObjectPreservation.lean",
           "decls": [
             "emptyToUnit",
@@ -5506,6 +5798,14 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/AccessibleSubcategories.lean",
+          "decls": [
+            "IsKappaAccessibleSubcategory",
+            "IsAccessibleSubcategory",
+            "isKappaAccessibleSubcategory_iff_posets"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/AugmentedOrdinalCuts.lean",
           "decls": [
             "augmentedOrdinalSize",
@@ -5564,6 +5864,34 @@
             "cgRealizationProductFanIsLimit",
             "cgRealizationZeroIsTerminal",
             "cgGeometricRealization_preservesFiniteProducts"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CartesianMonoidalChoices.lean",
+          "decls": [
+            "CartesianMonoidalChoices",
+            "carrier",
+            "ofHasFiniteProducts",
+            "cartesianMonoidalCategory_ofHasFiniteProducts",
+            "tensorObj_eq_product",
+            "tensorUnit_eq_terminal",
+            "associator_hom_fst",
+            "associator_hom_snd_fst",
+            "associator_hom_snd_snd",
+            "leftUnitor_hom",
+            "rightUnitor_hom",
+            "comparison",
+            "comparison_functor",
+            "comparison_inverse",
+            "comparisonMonoidal_unique",
+            "tensorComparison",
+            "unitComparison",
+            "tensorComparison_hom_fst",
+            "tensorComparison_hom_snd",
+            "tensorComparison_hom_unique",
+            "unitComparison_hom_unique",
+            "comparisonInverse_μ",
+            "comparisonInverse_ε"
           ]
         },
         {
@@ -5696,6 +6024,10 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/ClosedSelfEnrichment.lean",
           "decls": [
             "closedMonoidalOppositeOfRightClosure",
+            "tensorRightAdjunctionOfMonoidalOpposite",
+            "tensorRightAdjunctionOfMonoidalOpposite_homEquiv",
+            "monoidalClosed_iff_tensorLeft_isLeftAdjoint",
+            "monoidalClosed_mop_iff_tensorRight_isLeftAdjoint",
             "selfEnrichmentTensorIso",
             "uncurry_mate",
             "selfEnrichmentTensorIso_uncurry",
@@ -5977,6 +6309,13 @@
             "coherentTriangleHomEdge",
             "coherentTriangleHomEdge_source",
             "coherentTriangleHomEdge_target"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/CompactUnderAttachments.lean",
+          "decls": [
+            "isPushout_costar_attachment",
+            "isCardinalPresentable_of_under_attachment"
           ]
         },
         {
@@ -6581,6 +6920,19 @@
             "isGreatest_equivalences_equivalenceCore",
             "equivalenceCore_kanComplex",
             "bijective_comp_equivalenceCore_ι"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/FinitePartialCellAttachments.lean",
+          "decls": [
+            "finiteSubsetsInclusion",
+            "finitePartialAttachmentDiagram",
+            "finitePartialAttachmentCocone",
+            "partialBase_comp_finitePartialAttachmentCocone",
+            "partialCell_comp_finitePartialAttachmentCocone",
+            "finitePartialAttachmentIsColimit",
+            "partialTransition_isPushout_of_insert_eq",
+            "finitePartialAttachmentDiagram_isPushout_insert"
           ]
         },
         {
@@ -8321,6 +8673,55 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/RetractsOfCompactPushouts.lean",
+          "decls": [
+            "splitPushout",
+            "isCardinalPresentable_of_pushout",
+            "descendSplitPushout",
+            "exists_compact_pushout_of_retract"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCategoryCoproducts.lean",
+          "decls": [
+            "Objects",
+            "HomSimplex",
+            "hom",
+            "homIso",
+            "isInitial_hom_of_ne",
+            "homId",
+            "homComp",
+            "enrichment",
+            "obj",
+            "ι",
+            "desc",
+            "ι_desc",
+            "map_eq_of_eq",
+            "hom_ext",
+            "isColimit",
+            "map",
+            "ι_map",
+            "homIso_map",
+            "map_fullyFaithful",
+            "map_isGeometricEquivalence",
+            "singleton",
+            "discrete",
+            "emptyIsInitial",
+            "isolatedFamily",
+            "adjoinIsolated",
+            "oldInclusion",
+            "isolatedInclusion",
+            "ι_isolatedInclusion",
+            "adjoinIsolatedIsColimit",
+            "isolatedFamilyMap",
+            "adjoinMap",
+            "oldInclusion_adjoinMap",
+            "isolatedInclusion_adjoinMap",
+            "isPushout_adjoinMap",
+            "adjoinMap_isGeometricEquivalence"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCategoryDegreewise.lean",
           "decls": [
             "homCategoryAtDegree",
@@ -8353,6 +8754,93 @@
             "degreewiseCategoryOfFixedObjectsIso_hom_obj",
             "degreewiseCategoryOfFixedObjectsIso_hom_map",
             "exists_degreewiseCategoriesIso_iff_constantObjects"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SimplicialCategoryFilteredColimits.lean",
+          "decls": [
+            "InjectiveOnObjects",
+            "Obj",
+            "objι",
+            "objι_map",
+            "injective_objι",
+            "jointly_surjective_objι",
+            "Representatives",
+            "representatives_eq",
+            "Representatives.map",
+            "stageHom",
+            "stageι",
+            "stageHom_hom_ext",
+            "stageMap",
+            "stageι_map",
+            "eq_homMap_id",
+            "homMap_refl",
+            "stageι_map_map",
+            "homStages",
+            "Representatives.comp",
+            "repComp",
+            "stageComp",
+            "stageι_comp",
+            "stageTensor_hom_ext",
+            "repComp_map",
+            "homComp",
+            "limitHom",
+            "homι",
+            "homι_map",
+            "homι_hom_ext",
+            "tensorColimit",
+            "colimitTensor_hom_ext",
+            "homιTensor_hom_ext",
+            "limitComp",
+            "limitComp_homι",
+            "diagonalRep",
+            "stageId",
+            "stageId_map",
+            "stageId_eq",
+            "limitId",
+            "limitId_eq_stageId",
+            "homιTensorTriple_hom_ext",
+            "limit_id_comp",
+            "limit_comp_id",
+            "limit_assoc",
+            "filteredColimit",
+            "stageLeg",
+            "homι_transport",
+            "filteredCocone",
+            "objDesc",
+            "objDesc_objι",
+            "descAt",
+            "stageι_descAt",
+            "homDescCocone",
+            "homDesc",
+            "homι_desc",
+            "eId_homMap",
+            "repComp_homMap",
+            "filteredDesc",
+            "homMap_comp_eqToHom",
+            "isColimitFilteredCocone",
+            "homDescCoconeIsColimit",
+            "stageι_isIso",
+            "tailObject",
+            "tailRep",
+            "tailStageIso",
+            "tailHoms",
+            "tailIso",
+            "tailObject_map",
+            "tailHoms_map'",
+            "tailHoms_obj",
+            "tailHoms_map",
+            "tailCoconeBeforeTransport",
+            "tailHomCocone",
+            "tailHomCocone_ι_app'",
+            "tailHomCocone_pt",
+            "tailHomCocone_ι_app",
+            "isColimitTailHomCocone",
+            "exists_stage_pair",
+            "tailObject_naturality",
+            "tailHomComparison",
+            "tailHomComparison_comm",
+            "isGeometricEquivalence_of_filteredColimit"
           ]
         },
         {
@@ -8879,6 +9367,18 @@
             "nerveSliceSimplexEquiv_naturality",
             "nerveOvercategoryIso",
             "nerveOvercategoryIso_hom_app_forget"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter1/SmallLowerSets.lean",
+          "decls": [
+            "hasCardinalLT_Iic",
+            "hasCardinalLT_lowerClosure",
+            "SmallLowerSet",
+            "smallLowerClosure",
+            "smallLowerClosure_le_iff",
+            "isCardinalFiltered_smallLowerSet",
+            "iUnion_smallLowerSet"
           ]
         },
         {
@@ -10397,7 +10897,11 @@
             "relativeLeftConeDoubleOpIso",
             "contravariantHEquivalences_op_of_covariantHEquivalences",
             "geometric_of_covariant_between_leftFibrations",
-            "simplicialGeometricWeakEquivalences_of_covariantHEquivalences_of_leftFibration"
+            "simplicialGeometricWeakEquivalences_of_covariantHEquivalences_of_leftFibration",
+            "overOpPullbackIso",
+            "simplicialGeometricWeakEquivalences_pullback_of_covariantHEquivalences",
+            "covariantHEquivalences_of_rlp_monomorphisms",
+            "covariantHEquivalences_iff_geometric_vertexFibres"
           ]
         },
         {
@@ -12796,6 +13300,8 @@
             "sectionSpacePostcompose_isPullback",
             "rlp_monomorphisms_sectionSpacePostcompose",
             "SimplicialHomotopicOver",
+            "SimplicialHomotopicOver.precomp",
+            "SimplicialHomotopicOver.baseChange",
             "HasSimplicialHomotopyInverseOver",
             "mapSpace",
             "mapSpacePostcompose",
@@ -13798,6 +14304,187 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexApproximation.lean",
+          "decls": [
+            "lastDiagramMap",
+            "cartesianMappingSimplexFinalProductMap",
+            "cartesianMappingSimplexFinalProductMap_app",
+            "cartesianMappingSimplexFinalProductMap_projection",
+            "markedCartesianMappingSimplexProjection",
+            "markedCartesianMappingSimplexFinalProductMap",
+            "reverseFromOpposite",
+            "reversedDiagram",
+            "reverseIndexInvolution",
+            "reversedDiagramInvolution",
+            "oppositeBaseCocartesian",
+            "cocartesianEdge_comp_iso_iff",
+            "opEdgeMap_unopEdge",
+            "naturalOppositeTargetIso",
+            "naturalOppositeTargetIso_overBase",
+            "oppositeFamily",
+            "oppositeFamily_overBase",
+            "markedDiagramMap",
+            "markedInitialProduct_diagramMap",
+            "oppositeMarkedFamilyIso_hom_app",
+            "app_transition_cast",
+            "oppositeFinalProduct_initialProduct",
+            "map_opOpIso_hom",
+            "reflectedComparison",
+            "oppositeReflectedComparison",
+            "oppositeSimplexHom_squared",
+            "oppositeSimplexInv_comp_involution",
+            "reflectedComparison_hom",
+            "reflectedComparison_overBase",
+            "oppositeComparison_reflected",
+            "reflectedComparison_quasiEquivalence",
+            "reflectedComparison_factorization",
+            "exists_cartesianMappingSimplexApproximation"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexBaseChange.lean",
+          "decls": [
+            "cartesianMappingSimplexComparisonRestriction",
+            "cartesianMappingSimplexComparisonRestriction_fst",
+            "cartesianMappingSimplexComparisonRestriction_snd",
+            "cartesianMappingSimplexMap_marked",
+            "cartesianMappingSimplexVertexInclusion_map",
+            "cartesianMappingSimplexFiberComparison_restriction",
+            "IsCartesianMappingSimplexQuasiEquivalence.restriction",
+            "categoricalEquivalences_simplexBaseChange",
+            "categoricalEquivalences_canonicalBaseChange_iff",
+            "IsCartesianMappingSimplexQuasiEquivalence.categoricalEquivalences_baseChangeMap",
+            "exists_cartesianMappingSimplexQuasiEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexComparison.lean",
+          "decls": [
+            "cartesianMappingSimplexVertexMap",
+            "cartesianMappingSimplexFiberComparison",
+            "IsCartesianMappingSimplexQuasiEquivalence",
+            "cartesianMappingSimplexFiberComparison_fst",
+            "cartesianMappingSimplexFiberComparison_snd",
+            "cartesianMappingSimplexOppositeBaseMap",
+            "cartesianMappingSimplexOppositeComparison",
+            "oppositeStandardSimplex_involutive",
+            "cartesianMappingSimplexOppositeComparison_overBase",
+            "oppositeBaseMap_cocartesian",
+            "unopEdge_opEdgeMap",
+            "unopEdge_opOpInv",
+            "oppositeComparison_carriesMarked",
+            "rev_const",
+            "isPullback_oppositeVertexFiber",
+            "cartesianMappingSimplexOppositeVertexFiberIso",
+            "oppositeVertexFiberIso_hom_fst",
+            "cartesianFiberInclusion",
+            "covariantFiberInclusion",
+            "covariantFiberInclusion_app",
+            "oppositeComparison_fiberInclusion",
+            "cartesianMappingSimplexOppositeFiberComparison_eq",
+            "oppositeComparison_fiberwise",
+            "categoricalEquivalence_cartesianMappingSimplexQuasiEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexFinalEdge.lean",
+          "decls": [
+            "penultimate",
+            "penultimate_val",
+            "finalBaseEdge",
+            "finalBaseEdge_rev",
+            "fiberVertex",
+            "markedFinalEdge",
+            "markedFinalEdge_projection",
+            "markedFinalEdge_mem_marked",
+            "finalTransition",
+            "markedFinalEdge_endpoint_coord",
+            "markedFinalEdge_source",
+            "markedFinalEdge_target",
+            "edgePostcomp",
+            "edgePostcomp_eq",
+            "realizeOpposite",
+            "realizeStandardOpposite",
+            "realizeOpposite_naturality",
+            "realizationPoint_subsingleton",
+            "const_app_vertex",
+            "realizeOpposite_vertex",
+            "realizeStandardOpposite_intervalVertex",
+            "intervalHom_isTerminal",
+            "opEdgeMap_unopEdge",
+            "realizedOppositeEdge_functor",
+            "realizeOpposite_edgeVertex",
+            "realizeOpposite_realizedEdge",
+            "reverseZero",
+            "reversedFinalVertex",
+            "reverseDegenerateCoordinate",
+            "reverseDegenerateVertex",
+            "markedFinalEdge_opposite",
+            "reverseVertex",
+            "reverseVertex_projection",
+            "postcompose",
+            "precompose",
+            "precompose_eq_edgePrecomp",
+            "homMap_postcompose",
+            "postcompose_opposite",
+            "edgePostcomp_opposite",
+            "edgePostcomp_weakEquivalence_iff_opposite",
+            "edgePostcomp_weakEquivalence_iff_of_iso",
+            "markedFinalEdge_weakEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexFunctoriality.lean",
+          "decls": [
+            "cartesianMappingSimplexDiagramMap",
+            "cartesianMappingSimplexDiagramMap_app",
+            "cartesianMappingSimplexDiagramMap_id",
+            "cartesianMappingSimplexDiagramMap_comp",
+            "cartesianMappingSimplexDiagramMap_projection",
+            "cartesianMappingSimplexCovariantDiagramMap",
+            "diagramMap_cast",
+            "cartesianMappingSimplexDiagramMap_opposite",
+            "markedCartesianMappingSimplexDiagramMap",
+            "categoricalEquivalences_cartesianMappingSimplexDiagramMap"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianMappingSimplexOpposite.lean",
+          "decls": [
+            "mappingSimplexLastVertex",
+            "cartesianMappingSimplexLastVertexMap",
+            "cartesianMappingSimplex",
+            "cartesianMappingSimplexProjection",
+            "mappingSimplexReverse",
+            "cartesianMappingSimplexCovariantDiagram",
+            "mappingSimplexLastVertex_rev",
+            "mappingSimplexFirstVertex_rev",
+            "reversedVertex",
+            "fiberCast",
+            "oppositeSimplexEquiv",
+            "app_map_fiberCast",
+            "cartesianMappingSimplexOppositeIso",
+            "cartesianMappingSimplexOppositeIso_hom_app",
+            "cartesianMappingSimplexOppositeIso_projection",
+            "cartesianMappingSimplexMap",
+            "isPullback_cartesianMappingSimplexMap",
+            "cartesianMarkedSimplex",
+            "cartesianMappingSimplexMarkedEdges",
+            "cartesianMappingSimplexMarkedEdges_yonedaEquiv_symm",
+            "opObjEquiv_symm_mem_degenerate_one_iff",
+            "fiberCast_mem_degenerate_one_iff",
+            "cartesianMappingSimplexOppositeIso_mem_marked_iff",
+            "markedCartesianMappingSimplex",
+            "markedCartesianMappingSimplexOppositeIso",
+            "markedCartesianMappingSimplexOppositeIso_hom_hom",
+            "markedCartesianMappingSimplexOppositeIso_inv_hom",
+            "cartesianMappingSimplexZeroIso",
+            "cartesianMappingSimplexZeroIso_inv_app",
+            "cartesianMappingSimplexVertexFiberIso",
+            "cartesianMappingSimplexVertexFiberIso_inv_fst_app"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CartesianReplacementPrism.lean",
           "decls": [
             "exists_cartesianHomotopy_of_terminalPrism"
@@ -13843,6 +14530,51 @@
             "markedCoherentEndpoint_hom",
             "functionSpaceIsoClass_eq_precomp_of_cylinder",
             "isCartesianEquivalence_of_rlp_cofibrationsOver"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CoherentRealizationCobaseChange.lean",
+          "decls": [
+            "GeometricEquivalence",
+            "PreservesGeometricEquivalences",
+            "comparison_of_iso",
+            "PreservesGeometricEquivalences.of_isPushout",
+            "preservesGeometricEquivalences_of_isIso",
+            "PreservesGeometricEquivalences.comp",
+            "pair",
+            "pairMap",
+            "isPushout_of_initial",
+            "preservesGeometricEquivalences_of_initial",
+            "preservesGeometricEquivalences_boundary",
+            "injective_obj_of_isPushout",
+            "pushoutDiagram",
+            "inl_pushoutDiagram_map",
+            "inr_pushoutDiagram_map",
+            "pushoutDiagram_injective",
+            "pushoutCompareAt",
+            "inl_pushoutCompareAt",
+            "inr_pushoutCompareAt",
+            "pushoutCompare",
+            "inl_pushoutCompare",
+            "inr_pushoutCompare",
+            "pushoutCompare_isPushout",
+            "pushedCocone",
+            "pushedCoconeIso",
+            "originalPushoutCocone",
+            "originalPushoutCocone_isColimit",
+            "inl_originalPushoutCocone",
+            "inr_originalPushoutCocone",
+            "preservesGeometricEquivalences_of_filteredColimit",
+            "Admissible",
+            "admissible_of_isIso",
+            "Admissible.comp",
+            "Admissible.of_isPushout",
+            "injective_obj_realization_map",
+            "admissible_boundary",
+            "admissible_finset_diagram",
+            "preservesGeometricEquivalences_realizedAttachCells",
+            "preservesGeometricEquivalences_realization_map",
+            "isGeometricEquivalence_of_realizedMonoCobaseChange"
           ]
         },
         {
@@ -13961,6 +14693,183 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CovariantMappingSimplexComparisons.lean",
+          "decls": [
+            "zeroIso_inv_diagramMap",
+            "vertexInclusion_diagramMap",
+            "covariantMappingSimplexFiberComparison_diagramMap",
+            "covariantMappingSimplexQuasiEquivalence_diagramMap",
+            "categoricalEquivalences_covariantMappingSimplexInitialEdgeComparison_iff",
+            "categoricalEquivalence_of_mono_initialEdgeComparisons",
+            "isCocartesianEdge_covariantMappingSimplexInitialCylinder",
+            "isEssentiallySurjective_covariantMappingSimplexQuasiEquivalence",
+            "categoricalEquivalences_covariantMappingSimplexQuasiEquivalence_iff_forwardHoms",
+            "categoricalEquivalence_covariantMappingSimplexQuasiEquivalence_of_isIso",
+            "isIso_homotopyEnrichmentPostcompose_of_cartesianEdge_overSimplex",
+            "projectedOppositeVertex",
+            "isIso_opHomotopyEnrichmentPostcompose_of_cocartesianEdge_overSimplex",
+            "coherentRealizationOpIso_hom_vertex",
+            "coherentRealizationOpHomIso",
+            "coherentRealizationOpHomIso_natural",
+            "transportOpposite",
+            "homotopyEnrichmentOpFunctor",
+            "homotopyEnrichmentOpFunctor_vertex",
+            "homotopyEnrichmentOpFunctor_homMap",
+            "postWhisker_op_eq_preWhisker",
+            "oppositeIntervalVertex",
+            "oppositeEdgeVertex",
+            "homotopyEnrichmentEdge_op",
+            "homotopyEnrichmentPostcompose_opEdge_isIso_iff",
+            "isIso_homotopyEnrichmentPrecompose_of_cocartesianEdge_overSimplex",
+            "isIso_realizedHomMap_of_mono_of_necklace_factors",
+            "isIso_realizedHomMap_pullback_fst_of_ordConnected_face",
+            "ordConnected_posVertices",
+            "isIso_realizedHomMap_pullback_fst_firstCoface",
+            "range_stdSimplex_const",
+            "isIso_realizedHomMap_pullback_fst_vertex",
+            "homotopyEnrichmentEdge_eq_realizedEdge",
+            "map_edgePrecomp_eq_eHomWhiskerRight",
+            "isIso_hMap_of_isIso_hMap_rfl",
+            "isIso_hMap_comparisonRestriction",
+            "isIso_hMap_of_marked_composition",
+            "exists_vertex_covariantMappingSimplexMap",
+            "firstTransition",
+            "firstLabel",
+            "exists_initialMarkedEdge",
+            "firstLabel_initialMarkedEdge_target",
+            "isIso_hMap_comparison_tail",
+            "isIso_hMap_comparison_initial",
+            "IsInvertibleFirstTransitionPrecomposition",
+            "invertibleFirstTransitionPrecomposition_of_markedInitialEdge",
+            "categoricalEquivalence_covariantMappingSimplexQuasiEquivalence_of_tail_and_firstTransition",
+            "categoricalEquivalence_covariantMappingSimplexQuasiEquivalence_of_mono_firstTransition",
+            "categoricalEquivalence_covariantMappingSimplexQuasiEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/CovariantMappingSimplexMixedHoms.lean",
+          "decls": [
+            "intervalVertex",
+            "interval_realizedVertex",
+            "interval_realizedVertex_inv",
+            "intervalPoint",
+            "edgeVertex",
+            "realizedEdge",
+            "edgePrecomp",
+            "edgePrecomp_eq",
+            "realizedEdge_naturality",
+            "edgePrecomp_naturality",
+            "tailCoface",
+            "initialBaseEdge",
+            "markedInitialEdge",
+            "markedInitialEdge_source",
+            "markedInitialEdge_target",
+            "cylinderEdge",
+            "cylinderEdge_comparison",
+            "intervalProjection",
+            "identityProductExists",
+            "collageProductSnd",
+            "identityCollageProduct",
+            "identityCollageProductIso",
+            "cylinderComparison",
+            "cylinderComparison_fst",
+            "cylinderComparison_snd",
+            "cylinderComparison_comp_productIso",
+            "isGeometricEquivalence_of_iso",
+            "cylinderComparison_isGeometricEquivalence",
+            "constantEdge_vertex",
+            "realizedEdge_const",
+            "cylinderBridge",
+            "cylinderBridge_fst",
+            "cylinderBridge_snd",
+            "identityCollage_obj_ext",
+            "cylinderBridge_source",
+            "cylinderBridge_target",
+            "cylinderBridge_point",
+            "cylinderComparison_endpoint_obj",
+            "cylinderComparison_final_snd",
+            "cylinderComparison_final",
+            "isPushout_identityCollage",
+            "cylinderReplacement",
+            "cylinderReplacement_cylinder",
+            "cylinderReplacement_tail",
+            "isPushout_cylinderReplacement",
+            "cylinderReplacement_isGeometricEquivalence_of_isIso",
+            "homMap_eComp",
+            "cylinderReplacement_bridge",
+            "cylinderEdge_precomp_weakEquivalence_of_fullyFaithful",
+            "tail",
+            "tailAttachment",
+            "tailInclusion",
+            "terminalCoordinate",
+            "isPushout_initialCylinder",
+            "initialCylinderReplacement",
+            "initialCylinderReplacement_square",
+            "tailInclusion_comparison",
+            "edgePrecomp_weakEquivalence_iff_of_fullyFaithful",
+            "markedInitialEdge_weakEquivalence_iff_approximation",
+            "markedInitialEdge_weakEquivalence_of_replacement_fullyFaithful",
+            "markedInitialEdge_diagramMap",
+            "markedInitialEdge_weakEquivalence_iff_diagramMap",
+            "surjective_vertices_of_rlp_monomorphisms",
+            "surjective_tailDiagramMap_vertices",
+            "exists_tailVertex",
+            "markedInitialEdge_weakEquivalence_of_monoCase",
+            "markedInitialEdge_weakEquivalence",
+            "tailAttachment_walkingArrow",
+            "markedInitialEdge_weakEquivalence_walkingArrow"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/EnrichedHomWordComparison.lean",
+          "decls": [
+            "SubcomplexComparison",
+            "SubcomplexComparison.identity",
+            "SubcomplexComparison.top",
+            "SubcomplexComparison.top_boundary_isGeometric",
+            "prodIso_hom_ι",
+            "SubcomplexComparison.prod",
+            "SubcomplexComparison.prod_boundary_isGeometric",
+            "SubcomplexComparison.unionProd",
+            "mono_subcomplex_whisker",
+            "SubcomplexComparison.unionProd_boundary_isGeometric",
+            "middleComparison",
+            "middleComparison_isGeometric",
+            "middleComparison_slot",
+            "wordComparison",
+            "wordMap",
+            "wordBoundaryMap",
+            "wordBoundaryMap_ι",
+            "wordMap_slot",
+            "wordComparison_isGeometric",
+            "wordOfLengthMap",
+            "wordOfLengthMap_append",
+            "evaluate_wordOfLengthMap",
+            "evaluate_wordQuotientSelf",
+            "quotientMap",
+            "quotientMap_wordOfLength",
+            "quotientMap_word",
+            "quotientMap_oldHom",
+            "targetAttachingMap",
+            "stageMap",
+            "stageMap_ι",
+            "stageMap_naturality",
+            "stageWordMap",
+            "stageBoundaryMap",
+            "stageMap_isGeometric",
+            "quotientMap_isGeometric",
+            "quotientFunctor",
+            "quotientFunctor_old",
+            "quotientFunctor_generator",
+            "quotientFunctor_fullyFaithful",
+            "quotientFunctor_isGeometricEquivalence",
+            "quotientFunctor_inl",
+            "iso_isGeometricEquivalence",
+            "isGeometricEquivalence_of_attachmentComparison",
+            "isGeometricEquivalence_of_walkingArrowCobaseChange"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/FinalVertexMarkedPrism.lean",
           "decls": [
             "finalVertexPrismEdge",
@@ -14049,6 +14958,40 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/LeftFibrationCotensor.lean",
+          "decls": [
+            "leftFibrations_ihom_map",
+            "leftFibrationCotensor",
+            "leftFibrationCotensorProjection",
+            "leftFibrations_cotensor",
+            "cotensorFst",
+            "leftFibrationCotensorMap",
+            "leftFibrationCotensorMap_projection",
+            "leftFibrationCotensorMap_fst",
+            "cotensorProbeEquiv",
+            "cotensorPointComposite",
+            "isPullback_cotensorFibreLeft",
+            "isPullback_cotensorFibreRight",
+            "leftFibrationCotensorFibreIso",
+            "leftFibrationCotensorFibreIso_hom_fst",
+            "sectionParameterSwap",
+            "sectionParameterSwap_fst",
+            "sectionParameterSwap_inv_naturality",
+            "sectionParameterSwap_inv_cotensor",
+            "sectionFamilySwap",
+            "cotensorSectionFamilyEquiv",
+            "cotensorSectionFamilyEquiv_val",
+            "cotensorSectionFamilyEquiv_parameter",
+            "cotensorSectionFamilyEquiv_restriction",
+            "cotensorSectionFamilyEquiv_cotensorMap",
+            "cotensorSectionTests",
+            "cotensorSectionTests_parameter",
+            "leftFibrationCotensorSectionsIso",
+            "leftFibrationCotensorSectionsIso_restriction",
+            "leftFibrationCotensorSectionsIso_cotensorMap"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/LeftFibrationsOverRightCones.lean",
           "decls": [
             "rightFibrations_initialEndpoint",
@@ -14071,7 +15014,8 @@
             "rightConeApexTotalIso",
             "rightConeApexTotalIso_hom",
             "rightConeApexBaseIso",
-            "rightConeApexBaseIso_hom_comp"
+            "rightConeApexBaseIso_hom_comp",
+            "rightConeApexBaseIso_naturality"
           ]
         },
         {
@@ -14081,6 +15025,7 @@
             "mappingRightFibration",
             "mappingRightHomEquiv",
             "rightFibrations_mappingRightFibration",
+            "isPullback_overPullbackMap",
             "parameterProbe",
             "parameterPullbackInv",
             "parameterPullbackInv_fst",
@@ -14232,6 +15177,39 @@
             "not_isCartesianEdge_toPoint",
             "isCartesianFibration_toPoint",
             "natural_marked_ne"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/MarkedCartesianMappingSimplexEquivalence.lean",
+          "decls": [
+            "markedCartesianMappingSimplexOver",
+            "markedCartesianMappingSimplexComparison",
+            "markedCartesianMappingSimplexComparison_left_hom",
+            "stdSimplex_vertex_eq_of_homotopyIso",
+            "uncurry_functionSpaceVertex",
+            "eval_functionSpaceVertex",
+            "stdSimplex_hom_eq_of_homotopyIso",
+            "stdSimplex_hom_ext_of_categoricalEquivalence",
+            "exists_marked_lift_at_fiber_vertex",
+            "edge_target",
+            "cartesian_of_equivalence",
+            "map_equivalence",
+            "preserves_cartesian_of_marked_transition",
+            "fullSubcategory_homotopyIso",
+            "categoricalEquivalence_of_fullSubcategory_square",
+            "IsMapOver",
+            "slice_uncurry",
+            "isMapOver_slices_iff",
+            "mapOverFullSubcategory",
+            "flatMapOverInclusion",
+            "mem_mapOverFullSubcategory_iff",
+            "range_flatMapOverInclusion",
+            "flatMapOverFullSubcategoryIso",
+            "flatMapOverFullSubcategoryIso_hom_ι",
+            "flatMapOverInclusion_precomp",
+            "isMapOver_of_isomorphic_functions",
+            "isMapOver_cartesianMappingSimplexComparison_iff",
+            "isCartesianEquivalence_markedCartesianMappingSimplexComparison"
           ]
         },
         {
@@ -15378,6 +16356,8 @@
             "coconeUnder",
             "underlyingIsColimit",
             "sourceComposition_to_continuous",
+            "IsSourceWeaklySaturated.of_isIso",
+            "IsSourceWeaklySaturated.comp_mem",
             "restrictSet",
             "restrictCocone",
             "prefixMap",
@@ -15716,6 +16696,17 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/ClassifiedLeftFibrationColimits.lean",
+          "decls": [
+            "LeftFibrationCovariantZigzag",
+            "LeftFibrationCovariantZigzag.of_vertexFibres",
+            "geometric_restriction_iff_of_covariantHEquivalences",
+            "LeftFibrationCovariantZigzag.geometric_restriction_iff",
+            "LeftFibrationCovariantZigzag.nonempty_totalIso",
+            "classifiedLeftFibrationColimitConditions_tfae"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CoequalizerColimitDecomposition.lean",
           "decls": [
             "isPushout_coequalizer",
@@ -15865,6 +16856,17 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalPointedColimits.lean",
+          "decls": [
+            "isCofinal_simplicialRightCone_map",
+            "geometric_pullbackMap_of_cofinal",
+            "geometric_pointedBaseInclusion_iff_cofinal_restriction",
+            "isColimitDiagram_iff_geometric_pointedBaseInclusion_of_small_cofinal",
+            "classifiedLeftFibrationColimitConditions_tfae_of_small_cofinal",
+            "nonempty_classifiedColimitApexTotalIso_of_small_cofinal"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/CofinalPushouts.lean",
           "decls": [
             "isRightAnodyne_of_isPushout",
@@ -15898,7 +16900,8 @@
             "IsCofinal.hasSimplicialHomotopyInverse_simplicialUndercategoryFiberRestrict",
             "IsCofinal.categoricalEquivalences_simplicialUndercategoryRestrict",
             "simplicialUndercategoryChange_app_eq_joinExtensionsRestrict",
-            "IsCofinal.isInitial_simplicialUndercategoryRestrict_iff"
+            "IsCofinal.isInitial_simplicialUndercategoryRestrict_iff",
+            "isColimitDiagram_restrict_iff"
           ]
         },
         {
@@ -16175,6 +17178,29 @@
             "pointOvercategoryComparison_sectionEquivalence",
             "coneFiberRestriction_iff_representableSectionRestriction",
             "isColimitDiagram_iff_representableSectionRestriction"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/ColimitSpaceTotalHomotopyType.lean",
+          "decls": [
+            "liftedColimitApex",
+            "pointedConeApexFiberIso",
+            "liftedColimitApexToConeFiber",
+            "isIso_liftedColimitApexToConeFiber",
+            "canonicalPointedCone_leftFibration",
+            "pointedApexTotalIso_of_geometric",
+            "pointedColimitApexTotalIso",
+            "pointedApexTotalIso_of_geometric_hom_comp",
+            "pointedColimitApexTotalIso_hom_comp",
+            "pointedColimitDiagramProjection",
+            "isIso_classifiedRepresentativeMap",
+            "classifiedApexTotalIso_of_geometric",
+            "classifiedApexTotalIso_of_geometric_hom_comp",
+            "classifiedApexTotalIso_of_geometric_naturality",
+            "classifiedColimitApexTotalIso",
+            "classifiedColimitApexTotalIso_hom_comp",
+            "classifiedColimitApexTotalIso_naturality",
+            "nonempty_classifiedColimitApexTotalIso"
           ]
         },
         {
@@ -17068,6 +18094,7 @@
             "fatOvercategoryFiberComparison_fst",
             "fatOvercategoryFiberComparison_snd",
             "kanComplex_fatOvercategoryFiber",
+            "simplicialOvercategoryOpIso_homEquiv",
             "simplicialOvercategoryOpIso_projection",
             "hasSimplicialHomotopyInverse_fatOvercategoryFiberComparison"
           ]
@@ -18029,7 +19056,6 @@
         {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/JoinParameterComparison.lean",
           "decls": [
-            "leftFibrations_ihomMap",
             "joinRightMapping",
             "fatJoinRightMapping",
             "joinRightMappingComparison",
@@ -18187,6 +19213,29 @@
           "decls": [
             "isRelativeColimitDiagram_of_leftFibrations",
             "isRelativeColimitDiagram_of_isLeftFibration"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/LeftFibrationSectionEquivalences.lean",
+          "decls": [
+            "sectionEquivalence_of_covariantHEquivalences",
+            "sectionEquivalence_of_leftFibrationVertexFibres"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/LimitSectionCriterion.lean",
+          "decls": [
+            "O",
+            "simplicialUndercategoryOpIso_projection",
+            "oppositePointOvercategoryIso",
+            "oppositePointOvercategoryIso_projection",
+            "sectionSpacePostcomposeIso",
+            "geometric_sectionSpaceRestriction_iff_of_targetIso",
+            "sectionSpaceDiagramIso",
+            "geometric_sectionSpaceRestriction_iff_of_shapeIso",
+            "hasSimplicialHomotopyInverse_iff_geometric",
+            "representableSectionRestriction_iff_op",
+            "isLimitDiagram_iff_representableSectionRestriction"
           ]
         },
         {
@@ -19094,6 +20143,38 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/OppositeLimitDiagrams.lean",
+          "decls": [
+            "simplicialLeftConeOpIso",
+            "simplicialLeftConeOpIso_inv_diagram",
+            "oppositeLimitConeDiagram",
+            "isFinal_iff_isInitial_op",
+            "isLimitDiagram_iff_isColimitDiagram_opposite"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/OppositeSectionSpaces.lean",
+          "decls": [
+            "O",
+            "opFF",
+            "opProduct",
+            "opProduct_fst",
+            "sectionFamilyOpEquiv",
+            "sectionOpTests",
+            "sectionOpTests_val",
+            "sectionOpTests_parameter",
+            "sectionSpaceOpHom",
+            "sectionSpaceOpHom_probe",
+            "sectionSpaceOpHom_isIso",
+            "sectionSpaceOpIso",
+            "sectionOpTests_restriction",
+            "sectionSpaceOpIso_restriction",
+            "sectionOpTests_postcompose",
+            "sectionSpaceOpIso_postcompose",
+            "geometric_sectionSpaceRestriction_iff_op"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/OppositeSimplexLeftFibration.lean",
           "decls": [
             "oppositeProjection",
@@ -19255,6 +20336,49 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/ParametrizedFatUndercategoryCartesian.lean",
+          "decls": [
+            "hasLiftingProperty_cartesianFibration_of_categoricalAnodyne",
+            "exists_lift_of_categoricalComparison",
+            "exists_lift_cartesianFibration_of_categoricalComparison",
+            "prismPushout",
+            "boundaryCylinder_ext",
+            "boundaryOneFamily_restrict",
+            "eq_boundaryOneFamily",
+            "boundaryOneFamily_comp",
+            "exists_cylinderLift",
+            "boundaryOneFamily_whisker",
+            "exists_cylinderLift_of_categoricalComparison",
+            "lastHorn",
+            "weightedLastHornPrism",
+            "boundaryTerminal",
+            "boundaryTerminal_ι",
+            "boundaryTerminal_comp_family",
+            "weightedFinalEdge_eq",
+            "exists_weightedLastHornCylinderLift",
+            "exists_cylinderLift_of_pushout",
+            "exists_cylinderLift_covariantMappingSimplex_lastHorn",
+            "exists_cylinderLift_lastHorn_of_covariantMappingSimplexComparison",
+            "mono_pairsMapRight",
+            "exists_lift_mapRight_with_freeLeg",
+            "exists_lift_mapRight_of_categoricalEquivalence_pairsMapRight",
+            "quasicategory_cylinder_of_cocartesian",
+            "exists_lift_mapRight_lastHorn_of_covariantMappingSimplexComparison",
+            "exists_quasiEquivalence",
+            "categoricalEquivalences_pullback_of_quasiEquivalence",
+            "exists_lift_mapRight_lastHorn_of_quasiEquivalence",
+            "categoricalEquivalences_pairsMapRight_innerHorn",
+            "projection_postcomp",
+            "freeLeg_commSq",
+            "exists_postcomp_lift_of_freeLeg",
+            "innerFibration_postcomp",
+            "isCartesianEdge_postcomp_of_projection",
+            "exists_lift_postcomp_of_cartesian_projection",
+            "isCartesianFibration_postcomp_of_quasiEquivalence",
+            "isCartesianFibration_postcomp"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/ParametrizedFatUndercategoryFiber.lean",
           "decls": [
             "unitOver",
@@ -19290,7 +20414,6 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedColimitGeometricConverse.lean",
           "decls": [
             "universeLift",
-            "shrinkLiftIso",
             "small_simplicialRightCone",
             "geometric_of_liftedKanTests",
             "colimitCone_totalRestriction_geometric",
@@ -19329,6 +20452,52 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedLimitEvaluation.lean",
+          "decls": [
+            "liftSSet",
+            "lifted",
+            "fromSpace",
+            "target",
+            "pt",
+            "universalPrism",
+            "universalPrism_zero",
+            "universalPrism_one",
+            "universalPrism_onFiber",
+            "evalParameter",
+            "evaluationPrism",
+            "evaluationSource",
+            "evaluationSource_over",
+            "evaluationLift",
+            "fixedSourcePointEvaluation",
+            "fixedSourcePointEvaluation_over",
+            "fixedSourceCotensorComparison",
+            "liftedHom",
+            "homArrow",
+            "fibreEvaluationLift",
+            "fibreEvaluation",
+            "fibreEvaluation_toFixedSource",
+            "fixedSourcePointEvaluation_fibre_homotopy",
+            "atSpace",
+            "homFibre",
+            "cotensorTarget",
+            "comparisonFibre",
+            "comparisonFibre_eq",
+            "curry_fibreEvaluation_homotopy",
+            "fixedSourceCotensorComparison_inverse",
+            "fixedSourceCotensorComparison_pointwise"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedLimitSectionCriterion.lean",
+          "decls": [
+            "undercategoryToFixedSource_sectionEquivalence",
+            "fixedSourceCotensorComparison_sectionEquivalence",
+            "cotensor_sectionRestriction_inverse",
+            "pointedRestriction_implies_representable",
+            "isLimitDiagram_iff_pointedSectionRestriction"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedMappingFiberComparison.lean",
           "decls": [
             "simplicialULiftExpComparison",
@@ -19348,7 +20517,7 @@
             "pointedFiberToCylinder_fixedSource",
             "liftedSpaceToCylinder",
             "pointedFiberToCylinder_inverse",
-            "liftedSpaceCylinder_inverse",
+            "liftedSpaceToCylinder_inverse",
             "liftedSpaceToPointedFiber",
             "liftedSpaceToPointedFiber_inverse",
             "liftedSpaceToPointedFiber_cylinder",
@@ -19382,15 +20551,28 @@
             "pointedMappingIdentity_adjoint",
             "pointedMappingYoneda",
             "pointedMappingYoneda_identity",
-            "isPullback_fiberRestriction",
             "isPullback_mappingRightBaseRestriction",
+            "geometric_rightConePullbackBaseInclusion_iff",
             "rlp_monomorphisms_mappingRightSectionRestriction_rightCone_of_geometric",
             "rlp_monomorphisms_mappingRightSectionRestriction_strictKanCocone"
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedSectionSpaces.lean",
+          "decls": [
+            "small_simplicialHom",
+            "small_tensor_stdSimplex",
+            "small_pointedSectionSpace",
+            "pointedSectionKan",
+            "pointedSectionKanIso",
+            "pointedSectionKanHomEquiv",
+            "pointedSectionKanHomEquiv_parameter"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/PointedSpacesSmallPullback.lean",
           "decls": [
+            "simplicialShrinkLiftIso",
             "small_of_fixed_objects",
             "small_pointJoinExtensions",
             "small_pointedSpacesPullback_degree"
@@ -20771,6 +21953,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/SpacesColimitExistence.lean",
+          "decls": [
+            "exists_cone_at_final_vertex",
+            "isFinal_actualPointOvercategoryIdentity",
+            "mappingAdjoint",
+            "mappingAdjoint_comp",
+            "mappingAdjoint_homotopy",
+            "geometric_overPullbackMap_iff",
+            "exists_colimitDiagram_spaces_of_geometric_fibreMap",
+            "exists_colimitDiagram_spaces"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter4/StrictFilteredRightCones.lean",
           "decls": [
             "OrdinaryRightCone",
@@ -20815,7 +22010,6 @@
             "nerveOvercategoryIso_projection_app",
             "bijective_overForget_chain",
             "isIso_simplicialOvercategoryProjection_nerve_of_isTerminal",
-            "isColimitDiagram_restrict_iff",
             "isColimitDiagram_constPoint",
             "terminalNerveCone",
             "terminalNerveCone_inl",
@@ -21998,6 +23192,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/FilteredGeometricWeakEquivalences.lean",
+          "decls": [
+            "ι_colimMap_filteredColimitKanReplacementUnit",
+            "colimMap_filteredColimitKanReplacementUnit_naturality",
+            "isIso_toKanHomotopyCategory_map_colimMap_unit",
+            "simplicialGeometricWeakEquivalences_colimMap_of_filtered",
+            "isIso_toKanHomotopyCategory_map_of_filtered_isColimit"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/FilteredHFinal.lean",
           "decls": [
             "isKappaFiltered_of_isHFinal"
@@ -22118,9 +23322,13 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/KappaContinuity.lean",
           "decls": [
             "HasKappaFilteredColimits",
+            "IsKappaFiltered.of_le",
+            "HasKappaFilteredColimits.of_le",
             "IsKappaContinuous",
+            "IsKappaContinuous.of_le",
             "IsKappaContinuous.id",
             "IsKappaContinuous.comp",
+            "IsKappaContinuous.comp_max",
             "IsCofinal.isColimitDiagram_reindex_iff",
             "isKappaContinuous_iff_preserves_poset_colimits"
           ]
@@ -23011,6 +24219,39 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/AugmentedSimplicialObjects.lean",
+          "decls": [
+            "OrdinaryIndex",
+            "AugmentedIndex",
+            "PointIndex",
+            "raisedInclusion",
+            "augmentedIndexToTerminal",
+            "terminalToAugmentedIndex",
+            "augmentedIndexIso",
+            "joinTerminalIso",
+            "augmentedSimplicialObjectIndex",
+            "simplicialObjectAugmentationInclusion",
+            "simplicialObjectAugmentationPoint",
+            "ordinaryIndexIso",
+            "simplicialObjectAugmentationIso",
+            "simplicialObjectAugmentationIso_inl",
+            "pointIndexIso_hom",
+            "simplicialObjectAugmentationIso_inr",
+            "SimplicialObjectIn",
+            "AugmentedSimplicialObjectIn",
+            "simplicialObjectCategory",
+            "augmentedSimplicialObjectCategory",
+            "SimplicialObjectIn.degree",
+            "AugmentedSimplicialObjectIn.forget",
+            "AugmentedSimplicialObjectIn.forget_degree",
+            "AugmentedSimplicialObjectIn.augmentationVertex",
+            "augmentedSimplicialObjectConeEquiv",
+            "augmentedSimplicialObjectConeEquiv_inl",
+            "augmentedSimplicialObjectConeEquiv_inr",
+            "IsGeometricRealization"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/EffectiveRelationsInSets.lean",
           "decls": [
             "setoidOfTypeEquivalenceRelation",
@@ -23294,6 +24535,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/ArrowBifibrationsImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/AugmentedSimplicialObjectsImports.lean",
           "decls": []
         },
         {
@@ -24044,8 +25289,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 820,
-      "lean_decl_count": 7807,
+      "lean_file_count": 825,
+      "lean_decl_count": 7870,
       "rzk_files": [],
       "lean_files": [
         {
@@ -27959,6 +29204,54 @@
             "tensorVertexEquiv_naturality",
             "homOrderHomEquiv_tensor_surjective_iff",
             "epi_tensorHomOf"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/BaseChangeMappingSpaces.lean",
+          "decls": [
+            "baseChangeShapeDiagram",
+            "baseChangeSectionIso",
+            "baseChangeMappingSpaces",
+            "baseChangeSectionNatIso",
+            "baseChangeSectionIso_hom_fst",
+            "baseChangeMappingSpaces_map_fst",
+            "baseChangeMappingSpaces_map_snd",
+            "isLimit_baseChangeMappingSpaces",
+            "isPullback_baseChangeMappingSpaces",
+            "restrictMappingSpace",
+            "restrictMappingSpace_fst",
+            "restrictMappingSpace_map",
+            "mappingSpaceIdBaseIso",
+            "mappingSpaceIdBaseIso_hom",
+            "isPullback_restrictMappingSpace",
+            "rightFibrations_map_shape",
+            "sectionSpaceFunctor_map_fibration",
+            "baseChangeMappingSpaces_map_fibration",
+            "RightFibrationCategory.baseChange",
+            "baseChangeMappingSpaces_rfib_obj"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/BaseChangeMappingSpacesTests.lean",
+          "decls": [
+            "I",
+            "S",
+            "P",
+            "Q",
+            "F",
+            "family",
+            "family_fst",
+            "restrict_family",
+            "sq",
+            "left",
+            "right",
+            "vertex",
+            "i",
+            "j",
+            "endpoint",
+            "compatible",
+            "pb",
+            "glued"
           ]
         },
         {
@@ -33260,6 +34553,20 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightHornFinalVertex.lean",
+          "decls": [
+            "tail",
+            "tail_le",
+            "tailLast",
+            "hornClamp",
+            "hornClamp_apply",
+            "retractToTail",
+            "tail_rightAnodyne",
+            "tailClamp",
+            "point_rightAnodyne"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightHornTerminalPrism.lean",
           "decls": [
             "clampOrdinalProduct",
@@ -34604,6 +35911,32 @@
             "smoothMaps_terminal_from",
             "smoothMaps_prod_snd",
             "smoothMaps_prod_fst"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothVertexCriterion.lean",
+          "decls": [
+            "pullbackMap_square",
+            "cofinal_map",
+            "rightAnodyne_of_cofinal_mono"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothVertexCriterionTests.lean",
+          "decls": [
+            "H",
+            "noLongEdge",
+            "D",
+            "I",
+            "K",
+            "p",
+            "v",
+            "j",
+            "cmp",
+            "sheetPoint",
+            "sheet",
+            "initialVertex",
+            "noCommonPoint"
           ]
         },
         {
