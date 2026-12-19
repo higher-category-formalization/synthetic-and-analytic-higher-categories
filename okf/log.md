@@ -1791,6 +1791,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 - Mounted Core [e6a0da9](https://github.com/higher-category-formalization/rzk-lean-core/commit/e6a0da919516336db3fb05ecbb0af5c106e307aa) with the [two-selector Bool export and consumer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977#issuecomment-7856722014), explicit mark instructions and two formatter styles. [Track 05](blueprint/05-rzk-core-and-cctt-semantics.md#explicit-input-and-checked-elaboration) records Decl 0.1 and Locks 0.1 as source designs. [#2343](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2343)
 
+## 2026-12-19 — Specify the first dependent mRsk inputs
+
+- Recorded the [reviewed input contracts](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1993#issuecomment-7858239116) for constant finality and Yoneda evaluation in [Track 05](blueprint/05-rzk-core-and-cctt-semantics.md#first-dependent-examples). The six revisions passed both formatter modes. Elaboration and proof transfer remain open.
+
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
 - Recorded the [reviewed comparison in #1795](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1795#issuecomment-7742533113) for Reedy fibrations over Reedy-fibrant bases. No pin changes, machine-checked bridge, or additional proof-transfer credit for #706.
