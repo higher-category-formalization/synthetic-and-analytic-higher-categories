@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-17"
+updated: "2026-12-19"
 ---
 
 # Change Log
@@ -1786,6 +1786,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-19 — Mount HTT 1.2.4.1, 1.2.5.5 and 3.1.4.1
 
 - Mounted Book `507159f` on the frozen Shared lock `add9228`. It characterizes equivalences in topological categories (1.2.4.1), makes the equivalence core right adjoint to the Kan inclusion and formalizes groupoid completion by singular realization (1.2.5.5), and characterizes Cartesian fibrant marked simplicial sets (3.1.4.1). It also constructs functorial marked-anodyne replacement over a simplicial base, reduces exterior-product stability to naturally marked Cartesian fibrations, compares flat markings with Cartesian equivalences over the point and identifies Cartesian and coCartesian markings over Kan bases. Ledger 197 → 200 proved · 51 reused / 1,730. [Book #443](https://github.com/higher-category-formalization/higher-topos-theory/pull/443) · [Book #444](https://github.com/higher-category-formalization/higher-topos-theory/pull/444) · [Book #445](https://github.com/higher-category-formalization/higher-topos-theory/pull/445) · [Book #446](https://github.com/higher-category-formalization/higher-topos-theory/pull/446) · [Book #447](https://github.com/higher-category-formalization/higher-topos-theory/pull/447) · [Book #448](https://github.com/higher-category-formalization/higher-topos-theory/pull/448) · [Book #449](https://github.com/higher-category-formalization/higher-topos-theory/pull/449) · [Book #450](https://github.com/higher-category-formalization/higher-topos-theory/pull/450) · [#2312](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2312)
+
+## 2026-12-19 — Check a generated mRsk theorem in a second Lean project
+
+- Mounted Core [e6a0da9](https://github.com/higher-category-formalization/rzk-lean-core/commit/e6a0da919516336db3fb05ecbb0af5c106e307aa) with the [two-selector Bool export and consumer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1977#issuecomment-7856722014), explicit mark instructions and two formatter styles. [Track 05](blueprint/05-rzk-core-and-cctt-semantics.md#explicit-input-and-checked-elaboration) records Decl 0.1 and Locks 0.1 as source designs. [#2343](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2343)
 
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
