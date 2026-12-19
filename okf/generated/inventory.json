@@ -28978,8 +28978,8 @@
       "name": "rzk-lean-core",
       "rzk_file_count": 6,
       "rzk_decl_count": 0,
-      "lean_file_count": 516,
-      "lean_decl_count": 13077,
+      "lean_file_count": 518,
+      "lean_decl_count": 13132,
       "rzk_files": [
         {
           "path": "external/rzk-lean-core/tests/source/c1/ChainClient.rzk.md",
@@ -37980,6 +37980,49 @@
           ]
         },
         {
+          "path": "external/rzk-lean-core/RzkSource/C1/YonedaEvaluation.lean",
+          "decls": [
+            "obj",
+            "base",
+            "family",
+            "familyBinder",
+            "value",
+            "pointed",
+            "context",
+            "hom",
+            "decoded",
+            "arrow",
+            "transform",
+            "result",
+            "withMap",
+            "atBase",
+            "identity",
+            "specialized",
+            "body",
+            "term",
+            "type",
+            "goals",
+            "varAt",
+            "extend",
+            "validContext",
+            "decode",
+            "withZ",
+            "objectForm",
+            "homForm",
+            "transformForm",
+            "validMap",
+            "diagonal",
+            "identitySection",
+            "identityTyping",
+            "specialize",
+            "evaluate",
+            "certificate",
+            "checked_of_replay",
+            "replay",
+            "checked"
+          ]
+        },
+        {
           "path": "external/rzk-lean-core/RzkSource/C1.lean",
           "decls": [
             "ModuleFile.words",
@@ -44516,6 +44559,28 @@
             "budget",
             "permitted",
             "changed"
+          ]
+        },
+        {
+          "path": "external/rzk-lean-core/tests/source/c1/YonedaEvaluation.lean",
+          "decls": [
+            "A",
+            "C",
+            "Γ",
+            "H",
+            "D",
+            "Cz",
+            "product",
+            "weakened",
+            "map",
+            "specializedType",
+            "expression",
+            "expectedMap",
+            "Δ",
+            "h",
+            "levels",
+            "mixed",
+            "noBadDecoration"
           ]
         },
         {

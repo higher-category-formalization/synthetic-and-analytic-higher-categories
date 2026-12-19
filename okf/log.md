@@ -1815,6 +1815,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 [Core f4ac776](https://github.com/higher-category-formalization/rzk-lean-core/blob/f4ac7765b3fda849cdda7a981d48c5327e0e2b82/RzkSource/C1/FinalityComponents.lean) checks [the forward map](blueprint/directed-type-theory/02-computational-metatheory.md#forward-components-into-a-constant-function) into a constant function in [#2365](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2365). The inverse and the contraction proof remain open.
 
+## 2026-12-19 — Check dependent evaluation at the identity
+
+[Core fa7d28b](https://github.com/higher-category-formalization/rzk-lean-core/blob/fa7d28b79f31a23447420e94fc87be6c8e03eab0/RzkSource/C1/YonedaEvaluation.lean) checks [the map φ ↦ φ a (id a)](blueprint/directed-type-theory/02-computational-metatheory.md#evaluation-at-the-identity) in [#2370](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2370). The source link and the equivalence remain open.
+
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
 - Recorded the [reviewed comparison in #1795](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1795#issuecomment-7742533113) for Reedy fibrations over Reedy-fibrant bases. No pin changes, machine-checked bridge, or additional proof-transfer credit for #706.
