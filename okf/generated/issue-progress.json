@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T23:45:44+00:00",
+  "as_of": "2026-12-19T00:46:53+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,23 +14,23 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 14
+      "week": 13
     },
     "lean": {
       "ready": 1,
-      "claimed": 9,
-      "in-review": 26,
+      "claimed": 7,
+      "in-review": 35,
       "blocked": 15,
-      "day": 132,
-      "week": 656
+      "day": 127,
+      "week": 645
     },
     "core": {
-      "ready": 1,
-      "claimed": 1,
-      "in-review": 4,
-      "blocked": 51,
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 7,
+      "blocked": 50,
       "day": 0,
-      "week": 134
+      "week": 127
     },
     "blueprint": {
       "ready": 2,
@@ -77,13 +77,12 @@
       "ready": [
         2309
       ],
-      "claimed": [
-        2183
-      ],
+      "claimed": [],
       "in-review": [
         2175,
         2176,
-        2179
+        2179,
+        2183
       ],
       "blocked": [
         696,
@@ -150,9 +149,7 @@
       "claimed": [
         1807,
         2054,
-        2315,
-        2329,
-        2330
+        2315
       ],
       "in-review": [
         1936,
@@ -182,7 +179,16 @@
         2325,
         2326,
         2327,
-        2328
+        2328,
+        2329,
+        2330,
+        2331,
+        2332,
+        2333,
+        2334,
+        2335,
+        2337,
+        2338
       ],
       "blocked": [
         725,
@@ -204,18 +210,17 @@
       "ready": [
         1993
       ],
-      "claimed": [
-        2183
-      ],
+      "claimed": [],
       "in-review": [
         2175,
         2177,
         2178,
-        2179
+        2179,
+        2183,
+        2185
       ],
       "blocked": [
-        1799,
-        2185
+        1799
       ],
       "discrepancies": []
     },
