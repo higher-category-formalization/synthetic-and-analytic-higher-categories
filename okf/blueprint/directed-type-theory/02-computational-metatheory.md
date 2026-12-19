@@ -143,6 +143,19 @@ Core `c6f4dfd5a201a73cd33ab75dc56c9e26531d5d61` adds level-zero decoding formati
 | Concrete instance | [Tests](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/tests/c1/LevelDecoding.lean) check identity at 0 and 1, substitution of quote₁(U₀), live β under El₁ and rejection of a false premise inside conversion. A detour via U₁ raises the maximum proof level from 1 to 2. |
 | Comparison | [#2349](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2349) supplies a rule needed by [#2180](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2180) and the named FunExt input. Level instantiation, practical readback at higher levels and model validity are separate. |
 
+### Explicit lifts and both composites
+
+[Core #272](https://github.com/higher-category-formalization/rzk-lean-core/pull/272) checks explicit maps in one directed block. Both [primary](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2353#issuecomment-7858870315) and [consumer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2353#issuecomment-7858858874) reviews passed locally and found the two computations source-faithful.
+
+| Evidence | Mounted result |
+| --- | --- |
+| Paper | C1 `8c97f8ab716bc372` [forms Liftℓ A at ℓ+1](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/judgments.md#L27) and [computes both composites](https://github.com/higher-category-formalization/directed-type-theory/blob/f003b1d560874d6623759042babd2cec0be2ade6/okf/phase3/00-specification/equality-policy.md#L16) with matching annotations. |
+| Executable | [Replay](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/RzkCore/C1/Verify.lean#L274-L278) retains the operand typing and formation of the opposite type. |
+| Local Lean proof | [TermEq.computeDownUp and TermEq.computeUpDown](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/RzkCore/C1/Judgment.lean#L460-L472) construct the intermediate and both endpoint typings. |
+| General Lean theorem | Typed substitution acts on both annotations. [verifyTermEq_iff_decorated](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/RzkCore/C1/Verify.lean#L840-L852) checks the exact proof, including validity. |
+| Concrete instance | [Tests](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/tests/c1/ExplicitLift.lean) substitute quote₁(U₀) under a binder and reject a stale annotation. Nested lifts in a proof of Unit ≡ Unit require height at least 3 although the target has level 0. |
+| Comparison | [#2353](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2353) supplies the explicit rules for #2180. Implicit promotion is unavailable. General congruence and semantic lift compatibility remain open. |
+
 ## Restriction-aware conversion certificates (DTT-II.5–II.6)
 
 Core `b788769f16e06d8ec69ddcb50322e734c9727103` checks a scoped N/K substep for variable-headed level-zero extensions in one directed root. Local correctness passes. Source applicability is **Source-faithful** for this explicit, decorated forcing comparison and **Conditional** for the full normalization and checking procedures. [Both independent reviews](https://github.com/higher-category-formalization/rzk-lean-core/pull/239#issuecomment-7730160482) · [#1669 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1669#issuecomment-7730270176)
