@@ -1799,6 +1799,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 [Core 9a402e1](https://github.com/higher-category-formalization/rzk-lean-core/blob/9a402e1f9315ae857f23743fd698e06861f836f8/RzkCore/C1/Verify.lean) generalizes [directed-root replay](blueprint/directed-type-theory/02-computational-metatheory.md#quotation-and-decoding-at-a-supplied-level) for [#2349](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2349), including identity at 0 and 1 and an invalid conversion premise.
 
+## 2026-12-19 — Check both composites of the explicit C1 lift maps
+
+[Core 54440c2](https://github.com/higher-category-formalization/rzk-lean-core/blob/54440c20e3b3c12be4e1750f165b86622109e44a/RzkCore/C1/Judgment.lean) preserves [both annotated computations](blueprint/directed-type-theory/02-computational-metatheory.md#explicit-lifts-and-both-composites) under typed substitution for [#2353](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2353).
+
 ## 2026-12-16 — Compare ICERM and Lean initial-vertex tests
 
 - Recorded the [reviewed comparison in #1795](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1795#issuecomment-7742533113) for Reedy fibrations over Reedy-fibrant bases. No pin changes, machine-checked bridge, or additional proof-transfer credit for #706.
