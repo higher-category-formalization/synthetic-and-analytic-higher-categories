@@ -152,13 +152,13 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 20, 2026 at 02:30 JST*
+*Updated Dec 20, 2026 at 03:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/8ac4d4093c0c784b26600515a67a1dba219486b0) and [documented the frozen Shared dependency and handling of deferred issues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/02c714a4a305708411c2f79ca0ebeaf3cce1ceeb). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/1af50ae86cf68ef55f03c3c49266c4596335ac80) and [drafted a README introduction explaining the project and how to contribute](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/17c67de8cf24a5c29212f0595d2b25a7c09145b5). | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
 | mRsk and C1 verification roadmap | Mounted the forward components map and [dependent Yoneda evaluation at the identity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2372). [Section elaboration](https://github.com/higher-category-formalization/rzk-lean-core/pull/278) merged in Core but is not mounted in the Hub. Full model verification remains open. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 90 reviewed Book PRs and Shared #812–815](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2603), keeping the Book's Shared dependency unchanged. HTT coverage reached 292 of 1,730 (240 proved and 52 reused). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted the batch of 38 HTT results and Shared #816](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2626), then [added eight Book results including the groupoid-object comparisons](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2632). At the window cutoff, the mounted ledger listed 336 of 1,730 (283 proved and 53 reused). | [Ryoji](https://github.com/kotonagusi) |
 | Covariant Yoneda bridge | [Recorded the reviewed ICERM initial-vertex comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1812) and [mounted the Lean arrow comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2309). This does not establish an evaluation equivalence. | [Ryoji](https://github.com/kotonagusi) |
 
 <!-- member-activity:end -->
