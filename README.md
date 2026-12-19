@@ -13,15 +13,6 @@
 
 [Contribute with an AI agent](#contribute-with-an-ai-agent) · [See what is already formalized](#formalization-progress) · [Read a worked example](#one-theorem-two-proofs)
 
-```mermaid
-graph LR
-  A["Rzk proof"] --> B["Check in Lean"]
-  B -.-> C["Interpret in a model"]
-  C -.-> D["Target Lean theorem"]
-```
-
-The dashed arrows show the remaining steps for the [first end-to-end example](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707).
-
 <details>
 <summary>More about the two goals</summary>
 
