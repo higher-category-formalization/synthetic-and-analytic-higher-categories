@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T01:48:14+00:00",
+  "as_of": "2026-12-19T02:49:49+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -14,23 +14,23 @@
       "in-review": 0,
       "blocked": 1,
       "day": 0,
-      "week": 12
+      "week": 11
     },
     "lean": {
-      "ready": 1,
-      "claimed": 8,
-      "in-review": 33,
+      "ready": 0,
+      "claimed": 10,
+      "in-review": 38,
       "blocked": 15,
-      "day": 131,
-      "week": 643
+      "day": 114,
+      "week": 634
     },
     "core": {
       "ready": 2,
       "claimed": 1,
       "in-review": 1,
-      "blocked": 48,
-      "day": 7,
-      "week": 128
+      "blocked": 47,
+      "day": 9,
+      "week": 127
     },
     "blueprint": {
       "ready": 1,
@@ -38,14 +38,14 @@
       "in-review": 8,
       "blocked": 4,
       "day": 4,
-      "week": 36
+      "week": 35
     },
     "integrator": {
       "ready": 0,
       "claimed": 0,
       "in-review": 0,
       "blocked": 0,
-      "day": 14,
+      "day": 13,
       "week": 26
     }
   },
@@ -74,10 +74,10 @@
     },
     "31": {
       "progress": "BR-1 checked (1/5)",
-      "ready": [
+      "ready": [],
+      "claimed": [
         2309
       ],
-      "claimed": [],
       "in-review": [],
       "blocked": [
         696,
@@ -103,10 +103,11 @@
     "530": {
       "progress": "0/6 acceptance criteria checked · 59/75 child boxes checked",
       "ready": [
-        2180,
+        2184
+      ],
+      "claimed": [
         2309
       ],
-      "claimed": [],
       "in-review": [
         1834,
         1884
@@ -132,7 +133,6 @@
         1886,
         1887,
         1888,
-        2184,
         2186
       ],
       "discrepancies": []
@@ -144,7 +144,8 @@
         1807,
         2054,
         2315,
-        2351
+        2358,
+        2362
       ],
       "in-review": [
         1936,
@@ -181,7 +182,12 @@
         2345,
         2346,
         2348,
-        2350
+        2350,
+        2351,
+        2354,
+        2356,
+        2357,
+        2359
       ],
       "blocked": [
         725,
@@ -201,7 +207,9 @@
     "1090": {
       "progress": "0/5 acceptance criteria checked · 13/14 child boxes checked",
       "ready": [],
-      "claimed": [],
+      "claimed": [
+        2361
+      ],
       "in-review": [],
       "blocked": [
         1799
@@ -215,7 +223,7 @@
       ],
       "claimed": [
         2011,
-        2353
+        2361
       ],
       "in-review": [
         1732,
