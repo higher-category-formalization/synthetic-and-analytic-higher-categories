@@ -153,11 +153,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 
 <!-- member-activity:start -->
 
-*Updated Dec 19, 2026 at 23:25 JST*
+*Updated Dec 20, 2026 at 00:28 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Refreshed the dashboard and queues and [added Riehl–Verity and Cisinski coverage from pinned Shared ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2215). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/947432b4a1ed5d11dd552c40035a7afe7d2efa32) and [documented the frozen Shared pin and handling of deferred issues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/02c714a4a305708411c2f79ca0ebeaf3cce1ceeb). | [Ryoji](https://github.com/kotonagusi) |
 | mRsk and C1 verification roadmap | Mounted the forward components map and [dependent Yoneda evaluation at the identity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2372). [Section elaboration](https://github.com/higher-category-formalization/rzk-lean-core/pull/278) was revised, independently reviewed, and merged in Core; the Hub has not mounted it yet. Full model verification remains open. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | Mounted successive Book batches without moving the Shared pin. [The latest batch](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2340) added proved entries for HTT 1.2.4.1, 1.2.5.5, and 3.1.4.1, bringing Book coverage to 251 of 1,730 (200 proved and 51 reused). | [Ryoji](https://github.com/kotonagusi) |
 | Covariant Yoneda bridge | [Recorded the reviewed ICERM initial-vertex comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/1812). The [Lean arrow comparison](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2309) is in review and has not been integrated; this does not establish an evaluation equivalence. | [Ryoji](https://github.com/kotonagusi) |
