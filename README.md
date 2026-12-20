@@ -152,11 +152,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 20, 2026 at 19:26 JST*
+*Updated Dec 20, 2026 at 20:28 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/50fbe5caf51b6ec7b2d5bac8306485fa6e3beeea) and [drafted a README introduction explaining the project and how to contribute](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/f974d397f4f9af2d265d7f346a81d90b98711033). | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/49f857a65b99469a4b2dc54954dba3e8d46378ff) and [drafted a README introduction explaining the project and how to contribute](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/f974d397f4f9af2d265d7f346a81d90b98711033). | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
 | mRsk and C1 verification roadmap | Merged Core checks for [explicit section elaboration against source, imports and C1 typing](https://github.com/higher-category-formalization/rzk-lean-core/pull/278). This does not establish full model verification. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | [Mounted 87 reviewed Book PRs and four Shared PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/2823). The pinned HTT ledger is now 487 of 1,730 (428 proved and 59 reused). A [draft Shared reduction for right-anodyne lifting](https://github.com/higher-category-formalization/lean-formalizations/pull/823) is separate from this batch. | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
 | Riehl–Verity foundations | Opened Lean PRs for [one-cell relative matching](https://github.com/higher-category-formalization/lean-formalizations/pull/827) and the [ordinary-category slice obstruction to preserving a terminal object](https://github.com/higher-category-formalization/lean-formalizations/pull/828). | [Keima](https://github.com/Yonoha) |
