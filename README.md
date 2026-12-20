@@ -152,13 +152,13 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 21, 2026 at 06:34 JST*
+*Updated Dec 21, 2026, 07:32 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/9e198551c826f21ff4b25c1efc247140df8f1752) and [mounted reviewed Book and Shared batches](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Hub #3027](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027) mounted 10 Book and 17 Shared PRs. The pinned HTT ledger covers 639 of 1,730 results (579 proved and 60 reused). [Shared #867](https://github.com/higher-category-formalization/lean-formalizations/pull/867) integrated enriched cofibration work on Shared main; the Hub pin has not moved. | [Ryoji](https://github.com/kotonagusi) |
-| Cisinski quasicategory foundations | The [latest Hub mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027) brought the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/4f5dfd74c85f5bfdfd19a685efb6d29fde1cb161) and [mounted nine independently reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3140). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | The [Hub's Book mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3140) brings the pinned HTT ledger to 648 of 1,730 results (588 proved and 60 reused). [Shared #868](https://github.com/higher-category-formalization/lean-formalizations/pull/868) landed an enriched lower-chart counterexample on Shared main; it is not yet mounted in the Hub. | [Ryoji](https://github.com/kotonagusi) |
+| Cisinski quasicategory foundations | [The latest Shared mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027) brought the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
 | Directed type theory and theorem transfer | [Documented six open questions about mRsk interpretation and theorem transfer](https://github.com/higher-category-formalization/directed-type-theory/commit/a3577ff09d50431c9a49dba103e44c850e447517). The [comparison of actual covariant Yoneda evaluation maps](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) remains open. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
