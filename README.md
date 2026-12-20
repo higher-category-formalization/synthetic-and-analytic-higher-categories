@@ -152,11 +152,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 21, 2026 at 03:33 JST*
+*Updated Dec 21, 2026 at 04:31 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/bb7b514fd3b2b59dacd0c9db241a9a5b0778bacc) and [mounted reviewed Book and Shared batches](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/67ee792da88199a834d71a24aea4991ec8e065a7) and [mounted reviewed Book and Shared batches](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | [Hub #3027](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027) mounted 10 more reviewed Book PRs and [17 Shared PRs](https://github.com/higher-category-formalization/lean-formalizations/pull/863). The pinned HTT ledger is 639 of 1,730 (579 proved and 60 reused). A separate Shared draft advances right-anodyne lifting. | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
 | Riehl–Verity foundations | Opened Lean PRs for [one-cell relative matching](https://github.com/higher-category-formalization/lean-formalizations/pull/827) and the [ordinary-category slice obstruction to preserving a terminal object](https://github.com/higher-category-formalization/lean-formalizations/pull/828). | [Keima](https://github.com/Yonoha) |
 | Cisinski quasicategory foundations | Opened Lean PRs on relative overcategory targets and the [pointwise equivalence core of an internal hom](https://github.com/higher-category-formalization/lean-formalizations/pull/826). The [latest Hub mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027) brought the Cisinski ledger to 6 proved and 45 reused. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
