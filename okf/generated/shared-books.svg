@@ -77,15 +77,15 @@
 </g>
 <g transform="translate(540 0)">
 <text x="-34" y="34" fill="#172943" font-size="22" font-weight="bold">Cisinski</text>
-<text x="386" y="34" text-anchor="end" font-size="21" fill="#155bc4">5.54%</text>
-<text x="-34" y="60">3 proved + 44 reused / 848 numbered items</text>
+<text x="386" y="34" text-anchor="end" font-size="21" fill="#155bc4">5.78%</text>
+<text x="-34" y="60">5 proved + 44 reused / 848 numbered items</text>
 <path d="M0 174.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="179.0" text-anchor="end">0%</text>
 <path d="M0 129.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="134.0" text-anchor="end">50%</text>
 <path d="M0 84.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="89.0" text-anchor="end">100%</text>
-<polyline points="0.0,171.7 38.6,170.4 77.2,170.3 115.8,170.3 154.4,170.3 193.0,170.3 231.6,170.2 270.2,169.5 308.8,169.3 386.0,169.0" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
+<polyline points="0.0,171.7 38.6,170.4 77.2,170.3 115.8,170.3 154.4,170.3 193.0,170.3 231.6,170.2 270.2,169.5 308.8,169.3 386.0,168.8" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
 <circle cx="0.0" cy="171.7" r="2.6" fill="#155bc4"/>
 <circle cx="38.6" cy="170.4" r="2.6" fill="#155bc4"/>
 <circle cx="77.2" cy="170.3" r="2.6" fill="#155bc4"/>
@@ -95,8 +95,8 @@
 <circle cx="231.6" cy="170.2" r="2.6" fill="#155bc4"/>
 <circle cx="270.2" cy="169.5" r="2.6" fill="#155bc4"/>
 <circle cx="308.8" cy="169.3" r="2.6" fill="#155bc4"/>
-<circle cx="386.0" cy="169.0" r="2.6" fill="#155bc4"/>
-<polyline points="0.0,174.0 38.6,174.0 77.2,174.0 115.8,174.0 154.4,174.0 193.0,174.0 231.6,173.9 270.2,173.8 308.8,173.8 386.0,173.7" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="386.0" cy="168.8" r="2.6" fill="#155bc4"/>
+<polyline points="0.0,174.0 38.6,174.0 77.2,174.0 115.8,174.0 154.4,174.0 193.0,174.0 231.6,173.9 270.2,173.8 308.8,173.8 386.0,173.5" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
 <circle cx="0.0" cy="174.0" r="2.6" fill="#08796f"/>
 <circle cx="38.6" cy="174.0" r="2.6" fill="#08796f"/>
 <circle cx="77.2" cy="174.0" r="2.6" fill="#08796f"/>
@@ -106,7 +106,7 @@
 <circle cx="231.6" cy="173.9" r="2.6" fill="#08796f"/>
 <circle cx="270.2" cy="173.8" r="2.6" fill="#08796f"/>
 <circle cx="308.8" cy="173.8" r="2.6" fill="#08796f"/>
-<circle cx="386.0" cy="173.7" r="2.6" fill="#08796f"/>
+<circle cx="386.0" cy="173.5" r="2.6" fill="#08796f"/>
 <text x="0" y="204">Detail · 0–15%</text>
 <path d="M0 316.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="321.0" text-anchor="end">0%</text>
@@ -116,7 +116,7 @@
 <text x="-8" y="261.0" text-anchor="end">10%</text>
 <path d="M0 226.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="231.0" text-anchor="end">15%</text>
-<polyline points="0.0,300.4 38.6,291.9 77.2,291.2 115.8,291.2 154.4,291.2 193.0,291.2 231.6,290.5 270.2,286.3 308.8,284.9 386.0,282.7" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
+<polyline points="0.0,300.4 38.6,291.9 77.2,291.2 115.8,291.2 154.4,291.2 193.0,291.2 231.6,290.5 270.2,286.3 308.8,284.9 386.0,281.3" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
 <circle cx="0.0" cy="300.4" r="2.6" fill="#155bc4"/>
 <circle cx="38.6" cy="291.9" r="2.6" fill="#155bc4"/>
 <circle cx="77.2" cy="291.2" r="2.6" fill="#155bc4"/>
@@ -126,8 +126,8 @@
 <circle cx="231.6" cy="290.5" r="2.6" fill="#155bc4"/>
 <circle cx="270.2" cy="286.3" r="2.6" fill="#155bc4"/>
 <circle cx="308.8" cy="284.9" r="2.6" fill="#155bc4"/>
-<circle cx="386.0" cy="282.7" r="2.6" fill="#155bc4"/>
-<polyline points="0.0,316.0 38.6,316.0 77.2,316.0 115.8,316.0 154.4,316.0 193.0,316.0 231.6,315.3 270.2,314.6 308.8,314.6 386.0,313.9" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="386.0" cy="281.3" r="2.6" fill="#155bc4"/>
+<polyline points="0.0,316.0 38.6,316.0 77.2,316.0 115.8,316.0 154.4,316.0 193.0,316.0 231.6,315.3 270.2,314.6 308.8,314.6 386.0,312.5" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
 <circle cx="0.0" cy="316.0" r="2.6" fill="#08796f"/>
 <circle cx="38.6" cy="316.0" r="2.6" fill="#08796f"/>
 <circle cx="77.2" cy="316.0" r="2.6" fill="#08796f"/>
@@ -137,7 +137,7 @@
 <circle cx="231.6" cy="315.3" r="2.6" fill="#08796f"/>
 <circle cx="270.2" cy="314.6" r="2.6" fill="#08796f"/>
 <circle cx="308.8" cy="314.6" r="2.6" fill="#08796f"/>
-<circle cx="386.0" cy="313.9" r="2.6" fill="#08796f"/>
+<circle cx="386.0" cy="312.5" r="2.6" fill="#08796f"/>
 <text x="0.0" y="342" text-anchor="middle">12-10</text>
 <text x="77.2" y="342" text-anchor="middle">12-12</text>
 <text x="193.0" y="342" text-anchor="middle">12-15</text>
