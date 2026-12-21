@@ -8,15 +8,15 @@
 <text x="588" y="379" fill="#08796f">Proved</text>
 <g transform="translate(62 0)">
 <text x="-34" y="34" fill="#172943" font-size="22" font-weight="bold">Riehl–Verity</text>
-<text x="386" y="34" text-anchor="end" font-size="21" fill="#155bc4">11.30%</text>
-<text x="-34" y="60">72 proved + 52 reused / 1,097 numbered items</text>
+<text x="386" y="34" text-anchor="end" font-size="21" fill="#155bc4">11.39%</text>
+<text x="-34" y="60">72 proved + 53 reused / 1,097 numbered items</text>
 <path d="M0 174.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="179.0" text-anchor="end">0%</text>
 <path d="M0 129.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="134.0" text-anchor="end">50%</text>
 <path d="M0 84.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="89.0" text-anchor="end">100%</text>
-<polyline points="0.0,171.8 35.1,170.4 70.2,167.6 105.3,166.7 140.4,164.4 175.5,164.4 210.5,163.8 245.6,163.8 280.7,163.8 350.9,163.8 386.0,163.8" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
+<polyline points="0.0,171.8 35.1,170.4 70.2,167.6 105.3,166.7 140.4,164.4 175.5,164.4 210.5,163.8 245.6,163.8 280.7,163.8 350.9,163.8 386.0,163.7" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
 <circle cx="0.0" cy="171.8" r="2.6" fill="#155bc4"/>
 <circle cx="35.1" cy="170.4" r="2.6" fill="#155bc4"/>
 <circle cx="70.2" cy="167.6" r="2.6" fill="#155bc4"/>
@@ -27,7 +27,7 @@
 <circle cx="245.6" cy="163.8" r="2.6" fill="#155bc4"/>
 <circle cx="280.7" cy="163.8" r="2.6" fill="#155bc4"/>
 <circle cx="350.9" cy="163.8" r="2.6" fill="#155bc4"/>
-<circle cx="386.0" cy="163.8" r="2.6" fill="#155bc4"/>
+<circle cx="386.0" cy="163.7" r="2.6" fill="#155bc4"/>
 <polyline points="0.0,174.0 35.1,173.6 70.2,171.7 105.3,170.9 140.4,168.6 175.5,168.6 210.5,168.1 245.6,168.1 280.7,168.1 350.9,168.1 386.0,168.1" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
 <circle cx="0.0" cy="174.0" r="2.6" fill="#08796f"/>
 <circle cx="35.1" cy="173.6" r="2.6" fill="#08796f"/>
@@ -49,7 +49,7 @@
 <text x="-8" y="261.0" text-anchor="end">10%</text>
 <path d="M0 226.0 h386" stroke="#dfe6ef"/>
 <text x="-8" y="231.0" text-anchor="end">15%</text>
-<polyline points="0.0,301.2 35.1,291.9 70.2,273.3 105.3,267.3 140.4,252.0 175.5,252.0 210.5,248.2 245.6,248.2 280.7,248.2 350.9,248.2 386.0,248.2" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
+<polyline points="0.0,301.2 35.1,291.9 70.2,273.3 105.3,267.3 140.4,252.0 175.5,252.0 210.5,248.2 245.6,248.2 280.7,248.2 350.9,248.2 386.0,247.6" fill="none" stroke="#155bc4" stroke-width="2.6" stroke-dasharray="none"/>
 <circle cx="0.0" cy="301.2" r="2.6" fill="#155bc4"/>
 <circle cx="35.1" cy="291.9" r="2.6" fill="#155bc4"/>
 <circle cx="70.2" cy="273.3" r="2.6" fill="#155bc4"/>
@@ -60,7 +60,7 @@
 <circle cx="245.6" cy="248.2" r="2.6" fill="#155bc4"/>
 <circle cx="280.7" cy="248.2" r="2.6" fill="#155bc4"/>
 <circle cx="350.9" cy="248.2" r="2.6" fill="#155bc4"/>
-<circle cx="386.0" cy="248.2" r="2.6" fill="#155bc4"/>
+<circle cx="386.0" cy="247.6" r="2.6" fill="#155bc4"/>
 <polyline points="0.0,316.0 35.1,313.3 70.2,300.7 105.3,295.2 140.4,279.9 175.5,279.9 210.5,276.6 245.6,276.6 280.7,276.6 350.9,276.6 386.0,276.6" fill="none" stroke="#08796f" stroke-width="2.6" stroke-dasharray="7 4"/>
 <circle cx="0.0" cy="316.0" r="2.6" fill="#08796f"/>
 <circle cx="35.1" cy="313.3" r="2.6" fill="#08796f"/>
