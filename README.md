@@ -1,30 +1,113 @@
 # Synthetic and Analytic Higher Categories
 
-**We want to prove theorems about (∞,1)-categories once in Rzk and reuse them in Lean.**
+**Can a proof about ∞-categories written in Rzk give us a theorem in Lean?** We have proved the same theorem about final objects independently in both systems. We are working to show that the synthetic proof carries over to a concrete model.
 
-In Lean, we are formalizing parts of [Riehl and Verity’s *Elements of ∞-Category Theory*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) and [Cisinski’s *Higher Categories and Homotopical Algebra*](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9). In Rzk, we work on [Riehl and Shulman’s simplicial type theory](https://github.com/higher-category-formalization/rzk-shott) and related papers. Our long-term goals include formalizing Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) and [*Higher Algebra*](okf/blueprint/04-higher-algebra.md).
+We also formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/higher-category-formalization/higher-topos-theory) directly in Lean. This gives us a way to compare the statements, hypotheses and proofs in the two approaches.
 
-**We also want to prove in Lean that a version of Rzk with a hierarchy of universes is sound.** Every theorem our [independent verifier](https://github.com/higher-category-formalization/rzk-lean-core) accepts should hold in a concrete mathematical model under its stated assumptions, including those inherited from imports. We aim to build a [standalone Rzk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) and prove that every source declaration it accepts has a valid derivation.
-
-See [one theorem, two proofs](#one-theorem-two-proofs) for our first example, or [explore the project](#explore-the-project) to find the relevant repositories.
-
-[Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
+[Formalization progress](#formalization-progress) · [Other Projects](#other-projects) · [Mathematical roadmap](okf/blueprint/index.md) · [Findings](#findings) · [AI contributor guide](#contribute-with-an-ai-agent)
 
 ## Formalization progress
 
 [![HTT ledger coverage over time, with and without reuse](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
-[![Riehl–Verity and Cisinski source coverage in Lean](okf/generated/shared-books.svg)](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+<!-- formalization-progress:start -->
+| Book | Proved in Lean | Reused | Covered | Coverage |
+| --- | ---: | ---: | ---: | ---: |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/ffe8b28f7f3d68b186b6552ec4aa0a30e6e499dc/docs/ledger.csv) | 712 | 60 | 772 / 1,730 | 44.6% |
+| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) | 72 | 53 | 125 / 1,097 | 11.4% |
+| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) | 6 | 45 | 51 / 848 | 6.0% |
+
+[HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
 <details>
-<summary>Coverage, priorities and work queues</summary>
+<summary>Priorities and work queues</summary>
 
-<!-- formalization-progress:start -->
 - [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 712 proved · 60 reused / 1,730 (44.6%) at [`ffe8b28`](https://github.com/higher-category-formalization/higher-topos-theory/blob/ffe8b28f7f3d68b186b6552ec4aa0a30e6e499dc/docs/ledger.csv).
 - [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
 - [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
+
+</details>
 <!-- formalization-progress:end -->
+
+## Other Projects
+
+| Project | Status | What you can read or check |
+| --- | --- | --- |
+| [Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) | Partial Lean coverage | [*Elements of ∞-Category Theory*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
+| [Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) | Partial Lean coverage | [*Higher Categories and Homotopical Algebra*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
+| [Rzk libraries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | New proofs and definitions paused | [Existing proofs](https://github.com/higher-category-formalization/rzk-formalizations) include the final-object example. [Verification records](okf/generated/progress.md#rzk-verification-evidence) track the checks. |
+| [Directed type theory (DTT)](okf/blueprint/directed-type-theory/index.md) | Active | The [C1 implementation roadmap](okf/blueprint/directed-type-theory/implementation-roadmap.md) connects the rules of the theory to an independent verifier in Lean. |
+| [mRsk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982) | Active | The [compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) targets C1. [Soundness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) and [proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remain open. |
+| [Higher Algebra](okf/blueprint/04-higher-algebra.md) | Paused | The [book roadmap](okf/generated/progress.md#lurie--higher-algebra) records partial work on pointed and stable ∞-categories. |
+
+[![Riehl–Verity source coverage in Lean](okf/generated/rv.svg)](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+[![Cisinski source coverage in Lean](okf/generated/cisinski.svg)](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+## Findings
+
+[Findings from formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) lists **unverified reports** of possible source errors, missing assumptions and checker behavior. If you recognize a passage, please share your edition and page number on the linked issue.
+
+## Final objects in sets
+
+Every set has exactly one map to a one-point set. These maps commute with every arrow in a diagram, so every diagram of sets has a unique map to the constant one-point diagram.
+
+## Why soundness is still open
+
+Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of mRsk, from the source declaration to its interpretation.
+
+## How the two goals fit together
+
+We build on [sHoTT](https://github.com/rzk-lang/sHoTT) for synthetic proofs. Projects such as [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial) prove theorems about quasicategories directly in Lean. To reuse the Rzk proof about final objects, we also need to show that its definition of “final” gives the intended condition in the model.
+
+Our [first tests of proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) are final objects and the [Yoneda lemma in complete Segal spaces](okf/blueprint/05-rzk-core-and-cctt-semantics.md#covariant-yoneda-evaluation-in-complete-segal-spaces). Both transfers are still open.
+
+## Explore the project
+
+| I want to explore | Start here |
+| --- | --- |
+| Synthetic foundations and proofs | [rzk-shott](https://github.com/higher-category-formalization/rzk-shott) · [rzk-formalizations](https://github.com/higher-category-formalization/rzk-formalizations) |
+| Concrete models and Higher Topos Theory | [lean-formalizations](https://github.com/higher-category-formalization/lean-formalizations) · [higher-topos-theory](https://github.com/higher-category-formalization/higher-topos-theory) |
+| The compiler, soundness and proof transport | [rzk-lean-core](https://github.com/higher-category-formalization/rzk-lean-core) |
+
+[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Lanes A–E](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
+
+[Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
+
+This repository [pairs statements and assumptions](okf/blueprint/index.md) across the two approaches. The [proof repositories](okf/org/repository-topology.md) are mounted under `external/`.
+
+[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean)
+
+<details>
+<summary>Recent project activity</summary>
+
+<!-- member-activity:start -->
+*Updated Dec 21, 2026, 16:25 JST*
+
+| Project | Recent work | Contributors |
+| --- | --- | --- |
+| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/af83944d134b05ac30aca980fb936b05d112353f) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted 19 reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3303) and [merged ten more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1170). | [Ryoji](https://github.com/kotonagusi) |
+| Cisinski quasicategory foundations | [Mounted the reviewed Shared foundations update](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027), bringing the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
+<!-- member-activity:end -->
+
+</details>
+
+<details>
+<summary>Check the project locally and contribute</summary>
+
+Clone the proof repositories with the hub, then check the documentation and its references to proof declarations.
+
+```sh
+git clone --recurse-submodules https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories.git
+cd synthetic-and-analytic-higher-categories
+python scripts/sync_inventory.py
+python scripts/check_okf.py
+```
+
+Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
+
+[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
 
 </details>
 
@@ -79,6 +162,11 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 ## Contribute with an AI agent
 
+These instructions help an AI coding agent select a task, coordinate with other contributors and prepare work for review.
+
+<details>
+<summary>Setup and prompt for an AI agent</summary>
+
 Open this repository in your AI coding agent and paste the following prompt.
 
 ```text
@@ -110,74 +198,6 @@ Focus: HTT
 No Triage or Write access is required: external contributors can comment `/claim` on an active `status:ready` issue (or on a newly self-filed `[Lane B/C/D / ...]` work unit) and submit fork PRs (see the [external-contributor workflow](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required)).
 
 [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
-
-## One theorem, two proofs
-
-Every set has exactly one map to a one-point set. These maps commute with every arrow in a diagram, so every diagram of sets has a unique map to the constant one-point diagram.
-
-In higher categories, an object is *final* if the space of maps to it from each object is contractible. This generalizes uniqueness. We have two independent proofs that **the constant functor at a final object is final**.
-
-- [The synthetic proof in Rzk](https://github.com/higher-category-formalization/rzk-formalizations/blob/d171b847b3e968dcc04bd3b42903b78b03f4ca1d/src/categories/01-final-objects.rzk.md#L8) uses function extensionality and contractibility at each object of the diagram.
-- [The analytic proof in Lean 4](https://github.com/higher-category-formalization/lean-formalizations/blob/34ea5784bbd6d211c042c241c427693824027715/LeanFormalizations/Quasicategories/FinalObjects.lean#L347-L422) fills boundaries of simplices in a concrete model of higher categories.
-
-The [source audit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387) distinguishes theorems proved under the cited hypotheses from conditional results and comparisons still to check. For example, the [Kan extension proofs](https://github.com/higher-category-formalization/rzk-formalizations/blob/086b01d72e67686d3f582d55c7b1e2ebf345595a/FORMALIZATIONS.md) start with a family of chosen limits or colimits. Constructing the adjunction from flat pointwise inputs remains open in this library.
-
-## Why soundness is still open
-
-Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of mRsk, from the source declaration to its interpretation.
-
-## How the two goals fit together
-
-We build on [sHoTT](https://github.com/rzk-lang/sHoTT) for synthetic proofs. Projects such as [lean4-simplicial](https://github.com/yun2liu3/lean4-simplicial) prove theorems about quasicategories directly in Lean. To reuse the Rzk proof above, we also need to show that its definition of “final” gives the intended condition in the model.
-
-Our [first tests of proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) are final objects and the [Yoneda lemma in complete Segal spaces](okf/blueprint/05-rzk-core-and-cctt-semantics.md#covariant-yoneda-evaluation-in-complete-segal-spaces). Both transfers are still open.
-
-## Explore the project
-
-| I want to explore | Start here |
-| --- | --- |
-| Synthetic foundations and proofs | [rzk-shott](https://github.com/higher-category-formalization/rzk-shott) · [rzk-formalizations](https://github.com/higher-category-formalization/rzk-formalizations) |
-| Concrete models and Higher Topos Theory | [lean-formalizations](https://github.com/higher-category-formalization/lean-formalizations) · [higher-topos-theory](https://github.com/higher-category-formalization/higher-topos-theory) |
-| The compiler, soundness and proof transport | [rzk-lean-core](https://github.com/higher-category-formalization/rzk-lean-core) |
-
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Lanes A–E](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
-
-[Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
-
-This repository [pairs statements and assumptions](okf/blueprint/index.md) across the two approaches. The [proof repositories](okf/org/repository-topology.md) are mounted under `external/`.
-
-[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean)
-
-<details>
-<summary>Recent project activity</summary>
-
-<!-- member-activity:start -->
-*Updated Dec 21, 2026, 16:25 JST*
-
-| Project | Recent work | Contributors |
-| --- | --- | --- |
-| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/af83944d134b05ac30aca980fb936b05d112353f) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 19 reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3303) and [merged ten more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1170). | [Ryoji](https://github.com/kotonagusi) |
-| Cisinski quasicategory foundations | [Mounted the reviewed Shared foundations update](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027), bringing the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
-<!-- member-activity:end -->
-
-</details>
-
-<details>
-<summary>Check the project locally and contribute</summary>
-
-Clone the proof repositories with the hub, then check the documentation and its references to proof declarations.
-
-```sh
-git clone --recurse-submodules https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories.git
-cd synthetic-and-analytic-higher-categories
-python scripts/sync_inventory.py
-python scripts/check_okf.py
-```
-
-Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
-
-[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
 
 </details>
 

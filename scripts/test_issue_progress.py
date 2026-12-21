@@ -213,6 +213,8 @@ class QueueTest(unittest.TestCase):
                 summary = readme.read_text(encoding="utf-8")
                 self.assertTrue(summary.startswith(prefix))
                 self.assertTrue(summary.endswith(suffix))
+                for book in ("Higher Topos Theory", "Riehl–Verity", "Cisinski"):
+                    self.assertEqual(summary.count(f"| [{book}]("), 1)
                 self.assertIn("okf/generated/progress.md#paused-tracks", summary)
                 self.assertNotIn("Organization roadmap", page + summary)
                 headings = re.findall(r"^## (.+)$", page, re.MULTILINE)
