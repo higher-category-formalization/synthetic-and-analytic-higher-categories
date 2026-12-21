@@ -1807,6 +1807,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 - Mounted [Book #1165](https://github.com/higher-category-formalization/higher-topos-theory/pull/1165) at `124ef504`. Its Book tree matches the [verified nineteen-head rehearsal](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-7902849240). The ledger records 703 proved and 60 reused out of 1,730.
 
+## 2026-12-21 — Complete compactness and fully faithful presheaf functors
+
+- Mounted [Book #1183](https://github.com/higher-category-formalization/higher-topos-theory/pull/1183) at `fbbf3c41` for HTT 5.1.6.7 and 5.1.6.10. The ledger now records 714 proved and 60 reused out of 1,730.
+
 ## 2026-12-21 — Mount the ten reviewed HTT results
 
 - Mounted [Book #1170](https://github.com/higher-category-formalization/higher-topos-theory/pull/1170) at `ffe8b28`. Its Book tree matches the [verified ten-head rehearsal](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-7903742088). The ledger records 712 proved and 60 reused out of 1,730.

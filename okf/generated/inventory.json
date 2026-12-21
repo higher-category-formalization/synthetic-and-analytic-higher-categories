@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2610,
-      "lean_decl_count": 36947,
+      "lean_file_count": 2616,
+      "lean_decl_count": 37061,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4308,6 +4308,19 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/FullyFaithfulPresheafFunctors.lean",
+          "decls": [
+            "I",
+            "zero",
+            "one",
+            "lower",
+            "F",
+            "compact",
+            "fullyFaithfulRestriction",
+            "outputs_ne"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/FunctorFactorizationSystem.lean",
           "decls": [
             "eqEdges",
@@ -6982,6 +6995,24 @@
             "f₀",
             "triangle_base",
             "initial_edge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/OvercategoryCompleteCompactness.lean",
+          "decls": [
+            "I",
+            "J",
+            "P",
+            "walkingArrow",
+            "initialCone",
+            "initialCone_restriction",
+            "sliceVertex",
+            "zero",
+            "one",
+            "smallZero",
+            "sliceVertex_projection",
+            "nonconstant",
+            "widenSmall"
           ]
         },
         {
@@ -40774,6 +40805,38 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/FullyFaithfulPresheafFunctors.lean",
+          "decls": [
+            "geometric_iff_homotopyInverse",
+            "geometric_iff_of_square",
+            "pullbackComparison",
+            "pullbackComparison_fst",
+            "geometric_pullbackComparison_restrict_iff",
+            "geometric_pullbackComparison_congr",
+            "geometric_pullbackComparison_vertex_iff",
+            "fixedSourceMap",
+            "fixedSourceMap_cylinder",
+            "fixedSourceMap_target",
+            "geometric_fixedSourceMap_fibre_iff",
+            "geometric_rightMappingSpaceMap_of_compact_colimit",
+            "overPoint",
+            "overPointMap",
+            "overPointMap_projection",
+            "overPointMap_fibre",
+            "geometric_representable_restriction",
+            "sectionSpaceBaseChange_postcompose",
+            "geometric_rightMappingSpaceMap_of_colimit",
+            "isIso_homotopyHomMap_comp_iff",
+            "geometric_on_yoneda_vertices",
+            "liftedDensityCone",
+            "liftedDensityCone_colimit",
+            "liftedDensityCone_apex",
+            "liftedDensityCone_vertex",
+            "geometric_rightMappingSpaceMap_presheafFunctor",
+            "isFullyFaithful_presheafFunctor"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/FunctorFactorizationSystem.lean",
           "decls": [
             "pointwiseEdgeClass",
@@ -41648,6 +41711,77 @@
             "comparisonIso_hom_leg",
             "comparisonIso_hom_simplex",
             "comparisonIso_hom_naturality"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/OvercategoryCompleteCompactness.lean",
+          "decls": [
+            "W",
+            "anodyne_geometric",
+            "geometric_point_replacement",
+            "geometric_fiber_of_leftAnodyne",
+            "Ar",
+            "arMap",
+            "sourceGap",
+            "trivial_sourceGap",
+            "liftedArrows",
+            "liftedArrow",
+            "liftedParameter",
+            "liftedArrow_map",
+            "liftedArrow_source",
+            "liftedTarget",
+            "leftFibrations_liftedEndpoints",
+            "cylinderOrder",
+            "cylinderOrder_endpoint",
+            "cylinderOrder_natural",
+            "fatConeArrow",
+            "fatConeArrow_endpoint",
+            "fatConeArrow_natural",
+            "fatConeArrow_postcomp",
+            "fatConeCylinder",
+            "fatConeCylinder_arrow",
+            "fatConeCylinder_endpoint",
+            "fatConeArrow_eq_of_cylinder",
+            "firstProjection_pullback",
+            "coneBaseMap",
+            "coneLifts",
+            "constantFamily",
+            "coneArrow",
+            "constantFamily_natural",
+            "coneArrow_source",
+            "coneArrow_target",
+            "coneSource_w",
+            "liftedConeArrows",
+            "coneLiftArrow",
+            "coneLiftParameter",
+            "coneTarget_w",
+            "coneLiftTarget",
+            "coneLiftBase",
+            "trivial_coneLiftParameter",
+            "leftFibrations_coneLiftBaseProd",
+            "fatSliceChange",
+            "fixedConeLifts",
+            "liftPoint",
+            "liftPoint_const",
+            "fixedConeProbe",
+            "fixedConeProbe_postcomp",
+            "fixedConeParameter",
+            "fixedConeComparison",
+            "fixedConeComparison_base",
+            "fixedConeComparison_target",
+            "isPullback_fixedConeComparison",
+            "geometric_restriction_comp_iff",
+            "secondProjection_pullback",
+            "geometric_restriction_fixedFiber",
+            "leftFibrations_fixedFiber",
+            "leftFibrations_of_trivial",
+            "geometric_fixedConeLifts",
+            "leftFibrations_fatSliceChange",
+            "fatSliceChange_comparison",
+            "fixedSlice_zigzag",
+            "geometric_counit_iff",
+            "fixedSlice_geometric",
+            "IsCompletelyCompact.overcategory"
           ]
         },
         {
@@ -48711,6 +48845,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/FullyFaithfulPresheafFunctorsImports.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/FunctorFactorizationSystemImports.lean",
           "decls": []
         },
@@ -49135,6 +49273,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/OrdinaryPresentabilityImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/OvercategoryCompleteCompactnessImports.lean",
           "decls": []
         },
         {
