@@ -205,7 +205,7 @@ def main():
     if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     chart = htt_chart.render(history)
-    shared_lines, shared_chart = shared_books.dashboard(pins["lean-formalizations"])
+    shared_lines, shared_charts = shared_books.dashboard(pins["lean-formalizations"])
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,}"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
@@ -270,7 +270,8 @@ def main():
     if args.refresh_issues:
         SNAPSHOT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT.with_name("htt.svg").write_bytes(chart.encode("utf-8"))
-    OUT.with_name("shared-books.svg").write_bytes(shared_chart.encode("utf-8"))
+    for filename, svg in shared_charts.items():
+        OUT.with_name(filename).write_bytes(svg.encode("utf-8"))
     OUT.write_text("\n".join(lines), encoding="utf-8")
     README.write_bytes(before + newline.join(line.encode("utf-8") for line in summary) + after)
 

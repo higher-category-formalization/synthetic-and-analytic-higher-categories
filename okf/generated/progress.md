@@ -67,12 +67,15 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Riehl–Verity and Cisinski in Lean
 
-![Source coverage in shared Lean](shared-books.svg)
-
 Each numbered item counts once per book. Partial results are excluded. The initial search may have missed reusable results.
 
-- [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) — 72 proved · 53 reused / 1,097 (11.39%)
-- [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) — 6 proved · 45 reused / 848 (6.01%)
+![Riehl–Verity source coverage in Lean](rv.svg)
+
+[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) — 72 proved · 53 reused / 1,097 (11.39%)
+
+![Cisinski source coverage in Lean](cisinski.svg)
+
+[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) — 6 proved · 45 reused / 848 (6.01%)
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 

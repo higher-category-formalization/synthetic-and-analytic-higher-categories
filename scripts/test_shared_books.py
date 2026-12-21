@@ -9,10 +9,16 @@ from htt_chart import JST
 
 class SharedHistoryTests(unittest.TestCase):
     def test_initial_pin(self):
-        lines, svg = books.dashboard(books.BASE)
+        lines, charts = books.dashboard(books.BASE)
         self.assertIn("11.30%", " ".join(lines))
         self.assertIn("5.19%", " ".join(lines))
-        self.assertEqual(len(ElementTree.fromstring(svg).findall(".//{*}polyline")), 8)
+        self.assertEqual(set(charts), {"rv.svg", "cisinski.svg"})
+        for name, svg in charts.items():
+            root = ElementTree.fromstring(svg)
+            self.assertEqual(root.get("viewBox"), "0 0 900 410")
+            self.assertEqual(len(root.findall(".//{*}polyline")), 2)
+            self.assertIn(f"({name})", " ".join(lines))
+            self.assertIn(books.BASELINE[name[:-4]][0], svg)
 
     def test_first_actual_day_overrides_estimate(self):
         stamp = int(datetime(2026, 12, 18, 12, tzinfo=JST).timestamp())
