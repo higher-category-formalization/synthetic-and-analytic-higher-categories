@@ -1810,6 +1810,7 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-21 — Idempotent completion and enriched diagram results
 
 - Mounted [Book #1262](https://github.com/higher-category-formalization/higher-topos-theory/pull/1262) at `1142ef02`. Thirteen reviewed results bring the ledger to 727 proved and 60 reused out of 1,730. The Book dependency pins are unchanged.
+- Mounted [Book #1283](https://github.com/higher-category-formalization/higher-topos-theory/pull/1283) at `be678257`. Six new proofs bring the ledger to 733 proved and 60 reused out of 1,730. The two ordinary comparisons add no ledger credit.
 
 ## 2026-12-21 — Complete compactness and fully faithful presheaf functors
 
