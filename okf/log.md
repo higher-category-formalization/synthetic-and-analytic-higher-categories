@@ -1807,6 +1807,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 
 - Mounted [Book #1165](https://github.com/higher-category-formalization/higher-topos-theory/pull/1165) at `124ef504`. Its Book tree matches the [verified nineteen-head rehearsal](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-7902849240). The ledger records 703 proved and 60 reused out of 1,730.
 
+## 2026-12-21 — Mount the ten reviewed HTT results
+
+- Mounted [Book #1170](https://github.com/higher-category-formalization/higher-topos-theory/pull/1170) at `ffe8b28`. Its Book tree matches the [verified ten-head rehearsal](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-7903742088). The ledger records 712 proved and 60 reused out of 1,730.
+
 ## 2026-12-21 — Mount the Čech nerve results and Shared enriched-category lemmas
 
 - [Book #1101](https://github.com/higher-category-formalization/higher-topos-theory/pull/1101) at `278488a5` brings the ledger to 663 proved and 60 reused out of 1,730. Shared `b3ce2f5e` adds five reviewed contributions including the [lower-chart counterexample](https://github.com/higher-category-formalization/lean-formalizations/pull/868). The Book keeps its Shared dependency at `add9228`.
