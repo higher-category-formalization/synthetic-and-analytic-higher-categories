@@ -9,6 +9,8 @@ updated: "2026-12-21"
 
 # Change Log
 
+- 2026-12-21 - Mounted [Book #1319](https://github.com/higher-category-formalization/higher-topos-theory/pull/1319) at 245a0136 for #2737 batch 6. The 99 reviewed PRs include HTT Theorem 7.2.3.6 and bring coverage past 50% to 886 proved and 59 reused out of 1,730 (54.6%).
+
 - 2026-12-21 - Mounted [Book #1315](https://github.com/higher-category-formalization/higher-topos-theory/pull/1315) at 1877bd7e for #2737 batch 5 A+B. The 32 reviewed PRs added 35 proved rows, bringing HTT coverage to 793 proved and 60 reused out of 1,730 (49.3%).
 - 2026-12-21 - Mounted [Book #1298](https://github.com/higher-category-formalization/higher-topos-theory/pull/1298) at 2409363d for #2737 batch 4. Twelve reviewed units add six proved rows, bringing HTT coverage to 758 proved and 60 reused out of 1,730 (47.3%). The broader 4.1.1.6, A.3.2.1 and 7.1.5.7 entries remain planned.
 
