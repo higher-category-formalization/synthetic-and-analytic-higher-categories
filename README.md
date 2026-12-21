@@ -82,12 +82,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 22, 2026, 02:30 JST*
+*Updated Dec 22, 2026, 03:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/482da2eecfdb6914dece82a9b6b8c8f0fe562267) and [generated the README coverage table and separate Shared charts from the pinned ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3325). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | Mounted [eight reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3465) and [ten further results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3471), bringing the HTT ledger to 740 proved and 60 reused. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/435f0410442d9156e521b80f0479369a210014f3) and [generated the README coverage table and separate Shared charts from the pinned ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3325). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | Mounted two batches of twelve reviewed Book results [in batch 3](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3474) and [in batch 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3479), bringing the HTT ledger to 758 proved and 60 reused. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
 </details>
