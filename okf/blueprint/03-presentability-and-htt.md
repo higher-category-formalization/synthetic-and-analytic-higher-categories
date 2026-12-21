@@ -176,6 +176,10 @@ Book `da6219f441e4adc48c81073f89f7facd19e04b9a` records six reused items at the 
 
 The source-index checker at this pin validates each CSV record against the eight-field header before matching the checksum-pinned April 2017 source. Its regression covers missing and surplus fields while retaining quoted commas and empty notes. This change supplies the verification gate in #1697. [Checker and regression](https://github.com/higher-category-formalization/higher-topos-theory/pull/195) · [#1697 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697#issuecomment-7728115218).
 
+## Idempotent completion
+
+[HTT 5.1.4.2](https://github.com/higher-category-formalization/higher-topos-theory/blob/1142ef0260d3eb930aabe4bcfc892fc68f47c49b/docs/ledger.csv) gives an idempotent completion of a quasicategory via the Yoneda embedding. The Book verifies the completion property for this map and derives the existence statement.
+
 ## Completely compact presheaves
 
 [HTT 5.1.6.8](https://github.com/higher-category-formalization/higher-topos-theory/blob/c84fcf136c16fa29f12f73e398f792d4fc729a49/docs/ledger.csv) characterizes completely compact presheaves as retracts of representables. The Book records both the retract and the explicit triangle formulation for the Yoneda embedding.
