@@ -82,11 +82,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 21, 2026, 22:28 JST*
+*Updated Dec 21, 2026, 23:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/397664d002519a0257638110e23e807180bb414f) and [generated the README coverage table and separate Shared charts from the pinned ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3325). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/0c9a6a4aa89b9f009e3324c9bf3f0da35fb06fea) and [generated the README coverage table and separate Shared charts from the pinned ledgers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3325). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | [Mounted ten reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3312), then [mounted two more presheaf results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3328). | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski quasicategory foundations | [Mounted the reviewed Shared foundations update](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027), bringing the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
