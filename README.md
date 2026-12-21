@@ -82,12 +82,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 22, 2026, 07:29 JST*
+*Updated Dec 22, 2026, 08:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/81a2fb22c9d715893d0802ff822b31ad85cb880f) and [plotted intraday ledger revisions on a shared JST axis](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3484). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 32 reviewed Book PRs in Batch 5 A+B](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3497) after [Batch 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3479), bringing the HTT ledger to 793 proved and 60 reused. | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/3380fdeb7208d01d818d3112b3cbb829dc72022d) and [plotted intraday ledger revisions on a shared JST axis](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3484). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted 99 reviewed Book PRs in Batch 6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3500), including HTT 7.2.3.6, after [Batch 5 A+B](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3497). The mounted ledger covers 945 of 1,730 items (886 proved, 59 reused). | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
 </details>
