@@ -4,7 +4,7 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-19"
+updated: "2026-12-21"
 ---
 
 # Change Log
@@ -1794,6 +1794,10 @@ Mounted the [Phase I research collection](https://github.com/higher-category-for
 ## 2026-12-21 — Mount the universal properties of presheaves and idempotent completion
 
 - Mounted Book `7c3e52946` through thirteen reviewed PRs. The batch proves the printed Yoneda universal property and the idempotent-completion restriction equivalence, extends Cartesian fibrations along categorical equivalences, and establishes the sharp-enriched Cartesian model structure of marked slices. Further results cover contravariant fibrations, classified section restrictions, filtered poset colimits, cofinality, homotopy Cartesian pushouts, augmentations, sieves and accessible inverse images. The ledger moves from 588 to 608 proved, with 60 reused out of 1,730. [Book #1050](https://github.com/higher-category-formalization/higher-topos-theory/pull/1050)
+
+## 2026-12-21 — Mount the Čech nerve results and Shared enriched-category lemmas
+
+- [Book #1101](https://github.com/higher-category-formalization/higher-topos-theory/pull/1101) at `278488a5` brings the ledger to 663 proved and 60 reused out of 1,730. Shared `b3ce2f5e` adds five reviewed contributions including the [lower-chart counterexample](https://github.com/higher-category-formalization/lean-formalizations/pull/868). The Book keeps its Shared dependency at `add9228`.
 
 ## 2026-12-20 — Mount 36 HTT results, including the Joyal–Bergner equivalence, the printed Yoneda embedding and the first Chapter 7 results
 
