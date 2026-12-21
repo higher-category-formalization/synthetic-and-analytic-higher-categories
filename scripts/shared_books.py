@@ -1,9 +1,9 @@
 """Shared Lean coverage before and after introduction of the two ledgers."""
-from datetime import date, timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
 import subprocess
 
-from htt_chart import daily_counts, render
+from htt_chart import JST, revision_counts, render, time_window
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/higher-category-formalization/lean-formalizations"
@@ -12,7 +12,7 @@ INITIAL_LEDGERS = "397b8f85c52b2d047381093ccf0756bb42b52f7b"
 # The first nine days predate the ledgers. Each pair is (proved, including reuse).
 # Use the latest first appearance of the needed declarations on first-parent
 # history, or the Mathlib pin date for existing Mathlib results. See Lean PR 807.
-START = date(2026, 12, 10)
+START = datetime(2026, 12, 10, 12, tzinfo=JST)
 BASELINE = {
     "rv": ("Riehl–Verity", 1097, [(0, 27), (5, 44), (28, 78), (38, 89), (66, 117),
                                 (66, 117), (72, 124), (72, 124), (72, 124)]),
@@ -37,8 +37,8 @@ def history(book, pin):
         if git("merge-base", BASE, pin).strip() != BASE:
             raise SystemExit("Shared Lean pin predates the reconstructed coverage baseline")
         return title, rows, None
-    actual = daily_counts(git, pin, ledger)
-    return title, [row for row in rows if row[0] < actual[0][0]] + actual, ledger
+    actual = revision_counts(git, pin, ledger)
+    return title, [row for row in rows if row[0].date() < actual[0][0].date()] + actual, ledger
 
 
 def coverage_row(title, url, row):
@@ -47,9 +47,10 @@ def coverage_row(title, url, row):
             f"{covered:,} / {total:,} | {covered/total:.1%} |")
 
 
-def dashboard(pin):
+def dashboard(pin, htt_history):
     table = []
     books = [history(key, pin) for key in BASELINE]
+    window = time_window(htt_history, *(rows for _, rows, _ in books))
     lines = ["## Riehl–Verity and Cisinski in Lean", "",
              "Each numbered item counts once per book. Partial results are excluded. "
              "The initial search may have missed reusable results.", ""]
@@ -64,14 +65,15 @@ def dashboard(pin):
     lines += [f"[Baseline at `{BASE[:7]}`]({REPO}/tree/{BASE}) · "
               "[Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)", "",
               "The December 10–18, 2026 baseline estimates when the required declarations became available. "
-              "Mathlib reuse starts at the dependency pin. Daily ledger snapshots replace these estimates "
+              "Mathlib reuse starts at the dependency pin. Reconstructed days are plotted at noon JST. "
+              "Commit times replace these estimates "
               "from the first recorded ledger revision onward.", ""]
     # Keep the two books comparable as coverage grows.
     peak = max(c / t for _, rows, _ in books for _, _, c, t in rows)
     ceiling = next(cap for cap in (.15, .25, .5, 1) if peak <= cap)
     charts = {
-        f"{key}.svg": render(rows, title=f"{title} in Lean", ceiling=ceiling,
-                             caption="Share of numbered items · Initial coverage reconstructed from source history")
+        f"{key}.svg": render(rows, window=window, title=f"{title} in Lean", ceiling=ceiling,
+                             caption="Ledger revisions by commit time · Reconstructed days shown at noon JST")
         for key, (title, rows, _) in zip(BASELINE, books)
     }
-    return lines, charts, table
+    return lines, charts, table, window
