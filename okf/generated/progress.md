@@ -79,7 +79,7 @@ Each numbered item counts once per book. Partial results are excluded. The initi
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 
-The December 10–18, 2026 baseline estimates when the required declarations became available. Mathlib reuse starts at the dependency pin. Daily ledger snapshots replace these estimates from the first recorded ledger revision onward.
+The December 10–18, 2026 baseline estimates when the required declarations became available. Mathlib reuse starts at the dependency pin. Reconstructed days are plotted at noon JST. Commit times replace these estimates from the first recorded ledger revision onward.
 
 ## Work queues
 

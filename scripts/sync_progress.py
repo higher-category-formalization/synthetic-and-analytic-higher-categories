@@ -201,11 +201,12 @@ def main():
         f"blob/{revision}/{LEDGER}"
     )
     covered = book_total["proved"] + book_total["reused"]
-    history = htt_chart.daily_counts(git_book, revision, LEDGER)
+    history = htt_chart.revision_counts(git_book, revision, LEDGER)
     if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
-    chart = htt_chart.render(history)
-    shared_lines, shared_charts, shared_rows = shared_books.dashboard(pins["lean-formalizations"])
+    shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
+        pins["lean-formalizations"], history)
+    chart = htt_chart.render(history, window=window)
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,}"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
