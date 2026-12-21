@@ -9,9 +9,11 @@ from htt_chart import JST
 
 class SharedHistoryTests(unittest.TestCase):
     def test_initial_pin(self):
-        lines, charts = books.dashboard(books.BASE)
+        lines, charts, table = books.dashboard(books.BASE)
         self.assertIn("11.30%", " ".join(lines))
         self.assertIn("5.19%", " ".join(lines))
+        self.assertIn("| 72 | 52 | 124 / 1,097 | 11.3% |", table[0])
+        self.assertIn("| 2 | 42 | 44 / 848 | 5.2% |", table[1])
         self.assertEqual(set(charts), {"rv.svg", "cisinski.svg"})
         for name, svg in charts.items():
             root = ElementTree.fromstring(svg)

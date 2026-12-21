@@ -41,7 +41,14 @@ def history(book, pin):
     return title, [row for row in rows if row[0] < actual[0][0]] + actual, ledger
 
 
+def coverage_row(title, url, row):
+    _, proved, covered, total = row
+    return (f"| [{title}]({url}) | {proved:,} | {covered-proved:,} | "
+            f"{covered:,} / {total:,} | {covered/total:.1%} |")
+
+
 def dashboard(pin):
+    table = []
     books = [history(key, pin) for key in BASELINE]
     lines = ["## Riehl–Verity and Cisinski in Lean", "",
              "Each numbered item counts once per book. Partial results are excluded. "
@@ -49,6 +56,7 @@ def dashboard(pin):
     for key, (title, rows, ledger) in zip(BASELINE, books):
         _, proved, covered, total = rows[-1]
         url = f"{REPO}/blob/{pin if ledger else INITIAL_LEDGERS}/docs/ledgers/{key}.csv"
+        table.append(coverage_row(title, url, rows[-1]))
         lines += [f"![{title} source coverage in Lean]({key}.svg)", ""]
         lines.append(f"[{title}]({url}) — {proved:,} proved · {covered-proved:,} reused / "
                      f"{total:,} ({covered/total:.2%})")
@@ -66,4 +74,4 @@ def dashboard(pin):
                              caption="Share of numbered items · Initial coverage reconstructed from source history")
         for key, (title, rows, _) in zip(BASELINE, books)
     }
-    return lines, charts
+    return lines, charts, table

@@ -10,20 +10,31 @@ We also formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/hig
 
 [![HTT ledger coverage over time, with and without reuse](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
-[Book counts at Hub revision `c0d4299f`](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/c0d4299ffcb5a310a5e302c57f9edca18f9299a1/okf/generated/progress.md#higher-topos-theory-in-lean) · [Latest chapter breakdown](okf/generated/progress.md#higher-topos-theory-in-lean)
-
-| Higher Topos Theory | Proved in Lean | Reused | Covered | Coverage |
+<!-- formalization-progress:start -->
+| Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
-| Chapters 1–7 and Appendix A | 686 | 60 | 746 / 1,730 | 43.1% |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/ffe8b28f7f3d68b186b6552ec4aa0a30e6e499dc/docs/ledger.csv) | 712 | 60 | 772 / 1,730 | 44.6% |
+| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) | 72 | 53 | 125 / 1,097 | 11.4% |
+| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) | 6 | 45 | 51 / 848 | 6.0% |
+
+[HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
+
+<details>
+<summary>Priorities and work queues</summary>
+
+- [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
+- [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
+- [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
+
+</details>
+<!-- formalization-progress:end -->
 
 ## Other Projects
 
-The two Lean book counts use the same [snapshot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/c0d4299ffcb5a310a5e302c57f9edca18f9299a1/okf/generated/progress.md#riehlverity-and-cisinski-in-lean) as the HTT table.
-
 | Project | Status | What you can read or check |
 | --- | --- | --- |
-| [Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) | Partial Lean coverage | [*Elements of ∞-Category Theory*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) covers 125 of 1,097 entries, including 53 reused results. |
-| [Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) | Partial Lean coverage | [*Higher Categories and Homotopical Algebra*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) covers 51 of 848 entries, including 45 reused results. |
+| [Riehl–Verity](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/8) | Partial Lean coverage | [*Elements of ∞-Category Theory*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
+| [Cisinski](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/9) | Partial Lean coverage | [*Higher Categories and Homotopical Algebra*](okf/generated/progress.md#riehlverity-and-cisinski-in-lean) |
 | [Rzk libraries](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30) | New proofs and definitions paused | [Existing proofs](https://github.com/higher-category-formalization/rzk-formalizations) include the final-object example. [Verification records](okf/generated/progress.md#rzk-verification-evidence) track the checks. |
 | [Directed type theory (DTT)](okf/blueprint/directed-type-theory/index.md) | Active | The [C1 implementation roadmap](okf/blueprint/directed-type-theory/implementation-roadmap.md) connects the rules of the theory to an independent verifier in Lean. |
 | [mRsk](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1982) | Active | The [compiler](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) targets C1. [Soundness](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) and [proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31) remain open. |
@@ -71,12 +82,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 21, 2026, 14:25 JST*
+*Updated Dec 21, 2026, 16:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/d6be5ca70895a97eac74a22469ee48a2abf23b99) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 13 reviewed Book PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3249) and [merged seven more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1154). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/af83944d134b05ac30aca980fb936b05d112353f) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted 19 reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3303) and [merged ten more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1170). | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski quasicategory foundations | [Mounted the reviewed Shared foundations update](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027), bringing the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
@@ -97,18 +108,6 @@ python scripts/check_okf.py
 Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
 
 [Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
-
-</details>
-
-<details>
-<summary>Coverage, priorities and work queues</summary>
-
-<!-- formalization-progress:start -->
-- [Active priorities](okf/generated/progress.md#active-priorities) track machine-checked Lean results, conditional comparisons and paper-level drafts separately.
-- [HTT in Lean](okf/generated/progress.md#higher-topos-theory-in-lean) — 686 proved · 60 reused / 1,730 (43.1%) at [`7cafe91`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7cafe91b1eb14a051eb7815952b417505051eb5f/docs/ledger.csv).
-- [Paused tracks](okf/generated/progress.md#paused-tracks) include Lane A / synthetic Rzk ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)) and Higher Algebra ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29)).
-- [Work queues](okf/generated/progress.md#work-queues) · [Paper tracks](okf/generated/progress.md#paper-level-research-tracks) · [Rzk evidence](okf/generated/progress.md#rzk-verification-evidence) · [Book roadmaps](okf/generated/progress.md#book-and-source-roadmaps)
-<!-- formalization-progress:end -->
 
 </details>
 

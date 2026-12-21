@@ -205,20 +205,32 @@ def main():
     if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     chart = htt_chart.render(history)
-    shared_lines, shared_charts = shared_books.dashboard(pins["lean-formalizations"])
+    shared_lines, shared_charts, shared_rows = shared_books.dashboard(pins["lean-formalizations"])
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,}"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
     summary = [
         "",
+        "| Book | Proved in Lean | Reused | Covered | Coverage |",
+        "| --- | ---: | ---: | ---: | ---: |",
+        shared_books.coverage_row("Higher Topos Theory", ledger_url, history[-1]),
+        *shared_rows,
+        "",
+        f"[HTT by chapter]({page}#higher-topos-theory-in-lean) · "
+        f"[Riehl–Verity and Cisinski]({page}#riehlverity-and-cisinski-in-lean)",
+        "",
+        "<details>",
+        "<summary>Priorities and work queues</summary>",
+        "",
         f"- [Active priorities]({page}#active-priorities) track machine-checked Lean results, "
         "conditional comparisons and paper-level drafts separately.",
-        f"- [HTT in Lean]({page}#higher-topos-theory-in-lean) — {counts} ({covered / total:.1%}) {pin}.",
         f"- [Paused tracks]({page}#paused-tracks) include Lane A / synthetic Rzk ({issue_progress.link(30)}) "
         f"and Higher Algebra ({issue_progress.link(29)}).",
         f"- [Work queues]({page}#work-queues) · [Paper tracks]({page}#paper-level-research-tracks) · "
         f"[Rzk evidence]({page}#rzk-verification-evidence) · [Book roadmaps]({page}#book-and-source-roadmaps)",
+        "",
+        "</details>",
         "",
     ]
     lines = [
