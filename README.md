@@ -13,7 +13,7 @@ We also formalize Jacob Lurie’s [*Higher Topos Theory*](https://github.com/hig
 <!-- formalization-progress:start -->
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/250642b4ad8925e50464d47fd19aa1506aea851f/docs/ledger.csv) | 752 | 60 | 812 / 1,730 | 46.9% |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/2409363d88d0b645b42e3f45265732e2e8378403/docs/ledger.csv) | 758 | 60 | 818 / 1,730 | 47.3% |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) | 72 | 53 | 125 / 1,097 | 11.4% |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) | 6 | 45 | 51 / 848 | 6.0% |
 
