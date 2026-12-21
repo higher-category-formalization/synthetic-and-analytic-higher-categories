@@ -152,12 +152,12 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 21, 2026, 14:25 JST*
+*Updated Dec 21, 2026, 15:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/d6be5ca70895a97eac74a22469ee48a2abf23b99) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 13 reviewed Book PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3249) and [merged seven more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1154). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the verified formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/c0d4299ffcb5a310a5e302c57f9edca18f9299a1) and coordinated [reviewed Book handoffs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Mounted seven reviewed Book results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3276) and [merged 19 more reviewed results in the Book repository](https://github.com/higher-category-formalization/higher-topos-theory/pull/1165). | [Ryoji](https://github.com/kotonagusi) |
 | Cisinski quasicategory foundations | [Mounted the reviewed Shared foundations update](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3027), bringing the Cisinski ledger to 6 proved and 45 reused. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
