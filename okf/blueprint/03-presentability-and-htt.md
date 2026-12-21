@@ -176,6 +176,10 @@ Book `da6219f441e4adc48c81073f89f7facd19e04b9a` records six reused items at the 
 
 The source-index checker at this pin validates each CSV record against the eight-field header before matching the checksum-pinned April 2017 source. Its regression covers missing and surplus fields while retaining quoted commas and empty notes. This change supplies the verification gate in #1697. [Checker and regression](https://github.com/higher-category-formalization/higher-topos-theory/pull/195) · [#1697 handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1697#issuecomment-7728115218).
 
+## Completely compact presheaves
+
+[HTT 5.1.6.8](https://github.com/higher-category-formalization/higher-topos-theory/blob/c84fcf136c16fa29f12f73e398f792d4fc729a49/docs/ledger.csv) characterizes completely compact presheaves as retracts of representables. The Book records both the retract and the explicit triangle formulation for the Yoneda embedding.
+
 ## Čech nerves and covering spaces
 
 [Book #1101](https://github.com/higher-category-formalization/higher-topos-theory/pull/1101) completes the Čech nerve truncation result in HTT 6.2.3.4. For HTT 7.1.3.13, the projection from the realized covering nerve is a homotopy equivalence for a linearly ordered basis cover of a paracompact Hausdorff open. The [Book ledger](https://github.com/higher-category-formalization/higher-topos-theory/blob/278488a57f0190ad80304b1af5d6f04fbaec783d/docs/ledger.csv) records the hypotheses and Lean declarations.
