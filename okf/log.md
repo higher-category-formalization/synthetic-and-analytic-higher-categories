@@ -9,6 +9,8 @@ updated: "2026-12-21"
 
 # Change Log
 
+- 2026-12-21 - Mounted [Book #1293](https://github.com/higher-category-formalization/higher-topos-theory/pull/1293) at 250642b4 for #2737 batch 3. Twelve newly proved rows, including Definition 5.5.5.1, bring HTT coverage to 752 proved and 60 reused out of 1,730 (46.9%). The enriched mapping cylinder universal property advances A.3.5.6, which remains planned.
+
 - 2026-12-21 - Mounted [Book #1289](https://github.com/higher-category-formalization/higher-topos-theory/pull/1289) at 5903a162 for #2737 batch 2. Seven proofs raise HTT coverage to 740 proved and 60 reused out of 1,730 (46.2%). The corrected Reedy comparison, group Ind example and common-universe diagram comparison remain planned in the source ledger.
 
 ## 2026-12-10 — Pure OKF Hub (Option A), Organization Creation & HTT/HA Mathematical Taxonomy
