@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T02:46:18+00:00",
+  "as_of": "2026-12-22T03:47:23+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -19,9 +19,9 @@
     "lean": {
       "ready": 0,
       "claimed": 156,
-      "in-review": 136,
+      "in-review": 138,
       "blocked": 13,
-      "day": 223,
+      "day": 210,
       "week": 1136
     },
     "core": {
@@ -30,7 +30,7 @@
       "in-review": 10,
       "blocked": 48,
       "day": 0,
-      "week": 47
+      "week": 46
     },
     "blueprint": {
       "ready": 1,
@@ -408,7 +408,9 @@
         3518,
         3520,
         3521,
-        3522
+        3522,
+        3524,
+        3526
       ],
       "blocked": [
         725,
