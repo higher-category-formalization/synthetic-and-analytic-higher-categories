@@ -1,99 +1,5 @@
 {
-  "as_of": "2026-12-22T00:48:16+00:00",
-  "astra": [
-    [
-      696,
-      7629775717,
-      "Informal proof · The free-standing restriction over a horizontal face is a small Reedy display"
-    ],
-    [
-      700,
-      7629829270,
-      "Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice"
-    ],
-    [
-      703,
-      7630452425,
-      "Conditional proof · A Reedy left fibration supplies coherent covariance and transport witnesses"
-    ],
-    [
-      704,
-      7630255475,
-      "Partial result · Indexed vectors and nonrecursive path signatures in Reedy displays"
-    ],
-    [
-      706,
-      7630085100,
-      "Conditional proof · A pointed comparison identifies Yoneda evaluation in every simplicial degree"
-    ],
-    [
-      707,
-      7630089798,
-      "Conditional proof · Vertexwise finality supplies a coherent source witness and the correct functor hom"
-    ],
-    [
-      709,
-      7629960837,
-      "Conditional proof · Why the simplicial model alone cannot supply a nondegenerate externally tiny interval"
-    ],
-    [
-      710,
-      7630457021,
-      "Partial result · Comparing the mixed and simplicial models on the shared shape fragment"
-    ],
-    [
-      711,
-      7630039167,
-      "Conditional proof · Realizing the assumptions reported at one root suffices for its checked dependency history"
-    ],
-    [
-      715,
-      7630653028,
-      "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
-    ]
-  ],
-  "lanes": {
-    "blueprint": {
-      "blocked": 4,
-      "claimed": 0,
-      "day": 0,
-      "in-review": 9,
-      "ready": 1,
-      "week": 14
-    },
-    "core": {
-      "blocked": 48,
-      "claimed": 0,
-      "day": 0,
-      "in-review": 10,
-      "ready": 0,
-      "week": 48
-    },
-    "integrator": {
-      "blocked": 0,
-      "claimed": 0,
-      "day": 0,
-      "in-review": 0,
-      "ready": 0,
-      "week": 34
-    },
-    "lean": {
-      "blocked": 13,
-      "claimed": 154,
-      "day": 290,
-      "in-review": 126,
-      "ready": 0,
-      "week": 1136
-    },
-    "rzk": {
-      "blocked": 1,
-      "claimed": 0,
-      "day": 0,
-      "in-review": 0,
-      "ready": 0,
-      "week": 0
-    }
-  },
+  "as_of": "2026-12-22T01:55:13+00:00",
   "milestones": {
     "M3": {
       "blocked": [
@@ -101,114 +7,82 @@
       ]
     }
   },
-  "paused_ready": [],
-  "projects": {
-    "1090": {
-      "blocked": [
-        1799,
-        2770
-      ],
-      "claimed": [],
-      "discrepancies": [],
-      "in-review": [
-        2533,
-        2560,
-        2568,
-        2766
-      ],
-      "progress": "0/5 acceptance criteria checked · 13/14 child boxes checked",
-      "ready": []
+  "lanes": {
+    "rzk": {
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 0,
+      "blocked": 1,
+      "day": 0,
+      "week": 0
     },
-    "1587": {
-      "blocked": [
-        1563,
-        1600,
-        1602,
-        1603,
-        1738,
-        1739,
-        1740,
-        1741,
-        1742,
-        1743,
-        1744,
-        1747,
-        1748,
-        1749,
-        1750,
-        1751,
-        1752,
-        1753,
-        1754,
-        1755,
-        1756,
-        1757,
-        1758,
-        1759,
-        1763,
-        1764,
-        1765,
-        1766,
-        1767,
-        1768,
-        1799,
-        1835,
-        1885,
-        1886,
-        1887,
-        1888,
-        1889,
-        1890,
-        1939,
-        2000,
-        2005
-      ],
-      "claimed": [
-        2011
-      ],
-      "discrepancies": [],
+    "lean": {
+      "ready": 0,
+      "claimed": 157,
+      "in-review": 130,
+      "blocked": 13,
+      "day": 223,
+      "week": 1136
+    },
+    "core": {
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 10,
+      "blocked": 48,
+      "day": 0,
+      "week": 48
+    },
+    "blueprint": {
+      "ready": 1,
+      "claimed": 0,
+      "in-review": 9,
+      "blocked": 4,
+      "day": 0,
+      "week": 14
+    },
+    "integrator": {
+      "ready": 0,
+      "claimed": 0,
+      "in-review": 0,
+      "blocked": 0,
+      "day": 0,
+      "week": 34
+    }
+  },
+  "projects": {
+    "29": {
+      "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
+      "ready": [],
+      "claimed": [],
       "in-review": [
-        1732,
-        1884,
-        1936,
-        1996,
-        1997,
-        1998,
-        2001,
-        2533,
+        1884
+      ],
+      "blocked": [
+        1890
+      ],
+      "discrepancies": []
+    },
+    "30": {
+      "progress": "No stage checked (0/4)",
+      "ready": [],
+      "claimed": [],
+      "in-review": [],
+      "blocked": [
+        1088
+      ],
+      "discrepancies": []
+    },
+    "31": {
+      "progress": "BR-1 checked (1/5)",
+      "ready": [],
+      "claimed": [],
+      "in-review": [
+        1131,
         2560,
         2568,
         2577,
         2585
       ],
-      "progress": "0/6 areas checked",
-      "ready": [
-        1937
-      ]
-    },
-    "29": {
-      "blocked": [
-        1890
-      ],
-      "claimed": [],
-      "discrepancies": [],
-      "in-review": [
-        1884
-      ],
-      "progress": "HA-W1, HA-W3, HA-W5 checked (3/6)",
-      "ready": []
-    },
-    "30": {
-      "blocked": [
-        1088
-      ],
-      "claimed": [],
-      "discrepancies": [],
-      "in-review": [],
-      "progress": "No stage checked (0/4)",
-      "ready": []
-    },
-    "31": {
       "blocked": [
         696,
         700,
@@ -228,19 +102,18 @@
         2186,
         2771
       ],
-      "claimed": [],
-      "discrepancies": [],
-      "in-review": [
-        1131,
-        2560,
-        2568,
-        2577,
-        2585
-      ],
-      "progress": "BR-1 checked (1/5)",
-      "ready": []
+      "discrepancies": []
     },
     "530": {
+      "progress": "0/6 acceptance criteria checked · 59/75 child boxes checked",
+      "ready": [],
+      "claimed": [],
+      "in-review": [
+        1131,
+        1834,
+        1884,
+        2184
+      ],
       "blocked": [
         696,
         700,
@@ -263,31 +136,13 @@
         1888,
         2186
       ],
-      "claimed": [],
       "discrepancies": [
         2309
-      ],
-      "in-review": [
-        1131,
-        1834,
-        1884,
-        2184
-      ],
-      "progress": "0/6 acceptance criteria checked · 59/75 child boxes checked",
-      "ready": []
+      ]
     },
     "580": {
-      "blocked": [
-        725,
-        1889,
-        1939,
-        2003,
-        2193,
-        2197,
-        2202,
-        2211,
-        2294
-      ],
+      "progress": "4/6 migration steps checked",
+      "ready": [],
       "claimed": [
         1807,
         2453,
@@ -417,9 +272,11 @@
         3433,
         3453,
         3456,
-        3459
+        3459,
+        3511,
+        3516,
+        3517
       ],
-      "discrepancies": [],
       "in-review": [
         1936,
         2052,
@@ -542,12 +399,161 @@
         3506,
         3507,
         3508,
-        3509
+        3509,
+        3510,
+        3512,
+        3513,
+        3515
       ],
-      "progress": "4/6 migration steps checked",
-      "ready": []
+      "blocked": [
+        725,
+        1889,
+        1939,
+        2003,
+        2193,
+        2197,
+        2202,
+        2211,
+        2294
+      ],
+      "discrepancies": []
+    },
+    "1090": {
+      "progress": "0/5 acceptance criteria checked · 13/14 child boxes checked",
+      "ready": [],
+      "claimed": [],
+      "in-review": [
+        2533,
+        2560,
+        2568,
+        2766
+      ],
+      "blocked": [
+        1799,
+        2770
+      ],
+      "discrepancies": []
+    },
+    "1587": {
+      "progress": "0/6 areas checked",
+      "ready": [
+        1937
+      ],
+      "claimed": [
+        2011
+      ],
+      "in-review": [
+        1732,
+        1884,
+        1936,
+        1996,
+        1997,
+        1998,
+        2001,
+        2533,
+        2560,
+        2568,
+        2577,
+        2585
+      ],
+      "blocked": [
+        1563,
+        1600,
+        1602,
+        1603,
+        1738,
+        1739,
+        1740,
+        1741,
+        1742,
+        1743,
+        1744,
+        1747,
+        1748,
+        1749,
+        1750,
+        1751,
+        1752,
+        1753,
+        1754,
+        1755,
+        1756,
+        1757,
+        1758,
+        1759,
+        1763,
+        1764,
+        1765,
+        1766,
+        1767,
+        1768,
+        1799,
+        1835,
+        1885,
+        1886,
+        1887,
+        1888,
+        1889,
+        1890,
+        1939,
+        2000,
+        2005
+      ],
+      "discrepancies": []
     }
   },
+  "astra": [
+    [
+      696,
+      7629775717,
+      "Informal proof · The free-standing restriction over a horizontal face is a small Reedy display"
+    ],
+    [
+      700,
+      7629829270,
+      "Partial result · Finite prefixes preserve validity. higher universe codes need a coherent choice"
+    ],
+    [
+      703,
+      7630452425,
+      "Conditional proof · A Reedy left fibration supplies coherent covariance and transport witnesses"
+    ],
+    [
+      704,
+      7630255475,
+      "Partial result · Indexed vectors and nonrecursive path signatures in Reedy displays"
+    ],
+    [
+      706,
+      7630085100,
+      "Conditional proof · A pointed comparison identifies Yoneda evaluation in every simplicial degree"
+    ],
+    [
+      707,
+      7630089798,
+      "Conditional proof · Vertexwise finality supplies a coherent source witness and the correct functor hom"
+    ],
+    [
+      709,
+      7629960837,
+      "Conditional proof · Why the simplicial model alone cannot supply a nondegenerate externally tiny interval"
+    ],
+    [
+      710,
+      7630457021,
+      "Partial result · Comparing the mixed and simplicial models on the shared shape fragment"
+    ],
+    [
+      711,
+      7630039167,
+      "Conditional proof · Realizing the assumptions reported at one root suffices for its checked dependency history"
+    ],
+    [
+      715,
+      7630653028,
+      "Conditional proof · comparing only maps to and from a proposed zero object suffices for the CSS export"
+    ]
+  ],
   "unmatched": [
     2063,
     2147,
@@ -581,5 +587,6 @@
     3466,
     3493,
     3498
-  ]
+  ],
+  "paused_ready": []
 }
