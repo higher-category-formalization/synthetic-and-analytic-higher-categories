@@ -205,12 +205,12 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 23, 2026, 04:33 JST*
+*Updated Dec 23, 2026, 06:02 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | Reorganized contributor and agent entry points, [documented prerequisite search and mRsk proof transfer](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3523), [added eligibility checks for refuted HTT claims](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3623), and refreshed formalization work queues. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared integration | [Mounted 34 reviewed Book PRs in Batch 7](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3551), then [classified 41 printed items as refuted](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3624) while retaining corrected Lean declarations. The mounted ledger covers 960 of 1,730 items (901 proved, 59 reused). | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared integration | [Integrated 51 reviewed Book PRs in Batch 8](https://github.com/higher-category-formalization/higher-topos-theory/pull/1474) and [mounted the verified ledger in the Hub](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3656). Coverage is 1,027 of 1,730 items (968 proved, 59 reused); 42 printed items are refuted. | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
 </details>
