@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T23:46:36+00:00",
+  "as_of": "2026-12-22T00:48:16+00:00",
   "astra": [
     [
       696,
@@ -67,7 +67,7 @@
       "day": 0,
       "in-review": 10,
       "ready": 0,
-      "week": 49
+      "week": 48
     },
     "integrator": {
       "blocked": 0,
@@ -79,9 +79,9 @@
     },
     "lean": {
       "blocked": 13,
-      "claimed": 155,
+      "claimed": 154,
       "day": 290,
-      "in-review": 120,
+      "in-review": 126,
       "ready": 0,
       "week": 1136
     },
@@ -417,8 +417,7 @@
         3433,
         3453,
         3456,
-        3459,
-        3504
+        3459
       ],
       "discrepancies": [],
       "in-review": [
@@ -537,7 +536,13 @@
         3499,
         3501,
         3502,
-        3503
+        3503,
+        3504,
+        3505,
+        3506,
+        3507,
+        3508,
+        3509
       ],
       "progress": "4/6 migration steps checked",
       "ready": []
