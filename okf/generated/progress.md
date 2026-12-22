@@ -16,7 +16,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | --- | --- | --- |
 | **Standalone mRsk compiler (Lean 4)** ([#1090](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587)) | Machine-checked Lean kernel slices ([#1662](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1662)–[#1670](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1670), [#1733](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1733), [#1737](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1737)), C1v1 CLI ([#1671](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1671)), dependent display sharpening ([#1746](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1746)), dependent-sum projection replay ([#1769](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1769)) and literal based J replay for one directed root ([#1777](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1777)) | General dependent replacement and congruence ([#1738](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1738)); [#1798](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1798) → [#1799](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1799) |
 | **Source-to-model soundness & first transfers** ([#530](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530), [#31](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31)) | Machine-checked Lean components include the ordinal Reedy hierarchy ([#1262](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1262)), bounded direct soundness ([#1560](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1560)) and C1 guards, substitution and moving union ([#1672](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1672)–[#1674](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1674), [#1731](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1731)). End-to-end comparisons remain conditional. | [#1732](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1732) → [#1742](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1742) / [#1743](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1743) → [#703](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/703) → [#707](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/707) (finality), then [#706](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) (Yoneda). Direct classifier [#1835](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1835) |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 901 proved · 59 reused / 1,730 · 41 refuted at [`d132020`](https://github.com/higher-category-formalization/higher-topos-theory/blob/d132020eccfe8ed0be3adb622b424bf4c1b4c985/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 968 proved · 59 reused / 1,730 · 42 refuted at [`ea16bd4`](https://github.com/higher-category-formalization/higher-topos-theory/blob/ea16bd478aea826468a7bd61b5570863c8381415/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 | **Directed type theory & transfer audits** ([#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587), [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387)) | Paper-only C1 specification frozen at `8c97f8ab`. Scoped Lean comparisons include native identity insertion ([#1860](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1860)) and prescribed-extension spaces ([#1882](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1882), [#1892](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1892), [#1895](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1895)); these do not establish the general theorem. | Independent Lane D audits of companion papers ([#1834](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1834), [#1883](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1883), [#1884](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1884)) → [#1885](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1885), [#1887](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1887)–[#1889](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1889) |
 
 ## Paused tracks
@@ -43,11 +43,11 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-`███████████░░░░░░░░░` **55.5%** (960 / 1,730)
+`███████████▊░░░░░░░░` **59.4%** (1,027 / 1,730)
 
 ![HTT ledger coverage over time, with and without reuse](htt.svg)
 
-901 proved · 59 reused · 41 refuted · [HTT ledger at `d132020`](https://github.com/higher-category-formalization/higher-topos-theory/blob/d132020eccfe8ed0be3adb622b424bf4c1b4c985/docs/ledger.csv)
+968 proved · 59 reused · 42 refuted · [HTT ledger at `ea16bd4`](https://github.com/higher-category-formalization/higher-topos-theory/blob/ea16bd478aea826468a7bd61b5570863c8381415/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -57,13 +57,13 @@ Refuted items have a counterexample to at least one printed claim. They remain i
 | Scope | Covered | Proved | Reused | Refuted |
 | --- | ---: | ---: | ---: | ---: |
 | Chapter 1 | 80/110 (72.7%) | 67 | 13 | 2 |
-| Chapter 2 | 157/177 (88.7%) | 137 | 20 | 2 |
-| Chapter 3 | 98/128 (76.6%) | 98 | 0 | 2 |
-| Chapter 4 | 144/162 (88.9%) | 134 | 10 | 3 |
-| Chapter 5 | 215/427 (50.4%) | 205 | 10 | 11 |
-| Chapter 6 | 70/297 (23.6%) | 70 | 0 | 3 |
-| Chapter 7 | 75/203 (36.9%) | 75 | 0 | 7 |
-| Appendix A | 121/226 (53.5%) | 115 | 6 | 11 |
+| Chapter 2 | 160/177 (90.4%) | 140 | 20 | 2 |
+| Chapter 3 | 105/128 (82.0%) | 105 | 0 | 3 |
+| Chapter 4 | 151/162 (93.2%) | 141 | 10 | 3 |
+| Chapter 5 | 231/427 (54.1%) | 221 | 10 | 11 |
+| Chapter 6 | 86/297 (29.0%) | 86 | 0 | 3 |
+| Chapter 7 | 76/203 (37.4%) | 76 | 0 | 7 |
+| Appendix A | 138/226 (61.1%) | 132 | 6 | 11 |
 
 </details>
 
