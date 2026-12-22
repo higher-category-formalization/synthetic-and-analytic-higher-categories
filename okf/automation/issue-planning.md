@@ -25,6 +25,25 @@ Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a m
 
 For example, transporting covariant Yoneda into complete Segal spaces spans Tracks 00, 02 and 05. D compares the source and target evaluation maps and their hypotheses. The existing synthetic proof in A supplies the source. B supplies the CSS definitions (see #3) and the analytic evaluation map. C supplies verification and a sound interpretation of the fragment used by that proof (see #5 for part of the core rules). The transport theorem needs these results **and** an identification of the interpreted map with the analytic one. Check the actual declarations before issuing any of these tasks. A lane whose contribution is already available can be cited directly.
 
+## HTT Book eligibility
+
+Check each Book reference before filing or marking work ready, including every row in a batch. Workers repeat the check before claiming or resuming proof work. A `planned` row tracks coverage of the printed statement. It does not establish that the statement is true or that work is available.
+
+1. Read the full row in `external/higher-topos-theory/docs/ledger.csv` at the latest Hub main pin. Compare the edition and printed hypotheses and conclusion with `notes` and `lean_declarations`. Check newer Book main changes separately.
+2. Search open and closed Hub Issues by exact reference and theorem name. Follow errata, linked PRs and handoffs. Compare acceptance criteria and outstanding premises even when status labels are stale.
+3. Record the Book revision, reference, prior Issues or search result, and precise remaining claim in the Issue body or handoff. Reuse current evidence on recheck. If evidence is unavailable or conflicting, defer that row for investigation and continue with independent candidates.
+
+| Finding | Action |
+| --- | --- |
+| Status is `refuted` or a counterexample refutes a printed clause | Exclude it from ordinary proof work. Link the counterexample and correction. Never credit a corrected theorem as proof of the printed statement. |
+| A correction or partial proof exists | Reuse it. Scope any distinct missing result explicitly, including changed hypotheses and the intended consumer. Skip completed work. |
+| An existing unit covers the same obligation | Use that unit. For blocked work, verify the named prerequisites before proposing release. Preserve active claims and coordinate any handoff with the owner. |
+| A distinct printed obligation remains with prerequisites met | Apply the usual readiness, ownership and review rules. |
+
+For automated candidate lists, select only `planned` rows for further review. A `refuted` row stays in the coverage denominator. Keep its counterexample, any corrected theorem and unaffected clauses distinct. Identify which evidence is formalized. A typo or a gap in the printed proof alone cannot justify `refuted`.
+
+For example, HTT 4.1.2.3 already has a fold-map counterexample and a correction requiring a monomorphism (Hub #2567). HTT 2.4.7.6 has partial evidence (Hub #2193). Check its remaining prerequisites separately.
+
 ## Trace the mathematical premise before parallel work
 
 Write down the source statement with its edition, binders, model and sizes. Derive the inputs of the planned theorem from those assumptions and check the conclusion in the opposite direction. Follow the [review protocol](adversarial-review.md#two-independent-judgments) for variants and unavailable comparisons. For a new language rule give a versioned specification, an intended interpretation and the stability or coherence obligations.

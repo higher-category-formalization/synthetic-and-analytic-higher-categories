@@ -1,5 +1,6 @@
 """Tests for the issue snapshot and offline dashboard. No network required."""
 
+from collections import Counter
 import json
 import re
 from datetime import datetime, timedelta, timezone
@@ -13,6 +14,14 @@ import issue_progress as queue
 import sync_progress as report
 
 END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
+
+
+class BookCoverageTest(unittest.TestCase):
+    def test_refuted_is_separate_from_coverage(self):
+        counts = Counter(["proved", "reused", "planned", "refuted"])
+        self.assertEqual(report.chapter_row("A", counts), "| Appendix A | 2/4 (50.0%) | 1 | 1 | 1 |")
+        del counts["refuted"]
+        self.assertEqual(report.chapter_row("1", counts), "| Chapter 1 | 2/3 (66.7%) | 1 | 1 | 0 |")
 
 
 def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):
