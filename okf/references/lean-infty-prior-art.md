@@ -10,14 +10,26 @@ tags:
   - quasicategories
   - infinity-cosmos
   - kerodon
-updated: "2026-12-16"
+updated: "2026-12-22"
 ---
 
 # External Lean 4 $(\infty,1)$-Category & HTT Prior Art
 
-> **Usage policy**: None of these repositories are hard dependencies of `higher-category-formalization`. They are catalogued so human contributors and LLM agents can decide case-by-case whether to reference, compare statements/hypotheses against, or (after independent build, license, and `#print axioms` / `sorry` audits) reuse components.
+> **Usage policy**: Listing an external repository here does not make it a dependency of `higher-category-formalization`. External repositories are catalogued so human contributors and LLM agents can decide case-by-case whether to reference, compare statements/hypotheses against, or (after independent build, license, and `#print axioms` / `sorry` audits) reuse components.
 
 Sections 1–3 reflect the **2026-12-10** survey of public sources and coverage tables. [Section 4](#4-proof-transport-from-rzk-to-lean) records a separate source comparison on **2026-12-16**.
+
+## HTT search order
+
+Use this preflight for nontrivial prerequisites before writing a proof, particularly in Chapter 7. Start from the theorem that will actually consume the result and search by type, alternate names and source number. A coverage row is a lead, not a verified declaration.
+
+| What you need | Where to search first | What to check |
+| --- | --- | --- |
+| A result about space-valued sheaves, local sections or covering sieves (Ch. 7) | [Pinned Book Chapter 7](https://github.com/higher-category-formalization/higher-topos-theory/tree/245a01366a6425728f7b0f8bd5d0e01b853c5422/HigherToposTheory/Chapter7), then [the pinned Shared library](https://github.com/higher-category-formalization/lean-formalizations/tree/add9228c0df77a23adcc9653d123929c556bdde1). Start with the exact consumer's imports and examples. | For covering descent, inspect [`isSimplicialPresheafSheaf_iff_coveringNerveRestriction`](https://github.com/higher-category-formalization/higher-topos-theory/blob/245a01366a6425728f7b0f8bd5d0e01b853c5422/HigherToposTheory/Chapter7/CoveringNerveSheafCriterion.lean#L567). For point sheaves, inspect [`skyscraperSectionsEquiv_restriction`](https://github.com/higher-category-formalization/higher-topos-theory/blob/245a01366a6425728f7b0f8bd5d0e01b853c5422/HigherToposTheory/Chapter7/SkyscraperSheaves.lean#L298). Check the actual restriction maps and any fibrancy or model hypotheses. |
+| Ordinary sites, sheaf conditions or a sheafification adjunction | Book's pinned Mathlib: [`Presheaf.IsSheaf` and limit criteria](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/CategoryTheory/Sites/Sheaf.lean#L75) and [`presheafToSheaf` / `sheafificationAdjunction`](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/CategoryTheory/Sites/Sheafification.lean#L73). | These are ordinary categorical interfaces. Use them for ordinary prerequisites, not as a replacement for the Book's space-valued descent or hypercompleteness. For the current pins, read the target's `lake-manifest.json`; the linked commits are a checked snapshot, not an instruction to upgrade. |
+| A numbered HTT statement or a foundational result not yet found locally | [SerrePositivity Chapter 7 coverage](https://github.com/unaoya/SerrePositivity/blob/d5ba1dd6c7b8fe902324105c69cf61dc4124e6ac/research/htt-coverage/review/ch7.csv), then the exact declarations. For simplicial joins, fibrations or cofinality, also check [lean4-simplicial's module index](https://github.com/yun2liu3/lean4-simplicial/blob/f70a6b4288c10e77ddbcf4ba6f24ef25c29b2b83/docs/CONTENTS.md) and the targeted providers below. | Reference-only until checked at the target lock. A `partial` or `none` row records the scope of that search, not a proof or a claim of universal absence. Check orientation, universes and the chosen maps before adapting. |
+
+Check the current Book/Shared locks, generated inventory and open **and closed** issues/PRs even when an external index has a hit. Record the result as `consumer | declaration/module@commit (or exact missing premise) | reuse / adapt / missing`. Use [the established external reuse checklist](../automation/verification-gates.md#external-prior-art-reuse-checklist) for any port. An unmerged or incompatible result can guide the proof but does not unblock its consumer. Keep HA resource curation separate; this does not change the current pause or dependency freeze.
 
 ## 1. Lurie's *Higher Topos Theory* & *Kerodon*
 
