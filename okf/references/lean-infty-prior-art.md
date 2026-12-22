@@ -21,6 +21,8 @@ Sections 1–3 reflect the **2026-12-10** survey of public sources and coverage 
 
 ## HTT search order
 
+For mathematics assumed by HTT, consult [Finding Lean prerequisites](lean-prerequisites.md) by topic after checking pinned results. It covers scope limits and the analytic interface for future mRsk comparisons.
+
 Use this preflight for nontrivial prerequisites before writing a proof, particularly in Chapter 7. Start from the theorem that will actually consume the result and search by type, alternate names and source number. A coverage row is a lead, not a verified declaration.
 
 | What you need | Where to search first | What to check |
