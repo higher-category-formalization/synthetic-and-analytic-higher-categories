@@ -78,11 +78,11 @@ This repository [pairs statements and assumptions](okf/blueprint/index.md) acros
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 22, 2026, 11:28 JST*
+*Updated Dec 22, 2026, 12:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/3bb4024eb845ad4431e58e56bc1789c3d20bca73) and [plotted intraday ledger revisions on a shared JST axis](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3484). | [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Refreshed the formalization work queues](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/commit/547afaf888f12ee18fad9b6ea3c8895ff69ba5d0) and [documented HTT prerequisite search and mRsk proof-transfer criteria](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3523). | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared integration | [Mounted 99 reviewed Book PRs in Batch 6](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3500), including HTT 7.2.3.6, after [Batch 5 A+B](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3497). The mounted ledger covers 945 of 1,730 items (886 proved, 59 reused). | [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
