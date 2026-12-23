@@ -3,7 +3,10 @@ type: blueprint
 title: "Applications and specified maps"
 description: "DTT IV · Phase III target, earlier Lean evidence and the next comparison."
 updated: "2026-12-16"
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # Applications and specified maps
 

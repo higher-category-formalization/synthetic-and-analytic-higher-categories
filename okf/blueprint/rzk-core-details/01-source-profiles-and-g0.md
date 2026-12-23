@@ -3,7 +3,6 @@ type: blueprint-detail
 title: 05.1 Source Profiles (J0.1, L0.1, G0.1–G0.16) and Conditional Order Guards
 description: Detailed specification records, source-correspondence proofs, and per-profile regression evidence supporting Track 05 (legacy G0.x series and conditional guard producers).
 track: metatheory-bridge
-status: archive-reference
 tags:
   - rzk-core
   - source-profiles
@@ -30,7 +29,10 @@ lean_refs:
   - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_ok_iff
   - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::search_subst
   - external/rzk-lean-core/RzkSource/Functions/ConditionalGuard.lean::check_sound
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # 05.1 Source Profiles (J0.1, L0.1, G0.1–G0.16) and Conditional Order Guards
 

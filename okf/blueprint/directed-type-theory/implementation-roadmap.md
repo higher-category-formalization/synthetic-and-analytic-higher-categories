@@ -3,7 +3,10 @@ type: blueprint
 title: "C1 implementation roadmap"
 description: "Executable verification, mathematical proof and model reconstruction in parallel."
 updated: "2026-12-17"
+status: obsolete
 ---
+
+> **Obsolete plan.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # C1 implementation roadmap
 

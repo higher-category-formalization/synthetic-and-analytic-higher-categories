@@ -11,21 +11,21 @@ LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
          "blueprint": "D · Blueprint", "integrator": "E · Integration"}
 STATES = ("ready", "claimed", "in-review", "blocked")
 TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
-            530: "Full mRsk verification", 580: "HTT library reuse",
-            1090: "Standalone mRsk compiler in Lean 4", 1587: "Directed type theory"}
+            530: "Source-to-model soundness", 580: "HTT library reuse",
+            1090: "Standalone synthetic proof compiler", 1587: "Directed type theory"}
 
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
 PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
-    1587: "C1 kernel, typed patches and analytic comparisons",
+    1587: "Internal proofs and analytic comparisons",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
-    31: "First transfers on C1; constant-finality root (#1799)",
-    530: "Guarded C1 interpretation (#1732, #1742, #703)",
+    31: "Finality and Yoneda comparisons",
+    530: "Soundness for the specified source and model",
     580: "Compare the fibrant slice for HTT Lemma 2.2.3.9",
-    1090: "Ordered C1 imports (#1798) and finality root (#1799)",
+    1090: "Check source declarations with their dependencies",
 }
 
 
@@ -238,8 +238,8 @@ def render(data):
     lines += ["", "<details>", "<summary>Checklists and linked work units by project</summary>",
               *details, "", "[Full snapshot](issue-progress.json)", "", "</details>"]
     if data.get("milestones"):
-        lines += ["", "<details>", "<summary>C1 development milestones · open units</summary>", "",
-                  "The six milestones group active implementation work. "
+        lines += ["", "<details>", "<summary>Archived C1 development milestones · historical grouping</summary>", "",
+                  "Historical grouping only. Use [current Track 05 goals](../blueprint/synthetic-proof-transfer.md) to determine eligibility. "
                   "For paper scope, executable behavior, local proofs, general results, instances and "
                   "independent comparison see the [evidence map](../blueprint/directed-type-theory/index.md).",
                   "", "| Milestone | Ready | Claimed | In review | Blocked |",

@@ -3,7 +3,6 @@ type: blueprint-detail
 title: 05.2 Layered Architecture of rzk-lean-core (Detailed Module Log)
 description: Detailed layer-by-layer specification and proof inventory for Mathlib-free RzkCore, Semantics, and Bridge components supporting Track 05.
 track: metatheory-bridge
-status: reference
 tags:
   - rzk-core
   - architecture
@@ -203,7 +202,10 @@ lean_refs:
   - external/rzk-lean-core/Semantics/CoreSoundness.lean::sound
   - external/rzk-lean-core/Semantics/Validity.lean::term_eq_of_valid
   - external/rzk-lean-core/Semantics/Bisimplicial.lean::BisimplicialSet
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # 05.2 Layered Architecture of `rzk-lean-core`
 

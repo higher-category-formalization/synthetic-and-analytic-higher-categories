@@ -3,7 +3,6 @@ type: blueprint-detail
 title: 05.3 Source-to-Model Boundary, Direct Soundness & C1 Evidence Log
 description: Detailed per-PR verification records for DirectSoundness, C1 kernel/evaluator/CLI proofs, and DiagramCalculus sharpening supporting Track 05.
 track: metatheory-bridge
-status: active
 tags:
   - rzk-core
   - direct-soundness
@@ -153,7 +152,10 @@ lean_refs:
   - external/rzk-lean-core/RzkCore/DiagramCalculus/DependentFrame.lean::Signature
   - external/rzk-lean-core/RzkCore/DiagramCalculus/DependentFrame.lean::PullCertificate.verify_sound
   - external/rzk-lean-core/RzkCore/DiagramCalculus/DependentFrame.lean::PullCertificate.reindex_sound
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # 05.3 Source-to-Model Boundary, Direct Soundness & C1 Evidence Log
 
