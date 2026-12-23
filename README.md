@@ -6,6 +6,8 @@ This repository coordinates research and development across the [Higher Category
 
 [Agent Instructions](#agent-instructions) · [Current Project Goals](#current-project-goals) · [Formalization Progress](#formalization-progress) · [Findings](#findings) · [Mathematical Blueprint](#mathematical-blueprint) · [Work Queues](okf/generated/progress.md#work-queues)
 
+**Need a maintainer’s attention?** Leave a comment in [Notes for maintainers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3710) to flag missing labels, ignored bot commands or a stalled handoff. Include a link to the affected issue or PR.
+
 ## Current project goals
 
 <details>

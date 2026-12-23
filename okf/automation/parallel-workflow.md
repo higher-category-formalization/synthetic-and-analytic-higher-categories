@@ -8,7 +8,7 @@ tags:
   - workflow
   - github-issues
   - worktrees
-updated: "2026-12-17"
+updated: "2026-12-23"
 ---
 
 # Parallel Multi-Lane Workflow & GitHub Issues Protocol
@@ -122,6 +122,8 @@ For new implementation or drafting work, follow the steps below. Reviews and [se
 4. Before reclaiming, inspect Issue history, remote branches, open PRs and recent updates. Ask the contributor about unpublished work if uncertain. Only a maintainer or an authorized agent may resolve stale ownership after recording the evidence.
 
 ### External contributors (no Triage or Write access required)
+
+If a bot ignores a command or the queue misses your work, comment in [Notes for maintainers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3710). Link the original command or PR and describe what you expected and what happened. Keep claim and review commands on the work issue.
 
 Contributors and agents with **Read** access only do **not** need Hub Triage or child-repo Write permissions to start working:
 
