@@ -196,14 +196,15 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 23, 2026, 14:34 JST*
+*Updated Dec 23, 2026, 15:25 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | Hub integration and automation | [Adopted the mathematical-first Track 05 policy and retired inherited C1 requirements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3794); refreshed the formalization dashboard and refuted-source routing. | [Ryoji](https://github.com/kotonagusi) |
 | HTT Book and Shared formalization | [Mounted ten reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (62.0%). New drafts include fundamental 2-cells, enriched comparisons, finite invariant actions, compact-orbit tests and [variable-coefficient coset descent](https://github.com/higher-category-formalization/higher-topos-theory/pull/1602). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 | HTT 7.2.4.21 / o-minimal dimension prerequisites | [Finite-arity relative-frontier rank](https://github.com/higher-category-formalization/higher-topos-theory/pull/1542), [existential projection for pure dense-order comparisons](https://github.com/higher-category-formalization/higher-topos-theory/pull/1543), and intrinsic graded-frontier and weak-order-pattern controls; general o-minimal/type-space coverage remains open. | [Keima](https://github.com/Yonoha) |
-| Synthetic mathematics / covariant Yoneda comparison | [Frozen and staged Yoneda families, relative matching lifts and coherent section comparisons](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) on a development branch, including lifts over covariant coefficients with prescribed boundary; the full evaluation-map comparison remains open. | [Keima](https://github.com/Yonoha) |
+| Synthetic mathematics / covariant Yoneda comparison | [Frozen and staged Yoneda families, relative matching lifts and identity-evaluation composition for ordinary representables](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) on a development branch; the full evaluation-map comparison remains open. | [Keima](https://github.com/Yonoha) |
+| Synthetic mathematics / ordered triangle boundaries | [Prescribed-face compatibility and fillers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3765) in arbitrary quasicategorical families, with a Lean Shared development-branch [characterization](https://github.com/higher-category-formalization/lean-formalizations/commit/a6b85c5f3b820331ebf1c1249929f25cac175c8a). | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
