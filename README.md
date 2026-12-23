@@ -207,14 +207,14 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 23, 2026, 11:32 JST*
+*Updated Dec 23, 2026, 12:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Search-first prerequisite guidance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3523), refuted-source work routing, [maintainer notes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3712), and work-queue refreshes. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared formalization | [Mounted ten reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (62.0%). Draft work tests abelian-group projectivity, cone/cocone exchange, [fixed-shape diagram overcategory limits](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521), and enriched Kan comparisons. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| HTT 7.2.4.21 / o-minimal dimension prerequisites | [Finite-arity relative-frontier rank](https://github.com/higher-category-formalization/higher-topos-theory/pull/1542), [existential projection for pure dense-order comparisons](https://github.com/higher-category-formalization/higher-topos-theory/pull/1543), and intrinsic graded-frontier controls; general o-minimal/type-space coverage remains open. | [Keima](https://github.com/Yonoha) |
-| Lean–Rzk bridge / covariant Yoneda | [Frozen Yoneda evaluation and initial-vertex lifting controls](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706), including scoped outer-lambda and family-space comparisons on a development branch; full model comparison remains open. | [Keima](https://github.com/Yonoha) |
+| Hub integration and automation | [Maintainer notes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3712), refuted-source work routing, and formalization work-queue refreshes. | [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared formalization | [Mounted ten reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (62.0%). Ongoing draft work includes abelian-group projectivity, fixed-shape limits, enriched Kan comparisons, two-object enriched normalization and [strict enriched cell-attachment pushouts](https://github.com/higher-category-formalization/higher-topos-theory/pull/1560). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| HTT 7.2.4.21 / o-minimal dimension prerequisites | [Finite-arity relative-frontier rank](https://github.com/higher-category-formalization/higher-topos-theory/pull/1542), [existential projection for pure dense-order comparisons](https://github.com/higher-category-formalization/higher-topos-theory/pull/1543), and intrinsic graded-frontier and weak-order-pattern controls; general o-minimal/type-space coverage remains open. | [Keima](https://github.com/Yonoha) |
+| Lean–Rzk bridge / covariant Yoneda | [Frozen Yoneda evaluation, first composite homotopy and initial-vertex lifting controls](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) on a development branch; the full model comparison remains open. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
