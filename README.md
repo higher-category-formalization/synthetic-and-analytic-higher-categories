@@ -207,12 +207,13 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 23, 2026, 09:30 JST*
+*Updated Dec 23, 2026, 10:27 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Reorganized contributor and agent entry points, [added search-first prerequisite guidance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3514), excluded refuted HTT claims from ordinary proof work, and [linked the ongoing maintainer notes thread](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3712). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared formalization | [Mounted 10 reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (1,013 proved, 59 reused; 42 refuted). Added a separate [abelian-group projectivity and simplicial realization test](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482), awaiting review. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | [Search-first prerequisite guidance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3514), refuted-source work routing, [maintainer notes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3712), and work-queue refreshes. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared formalization | [Mounted ten reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (62.0%). Draft work tests abelian-group projectivity, cone/cocone exchange and [fixed-shape diagram overcategory limits](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521); no added coverage claimed. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Lean–Rzk bridge / covariant Yoneda | [Frozen Yoneda evaluation and initial-vertex lifting controls](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706), on a development branch; full comparison remains open. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
