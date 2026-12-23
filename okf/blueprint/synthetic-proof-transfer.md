@@ -1,25 +1,30 @@
 ---
 type: blueprint-topic
-title: Synthetic mathematics and proof transfer
-description: Current Track 05 goals and criteria for reusing historical results.
+title: Synthetic mathematics
+description: Track 05 studies mathematical constructions in directed type theory and the assumptions they need.
 status: active
 ---
 
-# Synthetic mathematics and proof transfer
+# Synthetic mathematics
 
-Start with the mathematical statement, its hypotheses and the maps a user needs. C1 is no longer the project foundation. Its design, implementation, research plan, compatibility requirements and work order impose no constraints. Do not open an adoption study. Independently justified designs may coincide with C1 in any respect.
+What can a mathematician construct and prove internally about higher categories? Start with a mathematical question. Choose the language, hypotheses, proof method and level of formalization to suit it.
 
-## What counts as progress
+## Example of a useful result
 
-- **Internal mathematics.** Give the construction in the proposed language. Separate principles assumed once from coherence data supplied at every use. For example, a density argument should specify the inverse to restriction along the standard legs and both homotopies. Pointwise existence alone leaves the coherent family open.
-- **Compilation (#1090).** Identify the actual source, assumptions, imported declarations and accepted judgment. Test rejection as well as acceptance. Choose syntax and checking methods from the needs of the examples.
-- **Soundness (#530).** Prove the interpretation of the same judgment in a stated model. List missing rules and model assumptions. Distinguish a fragment from the full language.
-- **Transfer (#31).** For constant finality or covariant Yoneda, compare the resulting maps and hypotheses with the target Lean theorem. Record precisely what survives interpretation.
+For a small category A and a suitable cocomplete target D, consider restriction along Yoneda from colimit-preserving functors out of the presheaf category to functors from A to D. Which assumptions let us construct an inverse and prove both composites equivalent to the identities?
 
-These questions can progress independently. For an end-to-end claim, connect the evidence for the same declaration across all stages.
+A useful partial result might construct one comparison with the specified maps, identify the coherence needed to assemble pointwise choices, or exhibit a counterexample to a proposed rule. State the universe bounds and distinguish principles assumed once from evidence required at each use. This example illustrates the question a contributor can ask. It creates no work order.
+
+## Scope of a contribution
+
+Judge a result by its stated claim. A mathematical argument can stand on its own. An internal derivation should expose its external assumptions. A claim of soundness must justify the rules it uses. A claim of executable verification or transport must connect the actual source, judgment, hypotheses and intended conclusion. Give each claim only the credit its evidence warrants.
+
+## Work selection
+
+Select a question with an independent mathematical purpose. Explain what a solution would establish or change. For implementation work, name the specific consumer or defect. Existing review, claim and integration rules still apply. Preserve leases and reviews. A completed contribution creates no automatic follow-up.
+
+The former projects for standalone compilation (#1090), full-language soundness (#530), first Lean transports (#31) and exhaustive paper coverage (#1587) are references. Their checklists, blockers and milestones do not define progress or generate tasks. A ready label on inherited work alone gives no reason to resume it. Reuse an Issue when its scope fits, recording the independent purpose before claiming it. Leave unrelated legacy requirements out of its acceptance criteria.
 
 ## Earlier work
 
-The [former plan](directed-type-theory/implementation-roadmap.md) is obsolete. The [implementation record](05-rzk-core-and-cctt-semantics.md) and [paper coverage map](directed-type-theory/index.md) preserve examples, results and limitations. Reuse any of them after checking its hypotheses and relevance. An archived comparison or a failed attempt can still inform a construction.
-
-For older Issues, retain independently motivated mathematics and reframe the acceptance criteria around its consumer. Skip work supported only by the retired plan, even when a queue snapshot lists it as ready. Preserve leases and independent review of existing contributions. Review of an old result creates no obligation to continue that design.
+C1 is retired as a foundation. Its design, implementation, research plan, compatibility and [roadmap](directed-type-theory/implementation-roadmap.md) impose no constraints. The adoption decision is settled. Freely reuse independently justified choices, including identical ones. Consult the [implementation record](05-rzk-core-and-cctt-semantics.md) and [paper coverage](directed-type-theory/index.md) when relevant.

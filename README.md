@@ -13,7 +13,7 @@ This repository coordinates research and development across the [Higher Category
 <details>
 <summary>Mathematical priorities, operational priorities and temporary directives</summary>
 
-**[Synthetic mathematics and proof transfer](okf/blueprint/synthetic-proof-transfer.md)**
+**[Synthetic mathematics](okf/blueprint/synthetic-proof-transfer.md)**
 
 C1 is retired as a project foundation. Choose the language, rules and implementation from mathematical needs. Existing results and independently justified design choices remain available without any compatibility requirement. The adoption decision is settled.
 
@@ -22,8 +22,6 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 ### Mathematical priorities
 
 - **Synthetic mathematics** — Develop usable internal proofs and identify the principles and coherence data they require.
-- **Proof transfer** — Work backwards from the [target Lean theorems](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/31). Identify the model and hypotheses each theorem requires, then prove that the interpreted construction preserves the maps used by downstream results.
-- **Directed type theory** — Establish the precise scope of each construction and its interpretation.
 - **Book formalization** — Advance [Higher Topos Theory in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) and, once resumed, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Favor results shared across libraries.
 
 ### Operational priorities
@@ -32,12 +30,11 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 - **All lanes** — Check PRs, handoffs and expired claims. Prioritize independent reviews blocking merges and fix recurring build, CI or API failures.
 - **Lane E** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
 - **Book formalization** — Trace blocked theorems to their first missing lemma. Keep independent proofs available in active chapters.
-- **Compilation and soundness** — Connect actual source declarations to the judgments checked and interpreted. Report remaining proof obligations.
 
 ### Temporary directives
 
 1. **Track 05** — Apply the [current Blueprint](okf/blueprint/synthetic-proof-transfer.md) before using older Issues or queue entries. Retired plans confer no priority.
-2. **Semantics and proof transfer** — Advance independent model constructions and comparisons with named Lean theorems.
+2. **Scope** — Select Track 05 work by its independent mathematical purpose. Former checklists do not generate assignments.
 3. **Reuse and review** — Review each PR independently and compare related results after integration. Preserve existing evidence and leases.
 4. **Pause additions to Rzk libraries** — Until a maintainer explicitly resumes it, do not plan, claim, write or merge new definitions or proofs in `rzk-formalizations` or `rzk-shott` ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)). Read-only statement audits and minimal compiler examples in `rzk-lean-core` remain in scope.
 5. **Book formalization** — [Higher Algebra (Track 04)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) stays paused until a maintainer explicitly resumes it.
@@ -88,7 +85,7 @@ The [knowledge hub](okf/index.md) contains the blueprint, inventories and coordi
 | --- | --- |
 | Synthetic foundations and proofs | [rzk-shott](https://github.com/higher-category-formalization/rzk-shott) · [rzk-formalizations](https://github.com/higher-category-formalization/rzk-formalizations) |
 | Concrete models and Higher Topos Theory | [lean-formalizations](https://github.com/higher-category-formalization/lean-formalizations) · [higher-topos-theory](https://github.com/higher-category-formalization/higher-topos-theory) |
-| The compiler, soundness and proof transport | [rzk-lean-core](https://github.com/higher-category-formalization/rzk-lean-core) |
+| Existing checking, semantics and transport components | [rzk-lean-core](https://github.com/higher-category-formalization/rzk-lean-core) |
 
 <details>
 <summary>Check the project locally and contribute</summary>
@@ -117,7 +114,7 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 - [02 · Fibrations and straightening](okf/blueprint/02-fibrations-and-straightening.md)
 - [03 · Presentability and Higher Topos Theory](okf/blueprint/03-presentability-and-htt.md)
 - [04 · Higher Algebra](okf/blueprint/04-higher-algebra.md)
-- [05 · Synthetic mathematics and proof transfer](okf/blueprint/synthetic-proof-transfer.md)
+- [05 · Synthetic mathematics](okf/blueprint/synthetic-proof-transfer.md)
 
 [Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [archived formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
 
@@ -140,7 +137,7 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 
 ### Soundness
 
-Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. Our [full soundness project](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/530) aims to justify every rule of the specified source language, from the source declaration to its interpretation.
+Rzk’s [documentation](https://rzk-lang.github.io/rzk/en/latest/reference/introduction.rzk/#soundness) notes that allowing a universe to contain itself (`U : U`) leads to paradoxes. Separating universe levels addresses one obstacle. [Kudasov, Sim and Ahrens](https://arxiv.org/pdf/2607.12207#page=25) also leave open how to interpret Rzk’s [free-standing restrictions](okf/open-problems/direct-restriction-and-coercion-coherence.md), which prescribe values along a boundary. State which rules a particular interpretation justifies.
 
 <a id="how-the-two-goals-fit-together"></a>
 
@@ -173,7 +170,7 @@ Before each assignment, read "Current project goals" in the latest remote main R
 
 Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
 
-For Track 05, choose the next working Lean implementation or proof needed by a named theorem. Share executable definitions with their proofs and track unresolved obligations.
+For Track 05, state the mathematical question and the scope of the answer. Justify any implementation work by a current need.
 
 Continue autonomously until instructed to stop.
 ```

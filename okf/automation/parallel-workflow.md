@@ -93,7 +93,7 @@ At the start of each coordination cycle run `python scripts/contributor_inbox.py
 
 ### Standard Issue Body (Atomic Work Unit Schema)
 
-Use the [work unit template](../../.github/ISSUE_TEMPLATE/work-unit.md). Start a line with `Part of #580` or `Part of #530 · #31` for actual parents. List other consumers separately. Include the target base and resolved dependency revisions, the next proof step unlocked and a witness or failure case. For multi-PR work record each reviewed head, the remaining premise and the overall acceptance test separately.
+Use the [work unit template](../../.github/ISSUE_TEMPLATE/work-unit.md). Start a line with `Part of #580` for actual parents. List other consumers separately. Include the target base and resolved dependency revisions, the next proof step unlocked and a witness or failure case. For multi-PR work record each reviewed head, the remaining premise and the overall acceptance test separately.
 
 Every `status:ready` issue must specify:
 - **Target Repo & Expected File(s)**: exact child repo and new/edited module path (to guarantee disjoint file ownership).
@@ -135,7 +135,7 @@ Contributors and agents with **Read** access only do **not** need Hub Triage or 
    - Start a comment with `/release`, `/unclaim`, or `/abandon` (with an optional handoff note on the same or following lines) to explicitly relinquish an unfinished claim and return the issue to `status:ready`.
 4. **Review & integration:** Independent reviewers and maintainers handle `review:adversarial-passed`, PR merge, and Lane E Hub integration (the claim bot never adds `review:adversarial-passed`, adds `status:done`, or closes issues).
 
-Lane D delivers a scoped comparison or draft to E. For a mathematical comparison include a [fresh independent report](adversarial-review.md#two-independent-judgments) on the exact draft and its sources. For C read #31, #530 and #1090 together. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
+Lane D delivers a scoped comparison or draft to E. For a mathematical comparison include a [fresh independent report](adversarial-review.md#two-independent-judgments) on the exact draft and its sources. For C check the independent purpose of the contribution. Check any informal Astra advice and objections against the actual declarations. Advice supplies no proof or review verdict.
 
 ---
 

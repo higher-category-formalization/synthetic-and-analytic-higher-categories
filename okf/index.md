@@ -20,7 +20,7 @@ This Hub coordinates synthetic and analytic formalization of higher mathematics,
 
 **Separate the mathematical map (`okf/`) from code ownership and build units (`external/*` submodules).**
 
-- `okf/` is organized by **mathematical structure** (Foundations & Models → Basic $(\infty,1)$-Categories → Fibrations & Straightening → Presentability & HTT → Higher Algebra → Rzk Core & CCTT Semantics), NOT by the directory layout of any individual seed repo.
+- `okf/` is organized by **mathematical structure** (Foundations & Models → Basic $(\infty,1)$-Categories → Fibrations & Straightening → Presentability & HTT → Higher Algebra → Synthetic mathematics), NOT by the directory layout of any individual seed repo.
 - Every code repository (Synthetic Rzk, Analytic Lean, Rzk Core / CCTT Semantics) lives as an **independent Org repository** with its own CI, permissions, build graph, and Palomar submission unit, mounted here under `external/` as a Git submodule.
 - `.rzk.md` proof files and `.lean` source files stay strictly outside `okf/`.
 

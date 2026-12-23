@@ -1,6 +1,6 @@
 # Agent Guide (`synthetic-and-analytic-higher-categories`)
 
-This repository is the **pure OKF Knowledge Hub & Bilingual Blueprint** (Option A) coordinating a multi-repository GitHub Organization across **Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, **Rzk** (synthetic $(\infty,1)$-categories), and **Lean 4** (analytic $(\infty,1)$-categories + stratified Rzk Core & Path 2 CCTT semantics).
+This repository coordinates the OKF Knowledge Hub and bilingual Blueprint for analytic and synthetic higher category theory across the organization.
 
 ## 1. Start from OKF (Do Not Guess Structure)
 
@@ -8,7 +8,7 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
 - `okf/index.md` → hub overview and entry points
 - `okf/automation/index.md` → **parallel LLM workflow, GitHub Issues claim protocol, adversarial statement review, and verification gates**
 - `okf/org/repository-topology.md` → Organization repository boundaries, submodule mounts, and Palomar units
-- `okf/blueprint/index.md` → mathematical-first Bilingual Blueprint (`00` Foundations through `04` Higher Algebra and `05` Rzk Core / CCTT Semantics)
+- `okf/blueprint/index.md` → mathematical-first Bilingual Blueprint (`00` Foundations through `04` Higher Algebra and `05` Synthetic mathematics)
 - `okf/open-problems/index.md` → tracked Path 2 mathematical & metatheoretic open problems
 - `okf/references/lean-infty-prior-art.md` → optional external Lean 4 $(\infty,1)$-category / HTT prior art
 - `okf/log.md` → chronological record of decisions and milestones
@@ -25,8 +25,8 @@ Always begin by traversing the Open Knowledge Format bundle rooted at `okf/index
 - When revisiting a milestone, ask what can now be proved, which prerequisites have been discharged and where duplication is growing. Use counts of declarations, ledger entries and merged PRs as supporting evidence.
 - Follow [OKF status](okf/index.md#document-status) and [current Track 05 goals](okf/blueprint/synthetic-proof-transfer.md). C1 is retired. Do not inherit its design, implementation, research agenda, compatibility or roadmap. Do not task agents with deciding its adoption. Freely reuse relevant results or independently justified designs, including identical ones.
 - Check the current consumer before selecting older work under #1587, #1090, #530 or #31. Skip obsolete requirements even if a label says ready. Preserve leases, existing holds, library and HA pauses, and independent review. Follow the [revision rules](okf/automation/issue-planning.md#directed-type-theory-revisions) when reusing a result. Keep C1 and DiagramCalculus Mathlib-free in their existing repositories.
-- For Track 05, work backwards from the theorem and implement its next missing operation in Lean. Develop the proof on the same executable definition. Follow the [implementation and proof workflow](okf/automation/issue-planning.md#track-05-implementation-and-proof). Keep upstream cases with their feature until it runs.
-- Track compilation, source-to-model soundness and first transfers separately. After integration, recheck direct dependents and outstanding source coverage.
+- Track 05 starts with an independent mathematical question. A paper argument, counterexample or construction can stand on its own. Choose formalization and tools only as needed. Follow the [scope rules](okf/automation/issue-planning.md#track-05-implementation-and-proof).
+- Do not refill inherited queues or require a compiler, full-language soundness, Lean transport or exhaustive source coverage. Review actual claims and dependencies.
 
 ## 2. Hard Invariants
 

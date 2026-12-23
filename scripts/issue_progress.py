@@ -14,18 +14,16 @@ TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
             530: "Source-to-model soundness", 580: "HTT library reuse",
             1090: "Standalone synthetic proof compiler", 1587: "Directed type theory"}
 
+REFERENCE_ONLY = {31, 530, 1090, 1587}
+
 # Reviewed decisions and proof targets. Dot checks these against the latest handoffs.
 # A release can restore status:ready while the parent project stays paused.
 PAUSES = {29: "#issuecomment-7624932011", 30: ""}
 # Keep one short goal per row. Milestone history belongs on the linked tracker.
 FOCUS = {
-    1587: "Internal proofs and analytic comparisons",
     29: "Stable categories and higher algebra",
     30: "Read-only comparisons (#1387)",
-    31: "Finality and Yoneda comparisons",
-    530: "Soundness for the specified source and model",
     580: "Compare the fibrant slice for HTT Lemma 2.2.3.9",
-    1090: "Check source declarations with their dependencies",
 }
 
 
@@ -94,6 +92,8 @@ def stage_summary(number, body):
         noun = "migration steps"
     else:
         marks = []
+    if not marks and number in REFERENCE_ONLY:
+        return "Historical record"
     if not marks:
         raise ValueError(f"Review the changed checklist format on #{number}")
     return f"{len(marks) - marks.count(' ')}/{len(marks)} {noun} checked"
@@ -110,12 +110,14 @@ def collect(get=github, now=None):
     parents = {}
     children = {}
     for n in TRACKERS:
+        if n in REFERENCE_ONLY and (n not in issues or issues[n]["state"] != "open"):
+            continue
         if n not in issues:
             raise ValueError(f"Missing tracker #{n} in Hub data")
         parent = issues[n]
-        if parent["state"] != "open" or "kind:policy" not in labels(parent):
+        if n not in REFERENCE_ONLY and (parent["state"] != "open" or "kind:policy" not in labels(parent)):
             raise ValueError(f"Review the tracker configuration for #{n}")
-        body = parent["body"]
+        body = parent["body"] or ""
         parents[str(n)] = {"progress": stage_summary(n, body), **{s: [] for s in STATES}}
         checklist = re.findall(r"^[ \t]*- \[([ xX])\] #(\d+)\b", body, re.M)
         children[n] = {int(i) for _, i in checklist}
@@ -213,6 +215,8 @@ def render(data):
               "| --- | ---: | ---: | --- |"]
     details = []
     for n, name in TRACKERS.items():
+        if n in REFERENCE_ONLY:
+            continue
         group = data["projects"][str(n)]
         checked = re.search(r"\d+/\d+", group["progress"])[0]
         total = sum(len(group[state]) for state in STATES)
@@ -237,23 +241,11 @@ def render(data):
                 details.append(f"- {label} " + ", ".join(map(link, group[state])))
     lines += ["", "<details>", "<summary>Checklists and linked work units by project</summary>",
               *details, "", "[Full snapshot](issue-progress.json)", "", "</details>"]
-    if data.get("milestones"):
-        lines += ["", "<details>", "<summary>Archived C1 development milestones · historical grouping</summary>", "",
-                  "Historical grouping only. Use [current Track 05 goals](../blueprint/synthetic-proof-transfer.md) to determine eligibility. "
-                  "For paper scope, executable behavior, local proofs, general results, instances and "
-                  "independent comparison see the [evidence map](../blueprint/directed-type-theory/index.md).",
-                  "", "| Milestone | Ready | Claimed | In review | Blocked |",
-                  "| --- | --- | --- | --- | --- |"]
-        for number, name in enumerate(("Explicit kernel", "Certified checker", "Source and CLI",
-                                       "Model and comparisons", "Extraction", "Internal language"), 1):
-            key = f"M{number}"
-            row = data["milestones"].get(key, {})
-            cells = [" ".join(map(link, row.get(state, []))) or "–" for state in STATES]
-            lines.append(f"| {key} · {name} | " + " | ".join(cells) + " |")
-        lines += ["", "Only open work units with a milestone in the title are listed. "
-                  "An empty cell confers no mathematical credit. "
-                  "[Implementation order](../blueprint/directed-type-theory/implementation-roadmap.md)",
-                  "", "</details>"]
+    lines += ["", "<details>", "<summary>Former Track 05 projects · references only</summary>", "",
+              "These records do not assign work or measure progress. "
+              "See [Synthetic mathematics](../blueprint/synthetic-proof-transfer.md).", "",
+              *(f"- [{TRACKERS[n]} #{n}]({URL}/{n})" for n in sorted(REFERENCE_ONLY)),
+              "", "</details>"]
     lines += ["", "### Informal mathematical research", "",
               "Astra notes on open Lane C work units are proof advice. They confer no review verdict or formal credit.", ""]
     if data["astra"]:
