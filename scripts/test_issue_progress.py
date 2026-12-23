@@ -56,10 +56,11 @@ class QueueTest(unittest.TestCase):
         data = read([a, b, unit(1561, "blueprint")])
         self.assertEqual(data["milestones"], {"M1": {"ready": [1662]}, "M4": {"blocked": [1676]}})
         self.assertEqual(data["projects"]["1587"]["progress"], "1/2 areas checked")
-        details = "\n".join(queue.render(data)).split("C1 development milestones")[1].split("</details>")[0]
-        self.assertIn("M1 · Explicit kernel | " + queue.link(1662), details)
-        self.assertIn("– | – | – | " + queue.link(1676), details)
-        self.assertNotIn(queue.link(1561), details)
+        page = "\n".join(queue.render(data))
+        self.assertNotIn("M1 · Explicit kernel", page)
+        self.assertNotIn(queue.link(1662), page)
+        self.assertIn("references only", page)
+        self.assertEqual(queue.stage_summary(1090, ""), "Historical record")
 
     def test_dtt_units_and_area_evidence(self):
         guard = dict(unit(1604, "core"), body="Part of #1587 · #1589 · #530")
@@ -74,12 +75,12 @@ class QueueTest(unittest.TestCase):
         page = "\n".join(queue.render(snap))
         summary, details = page.split("### Long-term projects")[1].split("<details>", 1)
         rows = [row for row in summary.splitlines() if row.startswith("| [")]
-        self.assertEqual(len(rows), len(queue.TRACKERS))
+        self.assertEqual(len(rows), len(queue.TRACKERS.keys() - queue.REFERENCE_ONLY))
         for row in rows:
             self.assertLessEqual(len(re.sub(r"\]\([^)]+\)", "]", row)), 140)
         self.assertIn("| 0/1 | 20 |", summary)
-        self.assertIn("| 1/2 |", summary)
-        self.assertIn("0/1 child boxes checked", details)
+        self.assertNotIn("#1090", summary)
+        self.assertNotIn("child boxes checked", details)
         for n in range(2000, 2020):
             self.assertNotIn(queue.link(n), summary)
             self.assertIn(queue.link(n), details)
@@ -146,7 +147,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["530"]["ready"], [1100])
         self.assertEqual(snap["projects"]["31"]["ready"], [])
         self.assertEqual(snap["lanes"]["core"]["ready"], 3)
-        self.assertIn("Standalone mRsk compiler in Lean 4 #1090", "\n".join(queue.render(snap)))
+        self.assertIn("Standalone synthetic proof compiler #1090", "\n".join(queue.render(snap)))
 
     def test_language_design_appears_in_both_queues_while_parser_is_blocked(self):
         design = dict(unit(1100, "blueprint", "Binding"), body="Part of #1090 · #530")

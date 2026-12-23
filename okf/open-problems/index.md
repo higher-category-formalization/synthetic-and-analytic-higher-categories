@@ -12,9 +12,9 @@ updated: "2026-12-15"
 
 # Open Mathematical & Metatheoretic Problems (Path 2 & Beyond)
 
-Because `synthetic-and-analytic-higher-categories` adopts **Path 2 (direct CCTT / comprehension-category semantics for Rzk's restrictions and coercive subtyping)** alongside stratified universes and the triangulated / directed-univalence track, several genuine open mathematical and metatheoretic problems sit directly on the critical path.
+The questions below arise under specific choices of language and semantics. For example, direct CCTT semantics for Rzk restrictions and coercive subtyping is one possible interpretation. Identify the claim that requires a solution before scheduling work.
 
-Rather than hiding these behind silent axioms, we track them here as first-class OKF nodes linked directly to the [Bilingual Blueprint](../blueprint/index.md).
+Use the [Track 05 Blueprint](../blueprint/synthetic-proof-transfer.md) to determine scope. Record unresolved assumptions explicitly.
 
 ## Which claims depend on these problems?
 

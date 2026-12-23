@@ -39,10 +39,8 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
-| **Standalone mRsk compiler (Lean 4)** (#1090, #1587) | Machine-checked Lean kernel slices (#1662–#1670, #1733, #1737), C1v1 CLI (#1671), dependent display sharpening (#1746), dependent-sum projection replay (#1769) and literal based J replay for one directed root (#1777) | General dependent replacement and congruence (#1738); #1798 → #1799 |
-| **Source-to-model soundness & first transfers** (#530, #31) | Machine-checked Lean components include the ordinal Reedy hierarchy (#1262), bounded direct soundness (#1560) and C1 guards, substitution and moving union (#1672–#1674, #1731). End-to-end comparisons remain conditional. | #1732 → #1742 / #1743 → #703 → #707 (finality), then #706 (Yoneda). Direct classifier #1835 |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580) | Book ledger, {ledger} | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
-| **Directed type theory & transfer audits** (#1587, #1387) | Paper-only C1 specification frozen at `8c97f8ab`. Scoped Lean comparisons include native identity insertion (#1860) and prescribed-extension spaces (#1882, #1892, #1895); these do not establish the general theorem. | Independent Lane D audits of companion papers (#1834, #1883, #1884) → #1885, #1887–#1889 |"""
+| **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** (#580) | Book ledger, {ledger} | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |"""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
 
@@ -51,9 +49,9 @@ PAUSED_TRACKS = """\
 
 **Lane A · Synthetic Rzk** (`rzk-formalizations`, `rzk-shott`, #30) stays paused until a maintainer explicitly lifts or narrows the pause. Read-only audits (#1387) and minimal mRsk compiler examples remain in scope. Lean HTT (#580) continues.
 
-The [pause rationale]({issues}/1772#issuecomment-7748468982) prioritizes the stratified mRsk compiler (#1090), soundness (#530) and first transfers (#31) while source-fidelity gaps (#1387) are resolved. The [narrow pilot]({issues}/30#issuecomment-7747821431) for #1088 was retracted. It neither claims the issue nor restarts Lane A.
+See [current Track 05 goals](../blueprint/synthetic-proof-transfer.md) for scope. Earlier compatibility and implementation plans have expired. The [narrow pilot]({issues}/30#issuecomment-7747821431) for #1088 was retracted.
 
-**Paper-level dependencies** vary by result. The [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) draft at `e22dd61e` needs audit (#1834). Related work covers the erratum (#1833), non-tiny direct classifier (#1835), cubical `rar` comparison (#709) and post-C1 powered locks (#1836). These carry no Lean completion credit and impose no blanket prerequisite for restarting Lane A.
+**Paper-level dependencies** vary by result. The [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) draft at `e22dd61e` needs audit (#1834). Related work covers the erratum (#1833), non-tiny direct classifier (#1835), cubical `rar` comparison (#709) and archived powered locks (#1836). These carry no Lean completion credit and impose no blanket prerequisite for restarting Lane A.
 
 **Track 04 · Higher Algebra** (#29) [remains paused]({issues}/29#issuecomment-7624932011). The staged paper gateways (#1885 / #1886 and #1890) do not resume implementation."""
 
@@ -65,7 +63,7 @@ These drafts are paper-only. Lean verification of their full claims remains open
 | Draft | Revision | Specification | Tracker, audit and follow-ups |
 | --- | --- | --- | --- |
 | [Phase III C1]({dtt}/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3) | `d63a8df` | `8c97f8ab716bc372` | #1587 |
-| [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) | `e22dd61` | `23b28d8e6b81d5cc` | Audit #1834 → #1833, #1835, #709, #1836 |
+| [`okf/tiny/`]({dtt}/e22dd61e353e0c310446fd8277062d045efa0914/okf/tiny) | `e22dd61` | `23b28d8e6b81d5cc` | Audit #1834 → #1833, #1835, #709 |
 | [`okf/algorithms/`]({dtt}/e29d3a2445c8544dc0c0e83cde4cfe0422611ade/okf/algorithms) | `e29d3a2` | `6b5ad07df004fc34` | Audit #1883 → #1740, #1741, #1751 |
 | [`okf/transfer/`]({dtt}/7a0ae24627fe0f15a52fc45ab6db8d088fce571f/okf/transfer) | `7a0ae24` | `416eeb2270439cfe` | Audit #1883 → #1885, #1887, #1886, #1752, #1387 |
 | [`okf/cat-universe/`]({dtt}/1aad1b5e5a3e143eae257990fb7673c70acecc49/okf/cat-universe) | `1aad1b5` | `d0a4379b7c9c3d7f` | Audit #1884 → #1888, #1889, #1890 (paused under #29) |"""

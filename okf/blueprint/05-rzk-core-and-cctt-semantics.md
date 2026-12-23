@@ -3,7 +3,6 @@ type: blueprint-topic
 title: 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
 description: Capstone summary and model/hypothesis map for the standalone Lean 4 mRsk compiler, Mathlib-free RzkCore verifier, Path 2 / Phase III directed semantics, bisimplicial model, and synthetic-to-analytic theorem transport.
 track: metatheory-bridge
-status: in-progress
 tags:
   - rzk-core
   - cctt
@@ -28,7 +27,10 @@ lean_refs:
   - external/rzk-lean-core/Semantics/FinalitySection.lean::run_section
   - external/rzk-lean-core/Bridge/RzkBridge/OrdinalHierarchy.lean::standard
   - external/rzk-lean-core/Bridge/RzkBridge/SectionAdjunction.lean::sectionEquiv
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](synthetic-proof-transfer.md).
 
 # 05. Stratified Rzk Core, Path 2 CCTT Semantics & Transport Bridge
 

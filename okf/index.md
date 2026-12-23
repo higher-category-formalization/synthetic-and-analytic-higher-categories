@@ -14,19 +14,34 @@ updated: "2026-12-15"
 
 # `synthetic-and-analytic-higher-categories` — OKF Knowledge Hub
 
-This repository is a **pure OKF + integration hub (Option A)** for a multi-repository GitHub Organization aiming to formalize large-scale higher mathematics—**Higher Topos Theory (HTT)**, **Higher Algebra (HA)**, and their foundations—across both **synthetic** (mRsk and the existing Rzk / sHoTT libraries) and **analytic** (Lean 4 / Mathlib) formalizations, connected by a **stratified Rzk Core verifier and Path 2 (CCTT) direct semantics**. Track 05 also aims to deliver a [standalone mRsk compiler in Lean 4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) with a proof of soundness for accepted source declarations.
+This Hub coordinates synthetic and analytic formalization of higher mathematics, including [proof transfer](blueprint/synthetic-proof-transfer.md).
 
 ## Core Architectural Principle
 
 **Separate the mathematical map (`okf/`) from code ownership and build units (`external/*` submodules).**
 
-- `okf/` is organized by **mathematical structure** (Foundations & Models → Basic $(\infty,1)$-Categories → Fibrations & Straightening → Presentability & HTT → Higher Algebra → Rzk Core & CCTT Semantics), NOT by the directory layout of any individual seed repo.
+- `okf/` is organized by **mathematical structure** (Foundations & Models → Basic $(\infty,1)$-Categories → Fibrations & Straightening → Presentability & HTT → Higher Algebra → Synthetic mathematics), NOT by the directory layout of any individual seed repo.
 - Every code repository (Synthetic Rzk, Analytic Lean, Rzk Core / CCTT Semantics) lives as an **independent Org repository** with its own CI, permissions, build graph, and Palomar submission unit, mounted here under `external/` as a Git submodule.
 - `.rzk.md` proof files and `.lean` source files stay strictly outside `okf/`.
 
+## Document status
+
+Use the YAML frontmatter field `status` for the authority of a document. Topic tags describe subject matter. Status makes no assertion about mathematical correctness.
+
+| Value | Use |
+|---|---|
+| `active` | Current guidance within the stated scope. |
+| `archive-reference` | Retained evidence, examples or historical specifications available for reuse. |
+| `obsolete` | A retired plan or requirement with no continuing force. |
+| `superseded` | Replaced guidance. Link the successor prominently in the body. |
+
+Only current guidance establishes requirements. Historical instructions, including imperatives inside archived pages, create no assignments, compatibility commitments or dependencies. Follow a successor before using replaced material. Cite the source and check applicability when reusing results.
+
+When retiring a page, update its status, add a visible notice and correct inbound planning links, Issues and generated priorities. Split current guidance from historical material on mixed pages. Existing workflow values such as `open` and `in-progress` retain their local meaning. Neither a missing field nor a workflow label overrides current project goals.
+
 ## Entry Points
 
-- [Directed type theory formalization](blueprint/directed-type-theory/index.md) — [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/index.md), six areas and the [C1 implementation order](blueprint/directed-type-theory/implementation-roadmap.md).
+- [Current Track 05 goals](blueprint/synthetic-proof-transfer.md) · [Archived paper coverage](blueprint/directed-type-theory/index.md)
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.

@@ -3,7 +3,10 @@ type: blueprint
 title: "Directed type theory formalization"
 description: "Six formalization areas, their evidence and the C1 development order."
 updated: "2026-12-17"
+status: archive-reference
 ---
+
+> **Archived reference.** Historical instructions and priorities have expired. See [current Track 05 goals](../synthetic-proof-transfer.md).
 
 # Directed type theory formalization
 
