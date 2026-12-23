@@ -207,12 +207,12 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 23, 2026, 08:32 JST*
+*Updated Dec 23, 2026, 09:30 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | Reorganized contributor and agent entry points, [added search-first prerequisite guidance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3514), [excluded refuted HTT claims from ordinary proof work](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3623), and refreshed formalization work queues. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared formalization | [Mounted 19 reviewed Book PRs in Batch 9](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3680), reaching 1,059/1,730 covered (1,000 proved, 59 reused; 43 refuted). Added a separate [abelian-group projectivity and simplicial realization test](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482), awaiting review. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| Hub integration and automation | Reorganized contributor and agent entry points, [added search-first prerequisite guidance](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3514), excluded refuted HTT claims from ordinary proof work, and [linked the ongoing maintainer notes thread](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3712). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| HTT Book and Shared formalization | [Mounted 10 reviewed Book PRs in Batch 10](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3713), reaching 1,072/1,730 covered (1,013 proved, 59 reused; 42 refuted). Added a separate [abelian-group projectivity and simplicial realization test](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482), awaiting review. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
 <!-- member-activity:end -->
 
 </details>
