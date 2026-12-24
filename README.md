@@ -196,15 +196,17 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 18:26 JST*
+*Updated Dec 24, 2026, 19:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | HTT Book formalization | [Covering, small and large inductive dimensions](https://github.com/higher-category-formalization/higher-topos-theory/pull/1531): draft comparison for separable metrizable spaces. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
-| HTT Book / statement fidelity | [Read-only ledger and source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900): stricter ledger schema and multiline Lean selector checks. | [Keima](https://github.com/Yonoha) |
-| HTT Book / CI and cache | [Verifiable Book build-cache pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1904): provenance and cache preparation checks; publication disabled pending review. | [Keima](https://github.com/Yonoha) |
-| HTT Book / Lane E integration | [Batch preflight and final integrated-revision comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1902): read-only review-head and ledger-delta checks. | [Keima](https://github.com/Yonoha) |
+| HTT Book / statement fidelity | [Source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900) and [ledger handoff diagnostics](https://github.com/higher-category-formalization/higher-topos-theory/pull/1903): stricter schema and time-sensitive partial-result notes. | [Keima](https://github.com/Yonoha) |
+| HTT Book / CI and cache | [Verifiable Book build-cache pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1904): compiler outputs, hashes and provenance checks; publication disabled pending review. | [Keima](https://github.com/Yonoha) |
+| HTT Book / Lane E integration | [Batch preflight and final integrated-revision comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1902) and [review-to-handoff guide](https://github.com/higher-category-formalization/higher-topos-theory/pull/1908): advisory checks and exact-review boundaries. | [Keima](https://github.com/Yonoha) |
+| HTT Book / maintenance | [Read-only module and import comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1906): repeated-import candidates and long-file navigation. | [Keima](https://github.com/Yonoha) |
+| HTT Reader / evidence | [Three guided results and evidence records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4104): source comparisons, open conditions and machine, independent and human checks. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
