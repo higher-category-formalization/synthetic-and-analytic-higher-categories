@@ -14,11 +14,10 @@ updated: "2026-12-24"
 Only an authorized maintainer holds the Hub-wide serial reservation. Search live Issues and PRs including older reservations. Record owner, session, scope, branch, expiry in UTC and frozen manifest. Recheck for conflicts. Stop on a competing reservation or moved base.
 
 1. Verify the reviewed heads, ancestry, exclusions, resolution diffs and acceptance mapping. Require independent review of material edits and all applicable [gates](../policies/verification-gates.md). Preserve both source and local judgments. Apply the additional core reviews.
-2. For HTT run the warning-fatal default build, standalone axiom audit, required ledger, source and public import checks at the exact final candidate. Capture [build evidence](builds.md) before cleanup. Do not rerun a completed identical trusted integration job solely for distribution.
+2. For HTT prepare the [committed root](../policies/verification-gates.md#book-builds) from the frozen inputs and record its final SHA on the lead Issue. Reuse a matching trusted result or request the [final build](builds.md#from-request-to-result) once by that SHA. Verify the warning-fatal default build, standalone axiom audit, ledger, source and public import checks on that candidate. Capture [build evidence](builds.md) before cleanup. Do not rerun a completed identical trusted integration job solely for distribution.
 3. Merge through the child PR. Check that the merge tree equals the verified tree. On mismatch block promotion and return for verification. Preserve the verified outputs independently of worktree lifetime.
 4. Follow [serial Hub steps](#serial-hub-steps) starting with the handoff check. Start on fresh Hub main, advance only verified pins, regenerate inventory and progress as applicable, validate OKF, merge through a Hub PR and read back the remote pin.
-5. Queue publication asynchronously. Reconcile each included Issue and direct dependents against the mounted scope. Keep partial results open. Record pending tasks and release the reservation. A failed upload is a publication incident. Retry it without repeating the merge.
-
+5. Link the [Book release](builds.md#publication) if already available or hand off publication asynchronously. Record the actual Hub pin independently. Reconcile each included Issue and direct dependents against the mounted scope. Keep partial results open. Record pending tasks and release the reservation. A failed upload is a publication incident. Retry it without repeating the merge.
 
 ## Book candidate check
 

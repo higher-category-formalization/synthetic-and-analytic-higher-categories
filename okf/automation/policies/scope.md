@@ -48,9 +48,4 @@ Apply the rules for the selected task. A launch prompt defines the assignment, t
    - Do **not** hand-transcribe every file or helper lemma into `okf/blueprint/*.md` or `okf/log.md`. Hand-maintained Blueprint files track only **capstone theorems, milestones, and Model/Hypotheses correspondence tables**.
    - Exhaustive per-file/per-declaration indexing is generated mechanically into `okf/generated/inventory.json` via `python scripts/sync_inventory.py` (run by Integration on submodule sync).
 
-## 3. Required Verification Before Finishing a Task
-
-```sh
-python scripts/sync_inventory.py
-python scripts/check_okf.py
-```
+Before handoff apply the [verification gates](verification-gates.md) for the repositories changed.

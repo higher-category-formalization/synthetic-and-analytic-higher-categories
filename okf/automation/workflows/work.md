@@ -25,6 +25,8 @@ For full texts and missing editions, agents with access may use the [private res
 
 Use the [candidate checks](staging.md#provider-checks) for a local preflight. The snapshot is manually assembled. It cannot establish mathematical equivalence, GitHub ownership or approval.
 
+For HTT use [Book checks](../policies/verification-gates.md#book-builds) and the [shared build thread](builds.md#one-shared-book-thread). Keep edits, review and acceptance on the work unit. Link its PR and the latest applicable result. A failed check is an attempt on the same outcome.
+
 ## Worker preflight
 
 For HTT, especially Chapter 7, search before proving any nontrivial prerequisite. Start with the named downstream consumer and the exact source statement. Check the pinned Book, Shared library and Mathlib (by statement/type as well as name), then the generated inventory, open and closed Issues/PRs and okf/references/lean-infty-prior-art.md. Prefer an existing public declaration via a normal import at the target lock. For a near match, compare models, universes, hypotheses, conclusion and the original maps; implement only the missing comparison or adapter if it is in scope. Record one line per nontrivial premise: consumer | declaration/module@commit (or first missing statement) | reuse / adapt / missing. Audit external ports under verification-gates.md, including licenses/attribution, exact statements, pinned build and axioms. An index entry, an unmerged PR, a stub, or a result in a different model is not a verified prerequisite. Do not add dependencies, move pins, bypass the HTT freeze, or resume HA. If the first missing lemma belongs to another unit, use the existing handoff/blocked workflow rather than duplicating the work.

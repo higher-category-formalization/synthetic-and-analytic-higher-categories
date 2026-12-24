@@ -22,7 +22,7 @@ Start with [AGENTS.md](../../AGENTS.md), the current goals and the matching [pol
 | Merge and mount §5 | [Integration](prompts/integration.txt) · [procedure](workflows/integration.md) · [reconciliation](workflows/integration.md#reconciling-open-work-units) | Verify the tree and remote pin before closing any unit. |
 | Human request §6 | [Intake](prompts/intake.txt) · [procedure](workflows/issue-planning.md) | Reuse an Issue or propose one bounded outcome. |
 | Literature §7 | [On-demand discovery](prompts/literature.txt) · [procedure](workflows/issue-planning.md) | Propose a new research direction without starting it. |
-| Recover or publish | [Builds](workflows/builds.md) | One incident or verified artifact per input set. |
+| Request a Book build or publish | [Shared thread](workflows/builds.md#one-shared-book-thread) · [results](workflows/builds.md#from-request-to-result) | One request per revision, one incident per cause. Link results back to the owning Issue. |
 | Revisit mathematics | [Evidence](policies/evidence.md) | Preserve dated findings and trace affected consumers. |
 
 The numbers map the earlier catalog to its current owners. The old §5 handoff now has two separate assignments. For specialist planning use [issue planning](workflows/issue-planning.md).

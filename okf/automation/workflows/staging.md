@@ -23,7 +23,7 @@ Use an existing lead Issue for one coherent outcome and its necessary providers.
 
 Before restacking, check the [Book handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737) and the current reservation. For each PR record the exact base, ordered parents, current head, independently reviewed SHA, report URL and both judgments. A pushed head needs a recheck. Hold descendants whose parents moved until their evidence matches. Keep deliberate exclusions distinct from failed checks.
 
-Use the [Book candidate check](integration.md#book-candidate-check) on the proposed tree. Staging supplies the manifest. The Integration maintainer owns the single notice and updates it when inputs change.
+Use the [Book candidate check](integration.md#book-candidate-check) on the proposed tree. Staging supplies the manifest. The Integration maintainer owns the single notice and updates it when inputs change. Freeze the reviewed input list first. Hand existing [build results](builds.md#from-request-to-result) to Integration for the combined candidate. Do not request a separate full run per parent.
 
 ## Optional HTT reports
 
@@ -46,11 +46,11 @@ Base SHA / repository / superseded candidate
 Included Issue → parent PRs → current head → reviewed SHA and report → provides → requires
 Deferred Issue → reason → owner → next check
 Exclusions / resolution diffs / reviewers
-Frozen commit / tree / toolchain / lock digest / platform
-Verification targets / job links / incident links / final verdict
+Frozen inputs / candidate tree / toolchain / lock digest / platform
+Final integration SHA after root generation / tree
+Book build request and result permalinks / tested SHA / root / targets / audit / first failure / verdict
 Child merge / Hub merge / mounted pin / artifact receipt
 ```
-
 
 ## Provider checks
 

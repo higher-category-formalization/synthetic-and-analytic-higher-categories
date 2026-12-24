@@ -32,9 +32,15 @@ rzk typecheck
 
 For Book work follow the [Book checks](../../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
 
-```sh
-lake build
-```
+For Shared run `lake build` on its own lock.
+
+### Book builds
+
+Follow the selected Book revision. With [generated roots](https://github.com/higher-category-formalization/higher-topos-theory/pull/1894), Workers run `python3 tools/generate_root.py --write` in a clean disposable checkout and leave the generated root out of their commits. Add new root tests under `tests/PublicAPI/<Chapter>/<Module>.lean`, importing only `HigherToposTheory`. Keep the legacy aggregate unchanged. Integration regenerates and commits the combined root before freezing the final verification SHA. Run `python3 tools/generate_root.py --check` on that commit. Older revisions without the generator retain their own root procedure.
+
+For the required Book checks run `lake --wfail build` and `lake env lean tests/AxiomAudit.lean`. Report each result separately. Neither Python CI nor a targeted check replaces these gates. Link the [build result](../workflows/builds.md#from-request-to-result) rather than repeating an equivalent run.
+
+### Common Lean checks
 
 - Exit code `0` with **zero errors and zero warnings** on modified modules.
 - **Zero `sorry`**, **zero `admit`**, **zero custom `axiom`**.
@@ -60,17 +66,9 @@ For Bridge changes build both the root and downstream Bridge package with their 
 
 ## Blueprint and Integration — OKF Hub (`synthetic-and-analytic-higher-categories`)
 
-```sh
-python scripts/check_okf.py
-```
+With all Hub pins mounted, run `python scripts/sync_inventory.py` and `python scripts/check_okf.py`. Both must exit 0. Inspect the generated diff.
 
-- Exit code `0`.
-- Verifies:
-  1. Strict OKF separation (no `.rzk.md` or `.lean` files inside `okf/`).
-  2. Required YAML frontmatter (`type`, `title`, `description`) on all OKF documents.
-  3. All relative Markdown links inside `okf/` resolve.
-  4. All `rzk_refs` and `lean_refs` exist in the mounted `external/` submodules.
-  5. Zero `sorry` and zero custom `axiom` across all mounted `external/lean-*` and `external/rzk-lean-*` files.
+The [OKF checker](../../../scripts/check_okf.py) verifies source separation, required frontmatter (type, title, description), relative links, mounted Lean and Rzk declarations and the ban on `sorry` and custom `axiom` in mounted Lean sources.
 
 ## External Prior-Art Reuse Checklist
 

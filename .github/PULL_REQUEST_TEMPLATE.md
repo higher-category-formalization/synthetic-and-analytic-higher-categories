@@ -9,7 +9,7 @@
 - **Provides** — stable source IDs and public declarations
 - **Requires** — provider Issues, exact PR heads or mounted revisions
 - **Replaces / overlaps** — previous heads, competing work and resolution
-- **Verification** — tree, lock, targets, result and log link
+- **Verification** — tested SHA, targets, result and log or shared build comment link. For HTT distinguish generated or committed root, build and audit
 - **Issue group** — candidate or deferred reason
 
 ## Declarations Added / Updated

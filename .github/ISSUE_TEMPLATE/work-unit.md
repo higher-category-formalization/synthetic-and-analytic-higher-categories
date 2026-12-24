@@ -22,6 +22,9 @@ Link the pinned declarations and Issues and the step each supplies. Name the fir
 ## Consumers
 Which downstream proof becomes possible?
 
+## HTT build handoff (when applicable)
+Add the Book SHA and a local check summary or link to the [shared build thread](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/builds.md#one-shared-book-thread) result when available. For grouped work link the lead Issue. Keep this Issue for the outcome, including retries and corrections.
+
 ## Acceptance
 Require checks and independent judgments on local correctness and source applicability. State integration evidence and remaining scope.
 For Lane C identify trusted contracts and follow [review §4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/adversarial-review.md#4-lane-c-repository-review).
