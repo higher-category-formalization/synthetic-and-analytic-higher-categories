@@ -9,6 +9,7 @@ updated: "2026-12-23"
 
 # Change Log
 
+- 2026-12-24 - Mounted [Book #1877](https://github.com/higher-category-formalization/higher-topos-theory/pull/1877) at 93779082 for #2737 batch 11. HTT reached 1,153 proved and 59 reused, covering 1,212 of 1,730 items (70.1%), with 47 refuted (all 42 prior preserved).
 - 2026-12-23 - Mounted [Book #1512](https://github.com/higher-category-formalization/higher-topos-theory/pull/1512) at d785e711 for #2737 batch 10. HTT reached 1,013 proved and 59 reused, covering 1,072 of 1,730 items (62.0%).
 - 2026-12-22 - Mounted [Book #1481](https://github.com/higher-category-formalization/higher-topos-theory/pull/1481) at 992dae38 for #2737 batch 9. HTT reached 1,000 proved and 59 reused, covering 1,059 of 1,730 items (61.2%).
 - 2026-12-22 - Mounted [Book #1474](https://github.com/higher-category-formalization/higher-topos-theory/pull/1474) at ea16bd47 for #2737 batch 8. The 51 reviewed PRs brought HTT coverage past 1,000 to 1,027 of 1,730 items (968 proved and 59 reused, 59.4%).
