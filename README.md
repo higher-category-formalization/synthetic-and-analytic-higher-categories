@@ -161,7 +161,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 25, 2026, 01:34 JST*
+*Updated Dec 25, 2026, 02:32 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -169,7 +169,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 | HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
 | HTT Book / statement fidelity | [Source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900) and [ledger handoff diagnostics](https://github.com/higher-category-formalization/higher-topos-theory/pull/1903): stricter schema and time-sensitive partial-result notes. | [Keima](https://github.com/Yonoha) |
 | HTT Book / CI and cache | [Verifiable build-cache pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1904) and [merged cache-restore guards](https://github.com/higher-category-formalization/higher-topos-theory/pull/1942): digest/provenance, disk space and concurrent restore checks. | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
-| HTT Book / integration | Batch 11 and subsequent [five-PR mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4122) and [Appendix A.3.3.8 mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4123) (1,220/1,730, 70.5% strict ledger coverage); batch preflight and review handoff guidance. | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
+| HTT Book / integration | Batch 11, [five-PR mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4122), Appendix A.3.3.8 and [truncation-functor uniqueness mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4124) (1,221/1,730, 70.6% strict ledger coverage); batch preflight and review handoff guidance. | [Ryoji](https://github.com/kotonagusi), [Keima](https://github.com/Yonoha) |
 | HTT Book / maintenance | [Read-only module and import comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1906): repeated-import candidates and long-file navigation. | [Keima](https://github.com/Yonoha) |
 | HTT Reader / evidence | [Three guided results and evidence records](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4104): source comparisons, open conditions and machine, independent and human checks. | [Keima](https://github.com/Yonoha) |
 | Project workflow | [Merged Issue-centered workflow](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4120): separate staging and integration, task-specific instructions and shared build coordination. | [Ryoji](https://github.com/kotonagusi) |
