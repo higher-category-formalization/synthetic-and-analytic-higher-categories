@@ -1,7 +1,7 @@
 ---
 type: reference
-title: Copy-Paste LLM Prompts (Issue Worker, Reviewer, Integrator, Intake & Scout)
-description: Canonical English prompt templates for launching autonomous Orchestrator, lane worker, adversarial reviewer, serial Integrator, human-to-issue intake, and literature-scout agents across higher-category-formalization.
+title: Copy-Paste LLM Prompts (Issue Worker, Reviewer, Staging, Integration, Intake & Scout)
+description: Canonical English prompt templates for launching autonomous Orchestrator, lane worker, adversarial reviewer, Staging and Integration, human-to-issue intake, and literature-scout agents across higher-category-formalization.
 status: active
 tags:
   - automation
@@ -36,7 +36,7 @@ Use this launcher for any production lane. Optionally supply a Hub issue number 
 Before claiming or resuming each HTT Book item, apply okf/automation/issue-planning.md#htt-book-eligibility. Check every row in a batch and skip refuted claims for ordinary proof work.
 Post significant progress, milestones, breakthroughs or urgent soundness findings once in English to https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1772. Include impact, verification status and evidence links. Skip routine updates and duplicates.
 For directed type theory identify the mathematical question and relevant premises before claiming. Apply okf/index.md#document-status and okf/blueprint/synthetic-proof-transfer.md. Ignore retired acceptance criteria even on ready units. Work on reusable Lean proofs and actual executable operations. Advance independent model and analytic results in parallel. Extend legacy code only for a consumer, defect or required check. Separate paper results, executable behavior, local proof, general theorem, concrete instance and application comparison. Escalate a disputed premise before relying on it. Follow okf/automation/issue-planning.md (Directed type theory revisions).
-Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. When checking sources, follow the research vault guidance in AGENTS.md if you have access. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Lane E and planning. For Track 05 select work by mathematical purpose. Explain the link between code and proof when claiming executable behavior. For every mathematical target compare the source binders and conclusion before coding. Trace the first missing premise and its consumers. Request an early independent check before downstream work relies on a new rule or shared definition. Follow the issue through verification and independent review. Hand merged results to E. Report the evidence and next unlocked step.
+Read AGENTS.md and okf/automation/index.md. Follow parallel-workflow.md for one Hub issue. When checking sources, follow the research vault guidance in AGENTS.md if you have access. Check contributor requests, latest handoffs, pauses, actual prerequisites and competing work. Claim an eligible ready work unit in scope. If none qualifies, report pending handoffs or the missing premise. End a single-task run there. In continuous mode return to assignment selection, including review, Integration and planning. For Track 05 select work by mathematical purpose. Explain the link between code and proof when claiming executable behavior. For every mathematical target compare the source binders and conclusion before coding. Trace the first missing premise and its consumers. Request an early independent check before downstream work relies on a new rule or shared definition. Follow the issue through verification and independent review. Hand reviewed heads to Staging. Report the evidence and next unlocked step.
 For HTT, especially Chapter 7, search before proving any nontrivial prerequisite. Start with the named downstream consumer and the exact source statement. Check the pinned Book, Shared library and Mathlib (by statement/type as well as name), then the generated inventory, open and closed Issues/PRs and okf/references/lean-infty-prior-art.md. Prefer an existing public declaration via a normal import at the target lock. For a near match, compare models, universes, hypotheses, conclusion and the original maps; implement only the missing comparison or adapter if it is in scope. Record one line per nontrivial premise: consumer | declaration/module@commit (or first missing statement) | reuse / adapt / missing. Audit external ports under verification-gates.md, including licenses/attribution, exact statements, pinned build and axioms. An index entry, an unmerged PR, a stub, or a result in a different model is not a verified prerequisite. Do not add dependencies, move pins, bypass the HTT freeze, or resume HA. If the first missing lemma belongs to another unit, use the existing handoff/blocked workflow rather than duplicating the work.
 
 For premises the source assumes, read partial proofs and ledger notes first. Use the relevant row of okf/references/lean-prerequisites.md for remaining gaps. Compare adaptation cost with a bounded local proof. If a separate theory is needed, record the smallest missing statement and its consumer in the same decision line and hand off that gap. Keep concrete proofs in their model and preserve the analytic maps and hypotheses for later mRsk comparison. Do not claim transport from Lean export or an unrelated model theorem.
@@ -57,11 +57,15 @@ Read okf/automation/adversarial-review.md and okf/automation/verification-gates.
 
 ---
 
-## 5. Lane E Integrator (Serial Hub Sync)
+## 5. Staging
+
+Follow [Staging](staging.md). Resolve duplicate providers and superseded heads before requesting a build. Return one frozen manifest and the deferred list. Do not merge.
+
+## 5b. Integration
 
 ```text
 For DTT revisions trace affected consumers, preserve historical evidence and update current coverage only after revalidation. Follow okf/automation/issue-planning.md (Directed type theory revisions).
-Read AGENTS.md and follow okf/automation/parallel-workflow.md §4. Acquire the Hub-wide serial integration role for eligible handoffs. Check independent reviews, including Lane C §4 reports. Match the source judgment to the exact scope before counting a result or closing an Issue. Start from latest Hub main, integrate reviewed merges or Blueprint decisions, refresh inventory, verify OKF and merge through a Hub PR. Reconcile completed work units, reassess direct dependents and release the lease. Return to assignment selection in continuous mode.
+Read AGENTS.md and follow okf/automation/parallel-workflow.md §4. Only an authorized maintainer may acquire the Hub-wide serial integration role for eligible handoffs. Check independent reviews, including Lane C §4 reports. Match the source judgment to the exact scope before counting a result or closing an Issue. Start from latest Hub main, integrate reviewed merges or Blueprint decisions, refresh inventory, verify OKF and merge through a Hub PR. Reconcile completed work units, reassess direct dependents and release the lease. Return to assignment selection in continuous mode.
 ```
 
 ---
@@ -103,7 +107,7 @@ Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md
 
 For each unfinished milestone in scope, identify the next mathematical result, its consumer and the exact missing premise. Reconcile parent checklists with open and closed Issues, open PRs and pinned declarations. Report stale entries with evidence. Follow links across historical track labels and reuse shared work across trackers.
 
-Where an active milestone has an executable next step but no matching work, open a non-overlapping unit with verified prerequisites on the target base. Use Lane D for a bounded source or model question, A (Rzk), B (analytic Lean) or C (core and semantics) for formalization and E for serial integration. Report the evidence, Issues created or reused, and remaining blockers. Zero new Issues is valid.
+Where an active milestone has an executable next step but no matching work, open a non-overlapping unit with verified prerequisites on the target base. Use Lane D for a bounded source or model question, A (Rzk), B (analytic Lean) or C (core and semantics) for formalization and Integration for serial integration. Report the evidence, Issues created or reused, and remaining blockers. Zero new Issues is valid.
 
 For Track 05 read the current Blueprint. Do not refill historical queues or derive implementation tasks from missing checklist entries.
 

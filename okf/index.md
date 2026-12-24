@@ -12,6 +12,8 @@ tags:
 updated: "2026-12-15"
 ---
 
+Agents should start with the [task directory](automation/index.md). Read only the linked procedure and the evidence for your current scope.
+
 # `synthetic-and-analytic-higher-categories` — OKF Knowledge Hub
 
 This Hub coordinates synthetic and analytic formalization of higher mathematics, including [proof transfer](blueprint/synthetic-proof-transfer.md).

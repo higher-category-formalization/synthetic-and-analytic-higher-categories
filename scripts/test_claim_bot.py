@@ -31,6 +31,13 @@ def make_comment(body, login="ochachacha", assoc="NONE", user_type="User"):
 
 
 class ClaimBotTest(unittest.TestCase):
+    def test_release_roles_are_not_worker_claims(self):
+        for role in ("lane:integrator", "role:staging", "role:integration"):
+            issue = make_issue(["kind:work-unit", "status:ready", role])
+            result = bot.decide_action(issue, make_comment("/claim"), [], now=NOW)
+            self.assertEqual(result["action"], "reply")
+            self.assertIn("batch record", result["reply"])
+
     def test_claim_ready_work_unit(self):
         issue = make_issue(["kind:work-unit", "lane:lean", "status:ready"])
         res = bot.decide_action(issue, make_comment("/claim\nLease 4h"), [], now=NOW)

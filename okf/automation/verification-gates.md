@@ -58,7 +58,7 @@ Use the [deferred cases](https://github.com/higher-category-formalization/synthe
 
 For Bridge changes build both the root and downstream Bridge package with their respective locks.
 
-## Lanes D & E — OKF Hub (`synthetic-and-analytic-higher-categories`)
+## Blueprint and Integration — OKF Hub (`synthetic-and-analytic-higher-categories`)
 
 ```sh
 python scripts/check_okf.py

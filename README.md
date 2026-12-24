@@ -28,7 +28,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 - **Mathematical assumptions** — Prioritize proving or refuting assumptions that could invalidate a line of work. Track the first unresolved step in an Issue and continue independent work in parallel.
 - **All lanes** — Check PRs, handoffs and expired claims. Prioritize independent reviews blocking merges and fix recurring build, CI or API failures.
-- **Lane E** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
+- **Staging and Integration** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
 - **Book formalization** — Trace blocked theorems to their first missing lemma. Keep independent proofs available in active chapters.
 
 ### Temporary directives
@@ -107,7 +107,7 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 
 ## Mathematical Blueprint
 
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Lanes A–E](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
+[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
 
 - [00 · Foundations and models](okf/blueprint/00-foundations-and-models.md)
 - [01 · Basics of ∞-categories](okf/blueprint/01-infty-categories-basics.md)
