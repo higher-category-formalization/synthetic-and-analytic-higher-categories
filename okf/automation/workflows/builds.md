@@ -17,12 +17,12 @@ Use [Hub #4117 · HTT Build Requests & Cache Distribution](https://github.com/hi
 - `/build htt <full-sha>` uses a lowercase 40-digit Book SHA. Only the current main SHA is eligible for automatic execution.
 - `/build htt pr <number>` records a request for maintainer triage. PR code and other revisions stay out of the persistent builder.
 
-The timer is active. Results are local to Hetzner. Public replies and cache publication are manual. A request never substitutes for a successful result.
+The timer stages passing Book builds on Hetzner. With R2 credentials configured, a separate publisher verifies the public archive before updating the commit manifest and latest.json for the toolchain and the Book. Check the publication receipt separately from the build result. With the GitHub App installed, the bot edits one status comment and a reply per request on #4117. It reports cache availability separately from check results. A request never substitutes for a successful result.
 
 ## From request to result
 
 1. Workers check existing results and run narrow targets locally. Use the thread for a missing check. Staging groups related PRs under the [lead Issue](staging.md#issue-group-record) and hands one frozen manifest to Integration. Integration requests one final build by full SHA. A request grants no claim, review or merge permission.
-2. Resolve main or a PR to a full SHA before running. Record it beside the request permalink. Join identical pending jobs, replace queued obsolete heads and preserve completed reports at their original SHA. The systemd timer polls every 15 minutes. One job runs at a time. Requests for the same main SHA can reuse a successful result less than 12 hours old. Check held candidates manually. Never execute comment text. Accept only the listed forms and verified Book objects. Keep untrusted PRs out of the persistent builder until an isolated runner is available.
+2. Resolve main or a PR to a full SHA before running. Record it beside the request permalink. Join identical pending jobs, replace queued obsolete heads and preserve completed reports at their original SHA. The systemd timer polls every 15 minutes. One job runs at a time. General requests join the next scheduled slot. Only a fresh, unedited comment from the configured numeric owner ID can trigger an extra main check. The owner can reuse a successful result less than 12 hours old or use `/build htt main --force` to rerun incremental checks. Check held candidates manually. Never execute comment text. Accept only the listed forms and verified Book objects. Keep untrusted PRs out of the persistent builder until an isolated runner is available.
 3. Maintainers report on the same thread and link the result from the work unit or manifest. Reuse a local or remote result only for the checks it actually covered. Distinguish local reports, independent review, final verification and publication. A moved head needs a recheck. Keep detailed environment, root digest, lock, options, owner, attempts and logs with the job rather than copying them across Issues.
 
 ```text
@@ -48,7 +48,7 @@ Follow the [Book gates](../policies/verification-gates.md#book-builds) on the se
 
 Group downstream failures under the first failing input, target and diagnostic. Append attempts and logs to that incident. On repeated failure stop automatic retries. Do not open one Issue per downstream error.
 
-The `hcfp-book.timer` service schedule covers 00:00 and 12:00 UTC (09:00 and 21:00 JST). Each new 12-hour slot runs the root check, build and audit even with no new comments or changes. Missed slots coalesce on restart. A polling error does not suppress a scheduled build. Check `/srv/hcfp/queue/state.json`, `result-*.json`, `reuse-*.json` and `hold-*.json` for results, reused requests and triage. A failed check needs investigation before retry.
+The `hcfp-book.timer` service schedule covers 00:00 and 12:00 UTC (09:00 and 21:00 JST). Each new 12-hour slot runs the root check, build and audit even with no new comments or changes. Missed slots coalesce on restart. A polling error does not suppress a scheduled build. Check `/srv/hcfp/queue/state.json`, `result-*.json` and `/var/lib/hcfp-out/reply-*.json` for results, reused requests and triage. A failed check needs investigation before retry.
 
 ## Publication
 
