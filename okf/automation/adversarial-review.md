@@ -8,7 +8,7 @@ tags:
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-17"
+updated: "2026-12-24"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
@@ -30,6 +30,26 @@ To prevent confirmation bias:
 1. **Fresh context**: The reviewer MUST run in a brand-new conversation/subagent session that did **not** write the proof.
 2. **Reconstruct the target first.** Read the original passage, including surrounding conventions, before adopting the author's formulation. Record a stable edition and locator, or a versioned specification for a new rule. Then inspect the actual diff and pinned definitions, including unchanged imports, hidden fields and instances used transitively in the statement. An Issue, generated summary or previous review alone cannot establish the target.
 3. **Cross-model diversity (recommended)**: When available, run the adversarial reviewer on a different model family or higher reasoning effort than the worker that authored the PR.
+
+### Shared GitHub accounts
+
+Two sessions posting through one account can satisfy the independence requirement.
+For each change, the reviewer must start fresh, have taken no part in writing that
+change, and carry out the source-first review above. A second machine alone
+establishes none of these facts. Apply the same test when the roles reverse.
+
+Make the distinction visible on the Hub work unit. For example, add this line to
+the report above, using short session labels without credentials or host details.
+
+```text
+Shared login | author A-17 | reviewer B-42 (fresh, no authorship) | full report URL
+```
+
+If the posting identity leaves independence unclear, ask for the session evidence
+on the affected head. If independence cannot be established, obtain a fresh review.
+A shared-account report cannot supply a separate GitHub approval where repository
+rules require one. All existing gates, rechecks after pushes and reviewer counts
+still apply.
 
 ---
 
