@@ -4,10 +4,12 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2026-12-23"
+updated: "2026-12-25"
 ---
 
 # Change Log
+
+- 2026-12-25 - Mounted [Book #1985](https://github.com/higher-category-formalization/higher-topos-theory/pull/1985) at b89a6614 with [45 reviewed PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8048803158). The ledger now records 1,245 proved, 60 reused, 377 planned and 48 refuted (1,305 of 1,730 covered, 75.4%). Partial results retain their outstanding hypotheses.
 
 - 2026-12-25 - Mounted [Book #1945](https://github.com/higher-category-formalization/higher-topos-theory/pull/1945) at d2dc42a4 with [67 reviewed PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8041705578). HTT reached 1,216 proved and 60 reused, covering 1,276 of 1,730 items (73.8%). 407 remain planned and 47 refuted. The Ind comparison in 5.5.3.1 and other conditional claims remain open.
 
