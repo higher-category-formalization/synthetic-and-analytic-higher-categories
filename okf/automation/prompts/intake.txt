@@ -1,0 +1,3 @@
+Read AGENTS.md and the current Hub goals. Stay within the assigned scope and permissions.
+Convert <HUMAN_REQUEST> into a scoped proposal under okf/automation/workflows/issue-planning.md. Check current goals, inventory, open and closed Issues, PRs and existing owners. Check each HTT row for eligibility before filing. Reuse an existing thread whenever it covers the request.
+For a program use kind:book-proposal with its track and no ready label. For implementation group work by independently acceptable outcome. Mark ready only with verified prerequisites and no active pause. Return proposed text or authorized Issue links and stop. Do not edit proofs or Hub main.

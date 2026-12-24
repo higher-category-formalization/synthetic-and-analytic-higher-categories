@@ -28,7 +28,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 - **Mathematical assumptions** — Prioritize proving or refuting assumptions that could invalidate a line of work. Track the first unresolved step in an Issue and continue independent work in parallel.
 - **All lanes** — Check PRs, handoffs and expired claims. Prioritize independent reviews blocking merges and fix recurring build, CI or API failures.
-- **Lane E** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
+- **Staging and Integration** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
 - **Book formalization** — Trace blocked theorems to their first missing lemma. Keep independent proofs available in active chapters.
 
 ### Temporary directives
@@ -42,7 +42,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
    When opening a Hub Issue for work deferred by this freeze, apply `status:blocked` at creation and state the specific condition for unblocking it in the Issue body (for example, the next weekly pin update or explicit maintainer action lifting the freeze). Move it to `status:ready` only after verifying that condition and all other prerequisites.
 
-[How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
+[How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
 
@@ -99,15 +99,15 @@ python scripts/sync_inventory.py
 python scripts/check_okf.py
 ```
 
-Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
+Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/workflows/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/policies/verification-gates.md).
 
-[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
+[Contribution workflow](okf/automation/workflows/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Task directory](okf/automation/index.md)
 
 </details>
 
 ## Mathematical Blueprint
 
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Lanes A–E](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
+[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/workflows/parallel-workflow.md) describe how contributors divide the work across repositories.
 
 - [00 · Foundations and models](okf/blueprint/00-foundations-and-models.md)
 - [01 · Basics of ∞-categories](okf/blueprint/01-infty-categories-basics.md)
@@ -151,44 +151,9 @@ For [proof transfer](https://github.com/higher-category-formalization/synthetic-
 
 ## Agent Instructions
 
-Start with [AGENTS.md](AGENTS.md) and the [current project goals](#current-project-goals). Follow the [assignment and claim procedure](okf/automation/parallel-workflow.md#choosing-the-next-assignment) before starting work. The [role prompts](okf/automation/prompts.md) cover implementation, independent review and integration.
+Start with [AGENTS.md](AGENTS.md), the [current project goals](#current-project-goals) and the [task directory](okf/automation/index.md). Specify the desired outcome, scope and stopping point. For example, ask an agent to review a named PR independently and stop after reporting findings.
 
-<details>
-<summary>Setup and prompt for an AI agent</summary>
-
-Open this repository in your AI coding agent and paste the following prompt.
-
-```text
-Model: auto
-Effort: auto
-Subagents: auto
-Focus: auto
-
-Follow AGENTS.md and the role instructions in okf/automation/prompts.md.
-
-Before each assignment, read "Current project goals" in the latest remote main README of higher-category-formalization/synthetic-and-analytic-higher-categories. Check GitHub Issues and PRs for tasks, dependencies and active assignments.
-
-Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
-
-For Track 05, state the mathematical question and the scope of the answer. Justify any implementation work by a current need.
-
-Continue autonomously until instructed to stop.
-```
-
-To customize the model, reasoning effort, subagents or mathematical focus, replace the first four lines with your preferences. For example:
-
-```text
-Model: GPT-6.2 Sol by default. Use GPT-6.3 Astra only for persistent mathematical blockers or source/model discrepancies.
-Effort: High by default. Use Ultra only for critical unresolved blockers. Standard speed only.
-Subagents: auto
-Focus: HTT
-```
-
-No Triage or Write access is required: external contributors can comment `/claim` on an active `status:ready` issue (or on a newly self-filed `[Lane B/C/D / ...]` work unit) and submit fork PRs (see the [external-contributor workflow](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required)).
-
-[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
-
-</details>
+Contributors with read access can [claim a ready unit](okf/automation/workflows/parallel-workflow.md#external-contributors-no-triage-or-write-access-required) and submit a fork PR. [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues).
 
 ## Project Activity
 

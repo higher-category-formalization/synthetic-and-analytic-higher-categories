@@ -1,0 +1,10 @@
+Run this Dot job only. Keep the configured scope and permissions. Stop after its own handoff.
+For this reuse scan only, search public repositories for new or updated formalizations of higher category theory, HTT, HA and their foundations. Start at okf/index.md in higher-category-formalization/synthetic-and-analytic-higher-categories. Check known prior art, Blueprint milestones, repository dependencies, the declaration inventory and current target code and PRs.
+
+Use okf/references/lean-prerequisites.md to prioritize recurring missing premises, including mathematics assumed without proof. Search by the required statement and maps. Identify what work a match would save and what comparison is still needed. Distinguish ordinary prerequisites, concrete analytic results and potential synthetic comparisons. Keep paused tracks reference-only.
+
+For up to three promising projects, open one Hub Issue per project titled “[Prior art] <lane or Org-wide> — <project>”. Use the relevant lane label from okf/automation/workflows/parallel-workflow.md. For shared or unassigned projects, use Org-wide and list potential uses by lane.
+
+Summarize the project and link specific declarations at a fixed revision. Identify the target repo, milestone and missing prerequisite. Recommend direct import, adaptation or reference only. Compare models and hypotheses, flag license, toolchain and proof gaps, and suggest one concrete test. Mark unverified claims explicitly.
+
+Search open and closed Hub Issues before posting. Add only material updates to an existing thread. Skip unchanged findings. Never mark reports ready or change dependencies. Stop after reporting or recording that no material update was found.
