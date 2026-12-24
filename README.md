@@ -196,12 +196,13 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 15:29 JST*
+*Updated Dec 24, 2026, 16:34 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | HTT Book formalization | [Covering, small and large inductive dimensions](https://github.com/higher-category-formalization/higher-topos-theory/pull/1531): draft comparison for separable metrizable spaces. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
+| HTT Book / statement fidelity | [Read-only ledger and source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900): stricter ledger schema and multiline Lean selector checks. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
