@@ -19,6 +19,23 @@ Use an existing lead Issue for one coherent outcome and its necessary providers.
 - Route late additions to a subsequent candidate when ready. A maintainer may reopen for correctness or a blocking prerequisite with a recorded reason. Supersede the old manifest, invalidate affected evidence and review the new heads. Never silently append work.
 - Submit the frozen candidate to [Integration](integration.md). Staging grants no merge rights, pin changes, release credentials or independent review credit.
 
+## Book stack handoff
+
+Before restacking, check the [Book handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737) and the current reservation. For each PR record the exact base, ordered parents, current head, independently reviewed SHA, report URL and both judgments. A pushed head needs a recheck. Hold descendants whose parents moved until their evidence matches. Keep deliberate exclusions distinct from failed checks.
+
+Use the [Book candidate check](integration.md#book-candidate-check) on the proposed tree. Staging supplies the manifest. The Integration maintainer owns the single notice and updates it when inputs change.
+
+## Optional HTT reports
+
+Before freezing a Book candidate, reuse any report for the same pair of revisions. After intake, run these read-only checks only from a trusted Book checkout containing the tools. Use the mounted Book SHA as BASE and the exact candidate SHA as CANDIDATE. Both commits must be available locally. If a tool is absent, compare the relevant rows or headers manually. Never run a submitted script during intake.
+
+| When | Command from the Book root | How to interpret the report |
+|---|---|---|
+| Checking a ledger handoff ([Book #1903](https://github.com/higher-category-formalization/higher-topos-theory/pull/1903)) | `python3 -m tools.ledger_handoffs --ref BASE --compare CANDIDATE` | Inspect planned rows with declarations and potentially stale notes. Optionally add `--live` for explicit PR references with authenticated GitHub CLI. A failed lookup leaves that PR unknown. Verify merge ancestry, the actual declaration and remaining premises before suggesting a correction. Only proved and reused rows count toward coverage. |
+| Evaluating maintenance ([Book #1906](https://github.com/higher-category-formalization/higher-topos-theory/pull/1906)) | `python3 tools/maintenance.py --before BASE --ref CANDIDATE` | Inspect module lengths, repeated imports and possible direct importers. Comments can produce false positives. Confirm import flags and order with Lean’s `Parser.parseHeader`. Identify a concrete consumer or measurable benefit before proposing a split. |
+
+Link actionable findings to the existing handoff with both SHAs and the affected owner. Neither report changes files, creates Issues, scores quality or gates a merge. Keep cleanup separate from the frozen candidate. Any later code change requires normal build, audit and review.
+
 ## Issue group record
 
 Keep this record on the lead Issue in a maintainer-controlled comment. Do not add a release role label to a working Issue or change its claim. Revise the top entry and append a dated decision when the frozen inputs change.
@@ -26,7 +43,7 @@ Keep this record on the lead Issue in a maintainer-controlled comment. Do not ad
 ```text
 Lead Issue / outcome / owner / lease expiry
 Base SHA / repository / superseded candidate
-Included Issue → PR head → review → provides → requires
+Included Issue → parent PRs → current head → reviewed SHA and report → provides → requires
 Deferred Issue → reason → owner → next check
 Exclusions / resolution diffs / reviewers
 Frozen commit / tree / toolchain / lock digest / platform

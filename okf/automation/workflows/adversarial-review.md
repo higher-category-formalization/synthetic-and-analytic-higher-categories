@@ -20,18 +20,20 @@ Every PR in Lanes A, B and C needs independent adversarial review. Try to refute
 Record each required independent verdict on the Hub work unit, even when the detailed report lives elsewhere. Use one short comment per reviewer. Include the exact revision, the two judgments and the first unresolved premise. Link detailed evidence where required. Preserve all lane-specific reports, roles and escalation rules. Recheck after a push. A partial result cannot close the general claim.
 
 ```text
-PR or deliverable URL | full head SHA | reviewer/session and role
+PR or deliverable URL | full head SHA | reviewer role
+Review setup (informational): e.g. same thread, clean-context subagent, shared login
 Local correctness: PASS / FAIL / UNVERIFIED
 Source applicability: PASS / PARTIAL / FAIL / UNVERIFIED / N/A (explain)
 Scope, remaining premise or action, evidence link:
 ```
 
-## 1. Independence Requirements
+## 1. Review setup and independent judgment
 
-To prevent confirmation bias:
-1. **Fresh context**: The reviewer MUST run in a brand-new conversation/subagent session that did **not** write the proof.
-2. **Reconstruct the target first.** Read the original passage, including surrounding conventions, before adopting the author's formulation. Record a stable edition and locator, or a versioned specification for a new rule. Then inspect the actual diff and pinned definitions, including unchanged imports, hidden fields and instances used transitively in the statement. An Issue, generated summary or previous review alone cannot establish the target.
-3. **Cross-model diversity (recommended)**: When available, run the adversarial reviewer on a different model family or higher reasoning effort than the worker that authored the PR.
+Briefly describe how the review ran in the existing report. One line is enough. Omit session IDs, credentials and machine details. This is context for readers. A missing setup note alone never blocks acceptance or triggers another review.
+
+A clean context is recommended to reduce confirmation bias. A subagent launched from the author's thread with a clean context is acceptable. Using another thread, account, device or model is optional. Base the verdict on the review itself. Keep the applicable reviewer roles, counts and GitHub approval rules.
+
+**Reconstruct the target first.** Read the original passage, including surrounding conventions, before adopting the author's formulation. Record a stable edition and locator, or a versioned specification for a new rule. Then inspect the actual diff and pinned definitions, including unchanged imports, hidden fields and instances used transitively in the statement. An Issue, generated summary or previous review alone cannot establish the target.
 
 ---
 
@@ -119,10 +121,10 @@ Post a structured report on the PR or Issue. Give both judgments on the exact he
 
 Agents decide Lane C repository work, including the initial fragment in Hub #5 and the full verification work in #530. This section supersedes older review boilerplate in issues, comments and handoffs. Keep any substantive objections open until resolved. Never request human approval or use `review:needs-human` for these decisions.
 
-1. **Classify the diff.** One fresh independent reviewer runs §§1–3. Require a second fresh agent, independent of both author and first reviewer, for changes to trusted rules, checker acceptance, foundational model APIs or soundness assumptions, including choices about open problems. If the scope is unclear, use both reviewers.
+1. **Classify the diff.** One independent reviewer runs §§1–3. Require a second agent, independent of both author and first reviewer, for changes to trusted rules, checker acceptance, foundational model APIs or soundness assumptions, including choices about open problems. If the scope is unclear, use both reviewers.
 2. **Challenge the change.** The second agent checks the changed contract against the source and its consumers. Trace the assumptions from accepted inputs to the result. Try a counterexample or rejected case alongside a valid witness. Record evidence, remaining obligations and a verdict on the same commit. A missing proof required by the issue, a weakened target or a circular model assumption blocks the PR even if disclosed.
 3. **Decide on the current head.** The coordinator keeps `review:adversarial-pending` while reports are missing unless a reviewer raises a blocking finding. Any blocking finding means `CHANGES_REQUESTED`. Only the combination of all required `PASS` reports on the exact head, successful [mechanical gates](../policies/verification-gates.md) and resolution of all objections permits handoff to Staging for maintainer Integration. Record the head SHA and reviewer roles. Re-run checks and reviews after a push. Respect repository protections.
-4. **Resolve disagreements.** After three unsuccessful rounds, dispatch a fresh independent agent to isolate the disputed premise and propose a discriminating test or proof. A resolution still requires the checks and reviews above. If unresolved, keep the PR unmerged, mark the work unit `status:blocked`, link a focused follow-up with the evidence needed to resume, release the lease and continue independent work. Never waive a finding by majority vote or timeout.
+4. **Resolve disagreements.** After three unsuccessful rounds, dispatch another independent agent to isolate the disputed premise and propose a discriminating test or proof. A resolution still requires the checks and reviews above. If unresolved, keep the PR unmerged, mark the work unit `status:blocked`, link a focused follow-up with the evidence needed to resume, release the lease and continue independent work. Never waive a finding by majority vote or timeout.
 
 ## 5. Verdict actions and external approvals
 
@@ -131,7 +133,7 @@ For Lane C, apply these actions to the combined decision in §4. Public Palomar 
 | Verdict | Labels Applied | Next Action | Human Needed? |
 |---|---|---|---|
 | **`PASS`** | `review:adversarial-passed` | For `kind:work-unit`: [Staging](staging.md) → [Integration](integration.md) by an authorized maintainer → verify the Hub pin → close Issue (`status:done`). Label engineering follow-ups `kind:debt` and suspected errors in the cited source `source:erratum`. | **No** |
-| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests fresh re-review (max 3 rounds). | **No** |
+| **`CHANGES_REQUESTED`** | `review:changes-requested` | Worker agent fixes all blocking findings, re-runs gates, and requests re-review of the updated head (max 3 rounds). | **No** |
 | **`ESCALATE_TO_HUMAN`** (cases below only) | `review:needs-human` | Pause only the affected action (publication for Palomar) and ping maintainers (`@Yonoha` / `@kotonagusi`) with a concise 5-line decision brief. | **Yes** |
 
 ### Scope of a pass

@@ -20,6 +20,14 @@ Only an authorized maintainer holds the Hub-wide serial reservation. Search live
 5. Queue publication asynchronously. Reconcile each included Issue and direct dependents against the mounted scope. Keep partial results open. Record pending tasks and release the reservation. A failed upload is a publication incident. Retry it without repeating the merge.
 
 
+## Book candidate check
+
+Before the final build, compare the frozen candidate with each reviewed SHA in parent-first order. Retain the Book's `agent/integrator/` branch prefix where required by its CI. Record the base and candidate SHAs, included PRs and held descendants in the [existing handoff](staging.md#issue-group-record).
+
+If available in a trusted checkout, [Book #1902](https://github.com/higher-category-formalization/higher-topos-theory/pull/1902) can assist with `python3 tools/batch_preflight.py CANDIDATE --reviewed PR=FULL_SHA` repeated per reviewed input. Otherwise compare Git objects and ledger rows by HTT reference manually. Confirm the SHA belongs to the PR. An open head, matching filename or clean scan supplies no review verdict. Check shared files, namespaces, inherited changes, import order and resolution edits. Reconcile missing heads, rebases and cherry-picks before crediting them.
+
+For any adjustment link the diff, affected consumers, final SHA and independent findings on both correctness and source applicability. Reconstruct from source whenever hypotheses, definitions, universes, conclusions or dependency semantics change, or the scope is unclear. A proof-only classification never waives required reviews or gates.
+
 ## Serial Hub steps
 
 Apply [document status](../../index.md#document-status) and [current Track 05 goals](../../blueprint/synthetic-proof-transfer.md) before using historical plans. For [#1587](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1587) apply the [revision procedure](issue-planning.md#directed-type-theory-revisions) when integrating a paper pin, a source audit or a consuming declaration. State the exact scope credited, update the affected checklist and direct consumers, and check whether the mounted results unlock a grouped comparison. A documentation pin can record a candidate without certifying its mathematics. Recheck direct GitHub dependencies at each integration and release unclaimed units only when their actual inputs are available. Keep detailed handoffs on the Issue. Update only the relevant area page for a milestone or change of assumptions.

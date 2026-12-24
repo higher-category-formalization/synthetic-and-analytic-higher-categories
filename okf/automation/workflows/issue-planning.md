@@ -27,6 +27,8 @@ For example, transporting covariant Yoneda into complete Segal spaces spans Trac
 
 ## HTT Book eligibility
 
+Before editing a ledger note, consult the [optional Book reports](staging.md#optional-htt-reports) for existing partial work and stale references. A missing declaration name does not establish that nobody is working on the result. Coordinate with pending edits and retain the checks below.
+
 Check each Book reference before filing or marking work ready, including every row in a batch. Workers repeat the check before claiming or resuming proof work. A `planned` row tracks coverage of the printed statement. It does not establish that the statement is true or that work is available.
 
 1. Read the full row in `external/higher-topos-theory/docs/ledger.csv` at the latest Hub main pin. Compare the edition and printed hypotheses and conclusion with `notes` and `lean_declarations`. Check newer Book main changes separately.
