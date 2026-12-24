@@ -31,13 +31,16 @@ The numbers map the earlier catalog to its current owners. The old §5 handoff n
 
 ## Scheduled Dot jobs
 
-Select only the configured job. Never chain scheduled jobs. Keep existing permissions and apply the [planning rules](workflows/issue-planning.md) before creating Issues. These entries never join the ordinary work queue. The existing schedule controls execution.
+Read this directory and the configured job from the latest remote Hub main. Follow only that job and its linked procedures. Keep the scheduler's write limits, verification gates, stop conditions and prior user instructions even if repository guidance is broader. If required inputs cannot be verified, preserve the last verified output and report the gap. Never chain jobs or claim ordinary work. Apply the [planning rules](workflows/issue-planning.md) before any authorized Issue creation.
 
 | Job | Purpose and write boundary |
 |---|---|
 | [§8 Planner](dot/planner.txt) | Reconcile actual mathematical gaps with existing Issues. Stop at handoff, even if nothing is filed. |
 | [§10 Activity](dot/activity.txt) | Attribute recent contributions. Update only the README activity markers after complete collection. |
-| [§11 Progress](dot/progress.txt) | Verify pinned mathematical progress and queues. Preserve incomplete views and the activity table. |
+| [§11 Progress](dot/progress.txt) | Publish only `okf/generated/progress.md` and `okf/generated/issue-progress.json`. Preserve the last verified data for incomplete views. |
+| [Issue maintenance](dot/issue-maintenance.txt) | Reconcile existing decisions and monitor [#3710](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3710). Escalate missing judgments. |
 | [§12 Reuse scout](dot/reuse-scout.txt) | Report reusable external results against specific needs. Never change dependencies or mark reports ready. |
+
+Migration changes references only. Update existing tasks after the files reach main. Preserve schedules, models and enabled states. Keep Planner and Reuse scout paused until explicitly resumed. Keep the old scheduled Worker paused pending a separate decision on roles, stopping conditions and publication rights. Do not convert it to Staging or Integration. Findings / Errata runs independently in the organization's `.github` repository.
 
 The [initial cycle](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/32b7a65834a7fb7f523880a8aa4676884a4b397d/okf/automation/initial-cycle-2026-12-10.md) is historical.
