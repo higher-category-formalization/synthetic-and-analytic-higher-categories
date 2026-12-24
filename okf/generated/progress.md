@@ -15,7 +15,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,153 proved · 59 reused / 1,730 · 47 refuted at [`9377908`](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,160 proved · 59 reused / 1,730 · 47 refuted at [`e2d0f49`](https://github.com/higher-category-formalization/higher-topos-theory/blob/e2d0f490fbf16f0eaf2fe885ad14820b701c8b2f/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 
 ## Paused tracks
 
@@ -41,11 +41,11 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-`██████████████░░░░░░` **70.1%** (1,212 / 1,730)
+`██████████████░░░░░░` **70.5%** (1,219 / 1,730)
 
 ![HTT ledger coverage over time, with and without reuse](htt.svg)
 
-1,153 proved · 59 reused · 47 refuted · [HTT ledger at `9377908`](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv)
+1,160 proved · 59 reused · 47 refuted · [HTT ledger at `e2d0f49`](https://github.com/higher-category-formalization/higher-topos-theory/blob/e2d0f490fbf16f0eaf2fe885ad14820b701c8b2f/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -58,9 +58,9 @@ Refuted items have a counterexample to at least one printed claim. They remain i
 | Chapter 2 | 167/177 (94.4%) | 147 | 20 | 2 |
 | Chapter 3 | 116/128 (90.6%) | 116 | 0 | 3 |
 | Chapter 4 | 151/162 (93.2%) | 141 | 10 | 3 |
-| Chapter 5 | 293/427 (68.6%) | 283 | 10 | 11 |
-| Chapter 6 | 150/297 (50.5%) | 150 | 0 | 3 |
-| Chapter 7 | 99/203 (48.8%) | 99 | 0 | 9 |
+| Chapter 5 | 294/427 (68.9%) | 284 | 10 | 11 |
+| Chapter 6 | 151/297 (50.8%) | 151 | 0 | 3 |
+| Chapter 7 | 104/203 (51.2%) | 104 | 0 | 9 |
 | Appendix A | 146/226 (64.6%) | 140 | 6 | 14 |
 
 </details>
