@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 5033,
-      "lean_decl_count": 69914,
+      "lean_file_count": 5036,
+      "lean_decl_count": 69997,
       "rzk_files": [],
       "lean_files": [
         {
@@ -17867,6 +17867,25 @@
             "vertex",
             "truncated_eq_hFinal",
             "isFinal_eq_last"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/TruncationFunctorPresentability.lean",
+          "decls": [
+            "triangle",
+            "vertex",
+            "truncated_eq_hFinal",
+            "isFinal_eq_last",
+            "hasTruncationFunctor_triangle",
+            "spacesTopos",
+            "isTruncatedObject_zero_nerve_of_subsingleton_hom",
+            "admitsSmallColimits_nerve_completeLattice",
+            "isPresentable_nerve_uliftBool",
+            "isPresentable_truncatedObjects_zero_uliftBool",
+            "not_isFinal_discreteBool",
+            "not_hasTruncationFunctor_discreteBool",
+            "not_isOrdinaryPresentable_discreteObjectsCategory_discreteBool",
+            "not_isPresentable_truncatedObjects_zero_discreteBool"
           ]
         },
         {
@@ -74401,6 +74420,80 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/TruncationFunctorPresentability.lean",
+          "decls": [
+            "IsTruncationFunctor",
+            "HasTruncationFunctor",
+            "hasTruncationFunctor_iff_isReflectiveSubcategory",
+            "truncationFunctor",
+            "isTruncationFunctor_truncationFunctor",
+            "TruncationFunctorSpace",
+            "TruncationFunctorSpace.functor",
+            "TruncationFunctorSpace.isTruncationFunctor_functor",
+            "TruncationFunctorSpace.exists_functor_eq_iff",
+            "TruncationFunctorSpace.nonempty",
+            "trivialKanFibrations_truncationFunctorSpace",
+            "kanComplex_truncationFunctorSpace",
+            "isWeaklyContractible_truncationFunctorSpace",
+            "IsTruncationFunctor.areHomotopic",
+            "IsTruncationFunctor.areHomotopic_comp_ι",
+            "IsTruncationFunctor.areHomotopic_truncationFunctor",
+            "essentialImageProperty_truncationFunctor",
+            "_root_.HigherToposTheory.IsInfinityTopos.hasTruncationFunctor",
+            "_root_.HigherToposTheory.IsInfinityTopos.truncationFunctorSpace_contractible",
+            "admitsSmallColimits_truncatedObjects",
+            "isLocallySmallQuasicategory_truncatedObjects",
+            "isPresentableQuasicategory_truncatedObjects_of_isKappaAccessible",
+            "_root_.HigherToposTheory.IsInfinityTopos.admitsSmallColimits_truncatedObjects",
+            "pointCat",
+            "sset_naturality_δ",
+            "yonedaEquiv_stdSimplex_map_comp",
+            "yonedaEquiv_stdSimplex_δ_comp",
+            "yonedaEquiv_const_zero",
+            "yonedaEquiv_symm_comp_app",
+            "yonedaEquiv_apply_symm_nerve",
+            "yonedaEquiv_const_one",
+            "composableArrows_congr_map",
+            "eqToHom_sandwich",
+            "joinStdIso_zero_zero_inl",
+            "joinStdIso_zero_zero_inr",
+            "nerve_hom_ext",
+            "nerveRightMappingHom",
+            "nerveRightMappingHom_eq_of_edge",
+            "nerveRightMappingHom_surjective",
+            "underVertexHom",
+            "underVertexOfHom",
+            "underVertexOfHom_proj",
+            "underVertexHom_underVertexOfHom",
+            "underVertexHom_edge",
+            "underLiftEdge",
+            "underLiftEdge_src",
+            "underLiftEdge_tgt",
+            "underLiftEdge_proj",
+            "rightConeNerveIso",
+            "rightConeNerveIso_inv_comp_nerveCoconeDiagram",
+            "joinToTop",
+            "joinToTop_comp",
+            "bijective_of_comp_bijective_of_surjective",
+            "pi0_underPullbackCone_bijective",
+            "functorToTypes_small_nerve_asSmall",
+            "hasColimitsOfSize_of_admitsSmallColimits_nerve",
+            "hasColimitsOfSize_discreteObjectsCategory",
+            "_root_.HigherToposTheory.IsInfinityTopos.hasColimitsOfSize_discreteObjectsCategory",
+            "locallySmall_of_isLocallySmallQuasicategory_nerve",
+            "locallySmall_discreteObjectsCategory",
+            "posetLiftEquiv",
+            "bijective_colimit_post_of_bijective_mapπ₀",
+            "bijective_colimit_post_of_bijective_mapπ₀_vertex",
+            "isPosetCompact_of_isKappaCompactObject_nerve",
+            "isOrdinaryPresentable_of_colimitGenerators",
+            "isOrdinaryPresentable_of_isPresentableQuasicategory_nerve",
+            "isOrdinaryPresentable_discreteObjectsCategory_of_isPresentableQuasicategory",
+            "isLocallyPresentable_discreteObjectsCategory_of_isPresentableQuasicategory",
+            "isOrdinaryPresentable_discreteObjectsCategory_of_isKappaAccessible"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/TruncationTowerFibration.lean",
           "decls": [
             "ExtendedNat",
@@ -93254,6 +93347,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/SaturatedUndercategories.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/TruncationFunctorPresentability.lean",
           "decls": []
         },
         {
