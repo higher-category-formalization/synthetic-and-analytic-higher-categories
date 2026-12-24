@@ -8,7 +8,7 @@ tags:
   - parallel-workflow
   - adversarial-review
   - index
-updated: "2026-12-15"
+updated: "2026-12-24"
 ---
 
 # Parallel LLM Automation Playbook
@@ -36,3 +36,10 @@ For ongoing work, [choose the next assignment](parallel-workflow.md#choosing-the
 ## Cycle Logs
 
 - [Orchestrator Initial Cycle (2026-12-10)](initial-cycle-2026-12-10.md) — Initial queue audit, baseline OKF verification, and quasicategory cofinality proposal.
+
+## HTT Book queue
+
+Run `python3 scripts/htt_queue.py` with an authenticated GitHub CLI and a
+current, full Hub and Book checkout. The read-only report splits drafts from
+other open PRs and shows observed review, merge and mount intervals. Compare
+the Hub work unit and handoff before interpreting missing GitHub review times.
