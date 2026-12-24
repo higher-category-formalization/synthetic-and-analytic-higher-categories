@@ -215,3 +215,15 @@ No Triage or Write access is required: external contributors can comment `/claim
 ## Citation & Licensing
 
 Use [`CITATION.cff`](CITATION.cff) or [`REFERENCES.bib`](REFERENCES.bib) and cite the exact commit, relevant submodule and mathematical sources. This hub uses the [MIT License](LICENSE). Check the [license and source notices](okf/org/licensing-and-citation.md) for each proof repository at the revision you use.
+
+To cite a fixed snapshot, run the following with the Book submodule initialized.
+
+~~~sh
+python3 scripts/citation_snapshot.py --ref HEAD > /tmp/hcf-snapshot.json
+~~~
+
+Cite the Hub revision and the specific theorem, source edition and Book revision.
+For a Lean dependency, use the revision in the Book’s Lake manifest. The Hub may
+mount a different shared-library revision. The snapshot records both, the
+toolchain and file checksums. Attach build and review evidence separately when
+making a verification claim.
