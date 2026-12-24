@@ -196,14 +196,12 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 14:32 JST*
+*Updated Dec 24, 2026, 15:29 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
 | HTT Book formalization | [Covering, small and large inductive dimensions](https://github.com/higher-category-formalization/higher-topos-theory/pull/1531): draft comparison for separable metrizable spaces. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
-| Synthetic mathematics / covariant Yoneda comparison | [Frozen and staged Yoneda families, relative matching lifts and identity-evaluation composition for ordinary representables](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) on a development branch; the full evaluation-map comparison remains open. | [Keima](https://github.com/Yonoha) |
-| Synthetic mathematics / ordered triangle boundaries | [Prescribed-face compatibility and fillers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3765) in arbitrary quasicategorical families, with a Lean Shared development-branch [characterization](https://github.com/higher-category-formalization/lean-formalizations/pull/879). | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
