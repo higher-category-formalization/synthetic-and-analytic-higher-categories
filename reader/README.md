@@ -1,51 +1,94 @@
-# HTT Reader · proposal and offline prototype
+# HTT Reader · What did we prove?
 
-A mathematician should be able to start at a printed reference, understand
-the exact claim and find a reusable declaration or a counterexample.
-The first route runs from the section test (4.1.1.1) to Joyal’s Theorem A
-(4.1.3.1) to filtered diagonals (5.3.1.22). Compare the literal reading and
-the fixed-section repair at 2.1.2.11.
+Explore three results from Jacob Lurie’s *Higher Topos Theory* (IAS edition, April 9, 2017). Each link opens the code or ledger at [Book `93779082`](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv).
 
-From a Hub checkout with the Book submodule initialized, choose a new file.
+[Counterexample](#counterexample) · [Reuse](#reuse) · [Open comparison](#open-comparison) · [Search the complete Book offline](USAGE.md)
 
-```sh
-python3 scripts/htt_reader.py /tmp/reader.html
-# Optionally join a local checkout of the public organization profile
-python3 scripts/htt_reader.py /tmp/reader-reports.html --profile /path/to/.github
-```
+[Batch 11](https://github.com/higher-category-formalization/higher-topos-theory/pull/1877) reports a full Lean build and axiom audit at `bd3faafc`. The mounted tree is identical. Individual checks below cover the linked claims and revisions. A dash means no separate record here. Human comparisons concern the printed passage. They give no endorsement of the Lean code.
 
-Open the file locally. Search by reference, declaration, keyword or linked
-issue number. Bookmark a fragment such as `#4.1.3.1`. All search and reading
-work offline. Following an external evidence link requires internet access.
+## Counterexample
 
-## Evidence and revision policy
+**What if the homotopy moves the section?**
 
-- Read the committed Hub gitlink and Book objects, including the ledger.
-  Short-name links are lexical leads. Ambiguous names stay unlinked.
-- Join only explicit HTT references in the Findings passage column.
-  An issue is a report. The join infers no resolution, range expansion,
-  endorsement or human check. Some reports will have no match.
-- Four editorial outlines are pinned drafts. Authors can generate the
-  surrounding pages automatically. A new Book pin suppresses the guides
-  until the statements, examples, proof steps and related links are rechecked.
-  The related links are a reading path. For example both directions of
-  5.3.1.22 invoke 4.1.3.1, while 4.1.3.2 is a nearby alternative.
-- For review, compare 4.1.3.1 with Chapter4/QuillenTheoremA.lean lines 62–111
-  and the [locked shared proof](https://github.com/higher-category-formalization/lean-formalizations/blob/add9228c0df77a23adcc9653d123929c556bdde1/LeanFormalizations/Quasicategories/QuillenTheoremA.lean#L81-L101).
-  Check 5.3.1.22 against Chapter5/DiagonalCofinal.lean lines 388–397 and
-  543–560. Check 2.1.2.11 against Chapter2/SectionHomotopies.lean lines
-  65–71 and 221–395. No human verification is asserted.
+[Proposition 2.1.2.11 · IAS p. 65](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv#L135) (`refuted`)
 
-## Decision before hosting
+Let p ∶ X → S have a section s and a homotopy over S from s ∘ p to the identity on X. Must s be left anodyne?
 
-Pilot four tasks with readers. Find a hypothesis, follow a proof step into
-Lean, locate a use of the theorem and distinguish a corrected statement from
-its refuted source. Record failures and time per task. Accept the first public
-snapshot only after reviewing these guides, checking links at the advertised
-pins and reproducing the build. Keep the previous verified snapshot available.
+### A counterexample over a point
 
-A future static site could serve immutable revision directories and a
-maintainer-selected current version. Add separate evidence links for build,
-axiom audit, independent review and human source checks at matching revisions.
-A dependency graph would need elaborated references and model-aware edges.
-This proposal deploys nothing and creates no automatic publishing job.
+No. Take the nerve of the one-object category with endomorphism monoid (ℕ, ×). Zero gives the homotopy, yet the vertex inclusion fails a lifting test for left anodyne maps.
+
+[Counterexample](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter2/SectionHomotopies.lean#L377-L385) · [Dual example](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter2/SectionHomotopies.lean#L388-L402)
+
+### A sufficient extra equation
+
+Require H ∘ (s × id) = s ∘ pr₁ on the section cylinder S × Δ¹. The two parts of the lifting construction now agree there. Reversing the endpoints gives the right-anodyne version.
+
+[Corrected theorem](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter2/SectionHomotopies.lean#L65-L82) · [Dual theorem](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter2/SectionHomotopies.lean#L204-L211)
+
+> The ledger keeps the printed claim refuted. The sufficient condition gives a separate theorem.
+
+| HTT | Check | Scope of the linked evidence |
+|---|---|---|
+| 2.1.2.11 | Lean check | [b4153ca9](https://github.com/higher-category-formalization/higher-topos-theory/pull/1440#issuecomment-7965354369) Counterexamples and the implications with a fixed section. The printed claim remains refuted. |
+| 2.1.2.11 | Independent review | [b4153ca9](https://github.com/higher-category-formalization/higher-topos-theory/pull/1440#issuecomment-7965354369) Agent review of the dual and the counterexample. Local correctness passed. The repair requires an extra equation. |
+| 2.1.2.11 | Human source check | [Report #355 · supported](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/355#issuecomment-7892026179)  |
+
+## Reuse
+
+**How does one criterion prove both directions?**
+
+[Theorem 4.1.3.1 · IAS p. 236](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv#L448) (`reused`) · [Proposition 5.3.1.22 · IAS p. 388](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv#L718) (`proved`)
+
+Joyal’s Theorem A tests cofinality by weak contractibility of comma objects. In the interval 0 → 1 the inclusion of 1 is cofinal. The inclusion of 0 fails the test at 1 because its comma object is empty.
+
+### From filteredness to cofinality
+
+Let κ be regular and C a κ-filtered quasicategory. For every κ-small simplicial set K in the same universe as C, the diagonal C → Fun(K, C) is cofinal. By Theorem A it suffices to show that the comma objects are weakly contractible. The proof extends finite diagrams in them over cones.
+
+[Theorem A in the Book](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter4/QuillenTheoremA.lean#L103-L111) · [Interval example](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/Examples/Cofinality.lean#L34-L48) · [Forward use](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/DiagonalCofinal.lean#L543-L550)
+
+### From cofinality to filteredness
+
+Assume all these diagonals are cofinal. Given a diagram, Theorem A gives a weakly contractible comma object. A vertex supplies a map to a constant diagram. A cylinder comparison turns it into a cone.
+
+[Converse use](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/DiagonalCofinal.lean#L388-L396) · [Both directions](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/DiagonalCofinal.lean#L555-L560)
+
+> The Book reuses Theorem A from the shared library. It proves the diagonal criterion in Chapter 5.
+
+| HTT | Check | Scope of the linked evidence |
+|---|---|---|
+| 4.1.3.1 | Lean check | [474d5fef](https://github.com/higher-category-formalization/higher-topos-theory/pull/200#issuecomment-7732190535) The integration review records a full build, all 49 Lean tests and the axiom checks at this earlier revision. |
+| 4.1.3.1 | Independent review | [f266127d](https://github.com/higher-category-formalization/higher-topos-theory/pull/193#issuecomment-7725912469) Earlier agent review of the same-universe statement. The module changed later. This review covers the cited revision only. |
+| 4.1.3.1 | Human source check | — |
+| 5.3.1.22 | Lean check | [c33ec3a3](https://github.com/higher-category-formalization/higher-topos-theory/pull/297#issuecomment-7787300631) The author reports a full build including tests and the axiom audit for the diagonal criterion. |
+| 5.3.1.22 | Independent review | [3edfcb99](https://github.com/higher-category-formalization/higher-topos-theory/pull/297#issuecomment-7781141170) An independent agent rechecked the source account and the universe of the test diagrams. |
+| 5.3.1.22 | Human source check | — |
+
+## Open comparison
+
+**Why is this definition still open?**
+
+[Definition 5.5.3.1 · IAS p. 466](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv#L874) (`planned`)
+
+The Book already constructs Prᴸ and Prᴿ, two ∞-categories of presentable ∞-categories. The outstanding question concerns the formulation of accessibility.
+
+### Available in Lean
+
+Morphisms in Prᴸ preserve small colimits. Those in Prᴿ are accessible and preserve small limits. The construction uses the compact-generation formulation in 5.4.2.2(3).
+
+[The two definitions](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/PresentableSubcategories.lean#L962-L970)
+
+### Still to compare
+
+Definition 5.4.2.1 uses an Ind-κ presentation. At this revision the Book proves that this implies compact generation. The reverse implication remains to be supplied.
+
+[Ind-κ presentation](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/AccessibleCoproducts.lean#L1912-L1925) · [Direction already proved](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/HigherToposTheory/Chapter5/AccessibleCoproducts.lean#L1926-L1944)
+
+> Batch 11 left this entry planned. It contributes nothing to the covered count at this revision.
+
+| HTT | Check | Scope of the linked evidence |
+|---|---|---|
+| 5.5.3.1 | Lean check | [96f0e98e](https://github.com/higher-category-formalization/higher-topos-theory/pull/1551#issuecomment-7978706839) The module, example, import tests and axiom audit were checked for the compact-generation construction. |
+| 5.5.3.1 | Independent review | [96f0e98e](https://github.com/higher-category-formalization/higher-topos-theory/pull/1551#issuecomment-7978706839) The agent review predates the restriction of scope. The integration record leaves the comparison with Ind-κ open. |
+| 5.5.3.1 | Human source check | — |

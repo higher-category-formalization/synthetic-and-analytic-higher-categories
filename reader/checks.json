@@ -1,0 +1,86 @@
+{
+  "pin": "937790821e8f0b22ef070743f3eaa8abfab7d1d9",
+  "build": {
+    "revision": "bd3faafce5c8a28ac8421a3e3845ee555c0f40fa",
+    "tree": "6f05c859e98884afa27695929a9c97e78e168f6f",
+    "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/1877"
+  },
+  "entries": {
+    "2.1.2.11": [
+      {
+        "kind": "lean",
+        "scope": "Counterexamples and the implications with a fixed section. The printed claim remains refuted.",
+        "revision": "b4153ca97b54e743507c3e834ce76f34fa106f70",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/1440#issuecomment-7965354369"
+      },
+      {
+        "kind": "independent",
+        "scope": "Agent review of the dual and the counterexample. Local correctness passed. The repair requires an extra equation.",
+        "revision": "b4153ca97b54e743507c3e834ce76f34fa106f70",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/1440#issuecomment-7965354369"
+      },
+      {
+        "kind": "human",
+        "issue": 355,
+        "outcome": "supported",
+        "url": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/355#issuecomment-7892026179"
+      }
+    ],
+    "4.1.3.1": [
+      {
+        "kind": "lean",
+        "scope": "The integration review records a full build, all 49 Lean tests and the axiom checks at this earlier revision.",
+        "revision": "474d5fefdda67b6b35484eb4f18110998fdb76d5",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/200#issuecomment-7732190535"
+      },
+      {
+        "kind": "independent",
+        "scope": "Earlier agent review of the same-universe statement. The module changed later. This review covers the cited revision only.",
+        "revision": "f266127df99c93b0b63be33abcd0c2be4d22add1",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/193#issuecomment-7725912469"
+      }
+    ],
+    "5.3.1.22": [
+      {
+        "kind": "lean",
+        "scope": "The author reports a full build including tests and the axiom audit for the diagonal criterion.",
+        "revision": "c33ec3a379a499381c3e7c020ee29437b33073dd",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/297#issuecomment-7787300631"
+      },
+      {
+        "kind": "independent",
+        "scope": "An independent agent rechecked the source account and the universe of the test diagrams.",
+        "revision": "3edfcb99bdc392db3514e220b1195749883de462",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/297#issuecomment-7781141170"
+      }
+    ],
+    "5.5.3.1": [
+      {
+        "kind": "lean",
+        "scope": "The module, example, import tests and axiom audit were checked for the compact-generation construction.",
+        "revision": "96f0e98e4ee45687f6e4b3cea1cafd5db3e39ab2",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/1551#issuecomment-7978706839"
+      },
+      {
+        "kind": "independent",
+        "scope": "The agent review predates the restriction of scope. The integration record leaves the comparison with Ind-κ open.",
+        "revision": "96f0e98e4ee45687f6e4b3cea1cafd5db3e39ab2",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/1551#issuecomment-7978706839"
+      }
+    ],
+    "4.1.1.1": [
+      {
+        "kind": "lean",
+        "scope": "The integration checks covered the cofinality module and its examples.",
+        "revision": "e3b11c69ff668a5f0ab162ec12c78f9853b443fc",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/189#issuecomment-7724655602"
+      },
+      {
+        "kind": "independent",
+        "scope": "Independent agents reviewed the section test, including the universe restriction on right fibrations.",
+        "revision": "f51b653e2a9dc55c2ac2bd8f2a3107c61d4a4323",
+        "url": "https://github.com/higher-category-formalization/higher-topos-theory/pull/183#issuecomment-7721309008"
+      }
+    ]
+  }
+}

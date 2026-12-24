@@ -55,6 +55,91 @@
       ],
       "test": "The Book also records the opposite direction and examples over a nonconstant base.",
       "example": "SectionHomotopies", "related": ["2.1.2.10"], "issue": 722
+    },
+    "5.5.3.1": {
+      "status": "planned", "anchor": "prL",
+      "title": "Presentable categories and the missing comparison",
+      "statement": "Prᴸ and Prᴿ have presentable ∞-categories as objects. Their morphisms preserve small colimits in Prᴸ, and are accessible and preserve small limits in Prᴿ.",
+      "scope": "The Book constructs both subcategories using the compact-generation formulation of accessibility in 5.4.2.2(3). The comparison with 5.4.2.1 remains open at this revision.",
+      "steps": [
+        "Start with the ambient ∞-category of large quasicategories. Select the presentable objects using the Book predicate.",
+        "Restrict the edges by the preservation conditions for Prᴸ and Prᴿ. The declarations prL and prR specialize the universe levels to u and u + 1.",
+        "To count the original definition, compare the accessibility predicate used here with the Ind-κ presentation of 5.4.2.1. The construction alone leaves this step open."
+      ],
+      "test": "The Book contains both definitions. The integration record still excludes this entry from proved coverage.",
+      "example": "PresentableSubcategories", "related": ["5.4.2.1", "5.4.2.2", "5.2.3.5"]
     }
-  }
+  },
+  "paths": [
+    {
+      "section": "Counterexample",
+      "title": "What if the homotopy moves the section?",
+      "refs": ["2.1.2.11"],
+      "intro": "Let p ∶ X → S have a section s and a homotopy over S from s ∘ p to the identity on X. Must s be left anodyne?",
+      "parts": [
+        {
+          "title": "A counterexample over a point",
+          "text": "No. Take the nerve of the one-object category with endomorphism monoid (ℕ, ×). Zero gives the homotopy, yet the vertex inclusion fails a lifting test for left anodyne maps.",
+          "links": {
+            "Counterexample": "HigherToposTheory/Chapter2/SectionHomotopies.lean#L377-L385",
+            "Dual example": "HigherToposTheory/Chapter2/SectionHomotopies.lean#L388-L402"
+          }
+        },
+        {
+          "title": "A sufficient extra equation",
+          "text": "Require H ∘ (s × id) = s ∘ pr₁ on the section cylinder S × Δ¹. The two parts of the lifting construction now agree there. Reversing the endpoints gives the right-anodyne version.",
+          "links": {
+            "Corrected theorem": "HigherToposTheory/Chapter2/SectionHomotopies.lean#L65-L82",
+            "Dual theorem": "HigherToposTheory/Chapter2/SectionHomotopies.lean#L204-L211"
+          }
+        }
+      ],
+      "note": "The ledger keeps the printed claim refuted. The sufficient condition gives a separate theorem."
+    },
+    {
+      "section": "Reuse",
+      "title": "How does one criterion prove both directions?",
+      "refs": ["4.1.3.1", "5.3.1.22"],
+      "intro": "Joyal’s Theorem A tests cofinality by weak contractibility of comma objects. In the interval 0 → 1 the inclusion of 1 is cofinal. The inclusion of 0 fails the test at 1 because its comma object is empty.",
+      "parts": [
+        {
+          "title": "From filteredness to cofinality",
+          "text": "Let κ be regular and C a κ-filtered quasicategory. For every κ-small simplicial set K in the same universe as C, the diagonal C → Fun(K, C) is cofinal. By Theorem A it suffices to show that the comma objects are weakly contractible. The proof extends finite diagrams in them over cones.",
+          "links": {
+            "Theorem A in the Book": "HigherToposTheory/Chapter4/QuillenTheoremA.lean#L103-L111",
+            "Interval example": "Examples/Cofinality.lean#L34-L48",
+            "Forward use": "HigherToposTheory/Chapter5/DiagonalCofinal.lean#L543-L550"
+          }
+        },
+        {
+          "title": "From cofinality to filteredness",
+          "text": "Assume all these diagonals are cofinal. Given a diagram, Theorem A gives a weakly contractible comma object. A vertex supplies a map to a constant diagram. A cylinder comparison turns it into a cone.",
+          "links": {
+            "Converse use": "HigherToposTheory/Chapter5/DiagonalCofinal.lean#L388-L396",
+            "Both directions": "HigherToposTheory/Chapter5/DiagonalCofinal.lean#L555-L560"
+          }
+        }
+      ],
+      "note": "The Book reuses Theorem A from the shared library. It proves the diagonal criterion in Chapter 5."
+    },
+    {
+      "section": "Open comparison",
+      "title": "Why is this definition still open?",
+      "refs": ["5.5.3.1"],
+      "intro": "The Book already constructs Prᴸ and Prᴿ, two ∞-categories of presentable ∞-categories. The outstanding question concerns the formulation of accessibility.",
+      "parts": [
+        {
+          "title": "Available in Lean",
+          "text": "Morphisms in Prᴸ preserve small colimits. Those in Prᴿ are accessible and preserve small limits. The construction uses the compact-generation formulation in 5.4.2.2(3).",
+          "links": {"The two definitions": "HigherToposTheory/Chapter5/PresentableSubcategories.lean#L962-L970"}
+        },
+        {
+          "title": "Still to compare",
+          "text": "Definition 5.4.2.1 uses an Ind-κ presentation. At this revision the Book proves that this implies compact generation. The reverse implication remains to be supplied.",
+          "links": {"Ind-κ presentation": "HigherToposTheory/Chapter5/AccessibleCoproducts.lean#L1912-L1925", "Direction already proved": "HigherToposTheory/Chapter5/AccessibleCoproducts.lean#L1926-L1944"}
+        }
+      ],
+      "note": "Batch 11 left this entry planned. It contributes nothing to the covered count at this revision."
+    }
+  ]
 }

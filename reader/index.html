@@ -49,14 +49,35 @@ main{display:block}aside{position:static;height:auto;padding:14px 18px;border-bo
 #results{max-height:140px}header small{display:none}header{padding:12px 18px}
 h1{font-size:34px}.statement{font-size:21px}article{padding:22px 18px}
 }
+.lead{font:21px/1.5 Georgia,serif;margin:18px 0 22px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:8px}
+.tabs a{padding:10px 0;border-top:2px solid var(--green);font-size:15px;font-weight:600;text-decoration:none}
+.tabs a:hover{text-decoration:underline}
+.story{padding:27px 0 32px;border-top:1px solid var(--rule);scroll-margin-top:8px}
+.story h2{font-size:33px;line-height:1.14;margin-top:10px;text-wrap:balance}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair>div{padding:18px;background:white;border:1px solid var(--rule);border-radius:7px;display:flex;flex-direction:column}
+.pair .row{margin-top:auto;gap:5px 14px;font-size:14px}.pair p{font-size:15px}
+.pair h3{margin:0;font:bold 18px/1.3 Georgia,serif;text-transform:none;letter-spacing:normal;color:var(--ink)}
+.story .scope{font-size:15px;margin:16px 0}.action{display:inline-block;font-weight:600;margin:2px 16px 2px 0}
+.evidence{margin:24px 0}.evidence h2{font-size:24px}
+.fact{display:grid;grid-template-columns:minmax(140px,27%) 1fr;gap:12px;font-size:14px;border-top:1px solid var(--rule);padding:11px 0}
+.fact p{margin:4px 0 0}.fact div+div{margin-top:9px}
+header a:first-child{font:24px Georgia,serif;color:white;text-decoration:none}
+:focus-visible{outline:3px solid #c57525;outline-offset:2px}
+@media(max-width:1000px){.pair,.fact{grid-template-columns:1fr}.fact{gap:4px}.tabs{gap:8px}}
+@media(max-width:540px){.tabs{grid-template-columns:1fr;gap:0}.tabs a{border-top:1px solid var(--rule);padding:6px 0}.story h2{font-size:28px}.lead{font-size:19px}}
 </style>
-<header><b>HTT Reader</b><small>Higher Category Formalization · Research preview</small><a id="pin">Book source</a></header>
+<header><a id="home" href="#read">HTT Reader</a><small>Higher Category Formalization · Research preview</small><a id="pin">Book source</a></header>
 <main>
 <aside>
 <label for="query">Higher Topos Theory</label>
 <input id="query" type="search" placeholder="4.1.3.1, cofinal, #355…" autocomplete="off">
 <select id="filter" aria-label="Filter entries">
 <option value="">All entries</option><option value="guide">With a reading guide</option>
+<option value="lean">Lean check linked</option>
+<option value="independent">Independent review linked</option>
+<option value="human">Human source check linked</option>
 <option value="issues">Linked reports</option><option value="partial">Planned with declarations</option>
 <option value="empty">Planned without declarations</option><option>proved</option><option>reused</option><option>refuted</option><option>blocked</option>
 </select>
@@ -70,7 +91,7 @@ h1{font-size:34px}.statement{font-size:21px}article{padding:22px 18px}
 <script>
 'use strict'
 const $ = id => document.getElementById(id)
-const {pin, rows, profile} = JSON.parse($('data').textContent)
+const {pin, rows, profile, build, paths, hasGuide} = JSON.parse($('data').textContent)
 const root = 'https://github.com/higher-category-formalization/'
 const book = root+'higher-topos-theory/blob/'+pin+'/'
 const hub = root+'synthetic-and-analytic-higher-categories/issues/'
@@ -91,13 +112,17 @@ function link(parent, text, url, cls) {
 $('pin').href=book+'docs/ledger.csv'
 $('pin').textContent='Book · '+pin.slice(0,8)+''
 const guided=rows.filter(r=>r.guide)
+if(paths.length) link($('shortcuts'),'Three results','#read','pill')
+else $('home').href='#4.1.3.1'
 for(const r of guided) link($('shortcuts'), r.ref, '#'+r.ref, 'pill')
 if(!profile) $('filter').querySelector('[value=issues]').remove()
 for(const r of rows) {
   r.search=[r.ref,r.kind,r.note,r.guide?.title,r.guide?.statement,
-            ...r.names.map(n=>n[0]),...r.issues.map(i=>'#'+i)].join(' ').toLowerCase()
+            ...r.names.map(n=>n[0]),...r.issues.map(i=>'#'+i),
+            ...(r.checks||[]).map(c=>[c.issue?'#'+c.issue:'',c.outcome,c.scope].join(' '))].join(' ').toLowerCase()
 }
 function matches(r,f) {
+  if(Object.hasOwn(checkNames,f)) return r.checks?.some(c=>c.kind===f)
   if(f==='guide') return !!r.guide
   if(f==='issues') return r.issues.length
   if(f==='partial'||f==='empty') return r.status==='planned' && (!!r.names.length === (f==='partial'))
@@ -110,6 +135,10 @@ function list() {
   filtered=rows.filter(r=>matches(r,f) && words.every(w=>r.search.includes(w)))
   filtered.sort((a,b)=>Number(b.ref===q)-Number(a.ref===q))
   $('count').textContent=filtered.length.toLocaleString('en')+' of '+rows.length.toLocaleString('en')+' entries'
+  if(f==='human'){
+    const reports=new Set(filtered.flatMap(r=>r.checks.filter(c=>c.kind==='human').map(c=>c.issue)))
+    $('count').textContent+=' · '+reports.size+' distinct report'+(reports.size===1?'':'s')
+  }
   $('results').replaceChildren()
   shown=0
   more()
@@ -130,14 +159,84 @@ function more(){
     b.id='more';b.onclick=more
   } else if(!shown) el(box,'p','No matches. Try another term or clear the filter.')
 }
+const checkNames = {lean:'Lean check', independent:'Independent review', human:'Human source check'}
+function evidence(parent,row){
+  const block=el(parent,'section','','evidence')
+  el(block,'h2','What was checked?')
+  for(const [kind,title] of Object.entries(checkNames)){
+    const line=el(block,'div','','fact')
+    el(line,'strong',title)
+    const records=(row.checks||[]).filter(r=>r.kind===kind)
+    const value=el(line,'div')
+    if(!records.length) el(value,'span','No separate record here','sub')
+    for(const r of records){
+      const item=el(value,'div')
+      const label=r.issue ? 'Report #'+r.issue+(r.outcome?' · '+r.outcome:'') : 'Record · '+r.revision.slice(0,8)
+      link(item,label,r.url)
+      if(r.scope) el(item,'p',r.scope)
+    }
+  }
+  const caption=el(block,'p','','sub')
+  if(build){
+    link(caption,'Book build and axiom audit',build.url)
+    caption.append(' · same tree as '+build.revision.slice(0,8)+'. ')
+  }
+  caption.append('Each record covers its linked scope and revision. Independent reviews may use AI. A human comparison concerns the cited passage, not the Lean proof.')
+}
+
+function pathsPage(p){
+  document.title='What did we prove? · HTT Reader'
+  el(p,'div','Selected results · Higher Topos Theory','caps')
+  el(p,'h1','What did we prove?')
+  el(p,'p','Follow a claim from the printed page to the code. Open a numbered entry to read its proof outline, assumptions and review history.','lead')
+  const tabs=el(p,'nav','','tabs')
+  tabs.setAttribute('aria-label','Reading paths')
+  for(const [i,path] of paths.entries()){
+    const id='path-'+(i+1), num='0'+(i+1)
+    link(tabs,num+'  '+path.section,'#'+id)
+    const section=el(p,'section','','story')
+    section.id=id
+    el(section,'div',num+'  /  '+path.section,'caps')
+    el(section,'h2',path.title)
+    const refs=el(section,'div','','row')
+    for(const ref of path.refs){
+      const r=byRef.get(ref)
+      link(refs,'HTT '+ref+' · IAS p. '+r.page+' · '+r.status,'#'+ref,'pill '+r.status)
+    }
+    el(section,'p',path.intro,'lead')
+    const pair=el(section,'div','','pair')
+    for(const part of path.parts){
+      const panel=el(pair,'div')
+      el(panel,'h3',part.title)
+      el(panel,'p',part.text)
+      const links=el(panel,'div','','row')
+      for(const [label,target] of Object.entries(part.links)) link(links,label,book+target)
+    }
+    el(section,'p',path.note,'scope')
+    for(const ref of path.refs) link(section,'Guide and checks · '+ref+' →','#'+ref,'action')
+  }
+  const foot=el(p,'footer')
+  el(foot,'p','IAS edition, April 9, 2017 · Editorial guides at Book '+pin.slice(0,8)+'.')
+  link(foot,'Back to the three results','#read')
+}
+
 function show(){
-  const ref=location.hash.slice(1) || '4.1.3.1'
+  const ref=location.hash.slice(1) || (paths.length?'read':'4.1.3.1')
   active=byRef.get(ref)
   const p=$('entry')
   p.replaceChildren()
-  for (const a of $('results').querySelectorAll('a')){
+  for(const a of $('results').querySelectorAll('a')){
     if(a.hash==='#'+ref) a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
+  }
+  if(paths.length && (ref==='read'||paths.some((_,i)=>ref==='path-'+(i+1)))){
+    pathsPage(p)
+    if(location.hash){
+      p.focus({preventScroll:true})
+      const target=$(ref)||p
+      target.scrollIntoView({block:'start'})
+    }
+    return
   }
   if(!active){
     el(p,'h1','Entry unavailable')
@@ -148,12 +247,13 @@ function show(){
   document.title='HTT '+ref+' · '+(g?.title || kind)
   const nav=el(p,'nav')
   el(nav,'div','HTT '+ref+'  ·  '+kind,'caps')
-  el(nav,'span',status,'tag '+status)
+  el(nav,'span','Ledger · '+status,'tag '+status)
   el(p,'h1',g?.title || kind+' '+ref)
   const src=el(p,'div','','row')
   link(src,'IAS p. '+page+' · Ledger',book+'docs/ledger.csv#L'+line)
   const anchor=names.find(n=>g && n[0].endsWith('.'+g.anchor)) || names.find(n=>n[1])
   if(anchor?.[1]) link(src,'Lean source',book+anchor[1])
+  if(paths.length) link(src,'Three results','#read')
   if(g)link(src,'Examples',book+'Examples/'+g.example+'.lean')
   if(g){
     const statement=el(p,'p','','statement')
@@ -162,8 +262,11 @@ function show(){
       else statement.append(part)
     }
     el(p,'p',g.scope,'scope')
-    el(p,'h2',status==='refuted'?'Counterexample & repair':'Proof outline')
-    el(p,'small','Editorial guide · source review not recorded in this preview')
+  }
+  evidence(p,active)
+  if(g){
+    el(p,'h2',status==='refuted'?'Counterexample & repair':status==='planned'?'Construction and remaining step':'Proof outline')
+    el(p,'small','Editorial guide · compare the steps with the pinned declarations')
     const steps=el(p,'ol')
     for(const step of g.steps)el(steps,'li',step)
     const box=el(p,'section','','box')
@@ -193,14 +296,22 @@ function show(){
     else code.textContent=name
   }
   const foot=el(p,'footer')
-  el(foot,'p','Book status comes from the pinned ledger. This preview records no separate kernel run, axiom audit, independent review or human source check. Planned entries can list partial results. Refuted entries can include corrected statements.')
-  if(profile)link(foot,'Findings snapshot · '+profile.slice(0,8)+'',root+'.github/blob/'+profile+'/profile/FINDINGS.md')
+  el(foot,'p','The pinned ledger tracks coverage. Planned entries can list partial results. Refuted entries can include corrected statements. The Reader performs no new Lean verification.')
+  if(profile){
+    const links=el(foot,'div','','row')
+    link(links,'Findings · '+profile.slice(0,8),root+'.github/blob/'+profile+'/profile/FINDINGS.md')
+    if(hasGuide)link(links,'Source checks',root+'.github/blob/'+profile+'/profile/finding/README.md')
+  }
   if(location.hash) {p.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
 }
 $('query').oninput=list
 $('filter').onchange=list
 $('query').onkeydown=e=>{if(e.key==='Enter' && filtered.length){location.hash=filtered[0].ref;show()}}
 window.onhashchange=show
+document.addEventListener('click',event=>{
+  const anchor=event.target.closest('a')
+  if(anchor && anchor.getAttribute('href')===location.hash) show()
+})
 list();show()
 </script>
 </html>
