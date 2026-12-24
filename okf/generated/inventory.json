@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 5030,
-      "lean_decl_count": 69837,
+      "lean_file_count": 5033,
+      "lean_decl_count": 69914,
       "rzk_files": [],
       "lean_files": [
         {
@@ -15015,6 +15015,24 @@
             "chosenSieve",
             "source_mem",
             "target_notMem"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/RestrictionQuillenEquivalence.lean",
+          "decls": [
+            "exchangeObj",
+            "leftUnitor_comp_id",
+            "exchange",
+            "exchange_obj",
+            "exchange_obj_ne",
+            "exchange_surjective",
+            "exchange_enrichedWeakEquivalence",
+            "unitPointEnrichment",
+            "unitPoint",
+            "collapse",
+            "not_isIso_collapse",
+            "collapse_surjective",
+            "collapse_enrichedWeakEquivalence"
           ]
         },
         {
@@ -36633,6 +36651,75 @@
             "next",
             "zero",
             "stages"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter3/EnrichedModel/RestrictionQuillenEquivalence.lean",
+          "decls": [
+            "IsQuillenAdjunction.weakEquivalenceCriterion_of_comp_right",
+            "unitCounit",
+            "homEquiv_unitCounit_comp",
+            "tensorParameter_isQuillen",
+            "pointMap",
+            "eHomEquiv_pointMap",
+            "pointMap_eId",
+            "pointMap_comp",
+            "pointMap_naturality",
+            "tensorParameter_map_diagramAction",
+            "localization_map_pointMap_eq",
+            "weakEquivalence_pointMap",
+            "exists_homotopyArrow_eq",
+            "homotopyBase_map_eq_of_homotopyArrow_eq",
+            "weakEquivalence_component_of_essSurj",
+            "freeComparison",
+            "component_freeComparison",
+            "freeComparison_naturality",
+            "freeExtensionComparison",
+            "unit_freeExtensionComparison",
+            "freeExtensionComparison_naturality",
+            "freeEvaluationAdjunction_homEquiv",
+            "freeHomEquiv_homEquiv_freeExtensionComparison_comp",
+            "pushoutComparison_free_mem",
+            "unit_mem_diagramWeakEquivalences",
+            "isCofibrant_obj_of_projectiveCofibrations",
+            "extensionLeft_weakEquivalenceCriterion_of_hom",
+            "isEquivalence_of_localization_iso",
+            "rightDerived_isEquivalence_iff",
+            "leftDerived_isEquivalence_iff",
+            "EnrichedProd",
+            "prodComp",
+            "prodComp_fst",
+            "prodComp_snd",
+            "prodId",
+            "prod_id_comp",
+            "prod_comp_id",
+            "comp_tensorHom'",
+            "tensorHom_comp'",
+            "prod_assoc",
+            "prodEnrichment",
+            "prodFst",
+            "prodPair",
+            "prodPair_comp_prodFst",
+            "topEnrichment",
+            "isoOfMapEq",
+            "component_isoOfMapEq_hom",
+            "restrictionCompIso",
+            "restrictionIdIso",
+            "boolFan",
+            "boolFanIsLimit",
+            "prodMap_mem",
+            "exists_homotopyObject_iso",
+            "toTop",
+            "extensionLeft_weakEquivalenceCriterion_of_isFibrant",
+            "extensionLeft_weakEquivalenceCriterion",
+            "restriction_inverts",
+            "restrictionLocalization",
+            "restrictionLocalization_isEquivalence",
+            "restriction_weakEquivalenceCriterion_injective",
+            "isQuillenEquivalence_projective",
+            "isQuillenEquivalence_injective",
+            "isQuillenEquivalence_projective_of_isCombinatorial",
+            "isQuillenEquivalence_injective_of_isCombinatorial"
           ]
         },
         {
@@ -93155,6 +93242,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/ProperModelCategoriesImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter3/EnrichedModel/RestrictionQuillenEquivalence.lean",
           "decls": []
         },
         {
