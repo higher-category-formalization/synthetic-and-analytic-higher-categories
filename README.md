@@ -196,7 +196,7 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 17:34 JST*
+*Updated Dec 24, 2026, 18:26 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
@@ -204,6 +204,7 @@ No Triage or Write access is required: external contributors can comment `/claim
 | HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
 | HTT Book / statement fidelity | [Read-only ledger and source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900): stricter ledger schema and multiline Lean selector checks. | [Keima](https://github.com/Yonoha) |
 | HTT Book / CI and cache | [Verifiable Book build-cache pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1904): provenance and cache preparation checks; publication disabled pending review. | [Keima](https://github.com/Yonoha) |
+| HTT Book / Lane E integration | [Batch preflight and final integrated-revision comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1902): read-only review-head and ledger-delta checks. | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
 
 </details>
