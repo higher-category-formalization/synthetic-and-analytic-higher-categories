@@ -35,7 +35,9 @@ First failure or log <link> | cache <not published / verified URL and SHA-256>
 
 Use the unprivileged `hcfp` account and persistent `/srv/hcfp/htt` checkout for trusted revisions. Start with `LEAN_NUM_THREADS=2`. Keep logs in `/srv/hcfp/logs` and saved artifacts in `/srv/hcfp/artifacts`. Verify a clean source tree before switching. Preserve `.lake` between runs. On first use or a lock change run `lake exe cache get` at the Book revision. Build only the Shared modules pulled in by the Book under its lock.
 
-Use a compatible published cache as a starting point, even from an older revision. Check the archive digest and let Lake determine stale targets. If a warm job unexpectedly expands into a broad rebuild, pause and report the first invalidation. Cache reuse never transfers a PASS to another SHA.
+Local builds need no reservation or approval. For a planned broad build, a short note on the work Issue with the revision and targets helps others avoid duplicate work. Share the result or first failure there. Use #4117 for shared builder requests. Ordinary local checks need no announcement.
+
+Cache use is optional. An older revision can provide a starting point. Check the archive digest and let Lake determine stale targets. Stop Lean and Lake before restoring. The client checks free space and serializes restores in one checkout. It does not lock local builds. If a warm job unexpectedly expands into a broad rebuild, pause and report the first invalidation. Cache reuse never transfers a PASS to another SHA.
 
 Follow the [Book gates](../policies/verification-gates.md#book-builds) on the selected revision. Keep PR checks with a locally generated root separate from verification of the committed integration tree. A warm final check still needs a successful exit.
 
@@ -56,4 +58,4 @@ Preserve trusted outputs before cleanup or checkout changes. Bind them to the te
 
 Plan two publication checks every day, 00:00 and 12:00 UTC (09:00 and 21:00 JST), without waiting for a comment. Resolve official Book main. Reuse an existing verified release or saved successful build before queuing a missing build. Keep the previous working link on failure. The local VM is a fallback.
 
-Keep R2 write credentials outside build processes. Publish immutable platform-specific files, manifest last. Verify anonymous download and SHA-256 before updating the opening post. Mark unsigned artifacts explicitly. Retry a failed upload from the saved artifact without rebuilding.
+Keep R2 write credentials outside build processes. Publish the immutable archive, verify anonymous download and SHA-256, then publish the manifest and update the latest links. Record the producer OS, CPU architecture and SHA-256 of lake-manifest.json for diagnostics. Keep one distribution per revision. Missing or different diagnostic fields do not trigger warnings or block reuse. Mark unsigned artifacts explicitly. Retry a failed upload from the saved artifact without rebuilding.
