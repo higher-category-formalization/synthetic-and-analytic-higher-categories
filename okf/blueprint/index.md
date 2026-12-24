@@ -29,7 +29,7 @@ Use the [current queues](../generated/progress.md#work-queues) for assignments a
 
 ## Source applicability
 
-Read a local proof with its stated inputs. **Source-faithful** requires [independent evidence](../automation/adversarial-review.md#two-independent-judgments) that the cited hypotheses give those inputs and the result gives the requested conclusion. **Conditional** identifies an extra premise or a variant. **Unverified** means that comparison is missing, including for unaudited legacy results. Neither classification establishes an error. A successful typecheck or replay leaves the model and the source comparison to be checked separately.
+Read a local proof with its stated inputs. **Source-faithful** requires [independent evidence](../automation/workflows/adversarial-review.md#two-independent-judgments) that the cited hypotheses give those inputs and the result gives the requested conclusion. **Conditional** identifies an extra premise or a variant. **Unverified** means that comparison is missing, including for unaudited legacy results. Neither classification establishes an error. A successful typecheck or replay leaves the model and the source comparison to be checked separately.
 
 | Claim being compared | Current scope | Next comparison |
 | --- | --- | --- |

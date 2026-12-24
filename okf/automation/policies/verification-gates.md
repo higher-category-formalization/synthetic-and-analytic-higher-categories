@@ -15,7 +15,7 @@ updated: "2026-12-14"
 
 No PR may receive `PASS` from an adversarial reviewer or be merged to `main` unless every applicable mechanical gate below succeeds cleanly.
 
-Mechanical success is one input to [independent review](adversarial-review.md#two-independent-judgments). It cannot establish source applicability. Record any trusted input, supplied model law or open mathematical premise even when all builds and axiom checks pass.
+Mechanical success is one input to [independent review](../workflows/adversarial-review.md#two-independent-judgments). It cannot establish source applicability. Record any trusted input, supplied model law or open mathematical premise even when all builds and axiom checks pass.
 
 ## Lane A — Synthetic Rzk (`rzk-formalizations`, `rzk-shott`)
 
@@ -30,7 +30,7 @@ rzk typecheck
 
 ## Lane B — Analytic Lean (`lean-formalizations`, `higher-topos-theory`)
 
-For Book work follow the [Book checks](../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
+For Book work follow the [Book checks](../../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
 
 ```sh
 lake build
@@ -49,12 +49,12 @@ lake build
 
 - Exit code `0` with **zero errors and zero warnings**.
 - **Strict `RzkCore` purity**: zero `import Mathlib` anywhere under `RzkCore/` (enforces fast iteration and minimal TCB).
-- **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../open-problems/normalization-and-tope-conversion.md)).
+- **Zero `sorry`**, **zero custom `axiom`** (in particular, do not introduce unproven type-constructor injectivity axioms; see [Normalization & Injectivity Open Problem](../../open-problems/normalization-and-tope-conversion.md)).
 - Verify `#print axioms` on soundness theorems (`verifyTopeCert_sound`, future `verify_sound`, `IsSoundModel` instances).
 
 For [compiler changes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090), run the changed path on a real input and a focused failure case. Check the actual judgment or reason for rejection. Once the CLI exists, check exit status and diagnostics on files without external parsers or prepared captures. Use the built `rzk-check` and the scripts for the changed path. Run the fresh-clone [`tests/source/Install.sh`](https://github.com/higher-category-formalization/rzk-lean-core/blob/main/tests/source/Install.sh) only when the toolchain, `lakefile`, driver, installation steps, checkout attributes or runtime dependencies of the installed binary change. Give the runnable command, supported fragment, trusted steps and exact theorem or remaining proof obligation. Keep provisional results distinguishable from verified claims.
 
-Use the [deferred cases](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) once the affected feature works. Exercise relevant cases before claiming rule coverage. An unsupported input or unrelated parse error gives no evidence for a typing rule. Full historical replay and legacy behavior matching are outside the merge gate. Preserve the build, purity, axiom and [independent review](adversarial-review.md#4-lane-c-repository-review) requirements for every affected change.
+Use the [deferred cases](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/705) once the affected feature works. Exercise relevant cases before claiming rule coverage. An unsupported input or unrelated parse error gives no evidence for a typing rule. Full historical replay and legacy behavior matching are outside the merge gate. Preserve the build, purity, axiom and [independent review](../workflows/adversarial-review.md#4-lane-c-repository-review) requirements for every affected change.
 
 For Bridge changes build both the root and downstream Bridge package with their respective locks.
 
@@ -74,9 +74,9 @@ python scripts/check_okf.py
 
 ## External Prior-Art Reuse Checklist
 
-Before porting or adapting code from any external repository listed in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
+Before porting or adapting code from any external repository listed in [External Lean 4 Prior Art](../../references/lean-infty-prior-art.md):
 
-1. Check the [per-repository policy](../org/licensing-and-citation.md) and actual licenses at the source and destination revisions. For `MIT OR Apache-2.0` material, record the option selected. Check compatibility and preserve the required notices for all third-party portions separately.
+1. Check the [per-repository policy](../../org/licensing-and-citation.md) and actual licenses at the source and destination revisions. For `MIT OR Apache-2.0` material, record the option selected. Check compatibility and preserve the required notices for all third-party portions separately.
 2. **Toolchain & dependency compatibility**: Builds cleanly on our pinned `lean-toolchain` without pulling conflicting forks.
 3. **Clean-room soundness check**: Zero `sorry`, zero custom `axiom`, and verified `#print axioms` on every ported theorem.
 4. **Attribution**: Cite the upstream repository URL, commit SHA, and author in the module docstring and PR body.

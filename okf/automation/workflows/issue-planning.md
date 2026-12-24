@@ -6,7 +6,7 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-15"
+updated: "2026-12-24"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
@@ -15,7 +15,7 @@ updated: "2026-12-15"
 
 Apply [the current Hub priorities](parallel-workflow.md#choosing-the-next-assignment) before drafting or reprioritizing Issues. For a staffing shortage, first surface eligible unclaimed work in the affected lane. For a review or integration backlog, link the existing PRs and identify missing reports or handoffs. For a shared engineering blocker, identify affected consumers, the owning repository and a reproducible acceptance check. Reuse existing Issues and preserve pauses and dependencies. A temporary priority changes scheduling without changing the mathematical target.
 
-Start each planning run at [Tracks 00–05](../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
+Start each planning run at [Tracks 00–05](../../blueprint/index.md). Identify a missing milestone or prerequisite for HTT/HA, the type theory, or the theorem prover. Each is an independent source of work. A book or paper can supply a mathematical reference, another use of the result, or a book-specific downstream goal.
 
 | What the planner finds | What the planner drafts on the Hub | Who carries it forward |
 |---|---|---|
@@ -48,16 +48,16 @@ For example, HTT 4.1.2.3 already has a fold-map counterexample and a correction 
 
 Write down the source statement with its edition, binders, model and sizes. Derive the inputs of the planned theorem from those assumptions and check the conclusion in the opposite direction. Follow the [review protocol](adversarial-review.md#two-independent-judgments) for variants and unavailable comparisons. For a new language rule give a versioned specification, an intended interpretation and the stability or coherence obligations.
 
-Inspect the actual dependency chain, including closed Issues and the [open-problem catalog](../open-problems/index.md). Identify the first missing implication, its owning unit and the claim it blocks. While one lane builds a working fragment, route an independently decidable mathematical question now. Recheck it at handoff and whenever a dependent claim is selected. Keep independent narrower work available. Never move a required proof to optional engineering debt or treat informal advice as a discharge.
+Inspect the actual dependency chain, including closed Issues and the [open-problem catalog](../../open-problems/index.md). Identify the first missing implication, its owning unit and the claim it blocks. While one lane builds a working fragment, route an independently decidable mathematical question now. Recheck it at handoff and whenever a dependent claim is selected. Keep independent narrower work available. Never move a required proof to optional engineering debt or treat informal advice as a discharge.
 
 ## What counts as reaching the goal?
 
 | Goal | Evidence of completion | Work backwards through |
 |---|---|---|
 | HTT, HA and other adopted books or papers | The default scope is the entire work. Every definition and construction has a formal counterpart, and every stated result (including lemmas, propositions and corollaries) has a machine-checked proof with its original hypotheses and size bounds. For bilingual milestones, identify both formulations and prove the promised correspondence. | For Giraud, relate descent conditions to left-exact accessible localization of a presheaf category. For relative tensor products, construct the two-sided bar object and establish its universal property under the required colimit hypotheses. Finite limits and colimits already support early stability results independently of Giraud. |
-| Soundness claim for a fragment | For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits. | Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../open-problems/index.md). |
+| Soundness claim for a fragment | For the fragment used by a target proof, each derivable judgment has its intended interpretation in a constructed model. For a surface rule with implicit coercions, the interpretation is independent of the elaboration choices it permits. | Identify the actual rules, universe levels and semantic assumptions of the proof. Establish substitution stability, boundary computation and coercion coherence for that fragment. A proof using directed univalence adds modal and interval requirements. See the [research questions](../../open-problems/index.md). |
 
-Record major outcomes, models and hypotheses in the [Blueprint](../blueprint/index.md). Keep a proposal's book-specific milestones on its Issue. Shared results live in their foundational library; book repositories import that library. A result in another model supplies a candidate comparison theorem until its hypotheses and interpretation have been matched.
+Record major outcomes, models and hypotheses in the [Blueprint](../../blueprint/index.md). Keep a proposal's book-specific milestones on its Issue. Shared results live in their foundational library; book repositories import that library. A result in another model supplies a candidate comparison theorem until its hypotheses and interpretation have been matched.
 
 Track coverage by edition and section in the book or paper project, linked from the proposal. Count an existing checked declaration when it matches the source. Keep unexamined sections and gaps visible, including results that no later theorem uses. A milestone sets the order of work. Only an explicit scope decision narrows the whole-work default; record its source range and rationale. Deferred work stays open for coverage purposes.
 
@@ -81,10 +81,10 @@ Any participant working as a planner can use this procedure, including scheduled
 2. **Choose a proof route.** Work backwards from the intended conclusion. For each immediate prerequisite write “the proof uses X to establish Y” with a source section, theorem or declaration. Distinguish required premises, alternative proofs and optional applications. Split model-specific statements when they need different hypotheses. If the chain is circular, expose the missing independent basis or compare routes as a Lane D task.
 3. **Resolve each prerequisite against evidence.** Search the generated inventory, read the declaration and its hypotheses at the pinned revision, then check the target repository's main, open PRs, and open **and closed** Hub Issues. Check Mathlib or external prior art where relevant, including version and license for code reuse. A stub, a structure field asking for the result, or a similarly named theorem in another model does not discharge the premise.
 4. **Decide what to publish.** For a proved prerequisite, record its declaration and continue. For an existing Issue or PR, reuse its link. If the same obstacle repeatedly blocks reuse, link or open a Hub work unit for the smallest ready fix in the owning lane. Name the affected consumers and a check that demonstrates reuse. Record a scoped downstream result with known unmet prerequisites as `status:blocked` and list its direct dependencies. Keep unresolved questions on the milestone and descend to the first checkable premise. For an unresolved source, model or equivalence question, issue a bounded Lane D investigation if it has a concrete deliverable. Put an open mathematical question in the open-problem catalog through the existing workflow. For Lane C issues, link [agent review §4](adversarial-review.md) even for trusted-kernel and model decisions. Keep other governance decisions under the existing protocol.
-5. **Issue the executable work.** Use one independently reviewable outcome per work unit. Check live Issues and PRs again immediately before creation. Before marking a unit ready, confirm that its prerequisite declarations are available on the target base. Use the [standard Issue body](../../.github/ISSUE_TEMPLATE/work-unit.md) and its existing labels. Add the consumer milestone(s), direct prerequisite declarations/Issues, the proof step unlocked, and a witness or failure case where meaningful. Choose a child repo for proofs and Lane D for a scoped research deliverable. Leave unadopted book-specific work on its proposal.
+5. **Issue the executable work.** Use one independently reviewable outcome per work unit. Check live Issues and PRs again immediately before creation. Before marking a unit ready, confirm that its prerequisite declarations are available on the target base. Use the [standard Issue body](../../../.github/ISSUE_TEMPLATE/work-unit.md) and its existing labels. Add the consumer milestone(s), direct prerequisite declarations/Issues, the proof step unlocked, and a witness or failure case where meaningful. Choose a child repo for proofs and Lane D for a scoped research deliverable. Leave unadopted book-specific work on its proposal.
 6. **Choose among eligible results.** Honor an explicit project priority first. Otherwise prioritize a shared fix over another workaround for the same recurring obstacle. Prefer results that unblock several active milestones, then those that complete an end-to-end theorem, model or checker example. Break remaining ties by the earliest active consumer Issue, then source order. Count speculative applications separately. A run may yield only existing links, a focused mathematical question, or no new Issue. Re-evaluate affected consumers after a merge, a proposal decision or a changed hypothesis.
 
-For a new book or paper, state its endpoint, source, staged prerequisites, target medium, evidence of reuse and starter prompt on a `kind:book-proposal` Issue. A single paper may supply a proof route for an existing goal; attach its citation there when the intended outcome is already tracked. Preserve [the established repository boundaries](../org/repository-topology.md) and [review gates](adversarial-review.md).
+For a new book or paper, state its endpoint, source, staged prerequisites, target medium, evidence of reuse and starter prompt on a `kind:book-proposal` Issue. A single paper may supply a proof route for an existing goal; attach its citation there when the intended outcome is already tracked. Preserve [the established repository boundaries](../../org/repository-topology.md) and [review gates](adversarial-review.md).
 
 ## Maintaining the queue
 
@@ -98,22 +98,22 @@ After integration, revisit direct dependents before opening another Issue. Check
 
 ### mRsk ports
 
-Apply the [current Track 05 Blueprint](../blueprint/synthetic-proof-transfer.md). Older mRsk ports illustrate possible choices. Keep the following checks for any port.
+Apply the [current Track 05 Blueprint](../../blueprint/synthetic-proof-transfer.md). Older mRsk ports illustrate possible choices. Keep the following checks for any port.
 
 1. **Fix the mathematical target.** Cite the edition or older theorem when available. Record hypotheses, variance, binder modes, universe range, choices and the specified maps. A new proof may use different lemmas or definitions. Show how it implies the target, including comparisons of constructions where needed. Extra assumptions, smaller universes and missing coherence limit the claim until discharged.
-2. **Choose the simplest supported expression.** Prefer [familiar Rzk notation](../blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation) where useful. Allow explicit levels, changed imports, new proof terms and complete rewrites. Do not require old syntax, the old proof graph or a verified old-to-new translator. For example, a Markdown heading can replace a titled code fence. Check that the active declaration is actually read. Schedule compatibility work only for an identified consumer.
+2. **Choose the simplest supported expression.** Prefer [familiar Rzk notation](../../blueprint/05-rzk-core-and-cctt-semantics.md#mrsk-notation) where useful. Allow explicit levels, changed imports, new proof terms and complete rewrites. Do not require old syntax, the old proof graph or a verified old-to-new translator. For example, a Markdown heading can replace a titled code fence. Check that the active declaration is actually read. Schedule compatibility work only for an identified consumer.
 3. **Check the new declaration.** Record revision, spans, actual ordered dependencies, assumptions and executable result. Check elaboration against the stated specification. Prove soundness for the same judgment. A kernel fixture leaves surface correspondence open.
 4. **Check the application.** Distinguish mathematical fidelity, executable coverage, model validity and the downstream Lean comparison. For Yoneda, identify evaluation at the marked identity even if the inverse proof changes. Keep CSS and quasicategory conclusions separate. Track library-wide coverage independently under [#714](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/714).
 
 ### Track 05 implementation and proof
 
-Use [Track 05](../blueprint/synthetic-proof-transfer.md) to identify the question, expected mathematical result and assumptions. A construction, proof or counterexample may complete the assignment. Do not infer a second task from an omitted implementation or an unfilled historical checkbox.
+Use [Track 05](../../blueprint/synthetic-proof-transfer.md) to identify the question, expected mathematical result and assumptions. A construction, proof or counterexample may complete the assignment. Do not infer a second task from an omitted implementation or an unfilled historical checkbox.
 
 For a specific executable claim, test the relevant input and a nearby failure. Prove the claimed behavior of the actual definition. For a transfer, compare the stated maps in the specified model. Apply only the checks relevant to the claim. Preserve the pause on #1993.
 
 ### Directed type theory revisions
 
-Check [document status](../index.md#document-status) first. Apply the following revision checks when relying on a paper or an existing implementation. Keep existing leases. Require a current mathematical or operational reason before extending older work.
+Check [document status](../../index.md#document-status) first. Apply the following revision checks when relying on a paper or an existing implementation. Keep existing leases. Require a current mathematical or operational reason before extending older work.
 
 For a revision of an archived result, distinguish the original statement, assumptions, proof status and current consumer. Apply the following steps only to affected source claims.
 
@@ -130,3 +130,8 @@ For a revision of an archived result, distinguish the original statement, assump
 - **CIS-2 asks for right cofinality.** Compare the slice orientation and colimit statement with #2. If they agree, #2 serves both consumers. A missing localization theorem would have a different statement and its own dependency chain.
 - **MW-2 asks for internal Yoneda.** Read the existing covariant Yoneda declaration and identify the ambient base, reindexing and hypotheses of the internal theorem in the paper. If their correspondence is unknown, Lane D can deliver the two signatures and the exact missing comparison. That comparison can then justify a proof Issue.
 - **A synthetic proof uses boundary conversion.** Trace the proof to the required core rule in [#5](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5). A certificate-checker Issue can depend on that rule once available. A concrete interpretation of the rule is a separate semantic obligation. An end-to-end transport milestone depends on both.
+
+
+[Request intake prompt](../prompts/intake.txt)
+
+[Literature discovery prompt](../prompts/literature.txt)

@@ -24,4 +24,4 @@ Which downstream proof becomes possible?
 
 ## Acceptance
 Require checks and independent judgments on local correctness and source applicability. State integration evidence and remaining scope.
-For Lane C identify trusted contracts and follow [review §4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md#4-lane-c-repository-review).
+For Lane C identify trusted contracts and follow [review §4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/adversarial-review.md#4-lane-c-repository-review).

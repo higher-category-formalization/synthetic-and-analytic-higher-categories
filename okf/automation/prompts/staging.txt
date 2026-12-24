@@ -1,0 +1,2 @@
+Prepare one candidate for the assigned lead Issue under okf/automation/workflows/staging.md. Check existing reservations and review evidence first. Match each result to a single provider and resolve duplicate or superseded heads before scheduling verification. Never execute contributor code during intake.
+Freeze only reviewed inputs with complete prerequisites. Return the ordered manifest, exact base and tree, exclusions, checks and deferred work with owners. Send it to Integration and stop. Do not merge, move pins or publish.

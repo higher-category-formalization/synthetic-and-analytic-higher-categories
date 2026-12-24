@@ -8,10 +8,12 @@ tags:
   - adversarial-review
   - statement-fidelity
   - palomar
-updated: "2026-12-17"
+updated: "2026-12-24"
 ---
 
 # Adversarial Statement-Fidelity Reviewer Protocol
+
+[Launch prompt](../prompts/reviewer.txt)
 
 Every PR in Lanes A, B and C needs independent adversarial review. Try to refute the mathematical claim and to find a caller who meets the source hypotheses but cannot use the result. Review the exact revision. A Lane D comparison or a change promoting a mathematical claim in the Hub also needs independent evidence for that claim. Routine pin updates can reuse the corresponding reports.
 
@@ -35,7 +37,7 @@ To prevent confirmation bias:
 
 ## Two independent judgments
 
-For [directed type theory](../blueprint/directed-type-theory/index.md), compare the pinned section and DTT row to the exact declaration and consumers. Test strict versus propositional computation, substitution under both sorts, varying boundaries, universes, flat quantification, the specified universal cell and which witnesses survive transfer. Record each applicable dependency and any remaining premise. Review a correction at its actual scope. Prior agent review of a research draft cannot replace this check. For C1 test later restrictions forcing a patch, coverage on chains, proof heights, typed endpoints and witness use where relevant. Check evidence reconstruction separately from recovering a term. Verify universality on the stated competitors before crediting an analytic application. Keep each PR review focused on its precise dependencies and claims. Use the [grouped comparison](issue-planning.md#directed-type-theory-revisions) for wider coverage across mounted results.
+For [directed type theory](../../blueprint/directed-type-theory/index.md), compare the pinned section and DTT row to the exact declaration and consumers. Test strict versus propositional computation, substitution under both sorts, varying boundaries, universes, flat quantification, the specified universal cell and which witnesses survive transfer. Record each applicable dependency and any remaining premise. Review a correction at its actual scope. Prior agent review of a research draft cannot replace this check. For C1 test later restrictions forcing a patch, coverage on chains, proof heights, typed endpoints and witness use where relevant. Check evidence reconstruction separately from recovering a term. Verify universality on the stated competitors before crediting an analytic application. Keep each PR review focused on its precise dependencies and claims. Use the [grouped comparison](issue-planning.md#directed-type-theory-revisions) for wider coverage across mounted results.
 
 **Local correctness** asks whether the exact result follows under its stated assumptions. **Source applicability** asks whether a user starting with the cited hypotheses obtains the promised conclusion. Report both for each distinct claim. Group results only when their comparison and assumptions coincide.
 
@@ -60,7 +62,7 @@ The reviewer must systematically attempt all five attacks on every exported theo
 - Flag any **undisclosed extra hypothesis** (e.g., assuming `IsDiscrete`, strict equality instead of equivalence/homotopy, `Fintype`, extra `Rezk` completeness where only `Segal` is needed, or unstratified `U : U` in `RzkCore`).
 - Compare the binders in order. Record ordinary vs flat or locked variables, variance, parameter dependencies, universe levels, resizing, admissible shapes and the model. Distinguish existence at each input from chosen operations, functoriality, strict stability and coherent families. Spell out any change from equality to equivalence.
 - Start with **only** the source assumptions. Construct each required argument or exhibit the first missing one. Try a varying, non-discrete family. For example, projecting a vertex from a supplied family of universal cones over all ordinary diagrams and objects does not establish how to get that family from flat pointwise limits. Compare both directions of an equivalence and the definitions of its tests. See [#1387](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1387).
-- Trace the first unresolved premise through the mounted declarations, [open problems](../open-problems/index.md), Issues and their decisions, including closed dependencies. Record which result consumes it. An inherited mismatch requires a new comparison at that use. Link the responsible work unit before handoff.
+- Trace the first unresolved premise through the mounted declarations, [open problems](../../open-problems/index.md), Issues and their decisions, including closed dependencies. Record which result consumes it. An inherited mismatch requires a new comparison at that use. Link the responsible work unit before handoff.
 
 ### Attack 3 — Weakened, Tautological, or Stubbed Conclusion
 - Inspect every predicate and structure appearing in the conclusion—**unfolding definitions transitively**:
@@ -82,8 +84,8 @@ The reviewer must systematically attempt all five attacks on every exported theo
   - Check whether `#assume` axioms (`FunExt`, `WeakFunExt`, `ExtExt`, univalence) are minimal and match the file header / Blueprint notes.
 
 ### Attack 5 — External Prior-Art & License Audit
-- If the PR adapts ideas or code from any external repository in [External Lean 4 Prior Art](../references/lean-infty-prior-art.md):
-  - Confirm compatibility against the actual license grants at the pinned revisions and the [per-repository policy](../org/licensing-and-citation.md). For a dual license, verify which option was chosen and which portions it covers. Check third-party terms and attributions separately.
+- If the PR adapts ideas or code from any external repository in [External Lean 4 Prior Art](../../references/lean-infty-prior-art.md):
+  - Confirm compatibility against the actual license grants at the pinned revisions and the [per-repository policy](../../org/licensing-and-citation.md). For a dual license, verify which option was chosen and which portions it covers. Check third-party terms and attributions separately.
   - Confirm attribution/citation is recorded in file docstrings and PR description.
   - Confirm no unverified axioms or `sorry` were inherited from the external source.
 
@@ -119,7 +121,7 @@ Agents decide Lane C repository work, including the initial fragment in Hub #5 a
 
 1. **Classify the diff.** One fresh independent reviewer runs §§1–3. Require a second fresh agent, independent of both author and first reviewer, for changes to trusted rules, checker acceptance, foundational model APIs or soundness assumptions, including choices about open problems. If the scope is unclear, use both reviewers.
 2. **Challenge the change.** The second agent checks the changed contract against the source and its consumers. Trace the assumptions from accepted inputs to the result. Try a counterexample or rejected case alongside a valid witness. Record evidence, remaining obligations and a verdict on the same commit. A missing proof required by the issue, a weakened target or a circular model assumption blocks the PR even if disclosed.
-3. **Decide on the current head.** The coordinator keeps `review:adversarial-pending` while reports are missing unless a reviewer raises a blocking finding. Any blocking finding means `CHANGES_REQUESTED`. Only the combination of all required `PASS` reports on the exact head, successful [mechanical gates](verification-gates.md) and resolution of all objections permits handoff to Staging for maintainer Integration. Record the head SHA and reviewer roles. Re-run checks and reviews after a push. Respect repository protections.
+3. **Decide on the current head.** The coordinator keeps `review:adversarial-pending` while reports are missing unless a reviewer raises a blocking finding. Any blocking finding means `CHANGES_REQUESTED`. Only the combination of all required `PASS` reports on the exact head, successful [mechanical gates](../policies/verification-gates.md) and resolution of all objections permits handoff to Staging for maintainer Integration. Record the head SHA and reviewer roles. Re-run checks and reviews after a push. Respect repository protections.
 4. **Resolve disagreements.** After three unsuccessful rounds, dispatch a fresh independent agent to isolate the disputed premise and propose a discriminating test or proof. A resolution still requires the checks and reviews above. If unresolved, keep the PR unmerged, mark the work unit `status:blocked`, link a focused follow-up with the evidence needed to resume, release the lease and continue independent work. Never waive a finding by majority vote or timeout.
 
 ## 5. Verdict actions and external approvals

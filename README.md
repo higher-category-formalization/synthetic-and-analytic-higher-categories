@@ -42,7 +42,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
    When opening a Hub Issue for work deferred by this freeze, apply `status:blocked` at creation and state the specific condition for unblocking it in the Issue body (for example, the next weekly pin update or explicit maintainer action lifting the freeze). Move it to `status:ready` only after verifying that condition and all other prerequisites.
 
-[How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
+[How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
 
@@ -99,15 +99,15 @@ python scripts/sync_inventory.py
 python scripts/check_okf.py
 ```
 
-Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
+Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/workflows/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/policies/verification-gates.md).
 
-[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Task directory](okf/automation/index.md)
+[Contribution workflow](okf/automation/workflows/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Task directory](okf/automation/index.md)
 
 </details>
 
 ## Mathematical Blueprint
 
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
+[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/workflows/parallel-workflow.md) describe how contributors divide the work across repositories.
 
 - [00 · Foundations and models](okf/blueprint/00-foundations-and-models.md)
 - [01 · Basics of ∞-categories](okf/blueprint/01-infty-categories-basics.md)
@@ -153,7 +153,7 @@ For [proof transfer](https://github.com/higher-category-formalization/synthetic-
 
 Start with [AGENTS.md](AGENTS.md), the [current project goals](#current-project-goals) and the [task directory](okf/automation/index.md). Specify the desired outcome, scope and stopping point. For example, ask an agent to review a named PR independently and stop after reporting findings.
 
-Contributors with read access can [claim a ready unit](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required) and submit a fork PR. [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues).
+Contributors with read access can [claim a ready unit](okf/automation/workflows/parallel-workflow.md#external-contributors-no-triage-or-write-access-required) and submit a fork PR. [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues).
 
 ## Project Activity
 

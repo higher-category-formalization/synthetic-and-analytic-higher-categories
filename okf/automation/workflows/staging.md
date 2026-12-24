@@ -9,6 +9,8 @@ updated: "2026-12-24"
 
 # Staging
 
+[Launch prompt](../prompts/staging.txt)
+
 Use an existing lead Issue for one coherent outcome and its necessary providers. Record the coordinator, lease expiry, official base SHA and candidate revision there. The lease limits ownership only. It never determines batch size or release timing. Reuse an existing reservation. Contributors may propose a fork candidate. Maintainers record the canonical selection. Other repositories can hand off one reviewed head directly.
 
 - Intake is read-only. Link each outcome, provider and reviewed head. Mark superseded versions and exclude drafts, failed gates, duplicates, stale approvals, unresolved dependencies and disputed scope. Do not execute submitted code during intake.
