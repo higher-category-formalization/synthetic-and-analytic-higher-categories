@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HTT Reader · Higher Category Formalization</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f36;--green:#10665c;--rule:#dbe3df;--muted:#50666b}
+body{margin:0;font:16px/1.56 system-ui,sans-serif;color:var(--ink);background:#fbfaf6}
+header{display:flex;justify-content:space-between;align-items:center;padding:17px 4vw;background:#12373b;color:white;gap:8px}
+header b{font:24px Georgia,serif}header small{color:#c5ddd8}
+a{color:var(--green);text-underline-offset:3px}
+header a{color:#dcefe7}
+main{display:grid;grid-template-columns:330px minmax(0,1fr);margin:auto;max-width:1440px}
+aside{padding:28px 20px 0;background:#f0f3ef;border-right:1px solid var(--rule);height:calc(100vh - 62px);position:sticky;top:0;display:flex;flex-direction:column}
+article:focus{outline:none}article{padding:clamp(22px,4vw,68px);max-width:950px;overflow-wrap:anywhere}
+h1,h2{font:normal 44px/1.12 Georgia,serif;margin:14px 0 18px;letter-spacing:-.025em}
+h2{font-size:27px;margin:28px 0 14px}
+h3,label,.caps{font:bold 12px/1.5 system-ui;letter-spacing:.11em;text-transform:uppercase;color:var(--green)}
+p{margin:10px 0 16px}
+input,select,button{font:inherit;color:inherit;border:1px solid #becdc9;padding:10px;background:white;border-radius:6px;max-width:100%;min-width:0}
+input{width:100%;margin:8px 0}select{font-size:14px;width:100%}
+button,summary{cursor:pointer}button:hover,a:hover{color:#a04321}
+small,.sub{color:var(--muted);font-size:13px}
+nav,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+nav{justify-content:space-between}
+nav button{padding:4px 9px;font-size:14px}
+#results{overflow:auto;margin:8px -8px 0;min-height:100px}
+#results a{display:block;border-top:1px solid var(--rule);padding:12px 10px;text-decoration:none;color:inherit}
+#results a:hover{background:#fff}
+#results a[aria-current]{background:#d8e8df;box-shadow:inset 3px 0 var(--green)}
+#results span{float:right;font-size:12px;color:var(--green)}
+#results small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;clear:both}
+#count{margin:14px 0 0}
+.tag,.pill{display:inline-block;border-radius:4px;padding:3px 9px;background:#e2ede4;color:#16574e;font:600 13px/1.5 system-ui;text-decoration:none}
+.refuted{background:#f6e0d8;color:#952d0d}.planned,.blocked{background:#f7ebc9;color:#745208}
+.statement{font:23px/1.55 Georgia,serif;padding:6px 0 6px 22px;border-left:3px solid #5b988c}
+.scope{color:#455d62}
+ol{padding-left:24px}li{padding-left:6px;margin-bottom:10px}li::marker{color:var(--green);font:bold 16px Georgia}
+.box{background:#edf2f0;padding:16px 20px;margin:24px 0;border-radius:6px}.box p:last-child{margin-bottom:0}
+details{padding:16px 0;border-top:1px solid var(--rule)}
+summary{font-weight:600}
+code{display:block;font:14px/1.6 monospace;margin:8px 0;overflow-wrap:anywhere}
+#shortcuts{margin-top:12px}#shortcuts a{font-size:12px}
+footer{padding-top:20px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+@media(max-width:770px){
+main{display:block}aside{position:static;height:auto;padding:14px 18px;border-bottom:1px solid var(--rule)}
+#results{max-height:140px}header small{display:none}header{padding:12px 18px}
+h1{font-size:34px}.statement{font-size:21px}article{padding:22px 18px}
+}
+</style>
+<header><b>HTT Reader</b><small>Higher Category Formalization · Research preview</small><a id="pin">Book source</a></header>
+<main>
+<aside>
+<label for="query">Higher Topos Theory</label>
+<input id="query" type="search" placeholder="4.1.3.1, cofinal, #355…" autocomplete="off">
+<select id="filter" aria-label="Filter entries">
+<option value="">All entries</option><option value="guide">With a reading guide</option>
+<option value="issues">Linked reports</option><option value="partial">Planned with declarations</option>
+<option value="empty">Planned without declarations</option><option>proved</option><option>reused</option><option>refuted</option><option>blocked</option>
+</select>
+<div id="shortcuts" class="row"></div>
+<small id="count" role="status"></small>
+<div id="results" aria-label="Search results"></div>
+</aside>
+<article id="entry" tabindex="-1"></article>
+</main>
+<script type="application/json" id="data">READER_JSON</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const {pin, rows, profile} = JSON.parse($('data').textContent)
+const root = 'https://github.com/higher-category-formalization/'
+const book = root+'higher-topos-theory/blob/'+pin+'/'
+const hub = root+'synthetic-and-analytic-higher-categories/issues/'
+const byRef = new Map(rows.map(r => [r.ref, r]))
+const el = (parent, tag, text, cls) => {
+  const node = document.createElement(tag)
+  node.textContent = text || ''
+  if(cls) node.className = cls
+  parent.append(node)
+  return node
+}
+function link(parent, text, url, cls) {
+  const node = el(parent,'a',text,cls)
+  node.href = url
+  if(!url.startsWith('#')) {node.target='_blank';node.rel='noopener noreferrer'}
+  return node
+}
+$('pin').href=book+'docs/ledger.csv'
+$('pin').textContent='Book · '+pin.slice(0,8)+''
+const guided=rows.filter(r=>r.guide)
+for(const r of guided) link($('shortcuts'), r.ref, '#'+r.ref, 'pill')
+if(!profile) $('filter').querySelector('[value=issues]').remove()
+for(const r of rows) {
+  r.search=[r.ref,r.kind,r.note,r.guide?.title,r.guide?.statement,
+            ...r.names.map(n=>n[0]),...r.issues.map(i=>'#'+i)].join(' ').toLowerCase()
+}
+function matches(r,f) {
+  if(f==='guide') return !!r.guide
+  if(f==='issues') return r.issues.length
+  if(f==='partial'||f==='empty') return r.status==='planned' && (!!r.names.length === (f==='partial'))
+  return !f || f===r.status
+}
+let active, filtered, shown
+function list() {
+  const q=$('query').value.toLowerCase().trim(), f=$('filter').value
+  const words=q.split(/\s+/)
+  filtered=rows.filter(r=>matches(r,f) && words.every(w=>r.search.includes(w)))
+  filtered.sort((a,b)=>Number(b.ref===q)-Number(a.ref===q))
+  $('count').textContent=filtered.length.toLocaleString('en')+' of '+rows.length.toLocaleString('en')+' entries'
+  $('results').replaceChildren()
+  shown=0
+  more()
+}
+function more(){
+  const box=$('results')
+  $('more')?.remove()
+  for(const r of filtered.slice(shown,shown+50)){
+    const a=link(box,'','#'+r.ref)
+    if(r===active) a.setAttribute('aria-current','page')
+    el(a,'span',r.status)
+    el(a,'strong',r.ref)
+    el(a,'small',r.guide?.title || r.kind+' · IAS p. '+r.page)
+    shown++
+  }
+  if(shown<filtered.length){
+    const b=el(box,'button','Show more')
+    b.id='more';b.onclick=more
+  } else if(!shown) el(box,'p','No matches. Try another term or clear the filter.')
+}
+function show(){
+  const ref=location.hash.slice(1) || '4.1.3.1'
+  active=byRef.get(ref)
+  const p=$('entry')
+  p.replaceChildren()
+  for (const a of $('results').querySelectorAll('a')){
+    if(a.hash==='#'+ref) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  }
+  if(!active){
+    el(p,'h1','Entry unavailable')
+    link(p,'Open Theorem 4.1.3.1','#4.1.3.1')
+    return
+  }
+  const {kind,status,page,guide:g,names,note,line,issues}=active
+  document.title='HTT '+ref+' · '+(g?.title || kind)
+  const nav=el(p,'nav')
+  el(nav,'div','HTT '+ref+'  ·  '+kind,'caps')
+  el(nav,'span',status,'tag '+status)
+  el(p,'h1',g?.title || kind+' '+ref)
+  const src=el(p,'div','','row')
+  link(src,'IAS p. '+page+' · Ledger',book+'docs/ledger.csv#L'+line)
+  const anchor=names.find(n=>g && n[0].endsWith('.'+g.anchor)) || names.find(n=>n[1])
+  if(anchor?.[1]) link(src,'Lean source',book+anchor[1])
+  if(g)link(src,'Examples',book+'Examples/'+g.example+'.lean')
+  if(g){
+    const statement=el(p,'p','','statement')
+    for(const part of g.statement.split(/(_(?:D|\{d\/\}))/g)){
+      if(part.startsWith('_')) el(statement,'sub',part.slice(1).replace(/[{}]/g,''))
+      else statement.append(part)
+    }
+    el(p,'p',g.scope,'scope')
+    el(p,'h2',status==='refuted'?'Counterexample & repair':'Proof outline')
+    el(p,'small','Editorial guide · source review not recorded in this preview')
+    const steps=el(p,'ol')
+    for(const step of g.steps)el(steps,'li',step)
+    const box=el(p,'section','','box')
+    el(box,'div','Check the boundary','caps')
+    el(box,'p',g.test)
+    const links=el(p,'p','','row')
+    el(links,'small','Read together')
+    for(const id of g.related)link(links,id+' · '+(byRef.get(id).guide?.title||byRef.get(id).kind),'#'+id,'pill')
+  }
+  if(issues.length||g?.issue){
+    el(p,'h2','Reports to investigate')
+    const box=el(p,'div','','row')
+    for(const i of new Set([...issues,...(g?.issue?[g.issue]:[])]))link(box,'Hub #'+i+'',hub+i,'pill')
+    el(p,'p','Issue links identify reports. The ledger and the resolution of a report are separate records.','sub')
+  }
+  const notes=el(p,'details')
+  notes.open=!g
+  el(notes,'summary','Ledger note · '+status)
+  el(notes,'p',note||'No note at this revision.')
+  const ds=el(p,'details')
+  ds.open=!g && names.length>0
+  el(ds,'summary','Lean declarations · '+names.length)
+  el(ds,'p','Links use a unique short name in Book source. Check the namespace and hypotheses in Lean. Ambiguous and upstream names stay as text.','sub')
+  for(const [name,path] of names){
+    const code=el(ds,'code')
+    if(path)link(code,name+'',book+path)
+    else code.textContent=name
+  }
+  const foot=el(p,'footer')
+  el(foot,'p','Book status comes from the pinned ledger. This preview records no separate kernel run, axiom audit, independent review or human source check. Planned entries can list partial results. Refuted entries can include corrected statements.')
+  if(profile)link(foot,'Findings snapshot · '+profile.slice(0,8)+'',root+'.github/blob/'+profile+'/profile/FINDINGS.md')
+  if(location.hash) {p.focus({preventScroll:true});p.scrollIntoView({block:'start'})}
+}
+$('query').oninput=list
+$('filter').onchange=list
+$('query').onkeydown=e=>{if(e.key==='Enter' && filtered.length){location.hash=filtered[0].ref;show()}}
+window.onhashchange=show
+list();show()
+</script>
+</html>

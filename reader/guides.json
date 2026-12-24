@@ -1,0 +1,60 @@
+{
+  "pin": "937790821e8f0b22ef070743f3eaa8abfab7d1d9",
+  "guides": {
+    "4.1.3.1": {
+      "status": "reused", "anchor": "isCofinal_iff_isWeaklyContractible_pullback",
+      "title": "Joyal’s Theorem A",
+      "statement": "A map f : C → D is cofinal exactly when the comma object C ×_D D_{d/} is weakly contractible for every vertex d of D.",
+      "scope": "C and D are simplicial sets in the same universe u. Only D must be a quasicategory. The arrows in the undercategory start at d.",
+      "steps": [
+        "Rewrite Book cofinality using the right-fibration section test of the shared library (4.1.1.1).",
+        "Factor f as a right anodyne extension followed by a right fibration. The shared proof compares each comma object with the corresponding Kan fiber by smooth base change.",
+        "The lifting criterion for that right fibration now gives both implications. Translate Kan weak contractibility back to the geometric test using the comparison for maps to a point.",
+        "Identify the two undercategory projections over D. The induced isomorphism of pullbacks preserves weak contractibility. This route bypasses the book’s appeal to 4.1.3.2."
+      ],
+      "test": "For the interval 0 → 1, including 1 is cofinal. Including 0 fails at d = 1 because the comma object is empty.",
+      "example": "Cofinality", "related": ["4.1.1.1", "5.3.1.22", "4.1.3.2"]
+    },
+    "4.1.1.1": {
+      "status": "reused", "anchor": "IsCofinal",
+      "title": "Cofinality by restriction of sections",
+      "statement": "A map p : S → T is cofinal if restricting sections along p is a simplicial homotopy equivalence for every right fibration X → T.",
+      "scope": "S, T and the test spaces X lie in SSet.{u}. The inverse is required up to simplicial homotopy.",
+      "steps": [
+        "Use the section spaces over the identity and over p. Both are fibers of function-space maps.",
+        "The Book and shared tests use the same restriction. Translate the right-fibration predicate in each direction with isRightFibration_iff_rightFibrations.",
+        "This gives isCofinal_iff_isRightCofinal, a logical equivalence. See 4.1.3.1 for the vertexwise test when the target is a quasicategory."
+      ],
+      "test": "Collapsing the interval to a point is cofinal even though the collapse is not a monomorphism.",
+      "example": "Cofinality", "related": ["4.1.3.1", "4.1.1.4"]
+    },
+    "5.3.1.22": {
+      "status": "proved", "anchor": "isKappaFiltered_iff_isCofinal_functorDiagonal",
+      "title": "Filteredness via cofinal diagonals",
+      "statement": "A quasicategory C is κ-filtered exactly when every diagonal C → Fun(K, C) for κ-small K is cofinal.",
+      "scope": "κ : Cardinal.{v} is regular. C and K lie in SSet.{u}. Smallness bounds the nondegenerate simplices of K.",
+      "steps": [
+        "Forward direction. Apply 4.1.3.1 to the diagonal and fix a diagram x : K → C.",
+        "Extend small test diagrams in its comma object to right cones using filteredness. This proves weak contractibility without assuming a natural equivalence with an undercategory.",
+        "Reverse direction. For each x, cofinality and 4.1.3.1 give a weakly contractible comma object. Take a vertex.",
+        "That vertex yields a cylinder from x to a constant diagram. The cone–cylinder comparison turns the cylinder into a right cone over x."
+      ],
+      "test": "For empty K the diagonal is the map to a point. The converse still needs a vertex of C.",
+      "example": "DiagonalCofinal", "related": ["4.1.3.1", "5.3.1.21"]
+    },
+    "2.1.2.11": {
+      "status": "refuted", "anchor": "exists_fiberwiseHomotopy_section_not_leftAnodyne",
+      "title": "A homotopy that moves the section",
+      "statement": "A fiberwise homotopy from s ∘ p to the identity can exist even when the section s is not left anodyne.",
+      "scope": "The counterexample has base Δ⁰ in universe 0. The corrected sufficient condition fixes the section throughout the homotopy. It is a separate result.",
+      "steps": [
+        "Take the nerve of the one-object category with endomorphism monoid (ℕ, ×). The unique vertex supplies a section of the projection to a point.",
+        "Use the absorbing element 0 on arrows crossing the interval to give a homotopy from the constant functor to the identity.",
+        "Test against the left fibration from the nerve of the undercategory. A lift fixing the identity object would lift the zero edge to an endomorphism over 0, but the triangle equation forces that endomorphism to lie over 1.",
+        "In the corrected statement the equation H(s(a), t) = s(a) gives compatible data on the section cylinder. The pushout lifting argument now applies."
+      ],
+      "test": "The Book also records the opposite direction and examples over a nonconstant base.",
+      "example": "SectionHomotopies", "related": ["2.1.2.10"], "issue": 722
+    }
+  }
+}
