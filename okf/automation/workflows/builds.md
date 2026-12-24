@@ -11,27 +11,19 @@ updated: "2026-12-24"
 
 ## One shared Book thread
 
-Use one long-lived Hub Issue titled **HTT Build Requests & Cache Distribution**. Search open and closed Issues first. A maintainer creates or reopens it once, pins it and replaces the setup links here and in the work unit template with its URL. Keep it outside the claim queue, without work-unit, lane or ready labels. While the thread is absent, report local results on the work unit or lead Issue. The Hetzner checkout has been tested manually. Polling, scheduled publication and replies are planned, not enabled by these instructions.
+Use [Hub #4117 · HTT Build Requests & Cache Distribution](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4117) for requests and published links. Keep it outside the claim queue. Do not create another Issue for a retry. Search existing results first. Put one command on the first line of a new comment and the work unit or handoff URL on the next line. Never include credentials or shell commands.
 
-Copy this opening post when commissioning the thread. Add the latest successful download link and update the service state when available.
+- `/build htt main` requests the latest official Book main.
+- `/build htt <full-sha>` uses a lowercase 40-digit Book SHA. Only the current main SHA is eligible for automatic execution.
+- `/build htt pr <number>` records a request for maintainer triage. PR code and other revisions stay out of the persistent builder.
 
-> **Service state** — Manual. A comment records a request. Wait for a result before relying on a build.
->
-> **Latest published cache** — Pending. Include the actual Book SHA, Lean version, platform, archive URL and SHA-256 here after publication.
->
-> Search for an existing request or result first. Comment once per new revision. Use one of the forms below, replacing placeholders. Add the work unit or lead Issue link on the next line. Never paste commands, keys or credentials.
->
-> - `/build htt main` — current official Book main
-> - `/build htt pr <number>` — Book PR check, subject to maintainer triage
-> - `/build htt <full-sha>` — exact Book revision, including a frozen integration candidate
->
-> Local reports are welcome. Include the full Book SHA, targets, outcome, elapsed time and first error or log link. Link the result back to the originating Issue. Leave discussion of the proof on that Issue.
+The timer is active. Results are local to Hetzner. Public replies and cache publication are manual. A request never substitutes for a successful result.
 
 ## From request to result
 
 1. Workers check existing results and run narrow targets locally. Use the thread for a missing check. Staging groups related PRs under the [lead Issue](staging.md#issue-group-record) and hands one frozen manifest to Integration. Integration requests one final build by full SHA. A request grants no claim, review or merge permission.
-2. Resolve main or a PR to a full SHA before running. Record it beside the request permalink. Join identical pending jobs, replace queued obsolete heads and preserve completed reports at their original SHA. Once enabled, poll every 15 minutes. Run one job at a time, prioritizing frozen candidates. Never execute comment text. Accept only the listed forms and verified Book objects. Keep untrusted PRs out of the persistent builder until an isolated runner is available.
-3. Reply on the same thread and link the result from the work unit or manifest. Reuse a local or remote result only for the checks it actually covered. Distinguish local reports, independent review, final verification and publication. A moved head needs a recheck. Keep detailed environment, root digest, lock, options, owner, attempts and logs with the job rather than copying them across Issues.
+2. Resolve main or a PR to a full SHA before running. Record it beside the request permalink. Join identical pending jobs, replace queued obsolete heads and preserve completed reports at their original SHA. The systemd timer polls every 15 minutes. One job runs at a time. Requests for the same main SHA can reuse a successful result less than 12 hours old. Check held candidates manually. Never execute comment text. Accept only the listed forms and verified Book objects. Keep untrusted PRs out of the persistent builder until an isolated runner is available.
+3. Maintainers report on the same thread and link the result from the work unit or manifest. Reuse a local or remote result only for the checks it actually covered. Distinguish local reports, independent review, final verification and publication. A moved head needs a recheck. Keep detailed environment, root digest, lock, options, owner, attempts and logs with the job rather than copying them across Issues.
 
 ```text
 Request <permalink> | Book <full SHA> | local / Hetzner | <elapsed>
@@ -55,6 +47,8 @@ Follow the [Book gates](../policies/verification-gates.md#book-builds) on the se
 | Upload or checksum mismatch | Publisher holds the release and checks the archived copy |
 
 Group downstream failures under the first failing input, target and diagnostic. Append attempts and logs to that incident. On repeated failure stop automatic retries. Do not open one Issue per downstream error.
+
+The `hcfp-book.timer` service schedule covers 00:00 and 12:00 UTC (09:00 and 21:00 JST). Each new 12-hour slot runs the root check, build and audit even with no new comments or changes. Missed slots coalesce on restart. A polling error does not suppress a scheduled build. Check `/srv/hcfp/queue/state.json`, `result-*.json`, `reuse-*.json` and `hold-*.json` for results, reused requests and triage. A failed check needs investigation before retry.
 
 ## Publication
 
