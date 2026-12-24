@@ -21,4 +21,4 @@ Start from the current goals and only the matching [scope safeguards](scope.md) 
 | Recover a failure or publish | [Builds](builds.md) | One incident or a verified artifact |
 | Revisit mathematics | [Evidence](evidence.md) | Dated findings and affected consumers |
 
-For specialist planning consult the matching section of [issue planning](issue-planning.md). [Prompts](prompts.md) are launch examples. [Initial cycle](initial-cycle-2026-12-10.md) is historical. The [workflow reference](parallel-workflow.md) defines leases, labels and reconciliation.
+For specialist planning consult the matching section of [issue planning](issue-planning.md). [Maintenance jobs](prompts.md) cover intake, planning, activity reporting, dashboard refresh and scouting. [Assignments and claims](parallel-workflow.md) defines leases and labels. [Integration](integration.md#reconciling-open-work-units) owns reconciliation. The [initial cycle](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/32b7a65834a7fb7f523880a8aa4676884a4b397d/okf/automation/initial-cycle-2026-12-10.md) is historical.

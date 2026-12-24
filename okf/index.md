@@ -47,7 +47,7 @@ When retiring a page, update its status, add a visible notice and correct inboun
 
 - [Organization & Repository Topology](org/index.md) — Target GitHub Organization repo lineup, submodule mounting conventions, permissions, and Palomar submission units.
 - [Founders, Licensing & Citation](org/licensing-and-citation.md) — Project founders, per-repo license matrix, upstream attribution notices, and citation standards.
-- [Parallel LLM Automation Playbook](automation/index.md) — 5-lane parallel workflow, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, and mechanical verification gates.
+- [Parallel LLM Automation Playbook](automation/index.md) — Issue ownership, Staging and Integration, GitHub Issues task queue, Adversarial Statement-Fidelity Reviewer protocol, and mechanical verification gates.
 - [Bilingual Blueprint (HTT / HA / Bridge)](blueprint/index.md) — Mathematical-first dependency graph tracking capstone Rzk/Lean declarations, models, and hypotheses (kept intentionally minimal).
 - [Auto-Generated Declaration Inventory](generated/index.md) — Mechanically extracted exhaustive index (`inventory.json`) of all `.rzk.md` / `.lean` declarations across `external/*` (`python scripts/sync_inventory.py`).
 - [Open Mathematical & Metatheoretic Problems](open-problems/index.md) — Tracked research problems around Path 2 (CCTT direct restriction semantics), universe hierarchies, strict stability, directed univalence, and normalization.

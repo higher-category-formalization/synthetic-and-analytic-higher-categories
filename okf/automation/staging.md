@@ -31,3 +31,12 @@ Frozen commit / tree / toolchain / lock digest / platform
 Verification targets / job links / incident links / final verdict
 Child merge / Hub merge / mounted pin / artifact receipt
 ```
+
+
+## Provider checks
+
+Read the lead Issue and linked PRs directly. Use a unique Issue ID per outcome, a nonempty list of stable IDs it provides and the list it requires. Use nonempty IDs without surrounding whitespace, list mounted IDs separately, and allow an empty requirements list. Compare each full lowercase 40-digit hexadecimal head to its independently reviewed head. A missing or stale review blocks that entry. Reject duplicate Issue IDs, empty identifiers and repeated providers, including a result already mounted. Resolve aliases by comparing statements.
+
+Start with the mounted IDs. Select only entries whose requirements are available, then add their provided IDs for ordering the remaining entries. If no entry is selectable, identify a missing provider or trace a dependency cycle, including self-dependencies. Record the blocked chain. An empty group schedules no work.
+
+For example, with `foundation` mounted, P requires it and provides a lemma needed by both X and Y. Stage P once, then X and Y in either order. If X also claims P, reconcile ownership. Removing P blocks both consumers. Making P require Y creates a cycle. Changing X after review invalidates its approval. These checks guide ordering only. They never establish mathematical equivalence or authorize a merge.

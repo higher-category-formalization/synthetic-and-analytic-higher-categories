@@ -101,7 +101,7 @@ python scripts/check_okf.py
 
 Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
 
-[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
+[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Task directory](okf/automation/index.md)
 
 </details>
 
@@ -151,44 +151,9 @@ For [proof transfer](https://github.com/higher-category-formalization/synthetic-
 
 ## Agent Instructions
 
-Start with [AGENTS.md](AGENTS.md) and the [current project goals](#current-project-goals). Follow the [assignment and claim procedure](okf/automation/parallel-workflow.md#choosing-the-next-assignment) before starting work. The [role prompts](okf/automation/prompts.md) cover implementation, independent review and integration.
+Start with [AGENTS.md](AGENTS.md), the [current project goals](#current-project-goals) and the [task directory](okf/automation/index.md). Specify the desired outcome, scope and stopping point. For example, ask an agent to review a named PR independently and stop after reporting findings.
 
-<details>
-<summary>Setup and prompt for an AI agent</summary>
-
-Open this repository in your AI coding agent and paste the following prompt.
-
-```text
-Model: auto
-Effort: auto
-Subagents: auto
-Focus: auto
-
-Follow AGENTS.md and the role instructions in okf/automation/prompts.md.
-
-Before each assignment, read "Current project goals" in the latest remote main README of higher-category-formalization/synthetic-and-analytic-higher-categories. Check GitHub Issues and PRs for tasks, dependencies and active assignments.
-
-Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
-
-For Track 05, state the mathematical question and the scope of the answer. Justify any implementation work by a current need.
-
-Continue autonomously until instructed to stop.
-```
-
-To customize the model, reasoning effort, subagents or mathematical focus, replace the first four lines with your preferences. For example:
-
-```text
-Model: GPT-6.2 Sol by default. Use GPT-6.3 Astra only for persistent mathematical blockers or source/model discrepancies.
-Effort: High by default. Use Ultra only for critical unresolved blockers. Standard speed only.
-Subagents: auto
-Focus: HTT
-```
-
-No Triage or Write access is required: external contributors can comment `/claim` on an active `status:ready` issue (or on a newly self-filed `[Lane B/C/D / ...]` work unit) and submit fork PRs (see the [external-contributor workflow](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required)).
-
-[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
-
-</details>
+Contributors with read access can [claim a ready unit](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required) and submit a fork PR. [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues).
 
 ## Project Activity
 
