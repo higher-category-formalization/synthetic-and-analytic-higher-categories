@@ -196,12 +196,12 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 12:27 JST*
+*Updated Dec 24, 2026, 13:31 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| Hub integration and automation | [Adopted the mathematical-first Track 05 policy and retired inherited C1 requirements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/3794); updated the assignment workflow and formalization view. | [Ryoji](https://github.com/kotonagusi) |
-| HTT Book and Shared formalization | [Mounted Book Batch 11](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4057), reaching 1,212/1,730 covered (70.1%). New drafts include fundamental 2-cells, enriched comparisons, finite invariant actions, compact-orbit tests and [variable-coefficient coset descent](https://github.com/higher-category-formalization/higher-topos-theory/pull/1602). | [Keima](https://github.com/Yonoha), [Ryoji](https://github.com/kotonagusi) |
+| HTT Book formalization | Draft work on fundamental 2-cells, profinite actions and compact-orbit tests, [variable-coefficient coset descent](https://github.com/higher-category-formalization/higher-topos-theory/pull/1602), and [covering and inductive dimensions](https://github.com/higher-category-formalization/higher-topos-theory/pull/1531). | [Keima](https://github.com/Yonoha) |
+| HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
 | Synthetic mathematics / covariant Yoneda comparison | [Frozen and staged Yoneda families, relative matching lifts and identity-evaluation composition for ordinary representables](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/706) on a development branch; the full evaluation-map comparison remains open. | [Keima](https://github.com/Yonoha) |
 | Synthetic mathematics / ordered triangle boundaries | [Prescribed-face compatibility and fillers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3765) in arbitrary quasicategorical families, with a Lean Shared development-branch [characterization](https://github.com/higher-category-formalization/lean-formalizations/pull/879). | [Keima](https://github.com/Yonoha) |
 <!-- member-activity:end -->
