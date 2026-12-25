@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #1992](https://github.com/higher-category-formalization/higher-topos-theory/pull/1992) at 31323e3e with [Book #1947 and #1953](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8053490935). HTT 5.4.7.1 and 5.4.7.8 now use literal accessibility. The standard-universe result for 6.5.1.18 leaves the broader #3149 requirements open. Nine ledger links restored.
+
 - 2026-12-25 - Mounted [Book #1989](https://github.com/higher-category-formalization/higher-topos-theory/pull/1989) at 5ff50db3 with [26 reviewed PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8049970835), including the characterization of n-topoi in HTT 6.4.3.6. The ledger records 1,266 proved, 60 reused, 356 planned and 48 refuted (1,326 of 1,730 covered, 76.6%).
 
 - 2026-12-25 - Mounted [Book #1985](https://github.com/higher-category-formalization/higher-topos-theory/pull/1985) at b89a6614 with [45 reviewed PRs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8048803158). The ledger now records 1,245 proved, 60 reused, 377 planned and 48 refuted (1,305 of 1,730 covered, 75.4%). Partial results retain their outstanding hypotheses.
