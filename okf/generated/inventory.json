@@ -14,8 +14,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 6019,
-      "lean_decl_count": 86104,
+      "lean_file_count": 6025,
+      "lean_decl_count": 86179,
       "rzk_files": [],
       "lean_files": [
         {
@@ -10873,6 +10873,55 @@
             "nerve_finset_nat_accessible_not_admitsSmallColimits",
             "nerve_set_nat_accessible_admitsSmallColimits",
             "not_isIndAccessible_nerve_discrete_type"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/LiteralAccessibleCoproducts.lean",
+          "decls": [
+            "isIndKappaAccessible_pairFamily_zero",
+            "isIndKappaAccessible_pairFamily_one",
+            "isIndAccessible_pairFamily_coproduct",
+            "not_isIndKappaAccessible_pairFamily_coproduct_aleph0",
+            "spacesAndPresheaves",
+            "isIndAccessible_spacesAndPresheaves_coproduct",
+            "accessibleFunctorsDef_isAccessible_spacesAndPresheaves_coproduct",
+            "isIndAccessible_natFamily_coproduct",
+            "isIndAccessible_uliftNatFamily_coproduct",
+            "isIndKappaAccessible_empty_coproduct_aleph0",
+            "isIndAccessible_empty_coproduct",
+            "not_isIndAccessible_badFamily_coproduct"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/LiteralAccessibleProducts.lean",
+          "decls": [
+            "isIndAccessible_nerve_poset",
+            "isSmallKappaContinuous_nerveMap_fin",
+            "isSmallKappaContinuous_nerveMap_bool",
+            "growingChains",
+            "endpointFun",
+            "endpointFun_monotone",
+            "boolToChains",
+            "labelFin3",
+            "initialPair",
+            "fin2ToFin3",
+            "fin2ToFin3_monotone",
+            "fin2ToFin3_range",
+            "fin2IsoInitialPair",
+            "binaryWithNoColimit",
+            "binaryWithNoColimitIso",
+            "not_isIndAccessible_binaryWithNoColimit",
+            "not_isIndAccessibleFunctor_emptyProduct_of_nonAccessibleDomain",
+            "not_isIndAccessibleSubcategory_noColimitPoset_top",
+            "labelDoubleTop",
+            "skipMiddleTop",
+            "withTopToDoubleTop",
+            "withTopToDoubleTop_monotone",
+            "withTopToDoubleTop_range",
+            "doubleTopBack",
+            "doubleTopBack_le",
+            "withTopIsoSkipMiddleTop",
+            "skipMiddleTop_accessible_inclusion_not_aleph0_continuous"
           ]
         },
         {
@@ -78944,6 +78993,50 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/LiteralAccessibleCoproducts.lean",
+          "decls": [
+            "isIndKappaAccessible_sigmaObj_iff",
+            "isIndAccessible_sigmaObj_iff",
+            "isIndKappaAccessible_empty",
+            "isIndAccessible_empty",
+            "sigmaSmallIndexIso",
+            "isIndKappaAccessible_iff_of_iso",
+            "isIndKappaAccessible_sigmaObj_of_smallIndex_iff",
+            "isIndAccessible_sigmaObj_of_smallIndex_iff",
+            "AccessibleFunctorsDefinition.isKappaAccessible_sigmaObj_iff",
+            "AccessibleFunctorsDefinition.isAccessible_sigmaObj_iff"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/LiteralAccessibleProducts.lean",
+          "decls": [
+            "AccessibleFunctorsDefinition.isAccessibleFunctor_iff",
+            "AccessibleFunctorsDefinition.isAccessibleFunctor_iff_of_isIndAccessible",
+            "piSmallIndexIso",
+            "quasicategory_pi_of_smallIndex",
+            "isIndKappaAccessible_pi_of_small",
+            "isIndKappaAccessible_pi",
+            "isIndAccessible_pi_of_small",
+            "isIndAccessible_pi",
+            "isIndAccessibleFunctor_pi_of_small_iff",
+            "isIndAccessibleFunctor_pi_iff",
+            "isIndAccessibleFunctor_piProjection_of_small",
+            "isIndAccessibleFunctor_piProjection",
+            "isIndAccessible_pi_and_functor_iff",
+            "accessibleProductsStatement",
+            "IsIndAccessibleSubcategory",
+            "isIndAccessibleSubcategory_iff_isAccessibleFullSubcategory",
+            "isIndAccessibleSubcategory_iff_isAccessibleFunctor_inclusion",
+            "IsIndAccessibleSubcategory.of_isAccessible_and_isSmallKappaContinuous",
+            "IsIndAccessibleSubcategory.of_iff",
+            "IsIndAccessibleSubcategory.top",
+            "isEmpty_fullSubcategory_bot",
+            "fullSubcategoryBotIsoEmptyCoprod",
+            "IsIndAccessibleSubcategory.bot",
+            "IsIndAccessibleSubcategory.iInter"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/LocalObjectLimits.lean",
           "decls": [
             "Up",
@@ -93816,6 +93909,8 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/LeftExactDetection.lean",
           "decls": [
             "ConnectivityAmbient.isNConnective_succ_iff_of_isPullbackSquare",
+            "ConnectivityAmbient.isNConnective_iff_of_relativeDiagonal",
+            "IsInfinityTopos.isNConnective_iff_of_relativeDiagonal",
             "ConnectivityAmbient.exists_selfProduct",
             "IsLeftExact.isPullbackSquare_postcomp",
             "IsSquareWithSides.postcomp",
@@ -113669,6 +113764,14 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/DiagramSliceAdjunction.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/LiteralAccessibleCoproducts.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/LiteralAccessibleProducts.lean",
           "decls": []
         },
         {
