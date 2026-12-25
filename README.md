@@ -178,11 +178,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 26, 2026, 02:28 JST*
+*Updated Dec 26, 2026, 03:33 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| HTT Book / integration | The three Book contributions below are integrated; subsequent mounts culminated in [Hub #4225](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4225) and 1,398/1,730 (80.8%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
+| HTT Book / integration | The three Book contributions below are integrated; subsequent mounts culminated in [Hub #4230](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4230) and 1,435/1,730 (82.9%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Binary comparison quotient](https://github.com/higher-category-formalization/higher-topos-theory/pull/1546): both specialization branches and countertests, now integrated; scope remains binary and parameter-free. | [Keima](https://github.com/Yonoha) |
 | HTT Book / diagram overcategories | [Fixed-shape target-limit comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521): explicit Under-category limit-creation import, now integrated; strict pullbacks in the stated scope. | [Keima](https://github.com/Yonoha) |
 | HTT Book / projectivity | [Abelian-group simplicial realizations](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482): bundled positive and negative projectivity regression tests, now integrated. | [Keima](https://github.com/Yonoha) |
@@ -192,6 +192,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 | Shared Lean / RV adjunctions and lifting diagrams | [Absolute-lifting composition of adjunctions](https://github.com/higher-category-formalization/lean-formalizations/pull/895), direct right-lift pasting and [relative cospan pullback comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/892) drafts; separate proposed reuse of triangle homotopy and conjugate correspondence. | [Keima](https://github.com/Yonoha) |
 | Shared Lean / weak factorization systems | [Adjunction criterion for weak factorization systems](https://github.com/higher-category-formalization/lean-formalizations/pull/897), [continuous inverse transfinite right-lifting closure](https://github.com/higher-category-formalization/lean-formalizations/pull/886) drafts and generic Leibniz tensor/cotensor reuse proposal. | [Keima](https://github.com/Yonoha) |
 | Shared Lean / RV joins | [Lemma D.2.7](https://github.com/higher-category-formalization/lean-formalizations/pull/883): proposed ledger-only reuse of the mounted join colimit-preservation clauses. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / build tooling | [Local-only Shared cache transport](https://github.com/higher-category-formalization/lean-formalizations/pull/902) draft for exact pinned builds; offline identity, archive safety and restoration tests, not a build service or coverage promotion. | [Keima](https://github.com/Yonoha) |
 
 <!-- member-activity:end -->
 
