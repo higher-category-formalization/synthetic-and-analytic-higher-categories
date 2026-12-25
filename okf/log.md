@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #2122](https://github.com/higher-category-formalization/higher-topos-theory/pull/2122) at bc43403c with [62 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8075053595). This includes the unconditional localic result 7.3.2.9. The general form of 5.5.3.17 and 6.1.6.7 remain planned.
+
 - 2026-12-25 - Mounted [Book #2103](https://github.com/higher-category-formalization/higher-topos-theory/pull/2103) at b9bd8519 with [50 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8073203383). These include the universal property of sheaves, localic topoi and proper base change for products. The comparison of limits in Pr^L with limits in Cat∞ remains conditional on HTT 5.5.3.13.
 
 - 2026-12-25 - Mounted [Book #2093](https://github.com/higher-category-formalization/higher-topos-theory/pull/2093) at 48e5f637 with [eight reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8071769202). Presheaf models and strong reflectivity of groupoid objects are proved. Relative boundary, localic, hypercompletion, sheaf and enriched localization results retain their stated scope.
