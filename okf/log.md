@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #2000](https://github.com/higher-category-formalization/higher-topos-theory/pull/2000) at 7319fb99 with [41 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8054870911). HTT 6.3.3.4 and 6.3.3.6 are proved, while the Wieland prerequisites do not settle non-hypercompleteness.
+
 - 2026-12-25 - Mounted [Book #1998](https://github.com/higher-category-formalization/higher-topos-theory/pull/1998) at c0881f7a with [17 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8053802817). HTT 5.5.3.10 is proved. The truncated tests and finite-parameter refinement in 7.1.6.9 remain partial.
 
 - 2026-12-25 - Mounted [Book #1992](https://github.com/higher-category-formalization/higher-topos-theory/pull/1992) at 31323e3e with [Book #1947 and #1953](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8053490935). HTT 5.4.7.1 and 5.4.7.8 now use literal accessibility. The standard-universe result for 6.5.1.18 leaves the broader #3149 requirements open. Nine ledger links restored.
