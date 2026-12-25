@@ -178,11 +178,11 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 26, 2026, 01:34 JST*
+*Updated Dec 26, 2026, 02:28 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| HTT Book / integration | Verified truncation-functor contribution [Book #1943](https://github.com/higher-category-formalization/higher-topos-theory/pull/1943) mounted in the Hub; subsequent integrations culminated in [Hub #4214](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4214) and 1,391/1,730 (80.4%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
+| HTT Book / integration | The three Book contributions below are integrated; subsequent mounts culminated in [Hub #4225](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4225) and 1,398/1,730 (80.8%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Binary comparison quotient](https://github.com/higher-category-formalization/higher-topos-theory/pull/1546): both specialization branches and countertests, now integrated; scope remains binary and parameter-free. | [Keima](https://github.com/Yonoha) |
 | HTT Book / diagram overcategories | [Fixed-shape target-limit comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521): explicit Under-category limit-creation import, now integrated; strict pullbacks in the stated scope. | [Keima](https://github.com/Yonoha) |
 | HTT Book / projectivity | [Abelian-group simplicial realizations](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482): bundled positive and negative projectivity regression tests, now integrated. | [Keima](https://github.com/Yonoha) |
