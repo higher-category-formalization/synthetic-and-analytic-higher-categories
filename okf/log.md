@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #2011](https://github.com/higher-category-formalization/higher-topos-theory/pull/2011) at 936b6373 with [10 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8058230797). Mount group objects, strict chunk counterexamples, accessible categories and small idempotent completions. Keep 4.2.4.4 and A.3.4.14 refuted; preserve restrictions on products and localizations.
+
 - 2026-12-25 - Mounted [Book #2010](https://github.com/higher-category-formalization/higher-topos-theory/pull/2010) at cdf4fe2d with [7 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8057677388). Mount filtered sections, functor category results and coskeletal hypercover effectivity. Keep truncation reflection existence, larger ambient scope and saturated arrow comparisons separate.
 
 - 2026-12-25 - Mounted [Book #2009](https://github.com/higher-category-formalization/higher-topos-theory/pull/2009) at 40fe721f with [12 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8056384022). HTT 4.2.4.1 and 4.2.4.8 include the ordinary-index recoveries and the Cat infinity application. 4.2.4.4 remains refuted, with scoped variants. Shared locality API and analytic comparison results.
