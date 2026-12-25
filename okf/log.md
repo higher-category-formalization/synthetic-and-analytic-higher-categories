@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #2009](https://github.com/higher-category-formalization/higher-topos-theory/pull/2009) at 40fe721f with [12 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8056384022). HTT 4.2.4.1 and 4.2.4.8 include the ordinary-index recoveries and the Cat infinity application. 4.2.4.4 remains refuted, with scoped variants. Shared locality API and analytic comparison results.
+
 - 2026-12-25 - Mounted [Book #2007](https://github.com/higher-category-formalization/higher-topos-theory/pull/2007) at aa7fb1c9 with [53 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8055445561). Includes the released #3711 handoff and ordinary abelian sheaf dimension two on the Wieland site. The infinity-topos comparison remains open. This pin also includes the maintenance reports in Book #2005 and #2006.
 
 - 2026-12-25 - Mounted [Book #2000](https://github.com/higher-category-formalization/higher-topos-theory/pull/2000) at 7319fb99 with [41 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8054870911). HTT 6.3.3.4 and 6.3.3.6 are proved, while the Wieland prerequisites do not settle non-hypercompleteness.
