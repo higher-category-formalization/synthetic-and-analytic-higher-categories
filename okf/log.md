@@ -9,6 +9,8 @@ updated: "2026-12-25"
 
 # Change Log
 
+- 2026-12-25 - Mounted [Book #2028](https://github.com/higher-category-formalization/higher-topos-theory/pull/2028) at 93793330 with [13 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8062026512). Mount coherent-space sheaves, fixed-shape target limits and the classical comparison of three dimensions. Retain the conditional universal colimit and Postnikov scopes.
+
 - 2026-12-25 - Mounted [Book #2025](https://github.com/higher-category-formalization/higher-topos-theory/pull/2025) at d0831016 with [12 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8061584913). Mount the comparison map for paracompact spaces, ordinary group objects and excellent-base chunk results. Retain the scope of the diagram assumptions and the A.3.4.14 counterexample.
 
 - 2026-12-25 - Mounted [Book #2011](https://github.com/higher-category-formalization/higher-topos-theory/pull/2011) at 936b6373 with [10 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8058230797). Mount group objects, strict chunk counterexamples, accessible categories and small idempotent completions. Keep 4.2.4.4 and A.3.4.14 refuted; preserve restrictions on products and localizations.
