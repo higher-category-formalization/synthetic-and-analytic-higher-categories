@@ -3,7 +3,7 @@
 <rect width="900" height="410" fill="white"/>
 <g font-family="sans-serif" font-size="15" fill="#52657a">
 <text x="32" y="40" font-size="24" font-weight="bold" fill="#172943">Cisinski in Lean</text>
-<text x="32" y="72">2026-12-10 – 2026-12-25 · JST</text>
+<text x="32" y="72">2026-12-10 – 2026-12-26 · JST</text>
 <text x="32" y="397">Ledger revisions by commit time · Reconstructed days shown at noon JST</text>
 <path d="M70 336.0 H810" stroke="#dfe6ef"/>
 <text x="60" y="341.0" text-anchor="end">0%</text>
@@ -18,75 +18,77 @@
 <path d="M70 116.0 H810" stroke="#dfe6ef"/>
 <text x="60" y="121.0" text-anchor="end">15%</text>
 <path d="M70.0 116 V336" stroke="#e6ebf1"/>
-<path d="M116.2 116 V336" stroke="#e6ebf1"/>
-<path d="M162.5 116 V336" stroke="#e6ebf1"/>
-<path d="M208.8 116 V336" stroke="#e6ebf1"/>
-<path d="M255.0 116 V336" stroke="#e6ebf1"/>
-<path d="M301.2 116 V336" stroke="#e6ebf1"/>
-<path d="M347.5 116 V336" stroke="#e6ebf1"/>
-<path d="M393.8 116 V336" stroke="#e6ebf1"/>
-<path d="M440.0 116 V336" stroke="#e6ebf1"/>
-<path d="M486.2 116 V336" stroke="#e6ebf1"/>
-<path d="M532.5 116 V336" stroke="#e6ebf1"/>
-<path d="M578.8 116 V336" stroke="#e6ebf1"/>
-<path d="M625.0 116 V336" stroke="#e6ebf1"/>
-<path d="M671.2 116 V336" stroke="#e6ebf1"/>
-<path d="M717.5 116 V336" stroke="#e6ebf1"/>
-<path d="M763.8 116 V336" stroke="#e6ebf1"/>
-<text x="93.1" y="363" text-anchor="middle">12-10</text>
-<text x="185.6" y="363" text-anchor="middle">12-12</text>
-<text x="278.1" y="363" text-anchor="middle">12-14</text>
-<text x="370.6" y="363" text-anchor="middle">12-16</text>
-<text x="463.1" y="363" text-anchor="middle">12-18</text>
-<text x="555.6" y="363" text-anchor="middle">12-20</text>
-<text x="648.1" y="363" text-anchor="middle">12-22</text>
-<text x="740.6" y="363" text-anchor="middle">12-24</text>
+<path d="M113.5 116 V336" stroke="#e6ebf1"/>
+<path d="M157.1 116 V336" stroke="#e6ebf1"/>
+<path d="M200.6 116 V336" stroke="#e6ebf1"/>
+<path d="M244.1 116 V336" stroke="#e6ebf1"/>
+<path d="M287.6 116 V336" stroke="#e6ebf1"/>
+<path d="M331.2 116 V336" stroke="#e6ebf1"/>
+<path d="M374.7 116 V336" stroke="#e6ebf1"/>
+<path d="M418.2 116 V336" stroke="#e6ebf1"/>
+<path d="M461.8 116 V336" stroke="#e6ebf1"/>
+<path d="M505.3 116 V336" stroke="#e6ebf1"/>
+<path d="M548.8 116 V336" stroke="#e6ebf1"/>
+<path d="M592.4 116 V336" stroke="#e6ebf1"/>
+<path d="M635.9 116 V336" stroke="#e6ebf1"/>
+<path d="M679.4 116 V336" stroke="#e6ebf1"/>
+<path d="M722.9 116 V336" stroke="#e6ebf1"/>
+<path d="M766.5 116 V336" stroke="#e6ebf1"/>
+<text x="91.8" y="363" text-anchor="middle">12-10</text>
+<text x="178.8" y="363" text-anchor="middle">12-12</text>
+<text x="265.9" y="363" text-anchor="middle">12-14</text>
+<text x="352.9" y="363" text-anchor="middle">12-16</text>
+<text x="440.0" y="363" text-anchor="middle">12-18</text>
+<text x="527.1" y="363" text-anchor="middle">12-20</text>
+<text x="614.1" y="363" text-anchor="middle">12-22</text>
+<text x="701.2" y="363" text-anchor="middle">12-24</text>
+<text x="788.2" y="363" text-anchor="middle">12-26</text>
 <path d="M810 116 V336" stroke="#e6ebf1"/>
-<polygon points="93.1,297.9 139.4,277.2 185.6,275.5 231.9,275.5 278.1,275.5 324.4,275.5 370.6,273.7 416.9,263.4 482.8,259.9 538.4,259.9 540.6,258.2 540.6,256.4 540.6,256.4 546.6,254.7 554.6,254.7 570.2,251.3 581.2,247.8 589.2,247.8 589.2,325.6 581.2,325.6 570.2,327.4 554.6,330.8 546.6,330.8 540.6,332.5 540.6,332.5 540.6,332.5 538.4,332.5 482.8,332.5 416.9,332.5 370.6,334.3 324.4,336.0 278.1,336.0 231.9,336.0 185.6,336.0 139.4,336.0 93.1,336.0" fill="#e8f1fd"/>
+<polygon points="91.8,297.9 135.3,277.2 178.8,275.5 222.4,275.5 265.9,275.5 309.4,275.5 352.9,273.7 396.5,263.4 458.5,259.9 510.8,259.9 512.9,258.2 513.0,256.4 513.0,256.4 518.5,254.7 526.1,254.7 540.8,251.3 551.1,247.8 558.6,247.8 558.6,325.6 551.1,325.6 540.8,327.4 526.1,330.8 518.5,330.8 513.0,332.5 513.0,332.5 512.9,332.5 510.8,332.5 458.5,332.5 396.5,332.5 352.9,334.3 309.4,336.0 265.9,336.0 222.4,336.0 178.8,336.0 135.3,336.0 91.8,336.0" fill="#e8f1fd"/>
 <g stroke="#155bc4" stroke-width="2" stroke-dasharray="none" fill="none">
 <path d="M490 66 h36"/>
-<polyline points="93.1,297.9 139.4,277.2 185.6,275.5 231.9,275.5 278.1,275.5 324.4,275.5 370.6,273.7 416.9,263.4 482.8,259.9 538.4,259.9 540.6,258.2 540.6,256.4 540.6,256.4 546.6,254.7 554.6,254.7 570.2,251.3 581.2,247.8 589.2,247.8"/></g>
+<polyline points="91.8,297.9 135.3,277.2 178.8,275.5 222.4,275.5 265.9,275.5 309.4,275.5 352.9,273.7 396.5,263.4 458.5,259.9 510.8,259.9 512.9,258.2 513.0,256.4 513.0,256.4 518.5,254.7 526.1,254.7 540.8,251.3 551.1,247.8 558.6,247.8"/></g>
 <text x="534" y="72" fill="#155bc4">Proved + reused</text>
-<circle cx="93.1" cy="297.9" r="1.9" fill="#155bc4"/>
-<circle cx="139.4" cy="277.2" r="1.9" fill="#155bc4"/>
-<circle cx="185.6" cy="275.5" r="1.9" fill="#155bc4"/>
-<circle cx="231.9" cy="275.5" r="1.9" fill="#155bc4"/>
-<circle cx="278.1" cy="275.5" r="1.9" fill="#155bc4"/>
-<circle cx="324.4" cy="275.5" r="1.9" fill="#155bc4"/>
-<circle cx="370.6" cy="273.7" r="1.9" fill="#155bc4"/>
-<circle cx="416.9" cy="263.4" r="1.9" fill="#155bc4"/>
-<circle cx="482.8" cy="259.9" r="1.9" fill="#155bc4"/>
-<circle cx="538.4" cy="259.9" r="1.9" fill="#155bc4"/>
-<circle cx="540.6" cy="258.2" r="1.9" fill="#155bc4"/>
-<circle cx="540.6" cy="256.4" r="1.9" fill="#155bc4"/>
-<circle cx="540.6" cy="256.4" r="1.9" fill="#155bc4"/>
-<circle cx="546.6" cy="254.7" r="1.9" fill="#155bc4"/>
-<circle cx="554.6" cy="254.7" r="1.9" fill="#155bc4"/>
-<circle cx="570.2" cy="251.3" r="1.9" fill="#155bc4"/>
-<circle cx="581.2" cy="247.8" r="1.9" fill="#155bc4"/>
-<circle cx="589.2" cy="247.8" r="1.9" fill="#155bc4"/>
+<circle cx="91.8" cy="297.9" r="1.9" fill="#155bc4"/>
+<circle cx="135.3" cy="277.2" r="1.9" fill="#155bc4"/>
+<circle cx="178.8" cy="275.5" r="1.9" fill="#155bc4"/>
+<circle cx="222.4" cy="275.5" r="1.9" fill="#155bc4"/>
+<circle cx="265.9" cy="275.5" r="1.9" fill="#155bc4"/>
+<circle cx="309.4" cy="275.5" r="1.9" fill="#155bc4"/>
+<circle cx="352.9" cy="273.7" r="1.9" fill="#155bc4"/>
+<circle cx="396.5" cy="263.4" r="1.9" fill="#155bc4"/>
+<circle cx="458.5" cy="259.9" r="1.9" fill="#155bc4"/>
+<circle cx="510.8" cy="259.9" r="1.9" fill="#155bc4"/>
+<circle cx="512.9" cy="258.2" r="1.9" fill="#155bc4"/>
+<circle cx="513.0" cy="256.4" r="1.9" fill="#155bc4"/>
+<circle cx="513.0" cy="256.4" r="1.9" fill="#155bc4"/>
+<circle cx="518.5" cy="254.7" r="1.9" fill="#155bc4"/>
+<circle cx="526.1" cy="254.7" r="1.9" fill="#155bc4"/>
+<circle cx="540.8" cy="251.3" r="1.9" fill="#155bc4"/>
+<circle cx="551.1" cy="247.8" r="1.9" fill="#155bc4"/>
+<circle cx="558.6" cy="247.8" r="1.9" fill="#155bc4"/>
 <text x="822" y="252.8" fill="#155bc4" font-weight="bold">6.0%</text>
 <g stroke="#08796f" stroke-width="2" stroke-dasharray="8 5" fill="none">
 <path d="M716 66 h36"/>
-<polyline points="93.1,336.0 139.4,336.0 185.6,336.0 231.9,336.0 278.1,336.0 324.4,336.0 370.6,334.3 416.9,332.5 482.8,332.5 538.4,332.5 540.6,332.5 540.6,332.5 540.6,332.5 546.6,330.8 554.6,330.8 570.2,327.4 581.2,325.6 589.2,325.6"/></g>
+<polyline points="91.8,336.0 135.3,336.0 178.8,336.0 222.4,336.0 265.9,336.0 309.4,336.0 352.9,334.3 396.5,332.5 458.5,332.5 510.8,332.5 512.9,332.5 513.0,332.5 513.0,332.5 518.5,330.8 526.1,330.8 540.8,327.4 551.1,325.6 558.6,325.6"/></g>
 <text x="760" y="72" fill="#08796f">Proved</text>
-<circle cx="93.1" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="139.4" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="185.6" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="231.9" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="278.1" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="324.4" cy="336.0" r="1.9" fill="#08796f"/>
-<circle cx="370.6" cy="334.3" r="1.9" fill="#08796f"/>
-<circle cx="416.9" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="482.8" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="538.4" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="540.6" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="540.6" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="540.6" cy="332.5" r="1.9" fill="#08796f"/>
-<circle cx="546.6" cy="330.8" r="1.9" fill="#08796f"/>
-<circle cx="554.6" cy="330.8" r="1.9" fill="#08796f"/>
-<circle cx="570.2" cy="327.4" r="1.9" fill="#08796f"/>
-<circle cx="581.2" cy="325.6" r="1.9" fill="#08796f"/>
-<circle cx="589.2" cy="325.6" r="1.9" fill="#08796f"/>
+<circle cx="91.8" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="135.3" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="178.8" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="222.4" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="265.9" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="309.4" cy="336.0" r="1.9" fill="#08796f"/>
+<circle cx="352.9" cy="334.3" r="1.9" fill="#08796f"/>
+<circle cx="396.5" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="458.5" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="510.8" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="512.9" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="513.0" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="513.0" cy="332.5" r="1.9" fill="#08796f"/>
+<circle cx="518.5" cy="330.8" r="1.9" fill="#08796f"/>
+<circle cx="526.1" cy="330.8" r="1.9" fill="#08796f"/>
+<circle cx="540.8" cy="327.4" r="1.9" fill="#08796f"/>
+<circle cx="551.1" cy="325.6" r="1.9" fill="#08796f"/>
+<circle cx="558.6" cy="325.6" r="1.9" fill="#08796f"/>
 <text x="822" y="330.6" fill="#08796f" font-weight="bold">0.7%</text>
 </g></svg>
