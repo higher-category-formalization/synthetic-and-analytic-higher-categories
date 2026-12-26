@@ -92,7 +92,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 Formalization can reveal missing hypotheses, ambiguities and possible errors in the mathematical literature. We also record unexpected behavior in proof checkers. These reports are preliminary. If you have checked a passage, please share the edition, page number and your observations on the linked issue.
 
-**[Findings by source and implementation](https://github.com/higher-category-formalization/.github/blob/main/profile/finding/README.md)** · [Automatic issue index](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md) · [Notes on Proposed Errata (PDF)](https://github.com/higher-category-formalization/.github/blob/main/profile/finding/findings.pdf)
+**[Findings from Formalization](https://github.com/higher-category-formalization/.github/blob/main/profile/FINDINGS.md)** · [Notes on Proposed Errata (PDF)](https://github.com/higher-category-formalization/.github/blob/main/profile/finding/findings.pdf)
 
 <a id="explore-the-project"></a>
 
