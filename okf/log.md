@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1042](https://github.com/higher-category-formalization/lean-formalizations/pull/1042) at a44138ae. The actual point-slice Yoneda comparison has a simplicial homotopy inverse (Cisinski 4.2.10 and 4.3.9), and the six final-object criteria are equivalent (4.3.11). [Track 02](blueprint/02-fibrations-and-straightening.md) records both results.
+
 - 2026-12-26 - Mounted [Shared #1039](https://github.com/higher-category-formalization/lean-formalizations/pull/1039) at 65fbdd4c. With witnesses for both triangle laws the [finite adjunction restriction](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction) to the left triangle is a trivial fibration. Its fixed fiber records paths of right triangles.
 
 - 2026-12-26 - Mounted [Book #2223](https://github.com/higher-category-formalization/higher-topos-theory/pull/2223) at 39b24c70 and [Shared #1032](https://github.com/higher-category-formalization/lean-formalizations/pull/1032) at 7ccf44b8. The fixed-universe result preserves the counterexample at 5.3.6.10. Orbit evaluation detects invertibility on the finite-action site while 7.2.2.31 stays planned. Shared identifies the relative internal hom in Cisinski 3.5.12 ([#4497](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4497)).
