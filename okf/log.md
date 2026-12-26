@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1056](https://github.com/higher-category-formalization/lean-formalizations/pull/1056) at 0db0862e. Compared varying right triangles across models, proved both fixed-counit transpose homotopies and identified the [finite triangle restriction](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction) with a loop diagonal.
+
 - 2026-12-26 - Mounted [Book #2226](https://github.com/higher-category-formalization/higher-topos-theory/pull/2226) at 6a9de577. The finite-action site calculation characterizes coverage for the restricted sieve ([#4461](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4461)). It does not settle the full comparison in 7.2.2.31.
 
 - 2026-12-26 - Recorded Cisinski 5.1.20 in [Track 02](blueprint/02-fibrations-and-straightening.md). [Shared #889](https://github.com/higher-category-formalization/lean-formalizations/pull/889), first mounted by [Hub #4490](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4490), extends the given trivial fibration along the given cofibration with its prescribed pullback square.

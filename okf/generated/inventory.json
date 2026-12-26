@@ -157190,8 +157190,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1199,
-      "lean_decl_count": 13774,
+      "lean_file_count": 1209,
+      "lean_decl_count": 13851,
       "rzk_files": [],
       "lean_files": [
         {
@@ -161253,6 +161253,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiniteTriangleDiagonal.lean",
+          "decls": [
+            "trivial_rightProjection",
+            "section_graph",
+            "diagonal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiniteTriangleDiagonalTests.lean",
+          "decls": [
+            "families",
+            "relative",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FirstDeltaCell.lean",
           "decls": [
             "corner",
@@ -161370,6 +161388,29 @@
           "decls": [
             "relative",
             "roundTrip",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedCounitSection.lean",
+          "decls": [
+            "M",
+            "Forward",
+            "Back",
+            "choices",
+            "interchange",
+            "sides",
+            "SectionPasting",
+            "pasting",
+            "section_homotopy"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedCounitSectionTests.lean",
+          "decls": [
+            "parameters",
             "A",
             "i",
             "walkingArrow"
@@ -162394,6 +162435,43 @@
             "identityFillers",
             "identitySpaces",
             "emptyParallel"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAlphaTrace.lean",
+          "decls": [
+            "space",
+            "diagram",
+            "forward",
+            "flip_twice",
+            "flip_vertex",
+            "swap_endpoint",
+            "reversed_endpoints",
+            "backward",
+            "turn",
+            "turn_diagram",
+            "twice",
+            "swap",
+            "reverse",
+            "restrictions",
+            "trivial_forward",
+            "trivial_reverse",
+            "traces",
+            "joint",
+            "fromAlpha",
+            "trivial_joint",
+            "trivial_fromAlpha",
+            "fromAlpha_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAlphaTraceTests.lean",
+          "decls": [
+            "relative",
+            "prescribed",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
@@ -163618,6 +163696,55 @@
           "decls": [
             "representable_rlp_monomorphisms_of_trivialFibration",
             "trivialFibration_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitChoiceImages.lean",
+          "decls": [
+            "boundary_image",
+            "image",
+            "image_pair",
+            "image_unit",
+            "image_counit",
+            "image_triangle",
+            "image_inverse",
+            "relative",
+            "trivial_image",
+            "rowZero_unitChoice_lifts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitChoiceImagesTests.lean",
+          "decls": [
+            "E",
+            "loc",
+            "coherentNerve",
+            "A",
+            "i",
+            "walkingArrow",
+            "relative"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitFamilyRetraction.lean",
+          "decls": [
+            "extend",
+            "square",
+            "sides",
+            "Recovery",
+            "whiskered",
+            "recover",
+            "homotopy",
+            "retraction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitFamilyRetractionTests.lean",
+          "decls": [
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
