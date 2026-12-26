@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 941,
-      "lean_decl_count": 10119,
+      "lean_file_count": 944,
+      "lean_decl_count": 10154,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156535,6 +156535,42 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointTetrahedronFamilies.lean",
+          "decls": [
+            "family",
+            "horn_vertices",
+            "restriction",
+            "family_horn",
+            "family_injective",
+            "exists_family",
+            "face",
+            "same_face",
+            "diagrams",
+            "unpack",
+            "unpack_bijective",
+            "diagramEquiv",
+            "unpack_pre",
+            "post",
+            "unpack_post",
+            "tetrahedraEquiv",
+            "tetrahedraEquiv_pre",
+            "tetrahedraEquiv_post"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointTetrahedronFamiliesTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "interval",
+            "N",
+            "j",
+            "missingVertex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointTetrahedronSpaces.lean",
           "decls": [
             "intersection",
@@ -156857,6 +156893,20 @@
             "emptyReverseFiberAfterChange",
             "nerveAtPoint",
             "nerveTriangleFamily"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionFamilies.lean",
+          "decls": [
+            "detect",
+            "isPullback_core_of_reflectsIsomorphisms",
+            "underlying",
+            "core_square",
+            "prescribed_square",
+            "ordinaryIso",
+            "ordinaryIso_fst",
+            "ordinaryIso_snd",
+            "triangle_square"
           ]
         },
         {
