@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #913](https://github.com/higher-category-formalization/lean-formalizations/pull/913) at ae18239f. Two chosen adjunction triangles admit the first joint tetrahedra exactly when the free faces lie in the same component relative to their boundary ([#4311](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4311)).
+
 - 2026-12-26 - Mounted [Shared #912](https://github.com/higher-category-formalization/lean-formalizations/pull/912) at ccd2eae4. Proper base change holds for the actual pushforward mate on right-fibration components ([#4312](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4312), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #911](https://github.com/higher-category-formalization/lean-formalizations/pull/911) at 067bb8f8. Postcomposition followed by right-fibrant replacement is left adjoint to pullback on components ([#4302](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4302), [Track 02](blueprint/02-fibrations-and-straightening.md)).
