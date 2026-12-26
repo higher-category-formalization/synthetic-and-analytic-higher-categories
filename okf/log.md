@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1093](https://github.com/higher-category-formalization/lean-formalizations/pull/1093) at 37758aa9. Cisinski 1.3.8 now gives the actual relative cellular pushout and its pullback property. [Track 02](blueprint/02-fibrations-and-straightening.md) records this input for the minimal model argument.
+
 - 2026-12-26 - Mounted [Shared #1092](https://github.com/higher-category-formalization/lean-formalizations/pull/1092) at 12aa4086. [Two reviewed results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4584#issuecomment-8100216275) establish the simplicial action on strictly undulating arrows and the fixed-label comparison for relative cell complexes. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1087](https://github.com/higher-category-formalization/lean-formalizations/pull/1087) at 380b6980. Cisinski 1.3.5 now gives the actual functorial skeleton and its comparison with the representable boundary. [Track 02](blueprint/02-fibrations-and-straightening.md) records this input for relative cellular attachments.

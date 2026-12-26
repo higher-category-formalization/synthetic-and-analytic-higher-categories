@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1259,
-      "lean_decl_count": 14241,
+      "lean_file_count": 1261,
+      "lean_decl_count": 14270,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157943,6 +157943,37 @@
             "range_boundary_inclusion_eq_skeletonLT",
             "boundaryIsoSkeletonLT",
             "boundaryIsoSkeletonLT_hom_ι"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberCellularAttachments.lean",
+          "decls": [
+            "relativeSkeletonLT",
+            "relativeSkeletonLT_zero",
+            "relativeSkeletonLT_mono",
+            "RelativeCell",
+            "cellRepresentable",
+            "cellBoundary",
+            "relativeCellBoundaryInclusion",
+            "mem_of_restrict_of_splitEpi",
+            "cell_restrict_mem_relativeSkeletonLT_iff",
+            "cell_restrict_mem_next",
+            "relativeCellAttach",
+            "relativeCellAttachBoundary",
+            "relativeSkeletonLTInclusion",
+            "coproductAt",
+            "coproductAt_ι",
+            "exists_coproduct_ι",
+            "relativeCellAttach_ι_app_val",
+            "relativeCellAttachBoundary_ι_app_val",
+            "relativeCellBoundaryInclusion_ι_app",
+            "relativeCellBoundaryInclusion_app_injective",
+            "relativeCellAttach_comm",
+            "isPullback_relativeCellAttach",
+            "relativeCellAttach_jointly_surjective",
+            "negative_of_not_mem_range",
+            "relativeCellAttach_injective_on_complement",
+            "isPushout_relativeCellAttach"
           ]
         },
         {
@@ -176761,6 +176792,14 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberBoundary.lean",
           "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberCellularAttachments.lean",
+          "decls": [
+            "edge",
+            "edge_nondegenerate",
+            "edgeCell"
+          ]
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberDecomposition.lean",
