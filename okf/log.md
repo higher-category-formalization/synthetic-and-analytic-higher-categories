@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #973](https://github.com/higher-category-formalization/lean-formalizations/pull/973) at a964e3a3. Fifteen reviewed contributions add chart and diagram constructions, simplicial comparisons, and the relative cube and Hurewicz prerequisites. The first-nonzero detector retains its stated hypotheses ([#4411](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4411)).
+
 - 2026-12-26 - Mounted [Shared #972](https://github.com/higher-category-formalization/lean-formalizations/pull/972) at 6a976e89. Constructed the contravariant model on arbitrary simplicial slices and proved its finality and filtered-colimit tests (Cisinski 4.1.5, 8–9, 11 and 17) ([#4431](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4431), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #971](https://github.com/higher-category-formalization/lean-formalizations/pull/971) at 8392e8ce. Compared the middle δ cell with ω over the space of common faces ([#4433](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4433)).
