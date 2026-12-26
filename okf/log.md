@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #954](https://github.com/higher-category-formalization/lean-formalizations/pull/954) at b780c043. Lifted both transpose paths at the counit to prisms with fixed short edges ending at the missing faces of τ and ω ([#4392](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4392)).
+
 - 2026-12-26 - Mounted [Shared #950](https://github.com/higher-category-formalization/lean-formalizations/pull/950) at 8e4c6650. Proved the fixed-pair transpose equivalence with prescribed identity value and compared the endpoint path spaces ([#4384](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4384)).
 
 - 2026-12-26 - Mounted [Shared #949](https://github.com/higher-category-formalization/lean-formalizations/pull/949) at 7b6b1d3b. Constructed the Kan–Quillen model and compared its slices over Kan bases (Cisinski 3.1.8–9 and part of 4.1.5–6) ([#4382](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4382), [Track 01](blueprint/01-infty-categories-basics.md), [Track 02](blueprint/02-fibrations-and-straightening.md)).
