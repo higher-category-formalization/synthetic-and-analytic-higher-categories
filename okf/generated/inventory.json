@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1273,
-      "lean_decl_count": 14399,
+      "lean_file_count": 1275,
+      "lean_decl_count": 14419,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158432,6 +158432,28 @@
             "skeletonLTMap_ι",
             "existsUnique_skeletonLTMap",
             "skeletonLTFunctor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberThinSubpresheaves.lean",
+          "decls": [
+            "generator_degree_lt_of_degenerate",
+            "restrict_section_of_decomposition",
+            "nondegenerate_subfunctor_iff",
+            "SectionBoundaryHomotopic",
+            "IsThin",
+            "isThin_iff_ambient",
+            "exists_maximal_isThin",
+            "SectionBoundaryIn",
+            "sectionBoundaryIn_iff_factors",
+            "mem_of_degenerate_of_sectionBoundaryIn",
+            "sectionBoundaryIn_of_homotopic",
+            "sectionBoundaryHomotopic_equivalence",
+            "eq_of_degenerate_of_sectionBoundaryHomotopic",
+            "adjoinSection",
+            "eq_of_nondegenerate_mem_adjoin",
+            "exists_boundaryRepresentative_of_maximal_isThin",
+            "exists_maximalThin_with_boundaryRepresentatives"
           ]
         },
         {
@@ -177421,6 +177443,14 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberSkeleton.lean",
           "decls": []
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberThinSubpresheaves.lean",
+          "decls": [
+            "edge",
+            "vertexSubpresheaf",
+            "constantEdge"
+          ]
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EquivalenceCoreIsofibration.lean",
