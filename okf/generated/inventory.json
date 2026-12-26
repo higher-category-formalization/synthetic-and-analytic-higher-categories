@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 974,
-      "lean_decl_count": 10557,
+      "lean_file_count": 976,
+      "lean_decl_count": 10580,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157864,6 +157864,39 @@
             "sliceProjection",
             "sliceRight",
             "exists_strictSliceAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeFacePrisms.lean",
+          "decls": [
+            "extendTetrahedron",
+            "FacePrism",
+            "composeFaces",
+            "restrictFace",
+            "along",
+            "along_point",
+            "along_sides",
+            "along_endpoints",
+            "comparisonFace",
+            "squareDiagonal",
+            "startingDiagonal",
+            "tauPrism",
+            "squareFirst",
+            "alphaFill",
+            "unitFill",
+            "postAlpha",
+            "whiskerFirst",
+            "omegaPrism",
+            "transport_with_faces"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeFacePrismsTests.lean",
+          "decls": [
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
