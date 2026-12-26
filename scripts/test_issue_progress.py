@@ -93,6 +93,19 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(snap["projects"]["580"]["ready"], [8])
         self.assertIn("Outside the tracked projects", "\n".join(queue.render(snap)))
 
+    def test_ha_target_without_parent_and_read_only_audit(self):
+        target = "## Target\nLane B · external/higher-algebra"
+        worker = dict(unit(77, "lean", "Item"), body=target)
+        audit = dict(unit(78, "blueprint", "Audit"), body="## Target\nexternal/higher-algebra")
+        held = dict(audit, number=79, body="> **Paused**\n" + audit["body"])
+        other = dict(unit(80, "lean", "Related"), body="## Consumers\nexternal/higher-algebra")
+        snap = read([worker, audit, held, other])
+        self.assertEqual(snap["projects"]["29"]["ready"], [77, 78, 79])
+        self.assertEqual(snap["paused_ready"], [77, 79])
+        self.assertEqual(snap["unmatched"], [80])
+        page = "\n".join(queue.render(snap))
+        self.assertIn(f"- Released {queue.link(77)}, {queue.link(79)}\n- Ready {queue.link(78)}", page)
+
     def test_source_audit_does_not_resume_the_library(self):
         audit = dict(unit(1392, "blueprint"), body="Part of #1387 · #30")
         snap = read([audit])

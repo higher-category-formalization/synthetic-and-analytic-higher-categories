@@ -47,6 +47,13 @@ LANE_SINGLE_RE = re.compile(r"\blane\s+([a-e])\b", re.IGNORECASE)
 PART_OF_RE = re.compile(r"^Part of (#\d+(?: (?:·|and|under) #\d+)*)", re.MULTILINE)
 TARGET_SECTION_RE = re.compile(r"^##\s+Target\b(.*?)(?=^##\s+|\Z)", re.MULTILINE | re.DOTALL | re.IGNORECASE)
 ACCEPTANCE_HEADING_RE = re.compile(r"^##\s+Acceptance\b", re.MULTILINE | re.IGNORECASE)
+REPO_FIELD_RE = re.compile(
+    r"(?:target(?:\s+repo(?:sitory)?)?|repo(?:sitory)?)\**\s*[:=]", re.IGNORECASE,
+)
+HA_REPO_RE = re.compile(
+    rf"(?<![\w./-])(?:(?:\./)?external/|(?:https?://github\.com/)?{re.escape(ORG)}/)?"
+    r"higher-algebra(?:\.git)?(?![\w-]|\.[\w.-])", re.IGNORECASE,
+)
 
 
 def parse_command(body: str) -> tuple[str, str | None] | None:
@@ -105,6 +112,36 @@ def is_work_unit_shaped(issue: dict, label_names: set[str]) -> bool:
     return False
 
 
+def targets_ha_repo(issue: dict) -> bool:
+    """Look for the repository in routing fields, not in prerequisites or consumers."""
+    title = (issue.get("title") or "").strip()
+    bracket = TITLE_BRACKET_RE.match(title)
+    if bracket:
+        if HA_REPO_RE.search(bracket[1]):
+            return True
+        title = title[bracket.end():].lstrip()
+    if HA_REPO_RE.match(title):
+        return True
+    # A Repo field under Consumers names the downstream project, not the owner.
+    body = (issue.get("body") or "").replace("\\", "/")
+    intro, *sections = re.split(r"^##[ \t]+", body, flags=re.MULTILINE)
+    for line in intro.splitlines():
+        if REPO_FIELD_RE.match(line.lstrip(" \t-*")) and HA_REPO_RE.search(line):
+            return True
+    for section in sections:
+        heading = section.splitlines()[0] if section else ""
+        if not re.fullmatch(r"(?:target(?:[ \t]+repo(?:sitory)?)?|repo(?:sitory)?)[ \t]*(:.*)?",
+                            heading, re.IGNORECASE):
+            continue
+        for line in section.splitlines():
+            if re.match(r"^(?:#{1,6}\s|(?:consumers?|(?:direct )?prerequisites|dependencies)\**\s*:)",
+                        line.lstrip(" \t-*"), re.IGNORECASE):
+                break
+            if HA_REPO_RE.search(line):
+                return True
+    return False
+
+
 def pause_reason(issue: dict, label_names: set[str]) -> str | None:
     """Return a non-empty reason if claiming this issue is currently paused."""
     body = (issue.get("body") or "").lstrip()
@@ -115,7 +152,8 @@ def pause_reason(issue: dict, label_names: set[str]) -> str | None:
         return "Lane A (`lane:rzk`) library work is currently paused under #30"
     part_of = PART_OF_RE.search(body)
     parent_nums = set(re.findall(r"#(\d+)", part_of.group(1))) if part_of else set()
-    is_ha = ("track:04-ha" in label_names) or ("HA-W" in title) or ("29" in parent_nums)
+    is_ha = ("track:04-ha" in label_names or "HA-W" in title or "29" in parent_nums
+             or targets_ha_repo(issue))
     if is_ha and "lane:blueprint" not in label_names:
         return "Track 04 (`track:04-ha`) implementation is currently paused under #29"
     return None
@@ -191,6 +229,9 @@ def decide_action(
         if (not login or active_claimant(comments) != login or
                 label_names & STATUS_LABELS != {"status:claimed"} or "kind:work-unit" not in label_names):
             return {"action": "reply", "reply": "Renewal declined. Check current ownership with a maintainer."}
+        paused = pause_reason(issue, label_names)
+        if paused:
+            return {"action": "reply", "reply": f"Renewal declined. {paused}."}
         deadline = (now or datetime.now(timezone.utc)) + timedelta(hours=4)
         return {"action": "reply", "reply": (
             f"<!-- hcf-claim-bot:claim:{login} -->\\n"

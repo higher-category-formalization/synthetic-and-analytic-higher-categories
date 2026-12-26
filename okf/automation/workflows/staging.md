@@ -19,6 +19,8 @@ Use an existing lead Issue for one coherent outcome and its necessary providers.
 - Route late additions to a subsequent candidate when ready. A maintainer may reopen for correctness or a blocking prerequisite with a recorded reason. Supersede the old manifest, invalidate affected evidence and review the new heads. Never silently append work.
 - Submit the frozen candidate to [Integration](integration.md). Staging grants no merge rights, pin changes, release credentials or independent review credit.
 
+For HA after explicit resumption, follow the [HA gates](../policies/verification-gates.md#higher-algebra). Compare the live assignments and reviewed heads before combining. Hold overlapping paths, declarations or item records and any consumers of a changed provider until reviewed. Keep independent outcomes eligible. Record which references are promised as complete separately from statements awaiting proof.
+
 ## Book stack handoff
 
 Before restacking, check the [Book handoff](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737) and the current reservation. For each PR record the exact base, ordered parents, current head, independently reviewed SHA, report URL and both judgments. A pushed head needs a recheck. Hold descendants whose parents moved until their evidence matches. Keep deliberate exclusions distinct from failed checks.
