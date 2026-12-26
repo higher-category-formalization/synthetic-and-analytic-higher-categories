@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1261,
-      "lean_decl_count": 14270,
+      "lean_file_count": 1263,
+      "lean_decl_count": 14292,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162045,6 +162045,38 @@
             "transpose_naturality_app",
             "transposeLeft_naturality_app",
             "transposeComparison_naturality_app"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EnrichedWalkingAdjunction.lean",
+          "decls": [
+            "hom",
+            "unit",
+            "composition",
+            "Adj",
+            "objects",
+            "arrows",
+            "arrows_map",
+            "word_map",
+            "arrows_id",
+            "arrows_comp",
+            "word_comp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EnrichedWalkingAdjunctionTests.lean",
+          "decls": [
+            "low",
+            "high",
+            "distinct",
+            "descending",
+            "ascending",
+            "both_orders",
+            "valley",
+            "peak",
+            "face",
+            "high_faces",
+            "low_faces"
           ]
         },
         {
