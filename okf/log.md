@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #927](https://github.com/higher-category-formalization/lean-formalizations/pull/927) at 9694926b. [Track 02](blueprint/02-fibrations-and-straightening.md) now detects both one-sided fibrations on standard simplices (Cisinski 5.2.7). The ledgers also record presheaf reuse for Cisinski 1.1.13–14 and grid shuffles for Riehl–Verity D.3.9.
+
 - 2026-12-26 - Mounted [Shared #924](https://github.com/higher-category-formalization/lean-formalizations/pull/924) at afacbe23. Fixing the shared face gives two path factors and the homotopy fiber of forgetting it gives one ([#4340](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4340)).
 
 - 2026-12-26 - Mounted [Shared #923](https://github.com/higher-category-formalization/lean-formalizations/pull/923) at d0a5162a. The derived slice adjunction agrees with the pushforward and restriction adjunction on right-fibration components ([#4338](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4338), [Track 02](blueprint/02-fibrations-and-straightening.md)).
