@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 987,
-      "lean_decl_count": 10731,
+      "lean_file_count": 989,
+      "lean_decl_count": 10751,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158048,6 +158048,36 @@
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeFacePrismsTests.lean",
+          "decls": [
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeHigherPaths.lean",
+          "decls": [
+            "pathOfPrism",
+            "fixedPath",
+            "Reads",
+            "liftPrism",
+            "liftBoth",
+            "Reads.missing",
+            "samePaths",
+            "between",
+            "higher_span",
+            "composeInverse",
+            "traverse",
+            "compareJoint",
+            "sectionPaths",
+            "evaluatePaths",
+            "throughSections",
+            "higher_paths"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeHigherPathsTests.lean",
           "decls": [
             "parameters",
             "A",
