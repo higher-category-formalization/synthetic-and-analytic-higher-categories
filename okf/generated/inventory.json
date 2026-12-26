@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 922,
-      "lean_decl_count": 9803,
+      "lean_file_count": 924,
+      "lean_decl_count": 9819,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163198,6 +163198,32 @@
             "top",
             "projection",
             "bottom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ProperRightReplacement.lean",
+          "decls": [
+            "kanIso_pullback_of_rightAnodyne_of_proper",
+            "proper_of_right",
+            "exists_rightReplacementComparison",
+            "properRightReplacementComparison",
+            "exists_properPostcompositionComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ProperRightReplacementTests.lean",
+          "decls": [
+            "terminalPoint",
+            "endpointReplacement",
+            "smoothMaps_terminalPoint",
+            "noPointInEndpointPullback",
+            "source",
+            "sourceReplacement",
+            "target",
+            "comparison",
+            "smooth_endpoint_comparison_not_inverted",
+            "squareMap",
+            "squareComparison"
           ]
         },
         {
