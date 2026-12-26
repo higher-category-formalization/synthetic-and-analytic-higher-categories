@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 997,
-      "lean_decl_count": 10837,
+      "lean_file_count": 999,
+      "lean_decl_count": 10877,
       "rzk_files": [],
       "lean_files": [
         {
@@ -159356,6 +159356,56 @@
             "map_lifted",
             "map_toJoint",
             "map_toPath"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantRecognition.lean",
+          "decls": [
+            "equivalences",
+            "trivialCofs",
+            "tests",
+            "over_wfs",
+            "anodyne_wfs",
+            "mono_wfs",
+            "anodyne_mono",
+            "anodyne_le",
+            "anodyne_lifts",
+            "trivialCof_iff_anodyne",
+            "anodyne_of_lifts",
+            "trivialCofs_eq_llp",
+            "saturated",
+            "right_of_rlp",
+            "rlp_iff",
+            "terminal_iff",
+            "factorization_of_target",
+            "trivial_fibrations",
+            "Factors",
+            "model",
+            "model_spec",
+            "unique",
+            "existsUnique_iff",
+            "accessible",
+            "smallArgument",
+            "eq_of_detection",
+            "factors_of_small_generation",
+            "boundaryOver",
+            "BoundarySolutionSet",
+            "refine_square",
+            "boundary_test",
+            "lift_of_factor",
+            "small_generation_of_solutionSet",
+            "factors_of_solutionSet"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantRecognitionTests.lean",
+          "decls": [
+            "zero",
+            "one",
+            "actualFactorization",
+            "point",
+            "kan",
+            "recover"
           ]
         },
         {
