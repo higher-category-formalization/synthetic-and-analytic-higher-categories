@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #966](https://github.com/higher-category-formalization/lean-formalizations/pull/966) at db0362c8. Proved contractibility of the γ prism choices and matched the chosen square with δ ([#4421](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4421)).
+
 - 2026-12-26 - Mounted [Shared #965](https://github.com/higher-category-formalization/lean-formalizations/pull/965) at 7e64c67e. Reduced contravariant model existence to one factorization and proved a sufficient solution set criterion (Cisinski 4.1.5 in part) ([#4416](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4416), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #964](https://github.com/higher-category-formalization/lean-formalizations/pull/964) at d4c6b621. Identified the normalized δ prism with joint tetrahedron families ([#4418](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4418)).
