@@ -4,7 +4,9 @@ This repository coordinates research and development across the [Higher Category
 
 **This README is primarily for AI agents and contributors working across repositories.** The [organization profile](https://github.com/higher-category-formalization#research-overview) introduces our research on *Higher Topos Theory* in Lean and synthetic proof transfer.
 
-[Agent Instructions](#agent-instructions) · [Current Project Goals](#current-project-goals) · [Formalization Progress](#formalization-progress) · [Findings](#findings) · [Mathematical Blueprint](#mathematical-blueprint) · [Work Queues](okf/generated/progress.md#work-queues)
+<a id="mathematical-blueprint"></a>
+
+[Agent Instructions](#agent-instructions) · [Current Project Goals](#current-project-goals) · [Formalization Progress](#formalization-progress) · [Findings](#findings) · [Mathematical Blueprint](okf/blueprint/index.md#mathematical-tracks) · [Work Queues](okf/generated/progress.md#work-queues)
 
 **Need a maintainer’s attention?** Leave a comment in [Notes for maintainers](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3710) to flag missing labels, ignored bot commands or a stalled handoff. Include a link to the affected issue or PR.
 
@@ -123,24 +125,11 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 
 </details>
 
-## Mathematical Blueprint
-
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/workflows/parallel-workflow.md) describe how contributors divide the work across repositories.
-
-- [00 · Foundations and models](okf/blueprint/00-foundations-and-models.md)
-- [01 · Basics of ∞-categories](okf/blueprint/01-infty-categories-basics.md)
-- [02 · Fibrations and straightening](okf/blueprint/02-fibrations-and-straightening.md)
-- [03 · Presentability and Higher Topos Theory](okf/blueprint/03-presentability-and-htt.md)
-- [04 · Higher Algebra](okf/blueprint/04-higher-algebra.md)
-- [05 · Synthetic mathematics](okf/blueprint/synthetic-proof-transfer.md)
-
-[Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [archived formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
-
-[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Lean prerequisite searches](okf/references/lean-prerequisites.md)
-
 <a id="other-projects"></a>
 
 ## Research and Development
+
+[Related formalizations](okf/references/lean-infty-prior-art.md) · [Mathematical sources](REFERENCES.bib) · [Open problems](okf/open-problems/index.md) · [Progress by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Lean prerequisite searches](okf/references/lean-prerequisites.md)
 
 | Project | Status | What you can read or check |
 | --- | --- | --- |
@@ -150,6 +139,8 @@ Start with the [knowledge hub](okf/index.md). We use AI agents for formalization
 | [Directed type theory](okf/blueprint/synthetic-proof-transfer.md) | Active | Internal mathematics, semantics and analytic comparison |
 | [Former C1 pipeline](okf/blueprint/05-rzk-core-and-cctt-semantics.md) | Archive | Checked examples and implementation history |
 | [Higher Algebra](okf/blueprint/04-higher-algebra.md) | Paused | The [book roadmap](okf/generated/progress.md#lurie--higher-algebra) records partial work on pointed and stable ∞-categories. |
+
+[Directed type theory](https://github.com/higher-category-formalization/directed-type-theory) asks how a proof preserves its specified maps across models. [Phase III](https://github.com/higher-category-formalization/directed-type-theory/blob/d63a8dfb6a436b5d542b22ddfd3334722b48b9c6/okf/phase3/08-synthesis/synthesis.md) develops checking, proof extraction and an internal language. The [archived formalization map](okf/blueprint/directed-type-theory/index.md) separates the agent-reviewed paper claims from Lean evidence.
 
 <a id="why-soundness-is-still-open"></a>
 
