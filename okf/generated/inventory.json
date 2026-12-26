@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 951,
-      "lean_decl_count": 10253,
+      "lean_file_count": 954,
+      "lean_decl_count": 10283,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156230,6 +156230,37 @@
             "a",
             "b",
             "noPath"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ForgetFaceTrace.lean",
+          "decls": [
+            "liftedPair",
+            "atFace",
+            "atFace_first",
+            "atFace_second",
+            "FaceDivision",
+            "faceDivision",
+            "FaceDivision.reindex",
+            "postLift",
+            "postPair",
+            "postPair_atFace",
+            "atFace_inverse",
+            "postPair_inverse",
+            "FaceDivision.post",
+            "division_map",
+            "forget_face_trace"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ForgetFaceTraceTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow",
+            "order"
           ]
         },
         {
@@ -163232,6 +163263,20 @@
             "partialBase_comp_univIso",
             "partialCell_comp_univIso",
             "partialTransition_isPushout_insert"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PathDivision.lean",
+          "decls": [
+            "extend",
+            "extend_triangle",
+            "target",
+            "run",
+            "run_end",
+            "run_start",
+            "run_over",
+            "triangle",
+            "compare"
           ]
         },
         {
