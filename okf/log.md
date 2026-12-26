@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #907](https://github.com/higher-category-formalization/lean-formalizations/pull/907) at 3b50f6ed. Components of jointly eligible unit and counit pairs classify adjunctions on fixed arrows, compatibly with change of model ([#4283](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4283)).
+
 - 2026-12-26 - Mounted [Shared #906](https://github.com/higher-category-formalization/lean-formalizations/pull/906) at 80d2c24a. Smooth pullback on right-fibration components has dependent product as right adjoint ([#4277](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4277), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #905](https://github.com/higher-category-formalization/lean-formalizations/pull/905) at 1dc76dd6. Local equivalence on the four homs preserves the homotopy types of the two individual spaces of eligible adjunction representatives ([#4268](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4268)).
