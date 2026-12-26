@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1045](https://github.com/higher-category-formalization/lean-formalizations/pull/1045) at 7ac4f7ac. A final vertex represents a terminal object in the actual homotopy category (Cisinski 4.3.12). [Track 02](blueprint/02-fibrations-and-straightening.md) records the terminal object at the prescribed vertex.
+
 - 2026-12-26 - Mounted [Shared #1044](https://github.com/higher-category-formalization/lean-formalizations/pull/1044) at c313d5df. Counits and right triangles extend over varying eligible units. At fixed unit and counit, [paths of right triangles](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction) detect simultaneous finite extensions.
 
 - 2026-12-26 - Mounted [Shared #1042](https://github.com/higher-category-formalization/lean-formalizations/pull/1042) at a44138ae. The actual point-slice Yoneda comparison has a simplicial homotopy inverse (Cisinski 4.2.10 and 4.3.9), and the six final-object criteria are equivalent (4.3.11). [Track 02](blueprint/02-fibrations-and-straightening.md) records both results.

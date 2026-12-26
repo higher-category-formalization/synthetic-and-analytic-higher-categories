@@ -157040,8 +157040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1195,
-      "lean_decl_count": 13760,
+      "lean_file_count": 1197,
+      "lean_decl_count": 13767,
       "rzk_files": [],
       "lean_files": [
         {
@@ -167453,6 +167453,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryFinalObject.lean",
+          "decls": [
+            "nonempty_unique_components_of_terminal_rlp",
+            "isTerminal_homotopyCategory_mk_of_rightAnodyne",
+            "IsFinal.isTerminal_homotopyCategory_mk"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/HomotopyCategoryProducts.lean",
           "decls": [
             "projectionFunctor",
@@ -175481,6 +175489,15 @@
             "evaluationZero",
             "evaluationOne",
             "walkingArrowChecksBothVertices"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/HomotopyCategoryFinalObject.lean",
+          "decls": [
+            "I",
+            "first",
+            "last",
+            "forward"
           ]
         },
         {
