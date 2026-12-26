@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1054](https://github.com/higher-category-formalization/lean-formalizations/pull/1054) at f7061a1c. A weak equivalence preserves and reflects membership in an admissible class of fibrant presheaves (Cisinski 5.1.12–13). [Track 02](blueprint/02-fibrations-and-straightening.md) records its fixed-base application in the induced slice model.
+
 - 2026-12-26 - Mounted [Shared #1056](https://github.com/higher-category-formalization/lean-formalizations/pull/1056) at 0db0862e. Compared varying right triangles across models, proved both fixed-counit transpose homotopies and identified the [finite triangle restriction](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction) with a loop diagonal.
 
 - 2026-12-26 - Mounted [Book #2226](https://github.com/higher-category-formalization/higher-topos-theory/pull/2226) at 6a9de577. The finite-action site calculation characterizes coverage for the restricted sieve ([#4461](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4461)). It does not settle the full comparison in 7.2.2.31.

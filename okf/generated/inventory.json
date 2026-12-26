@@ -157190,8 +157190,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1209,
-      "lean_decl_count": 13851,
+      "lean_file_count": 1211,
+      "lean_decl_count": 13860,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163849,6 +163849,18 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/AdmissibleFibrantClasses.lean",
+          "decls": [
+            "IsAdmissibleFibrantClass",
+            "IsAdmissibleFibrantClass.mem_iff_of_weakEquivalence",
+            "presheafInitialMonoClass",
+            "IsAdmissibleFibrantClass.mem_iff_of_presheafWeakEquivalence",
+            "over_isFibrant",
+            "isAdmissibleFibrantClass_over",
+            "fibrationClass_mem_iff_of_weakEquivalence_over"
           ]
         },
         {
@@ -175724,6 +175736,13 @@
             "probeX",
             "probeComm",
             "actual_lift_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/AdmissibleFibrantClasses.lean",
+          "decls": [
+            "base",
+            "projection"
           ]
         },
         {
