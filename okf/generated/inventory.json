@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 924,
-      "lean_decl_count": 9819,
+      "lean_file_count": 926,
+      "lean_decl_count": 9890,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155138,6 +155138,44 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTriangleSpaces.lean",
+          "decls": [
+            "leftSpace",
+            "rightSpace",
+            "leftDiagram",
+            "rightDiagram",
+            "leftVertexEquiv",
+            "rightVertexEquiv",
+            "leftVertexEquiv_diagram",
+            "rightVertexEquiv_diagram",
+            "kanComplex_leftSpace",
+            "kanComplex_rightSpace",
+            "nonempty_pair_iff",
+            "imageArrow",
+            "vertex",
+            "vertexId",
+            "vertexComp",
+            "imageUnit",
+            "imageCounit",
+            "imageUnit_edge",
+            "imageCounit_edge",
+            "mapId",
+            "mapComp",
+            "leftFirst_map",
+            "leftSecond_map",
+            "rightFirst_map",
+            "rightSecond_map",
+            "leftMap",
+            "leftMap_diagram",
+            "hasSimplicialHomotopyInverse_leftMap",
+            "rightMap",
+            "rightMap_diagram",
+            "hasSimplicialHomotopyInverse_rightMap",
+            "kanComplex_pair",
+            "hasSimplicialHomotopyInverse_pairMap"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ArrowClassification.lean",
           "decls": [
             "ArrowFiberedIso",
@@ -156376,8 +156414,8 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointAdjunctionRepresentatives.lean",
           "decls": [
-            "kanPair",
-            "inversePair",
+            "kanComplex_binaryProduct",
+            "hasSimplicialHomotopyInverse_binaryProduct",
             "jointAdjunctionComponent",
             "jointAdjunctionRepresentatives",
             "factors_jointAdjunctionRepresentatives_iff",
@@ -156599,6 +156637,7 @@
             "nerveRecovery",
             "sameLabel",
             "nerveArrow",
+            "nerveTriangleSpaces",
             "nerveTriangleFillers",
             "jointMap",
             "nerveJointComparison",
@@ -156622,6 +156661,10 @@
             "pre_cell",
             "fills_iff",
             "normalized_iff",
+            "leftFirst",
+            "leftSecond",
+            "rightFirst",
+            "rightSecond",
             "LeftFiller",
             "RightFiller",
             "left_iff",
@@ -156639,7 +156682,9 @@
             "faces",
             "A",
             "i",
-            "identityFillers"
+            "identityFillers",
+            "identitySpaces",
+            "emptyParallel"
           ]
         },
         {
@@ -156724,6 +156769,42 @@
             "p_ne_id",
             "t",
             "s"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedTriangleSpaces.lean",
+          "decls": [
+            "cover",
+            "side",
+            "overlap",
+            "sides",
+            "rim",
+            "face",
+            "rim₂",
+            "rim₀",
+            "rim₁",
+            "restrict_iff",
+            "point",
+            "point_ι",
+            "point_pre",
+            "point_post",
+            "space",
+            "kanComplex_space",
+            "forget",
+            "isPullback_forget",
+            "extPoint",
+            "encode",
+            "encode_forget",
+            "encode_bijective",
+            "vertexEquiv",
+            "vertexEquiv_forget",
+            "rim_post",
+            "changeTarget",
+            "map",
+            "changeTarget_fst",
+            "changeTarget_inverse",
+            "map_forget",
+            "hasSimplicialHomotopyInverse_map"
           ]
         },
         {
