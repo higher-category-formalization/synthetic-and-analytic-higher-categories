@@ -11,6 +11,8 @@ updated: "2026-12-26"
 
 - 2026-12-26 - Mounted [Book #2226](https://github.com/higher-category-formalization/higher-topos-theory/pull/2226) at 6a9de577. The finite-action site calculation characterizes coverage for the restricted sieve ([#4461](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4461)). It does not settle the full comparison in 7.2.2.31.
 
+- 2026-12-26 - Recorded Cisinski 5.1.20 in [Track 02](blueprint/02-fibrations-and-straightening.md). [Shared #889](https://github.com/higher-category-formalization/lean-formalizations/pull/889), first mounted by [Hub #4490](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4490), extends the given trivial fibration along the given cofibration with its prescribed pullback square.
+
 - 2026-12-26 - Mounted [Shared #1048](https://github.com/higher-category-formalization/lean-formalizations/pull/1048) at c7e315af. The full subcomplex on final vertices is Kan and, when nonempty, its map to the standard point is a categorical equivalence (Cisinski 4.3.13). [Track 02](blueprint/02-fibrations-and-straightening.md) links the original vertex predicate and the existing HTT subcomplex.
 
 - 2026-12-26 - Mounted [Shared #1045](https://github.com/higher-category-formalization/lean-formalizations/pull/1045) at 7ac4f7ac. A final vertex represents a terminal object in the actual homotopy category (Cisinski 4.3.12). [Track 02](blueprint/02-fibrations-and-straightening.md) records the terminal object at the prescribed vertex.
