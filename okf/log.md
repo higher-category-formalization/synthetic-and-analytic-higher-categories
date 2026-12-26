@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Book #2219](https://github.com/higher-category-formalization/higher-topos-theory/pull/2219) at 49bf5a72 and [Shared #1016](https://github.com/higher-category-formalization/lean-formalizations/pull/1016) at ea3f5009, including Shared #1007 and #1009. The shape comparison is at the level of homotopy categories. The square-zero example refutes A.3.2.21 as printed. Shared advances Cisinski section spaces and compares the two triangle conditions over prescribed adjunction data ([#2737](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737)).
+
 - 2026-12-26 - Mounted [HTT #2214](https://github.com/higher-category-formalization/higher-topos-theory/pull/2214) at 095a1f98. The group-object chain now includes the reviewed restack for 7.2.2.11–12. The ledger separates the counterexample to printed 6.3.3.8 from the result with a topos fibration ([#2737](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737)).
 
 - 2026-12-26 - Mounted [Shared #973](https://github.com/higher-category-formalization/lean-formalizations/pull/973) at a964e3a3. Fifteen reviewed contributions add chart and diagram constructions, simplicial comparisons, and the relative cube and Hurewicz prerequisites. The first-nonzero detector retains its stated hypotheses ([#4411](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4411)).
