@@ -70,8 +70,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 8328,
-      "lean_decl_count": 117283,
+      "lean_file_count": 8350,
+      "lean_decl_count": 117599,
       "rzk_files": [],
       "lean_files": [
         {
@@ -862,6 +862,13 @@
             "nonemptyTypes_accessible",
             "productBool",
             "initialSegments"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/AccessibleSubcategoryLimits.lean",
+          "decls": [
+            "C",
+            "isAccessible_C"
           ]
         },
         {
@@ -6047,6 +6054,79 @@
             "prRKappa_isEdgeDetermined_omega",
             "mem_prR_upperEdge",
             "mem_catKappaFiltered_upperEdge"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CompactlyGeneratedDuality.lean",
+          "decls": [
+            "P2",
+            "P3",
+            "PNatTop",
+            "PNat",
+            "C2",
+            "C3",
+            "CNatTop",
+            "KNat",
+            "C2Q",
+            "C3Q",
+            "CNatTopQ",
+            "subcomplex_range_le_of_yonedaEquiv_mem_local",
+            "exists_isLUB_fin2",
+            "exists_isLUB_fin3",
+            "isPresentable_C2",
+            "isPresentable_C3",
+            "isPresentable_CNatTop",
+            "isKappaAccessible_C2",
+            "isKappaAccessible_C3",
+            "isCompactlyGenerated_C2",
+            "isCompactlyGenerated_C3",
+            "toKappaIdealNat",
+            "mem_toKappaIdealNat",
+            "ofKappaIdealNat",
+            "zero_mem_kappaIdealNat",
+            "mem_kappaIdealNat_iff_le_ofKappaIdealNat",
+            "kappaIdealNatOrderIso",
+            "nerveIsoOfOrderIsoLocal",
+            "isKappaAccessible_CNatTop",
+            "isCompactlyGenerated_CNatTop",
+            "fPosMap",
+            "gPosMap",
+            "galois_pos",
+            "FPos",
+            "GPos",
+            "adj_pos",
+            "not_categoricalEquivalences_FPos",
+            "allCompact_C3",
+            "preservesSmallColimits_FPos",
+            "mem_largePrLKappa_FPos",
+            "mem_largePrRKappa_GPos",
+            "posEdgePrLKappa",
+            "largePrLKappaDuality_posEdge_equivalent_GPos",
+            "fNegMap",
+            "gNegMap",
+            "galois_neg",
+            "FNeg",
+            "GNeg",
+            "adj_neg",
+            "isKappaFiltered_KNat",
+            "not_isSmallKappaContinuous_GNeg",
+            "mem_prL_FNeg",
+            "mem_prR_GNeg",
+            "not_mem_largePrRKappa_GNeg",
+            "not_mem_largePrLKappa_FNeg",
+            "negEdgePrL",
+            "not_mem_largePrRKappa_prLToPrROp_negEdge",
+            "largePrLKappa_lt_prL",
+            "largePrRKappa_lt_prR",
+            "hasKappaSmallColimits_of_exists_isLUB",
+            "preservesKappaSmallColimits_id_local",
+            "mem_essSmallCatRexKappa_C2",
+            "LargePowerPoset",
+            "LargePowerPosetQ",
+            "mem_largeCatRexKappa_largePowerPoset",
+            "not_isEssentiallySmall_largePowerPoset",
+            "not_mem_essSmallCatRexKappa_largePowerPoset",
+            "essSmallCatRexKappa_lt_largeCatRexKappa"
           ]
         },
         {
@@ -19925,6 +20005,13 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/PresentableColimitPreservingFunctors.lean",
+          "decls": [
+            "C",
+            "isPresentable_C"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/PresentableCorepresentability.lean",
           "decls": [
             "U",
@@ -20311,6 +20398,20 @@
         },
         {
           "path": "external/higher-topos-theory/Examples/PresentableTruncationLeftAdjoints.lean",
+          "decls": [
+            "C",
+            "isPresentable_C"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/PresentableTruncationPresentability.lean",
+          "decls": [
+            "C",
+            "isPresentable_C"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/PresentableTruncationTowerFibration.lean",
           "decls": [
             "C",
             "isPresentable_C"
@@ -30533,6 +30634,20 @@
             "src",
             "taggedStep",
             "imageStep"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/WielandSieveFactorization.lean",
+          "decls": [
+            "I",
+            "U",
+            "V",
+            "projection",
+            "R",
+            "factor",
+            "generated",
+            "overProjection",
+            "id_not_generated"
           ]
         },
         {
@@ -82053,6 +82168,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/AccessibleSubcategoryLimits.lean",
+          "decls": [
+            "accessibleSubcategory_satisfiesHomotopyPullbackLimitCriterion",
+            "accessibleSubcategory_admitsSmallLimitsOfSize",
+            "accessibleSubcategory_preservesSmallLimitsOfSize_ι",
+            "accessibleSubcategory_isClosedUnderSmallLimitDiagrams",
+            "accessibleSubcategory_remark_5_4_7_13"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/AccessibleSubcategoryNonRepleteRefutation.lean",
           "decls": [
             "DuplicatedSet",
@@ -87634,6 +87759,192 @@
             "prLKappaNerveIso_hom_ι",
             "largePrLKappa",
             "catRexKappa"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/CompactlyGeneratedDuality.lean",
+          "decls": [
+            "quasicategory_of_iso_local",
+            "kanComplex_of_iso_local",
+            "subcomplex_range_le_of_yonedaEquiv_mem",
+            "areHomotopic_of_homObject_edge",
+            "kanComplex_vertexSpannedSubcomplex_of_edge_iff",
+            "quasicategory_catInfinitySubcategory",
+            "areHomotopic_coherentIso_local",
+            "areHomotopic_comp_coherentCylinder_local",
+            "range_le_catInfinitySubcategory_of_areHomotopic",
+            "areHomotopic_of_comp_catInfinitySubcategory_ι",
+            "isIso_homMk_catInfinitySubcategory_of_categoricalEquivalences",
+            "prRKappa_id",
+            "prLKappa_id",
+            "prRKappa_isSimplicialSubcategoryData",
+            "prRKappaSimplicial",
+            "prRKappaNerveIso",
+            "prRKappaNerveIso_hom_ι",
+            "isKappaCompactObject_of_areHomotopic",
+            "quasicategory_prLKappa",
+            "quasicategory_largePrLKappa",
+            "quasicategory_prRKappa",
+            "quasicategory_largePrRKappa",
+            "prLKappa_isEdgeDetermined",
+            "prLKappa_le_prLAt",
+            "largePrLKappa_le_prL",
+            "largePrRKappa_le_prR",
+            "mem_prLKappa_zero_iff",
+            "mem_prLKappa_edgeEquiv_symm_iff",
+            "mem_prRKappa_zero_iff",
+            "mem_prRKappa_edgeEquiv_symm_iff",
+            "largeCatRexKappa",
+            "catRexKappa_id",
+            "catRexKappa_comp",
+            "quasicategory_catRexKappa",
+            "quasicategory_largeCatRexKappa",
+            "essSmallCatSubcomplex",
+            "quasicategory_essSmallCatSubcomplex",
+            "essSmallCatRexKappa",
+            "quasicategory_essSmallCatRexKappa",
+            "essSmallCatRexKappa_eq_inf",
+            "uliftSmallQuasicategory",
+            "uliftCatHomIso",
+            "uliftCatHomIso_hom_homInclusion",
+            "uncurry_uliftMap_simplicialULiftExpComparison_local",
+            "localThick",
+            "localRelabel",
+            "localRelabelMap",
+            "localLiftSimplicialMap",
+            "localRelabelEquiv",
+            "localOrdinalComparison",
+            "localOrdinalPrecomp",
+            "localNerveSimplexEquiv",
+            "localNerveSimplexEquiv_precomp",
+            "localUliftNerveIso",
+            "localUliftNerveIso_naturality",
+            "uncurry_tensorHom_comp_local",
+            "uliftCatToLargeSimplicial",
+            "uliftCatHomIso_vertex",
+            "uliftCatInfinityToLarge",
+            "small_of_isKappaSmall_card",
+            "hasKappaSmallColimits_iff_admits_local",
+            "hasKappaSmallColimits_of_categoricalEquivalences_local",
+            "preservesKappaSmallColimits_of_categoricalEquivalences_local",
+            "hasKappaSmallColimits_ulift_iff",
+            "preservesKappaSmallColimits_ulift_iff",
+            "catRexKappa_isSimplicialSubcategoryData",
+            "essSmallCatRexKappa_isSimplicialSubcategoryData",
+            "essSmallCatSubcomplex_isSimplicialSubcategoryData",
+            "uliftVertexSpannedSubcomplexIso",
+            "uliftVertexSpannedIsoOfEquiv",
+            "uliftVertexSpannedIsoOfEquiv_hom_ι",
+            "essSmallCatSubcomplexNerveIso",
+            "catRexKappaNerveIso",
+            "essSmallCatRexKappaNerveIso",
+            "uliftCatToEssSmallSubcomplexObj",
+            "uliftCatToEssSmallSubcomplexHomIso",
+            "uliftCatToEssSmallSubcomplexHomIso_hom_ι",
+            "uliftCatToEssSmallSubcomplexSimplicial",
+            "uliftCatInfinityToEssSmallSubcomplex",
+            "uliftCatInfinityToEssSmallSubcomplex_comp_ι",
+            "categoricalEquivalences_uliftCatInfinityToEssSmallSubcomplex",
+            "uliftCatRexKappaObj",
+            "uliftCatRexKappaHomIso",
+            "uliftCatRexKappaHomIso_hom_ι",
+            "uliftCatRexKappaSimplicial",
+            "uliftCatRexKappaEquivalence",
+            "uliftCatRexKappaEquivalence_comp_ι",
+            "categoricalEquivalences_uliftCatRexKappaEquivalence",
+            "preservesSmallLimits_iff_preservesSmallLimitDiagrams",
+            "preservesSmallLimitDiagrams_iff_of_areEquivalentFunctors",
+            "IsQuasicategoryLeftAdjoint.mem_prLKappa_iff_mem_prRKappa",
+            "mem_prLKappa_iff_exists_rightAdjoint_mem_prRKappa",
+            "mem_largePrLKappa_iff_exists_rightAdjoint_mem_largePrRKappa",
+            "mem_prRKappa_iff_exists_leftAdjoint_mem_prLKappa",
+            "mem_largePrRKappa_iff_exists_leftAdjoint_mem_largePrLKappa",
+            "exists_catInfinityEdgeOf_any",
+            "areEquivalentFunctors_uliftFunctor_map",
+            "areEquivalentFunctors_rightAdjoint",
+            "areEquivalentFunctors_leftAdjoint",
+            "cartesianFibrationsEquivalent_op_of_bicartesian",
+            "cartesianFibrationsEquivalent_of_op_of_bicartesian",
+            "ClassifiesLargeCartesianFibration.pullback_snd",
+            "ClassifiesLargeCartesianFibration.areEquivalentFunctors_edgePullback",
+            "localOppositeEdge",
+            "localOppositeEdge_involutive",
+            "localIntervalFace_naturality",
+            "localIntervalEdge_naturality",
+            "localExists_isAssociatedRight_of_iso",
+            "localExists_isAssociatedRight_op",
+            "areHomotopic_of_op_local",
+            "pullback_snd",
+            "areEquivalentFunctors_edgePushforward",
+            "exists_lifted_fiber_equivalence",
+            "universalLargeCocartesianTotal",
+            "universalLargeCocartesianProjection",
+            "classifiesLargeCocartesianFibration_universal",
+            "exists_areHomotopic_largeOppositeClassifier",
+            "isKappaCompactlyGenerated_of_categoricalEquivalences_rev",
+            "preservesKappaCompact_of_areEquivalentFunctors",
+            "areHomotopic_of_comp_prLKappa_ι",
+            "areHomotopic_of_comp_prRKappa_ι",
+            "prRAtOppositeInclusion",
+            "areHomotopic_of_comp_prRAtOppositeInclusion",
+            "prLUniversalProjection",
+            "isCartesianFibration_prLUniversalProjection",
+            "exists_classifiesLargeCartesian_prLUniversalProjection",
+            "prLCartesianAmbientClassifier",
+            "classifiesLargeCartesian_prLUniversalProjection",
+            "prLOppositeRawClassifier",
+            "oppositeOf_prLOppositeRawClassifier",
+            "prLOppositeRawClassifier_edge_rightAdjoint_equivalent",
+            "range_prLOppositeRawClassifier_le_prRAt",
+            "prLOppositeLiftedClassifier",
+            "prLAtDuality",
+            "prLAtDuality_comp_prRAtOppositeInclusion",
+            "classifiesLargeCartesian_prLAtDuality",
+            "prLAtDuality_edge_rightAdjoint_equivalent",
+            "prLAtDuality_vertex_categoricalEquivalence",
+            "prRUniversalProjection",
+            "classifiesLargeCartesian_prRUniversalProjection",
+            "isCocartesianFibration_prRUniversalProjection",
+            "exists_classifiesLargeCocartesian_prRUniversalProjection",
+            "prRCocartesianRawClassifier",
+            "classifiesLargeCocartesian_prRUniversalProjection",
+            "prRCocartesianRawClassifier_edge_leftAdjoint_equivalent",
+            "range_prRCocartesianRawClassifier_le_prLAt",
+            "prRAtDuality",
+            "classifiesLargeCocartesian_prRAtDuality",
+            "prRAtDuality_edge_leftAdjoint_equivalent",
+            "areHomotopic_prLAtDuality_comp_prRAtDuality",
+            "areHomotopic_prRAtDuality_comp_prLAtDuality",
+            "mem_prLKappa_one_iff_prLAtDuality",
+            "range_prLKappa_le_prRKappa",
+            "prLKappaDuality",
+            "prLKappaDuality_comp_inclusion",
+            "range_prRKappa_le_prLKappa",
+            "prRKappaDuality",
+            "prRKappaDuality_comp_inclusion",
+            "areHomotopic_prLKappaDuality_comp_prRKappaDuality",
+            "areHomotopic_prRKappaDuality_comp_prLKappaDuality",
+            "categoricalEquivalences_prLKappaDuality",
+            "categoricalEquivalences_prRKappaDuality",
+            "prLKappaDuality_edge_rightAdjoint_equivalent",
+            "areHomotopic_prLAtDuality_prLToPrROp",
+            "areHomotopic_prRAtDuality_prROpToPrL",
+            "prLToPrROp_edge_rightAdjoint_equivalent",
+            "prROpToPrL_edge_leftAdjoint_equivalent",
+            "prLToPrROp_vertex_categoricalEquivalence",
+            "mem_largePrLKappa_zero_iff_prLToPrROp",
+            "mem_largePrLKappa_one_iff_prLToPrROp",
+            "prLToPrROpOppositeRaw",
+            "range_prLToPrROpOppositeRaw_le_largePrRKappa",
+            "largePrLKappaDuality",
+            "largePrLKappaDuality_comp_inclusion",
+            "range_prROpToPrL_le_largePrLKappa",
+            "largePrRKappaDuality",
+            "largePrRKappaDuality_comp_inclusion",
+            "areHomotopic_largePrLKappaDuality_comp_largePrRKappaDuality",
+            "areHomotopic_largePrRKappaDuality_comp_largePrLKappaDuality",
+            "categoricalEquivalences_largePrLKappaDuality",
+            "categoricalEquivalences_largePrRKappaDuality"
           ]
         },
         {
@@ -96527,6 +96838,16 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableColimitPreservingFunctors.lean",
+          "decls": [
+            "isIndAccessible_and_admitsSmallColimits_colimitPreservingFunctors",
+            "isPresentableQuasicategory_colimitPreservingFunctors",
+            "isIndAccessible_and_admitsSmallColimits_funLL",
+            "isPresentableQuasicategory_funL",
+            "isPresentableQuasicategory_funLL"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableCorepresentability/Ambient.lean",
           "decls": [
             "A",
@@ -97511,6 +97832,23 @@
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableTruncationLeftAdjoints.lean",
           "decls": [
             "IsPresentableQuasicategory.exists_truncationLeftAdjointPrecomposition_isCategoricalEquivalence"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableTruncationPresentability.lean",
+          "decls": [
+            "IsPresentableQuasicategory.isPresentableQuasicategory_truncatedObjects",
+            "IsPresentableQuasicategory.isOrdinaryPresentable_discreteObjectsCategory",
+            "IsPresentableQuasicategory.isLocallyPresentable_discreteObjectsCategory"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/PresentableTruncationTowerFibration.lean",
+          "decls": [
+            "isCocartesianFibration_proj_of_isPresentableQuasicategory",
+            "isCocartesianFibration_pretowerProj_of_isPresentableQuasicategory",
+            "isCocartesianFibration_topToNatCorrespondence_of_isPresentableQuasicategory",
+            "isCocartesianFibration_natToNatCorrespondence_of_isPresentableQuasicategory"
           ]
         },
         {
@@ -149562,6 +149900,47 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSieveFactorization.lean",
+          "decls": [
+            "compose",
+            "identityFactor",
+            "identityUnit",
+            "compositionCounit",
+            "identityFactorAdj",
+            "Total",
+            "totalCompose",
+            "totalIdentity",
+            "totalAdj",
+            "totalCompose_obj_hom",
+            "totalCompose_map_left",
+            "totalProj",
+            "totalCompose_proj",
+            "counit_probe",
+            "counit_middle",
+            "totalCounit_eq",
+            "totalCounit_middle",
+            "totalCounit_probe",
+            "totalSectionIso",
+            "totalInclusion",
+            "eligibleInclusion",
+            "totalCompose_inclusion"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSieveFactorizationLimits.lean",
+          "decls": [
+            "totalCompose_cofinal",
+            "cofinal_double_op",
+            "limit_restrict_iff",
+            "liftedConeMap",
+            "liftedConeMap_comp",
+            "lifted_limit_restrict_iff",
+            "lifted_inclusion_limit_iff",
+            "lifted_probeDiagram",
+            "orbitProbeCone_limit_iff_total"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSingularCircleCover.lean",
           "decls": [
             "wielandSingularCircleFunctor",
@@ -150876,6 +151255,13 @@
         {
           "path": "external/higher-topos-theory/tests/CompactYonedaInIndImports.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/CompactlyGeneratedDualityImports.lean",
+          "decls": [
+            "restrictedDuality_rightAdjoint_and_roundTrip",
+            "uliftCatRexKappa_lands_in_intersection_and_commutes"
+          ]
         },
         {
           "path": "external/higher-topos-theory/tests/CompactlyGeneratedLocalizationImports.lean",
@@ -153902,6 +154288,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/AccessibleSubcategoryLimits.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/AccessibleSubcategoryNonRepleteRefutation.lean",
           "decls": []
         },
@@ -153999,6 +154389,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/CompactStrictRectification.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/CompactlyGeneratedDuality.lean",
           "decls": []
         },
         {
@@ -154166,6 +154560,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableColimitPreservingFunctors.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableCorepresentability.lean",
           "decls": []
         },
@@ -154219,6 +154617,14 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableTruncationLeftAdjoints.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableTruncationPresentability.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/PresentableTruncationTowerFibration.lean",
           "decls": []
         },
         {
@@ -155990,6 +156396,14 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSieveFactorization.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSieveFactorizationLimits.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSpaceStalk.lean",
           "decls": []
         },
@@ -157165,6 +157579,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/WielandRestrictedSieveIndicesImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/WielandSieveFactorizationImports.lean",
           "decls": []
         },
         {

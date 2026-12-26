@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Book #2231](https://github.com/higher-category-formalization/higher-topos-theory/pull/2231) at 7cca5941. The batch proves the compactly generated duality in 5.5.7.7 and adds the Wieland sieve factorization step ([#4510](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4510)). The homotopy-limit reformulation in 5.5.6.24 and the remaining comparison in 5.5.3.9 stay open.
+
 - 2026-12-26 - Mounted [Shared #1068](https://github.com/higher-category-formalization/lean-formalizations/pull/1068) at a81de9b2 for paths from the selected counit to a specified counit. [#4551](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4551#issuecomment-8098038273) adds no numbered coverage.
 
 - 2026-12-26 - Mounted [Shared #1067](https://github.com/higher-category-formalization/lean-formalizations/pull/1067) at f539d0cd. The cylinder collapsed along the boundary identifies fixed-boundary homotopy with left homotopy in the actual undercategory model (Cisinski 5.1.4). [Track 02](blueprint/02-fibrations-and-straightening.md) records the equivalence and independence results.
