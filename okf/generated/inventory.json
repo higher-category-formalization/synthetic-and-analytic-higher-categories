@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1249,
-      "lean_decl_count": 14141,
+      "lean_file_count": 1253,
+      "lean_decl_count": 14183,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164241,6 +164241,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictUnitSections.lean",
+          "decls": [
+            "lift_over_pair",
+            "lift_over_unit",
+            "strict_section",
+            "rowZero_strict_section"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/StrictUnitSectionsTests.lean",
+          "decls": [
+            "relative",
+            "graph",
+            "inhabited"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeCommonFace.lean",
           "decls": [
             "edges",
@@ -164709,6 +164726,51 @@
             "interior",
             "collapse",
             "arbitrary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSquiggleCategory.lean",
+          "decls": [
+            "Sign",
+            "level",
+            "level_injective",
+            "flip",
+            "turn",
+            "Alternates",
+            "phase",
+            "turn_end",
+            "Alternates.orientation",
+            "Alternates.append",
+            "last_append",
+            "Arrow",
+            "word",
+            "width",
+            "width_eq",
+            "orientation",
+            "identity",
+            "comp",
+            "word_comp",
+            "width_comp",
+            "word_injective",
+            "exists_word_iff",
+            "id_comp",
+            "comp_id",
+            "assoc",
+            "Stage"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSquiggleCategoryTests.lean",
+          "decls": [
+            "up",
+            "down",
+            "asymmetric",
+            "degreeZero",
+            "coalesce",
+            "identity",
+            "repeated",
+            "nonalternating",
+            "backwards"
           ]
         },
         {
