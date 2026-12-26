@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #920](https://github.com/higher-category-formalization/lean-formalizations/pull/920) at a1de96f4. Restriction on right-fibration components gives an absolute right derived pullback with invertible comparison at proper objects ([#4332](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4332), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #917](https://github.com/higher-category-formalization/lean-formalizations/pull/917) at 4151d442. The space of joint adjunction tetrahedra has the homotopy type of paths between the two free faces with their boundary fixed ([#4322](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4322)).
 
 - 2026-12-26 - Mounted [Shared #916](https://github.com/higher-category-formalization/lean-formalizations/pull/916) at 2a63419e. Right-anodyne replacement localizes the whole simplicial slice into right-fibration components ([#4321](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4321), [Track 02](blueprint/02-fibrations-and-straightening.md)).
