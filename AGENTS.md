@@ -6,3 +6,5 @@
 4. For Hub changes run `python scripts/sync_inventory.py` and `python scripts/check_okf.py` with all pinned children mounted. Inspect generated changes. For child work follow its applicable [gates](okf/automation/policies/verification-gates.md).
 
 Never treat a historical snapshot, draft, cached build or open PR as proof of current acceptance.
+
+The [quality audit proposal](okf/automation/workflows/quality-assurance.md) is for discussion only. It assigns no work and adds no merge requirements.
