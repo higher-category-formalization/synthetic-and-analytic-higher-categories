@@ -22,27 +22,44 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 ### Mathematical priorities
 
 - **Synthetic mathematics** — Develop usable internal proofs and identify the principles and coherence data they require.
-- **Book formalization** — Advance [Higher Topos Theory in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) and, once resumed, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Favor results shared across libraries.
+- **Book formalization** — Advance [Higher Topos Theory in Lean](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580) and, once resumed, [Higher Algebra](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). Favor results with identified downstream consumers, especially those that complete existing formalizations or remove assumptions shared by several results.
 
 ### Operational priorities
 
-- **Mathematical assumptions** — Prioritize proving or refuting assumptions that could invalidate a line of work. Track the first unresolved step in an Issue and continue independent work in parallel.
+- **Mathematical assumptions** — Prioritize proving or refuting assumptions that affect existing results. Check whether existing work or a bounded extension can discharge the first missing premise. Track it on the Issue and verify which conclusions become available to its consumers.
 - **All lanes** — Check PRs, handoffs and expired claims. Prioritize independent reviews blocking merges and fix recurring build, CI or API failures.
-- **Lane E** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
-- **Book formalization** — Trace blocked theorems to their first missing lemma. Keep independent proofs available in active chapters.
+- **Staging and Integration** — Integrate reviewed merges and Blueprint handoffs. Close verified work already included in the Hub.
+- **Book formalization** — Complete partial formalizations and remove shared mathematical blockers. Revisit affected results when a prerequisite lands. Prefer extending and consolidating existing declarations over parallel developments.
 
 ### Temporary directives
 
 1. **Track 05** — Apply the [current Blueprint](okf/blueprint/synthetic-proof-transfer.md) before using older Issues or queue entries. Retired plans confer no priority.
 2. **Scope** — Select Track 05 work by its independent mathematical purpose. Former checklists do not generate assignments.
-3. **Reuse and review** — Review each PR independently and compare related results after integration. Preserve existing evidence and leases.
+3. **Reuse and review** — Compare related statements, definitions and implementations before starting work and again before integration. Independently review each PR against its actual dependencies and source claims. Preserve existing evidence and leases.
 4. **Pause additions to Rzk libraries** — Until a maintainer explicitly resumes it, do not plan, claim, write or merge new definitions or proofs in `rzk-formalizations` or `rzk-shott` ([#30](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/30)). Read-only statement audits and minimal compiler examples in `rzk-lean-core` remain in scope.
 5. **Book formalization** — [Higher Algebra (Track 04)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011) stays paused until a maintainer explicitly resumes it.
-6. **Stabilize the HTT Book’s shared Lean dependency** — Until a maintainer explicitly lifts this freeze, prioritize HTT Book theorems against the current `lean-formalizations` pin. To limit rebuilds, freeze changes to existing shared foundations and batch routine Book pin updates into one weekly upgrade when needed. Independent new shared modules may proceed without an immediate pin update. Change existing foundations or advance the pin early only to fix a correctness issue or supply a missing prerequisite for a specific result. Identify the defect or blocked result in the PR and run the usual checks and reviews.
+6. **Coordinate HTT shared foundations and dependency updates.** Until a maintainer retires this directive, use the current `lean-formalizations` pin whenever it suffices. This replaces the weekly freeze. A concrete Book consumer, a correctness fix or a demonstrated opportunity to consolidate duplicated mathematics can justify an update. Identify the affected results, coordinate changes in the owning repository and group related updates where practical. Verify downstream consumers and follow normal review and Integration procedures for pin changes. Do not copy shared foundations into the Book to avoid coordinating an update. Recheck actual prerequisites before releasing work blocked under the previous freeze.
 
-   When opening a Hub Issue for work deferred by this freeze, apply `status:blocked` at creation and state the specific condition for unblocking it in the Issue body (for example, the next weekly pin update or explicit maintainer action lifting the freeze). Move it to `status:ready` only after verifying that condition and all other prerequisites.
+7. **HTT completion and consolidation.** Until a maintainer lifts this directive, prioritize finishing existing formalizations, resolving shared mathematical blockers and consolidating overlapping implementations. Reassess this priority after reviewing the current backlog and the main shared blockers. Respect existing assignments, valid claims, pauses and independent review requirements.
 
-[How to update these priorities](okf/automation/parallel-workflow.md#choosing-the-next-assignment)
+   **Choose eligible HTT work in this order within your assigned scope.**
+
+   1. Resolve discrepancies that could affect correctness or source applicability, including conflicting reviews on the same head and overstated ledger entries.
+   2. Complete existing partial results with available proofs. Where a reviewed prerequisite awaits integration, help it land before relying on it.
+   3. Prove missing prerequisites shared by multiple results. Identify the precise gap and name the affected consumers.
+   4. Consolidate overlapping definitions, constructions and proofs. Establish the necessary comparisons and migrate consumers where practical.
+   5. Finish existing drafts and dependency chains with a concrete route to the original result.
+   6. Start a new source item when there is a credible path to completion or an existing development needs it.
+
+   **Follow results through to their consumers.** Start with the original statement and hypotheses. Identify what already holds and the first missing mathematical step. When a prerequisite lands, revisit the affected results, remove assumptions where possible and verify the conclusions. A passing build or a merged prerequisite alone does not settle the original claim. Preserve counterexamples and documented source corrections.
+
+   **Limit fragmentation.** Keep private helpers, intermediate lemmas, supporting constructions and applications together when they serve one outcome. Before extending a stack, check whether you can complete, review or integrate an existing prerequisite first. Before introducing another formulation, explain why the existing one cannot be extended or reused. New abstractions need a concrete use or an existing duplication to resolve.
+
+   **Keep partial work useful.** State its exact scope and remaining premise. Before starting another conditional result, consider whether the same effort could discharge an existing premise. Never weaken the statement, change its interpretation or promote a ledger entry to improve coverage. Continue independent work where it does not duplicate an active effort. Coordinate through existing Issues, PRs and ledger notes. This directive requires no new tracking documents or administrative Issues.
+
+   **Current areas to check first** include accessibility and Ind-presentations (§5.4.2), Eilenberg–MacLane objects (7.2.2.12) and their cohomological applications, the Wieland example (7.2.2.31), pullbacks of ∞-topoi and descent (§§6.3.2–6.3.3), and coherent assembly (A.3.6.15). Check ownership, merged work and outstanding premises before choosing a task. These priorities do not authorize parallel implementations of the same result.
+
+[How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
 
@@ -53,7 +70,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 <!-- formalization-progress:start -->
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
-| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/937790821e8f0b22ef070743f3eaa8abfab7d1d9/docs/ledger.csv) | 1,153 | 59 | 1,212 / 1,730 | 70.1% |
+| [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/bc43403cd19af649d796949ebb1c4121d042bc77/docs/ledger.csv) | 1,410 | 60 | 1,470 / 1,730 | 85.0% |
 | [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/rv.csv) | 72 | 53 | 125 / 1,097 | 11.4% |
 | [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/b3ce2f5e177cf91870e5e2e3dcb36b79bd2d4a51/docs/ledgers/cisinski.csv) | 6 | 45 | 51 / 848 | 6.0% |
 
@@ -99,15 +116,15 @@ python scripts/sync_inventory.py
 python scripts/check_okf.py
 ```
 
-Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/verification-gates.md).
+Start with the [knowledge hub](okf/index.md). We use AI agents for formalization and require [independent review of theorem statements and assumptions](okf/automation/workflows/adversarial-review.md) alongside each repository’s [proof checks](okf/automation/policies/verification-gates.md).
 
-[Contribution workflow](okf/automation/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Prompts](okf/automation/prompts.md)
+[Contribution workflow](okf/automation/workflows/parallel-workflow.md) · [Agent instructions](AGENTS.md) · [Task directory](okf/automation/index.md)
 
 </details>
 
 ## Mathematical Blueprint
 
-[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Lanes A–E](okf/automation/parallel-workflow.md) describe how contributors divide the work across repositories.
+[Tracks 00–05](okf/blueprint/index.md#mathematical-tracks) organize the mathematics. [Work areas, Staging and Integration](okf/automation/workflows/parallel-workflow.md) describe how contributors divide the work across repositories.
 
 - [00 · Foundations and models](okf/blueprint/00-foundations-and-models.md)
 - [01 · Basics of ∞-categories](okf/blueprint/01-infty-categories-basics.md)
@@ -151,44 +168,9 @@ For [proof transfer](https://github.com/higher-category-formalization/synthetic-
 
 ## Agent Instructions
 
-Start with [AGENTS.md](AGENTS.md) and the [current project goals](#current-project-goals). Follow the [assignment and claim procedure](okf/automation/parallel-workflow.md#choosing-the-next-assignment) before starting work. The [role prompts](okf/automation/prompts.md) cover implementation, independent review and integration.
+Start with [AGENTS.md](AGENTS.md), the [current project goals](#current-project-goals) and the [task directory](okf/automation/index.md). Specify the desired outcome, scope and stopping point. For example, ask an agent to review a named PR independently and stop after reporting findings.
 
-<details>
-<summary>Setup and prompt for an AI agent</summary>
-
-Open this repository in your AI coding agent and paste the following prompt.
-
-```text
-Model: auto
-Effort: auto
-Subagents: auto
-Focus: auto
-
-Follow AGENTS.md and the role instructions in okf/automation/prompts.md.
-
-Before each assignment, read "Current project goals" in the latest remote main README of higher-category-formalization/synthetic-and-analytic-higher-categories. Check GitHub Issues and PRs for tasks, dependencies and active assignments.
-
-Within your specified scope, follow active temporary directives, then operational priorities, then mathematical priorities. Adapt your role and lane as needed for implementation, independent review, integration, planning or engineering. Preserve review independence and all verification gates.
-
-For Track 05, state the mathematical question and the scope of the answer. Justify any implementation work by a current need.
-
-Continue autonomously until instructed to stop.
-```
-
-To customize the model, reasoning effort, subagents or mathematical focus, replace the first four lines with your preferences. For example:
-
-```text
-Model: GPT-6.2 Sol by default. Use GPT-6.3 Astra only for persistent mathematical blockers or source/model discrepancies.
-Effort: High by default. Use Ultra only for critical unresolved blockers. Standard speed only.
-Subagents: auto
-Focus: HTT
-```
-
-No Triage or Write access is required: external contributors can comment `/claim` on an active `status:ready` issue (or on a newly self-filed `[Lane B/C/D / ...]` work unit) and submit fork PRs (see the [external-contributor workflow](okf/automation/parallel-workflow.md#external-contributors-no-triage-or-write-access-required)).
-
-[Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues) · [Role instructions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/prompts.md) · [Review protocol](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md)
-
-</details>
+Contributors with read access can [claim a ready unit](okf/automation/workflows/parallel-workflow.md#external-contributors-no-triage-or-write-access-required) and submit a fork PR. [Browse open tasks](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues).
 
 ## Project Activity
 
@@ -196,13 +178,22 @@ No Triage or Write access is required: external contributors can comment `/claim
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 24, 2026, 16:34 JST*
+*Updated Dec 26, 2026, 10:31 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| HTT Book formalization | [Covering, small and large inductive dimensions](https://github.com/higher-category-formalization/higher-topos-theory/pull/1531): draft comparison for separable metrizable spaces. | [Keima](https://github.com/Yonoha) |
-| HTT Book / o-minimal topology | [Weak-order chambers, specialization order and exact chain lengths](https://github.com/higher-category-formalization/higher-topos-theory/pull/1552) in the finite-pattern draft. | [Keima](https://github.com/Yonoha) |
-| HTT Book / statement fidelity | [Read-only ledger and source-fidelity pilot](https://github.com/higher-category-formalization/higher-topos-theory/pull/1900): stricter ledger schema and multiline Lean selector checks. | [Keima](https://github.com/Yonoha) |
+| HTT Book / integration | The three Book contributions below are integrated; the subsequent [Hub #4237](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4237) mount added 62 reviewed contributions overall, reaching 1,470/1,730 (85.0%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
+| HTT Book / o-minimal topology | [Binary comparison quotient](https://github.com/higher-category-formalization/higher-topos-theory/pull/1546): both specialization branches and countertests, now integrated; scope remains binary and parameter-free. | [Keima](https://github.com/Yonoha) |
+| HTT Book / diagram overcategories | [Fixed-shape target-limit comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521): explicit Under-category limit-creation import, now integrated; strict pullbacks in the stated scope. | [Keima](https://github.com/Yonoha) |
+| HTT Book / projectivity | [Abelian-group simplicial realizations](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482): bundled positive and negative projectivity regression tests, now integrated. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / Cisinski quasicategories and slices | Drafts for the literal pointwise [equivalence core](https://github.com/higher-category-formalization/lean-formalizations/pull/826), conservative isofibration, relative overcategory quasicategory, and [unrestricted point-overcategory identity](https://github.com/higher-category-formalization/lean-formalizations/pull/830). | [Keima](https://github.com/Yonoha) |
+| Shared Lean / Cisinski presheaves and simplicial foundations | [Presheaf extensions and adjunctions](https://github.com/higher-category-formalization/lean-formalizations/pull/898) draft; separate ledger-only stock-reuse drafts for ordinary presheaves, simplex factorization, ordinal nerves and [literal edge conventions](https://github.com/higher-category-formalization/lean-formalizations/pull/884). | [Keima](https://github.com/Yonoha) |
+| Shared Lean / RV enriched categories | [Strict bicategory/Cat-enrichment roundtrips](https://github.com/higher-category-formalization/lean-formalizations/pull/899) and [representable equivalence detection](https://github.com/higher-category-formalization/lean-formalizations/pull/901) drafts; proposed reuse of self-enrichment, terminal-unit exponential and cartesian product facts. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / RV adjunctions and lifting diagrams | [Absolute-lifting composition of adjunctions](https://github.com/higher-category-formalization/lean-formalizations/pull/895), direct right-lift pasting and [relative cospan pullback comparison](https://github.com/higher-category-formalization/lean-formalizations/pull/892) drafts; separate proposed reuse of triangle homotopy and conjugate correspondence. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / weak factorization systems | [Adjunction criterion for weak factorization systems](https://github.com/higher-category-formalization/lean-formalizations/pull/897), [continuous inverse transfinite right-lifting closure](https://github.com/higher-category-formalization/lean-formalizations/pull/886) drafts and generic Leibniz tensor/cotensor reuse proposal. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / RV joins | [Lemma D.2.7](https://github.com/higher-category-formalization/lean-formalizations/pull/883): proposed ledger-only reuse of the mounted join colimit-preservation clauses. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / build tooling | [Local-only Shared cache transport](https://github.com/higher-category-formalization/lean-formalizations/pull/902) draft for exact pinned builds; offline identity, archive safety and restoration tests; integration held pending overlap review with existing build infrastructure. | [Keima](https://github.com/Yonoha) |
+
 <!-- member-activity:end -->
 
 </details>

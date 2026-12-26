@@ -1,9 +1,16 @@
-## Work Unit Metadata (For Adversarial Reviewer & Lane E Integrator)
+## Work Unit Metadata (For Adversarial Reviewer & Staging and Integration)
 
 - **Hub Issue**: `higher-category-formalization/synthetic-and-analytic-higher-categories#<issue-number>`
-- **Lane**: `lane:rzk` | `lane:lean` | `lane:core` | `lane:blueprint` | `lane:integrator`
+- **Lane**: `lane:rzk` | `lane:lean` | `lane:core` | `lane:blueprint`
 - **Blueprint Topic**: `okf/blueprint/<file>.md`
 - **Target** — <edition, exact locator or versioned rule and pinned counterpart `path::decl`>
+
+- **One outcome and rollback boundary** —
+- **Provides** — stable source IDs and public declarations
+- **Requires** — provider Issues, exact PR heads or mounted revisions
+- **Replaces / overlaps** — previous heads, competing work and resolution
+- **Verification** — tested SHA, targets, result and log or shared build comment link. For HTT distinguish generated or committed root, build and audit
+- **Issue group** — candidate or deferred reason
 
 ## Declarations Added / Updated
 
@@ -27,7 +34,7 @@
 - [ ] `lake build` passed with 0 errors and 0 warnings (Lanes B/C)
 - [ ] Zero `sorry`, zero custom `axiom`, `#print axioms` verified (Lanes B/C)
 - [ ] `RzkCore` remains strictly Mathlib-free (Lane C)
-- [ ] `python scripts/check_okf.py` passed (Lanes D/E)
+- [ ] `python scripts/check_okf.py` passed (Blueprint and Integration)
 
 ## External Prior-Art & License Disclosure
 

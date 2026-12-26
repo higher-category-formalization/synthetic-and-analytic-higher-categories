@@ -16,7 +16,7 @@ Use the [HTT search order](lean-infty-prior-art.md#htt-search-order) first. This
 1. Write down the consuming theorem, the first missing statement and its actual maps. Read the ledger notes and existing partial proofs even for a planned row. Look for a weaker sufficient lemma before pursuing a general theorem.
 2. Search the target imports and pinned Book, Shared and Mathlib by type, alternate names and source number. Consult the inventory, open and closed Issues and PRs, and the [prior-art index](lean-infty-prior-art.md). Check earlier search results against the current lock. Stop on a verified match.
 3. For an unresolved premise, pick the relevant row below. Follow a promising declaration through its imports. Compare the work needed to connect it with a short local proof, including any comparisons that would need maintenance. Skip unrelated corpora.
-4. Reuse a public declaration, adapt a small in-scope difference or prove the bounded gap locally. If a proof opens a separate theory, requires a new dependency or duplicates another unit, state the first missing lemma and the consumer it would unblock. Continue independent work and follow the [existing handoff procedure](../automation/parallel-workflow.md#choosing-the-next-assignment) for the blocked part. A failed search alone does not establish a blocker.
+4. Reuse a public declaration, adapt a small in-scope difference or prove the bounded gap locally. If a proof opens a separate theory, requires a new dependency or duplicates another unit, state the first missing lemma and the consumer it would unblock. Continue independent work and follow the [existing handoff procedure](../automation/workflows/parallel-workflow.md#choosing-the-next-assignment) for the blocked part. A failed search alone does not establish a blocker.
 
 ## Search by mathematical premise
 
@@ -51,4 +51,4 @@ Example from the [Book ledger](https://github.com/higher-category-formalization/
 
 `HTT 7.2.3.4 | separable metrizable coincidence ind = Ind = dim for n ≥ 1 | missing (Book@245a0136 already compares Mathlib ind and proves the zero-dimensional case)`
 
-An external proof idea still leaves the Lean premise missing until checked. Apply the [external reuse checklist](../automation/verification-gates.md#external-prior-art-reuse-checklist) to ports, including licensing, attribution, pinned build and axiom audit. Record local correctness and source applicability separately. Preserve ownership, independent review, freezes and pauses.
+An external proof idea still leaves the Lean premise missing until checked. Apply the [external reuse checklist](../automation/policies/verification-gates.md#external-prior-art-reuse-checklist) to ports, including licensing, attribution, pinned build and axiom audit. Record local correctness and source applicability separately. Preserve ownership, independent review, freezes and pauses.

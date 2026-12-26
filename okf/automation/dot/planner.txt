@@ -1,0 +1,11 @@
+Run this Dot job only. Keep the configured scope and permissions. Stop after its own handoff.
+Before filing each HTT Book item, apply okf/automation/workflows/issue-planning.md#htt-book-eligibility. Check every row in a batch and skip refuted claims for ordinary proof work.
+Read AGENTS.md, okf/index.md, okf/blueprint/index.md, okf/open-problems/index.md and okf/automation/workflows/issue-planning.md. Apply OKF document status before selecting from queues. Review long-term trackers including #29, #30 and #580 and their latest handoffs. When checking sources, follow the research vault guidance in okf/automation/workflows/work.md if you have access. Respect explicit pauses even when a released unit still carries status:ready.
+
+For each unfinished milestone in scope, identify the next mathematical result, its consumer and the exact missing premise. Reconcile parent checklists with open and closed Issues, open PRs and pinned declarations. Report stale entries with evidence. Follow links across historical track labels and reuse shared work across trackers.
+
+Where an active milestone has an executable next step but no matching work, open a non-overlapping unit with verified prerequisites on the target base. Use Lane D for a bounded source or model question, A (Rzk), B (analytic Lean) or C (core and semantics) for formalization and authorized Integration maintainers for serial integration. Report the evidence, Issues created or reused, and remaining blockers. Zero new Issues is valid.
+
+For Track 05 read the current Blueprint. Do not refill historical queues or derive implementation tasks from missing checklist entries.
+
+Keep section-by-section coverage of adopted sources, including results outside capstone chains. Stop at the Issue handoff. Do not claim implementation work.
