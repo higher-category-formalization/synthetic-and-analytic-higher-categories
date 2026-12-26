@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1108](https://github.com/higher-category-formalization/lean-formalizations/pull/1108) at 482c5337. Cisinski 5.1.8 proves that every retraction of a minimal-model inclusion is a trivial fibration, using the passage from actual boundary lifts to all monomorphisms. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
+
 - 2026-12-26 - Mounted [Shared #1107](https://github.com/higher-category-formalization/lean-formalizations/pull/1107) at c235404c. [Restriction of coherent adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4612#issuecomment-8101909601) retains the actual unit and counit edges in arbitrary parameter families. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1105](https://github.com/higher-category-formalization/lean-formalizations/pull/1105) at 7cbbb0ce. Cisinski 5.1.7 now gives a fibrant minimal subpresheaf, its actual trivial-cofibration inclusion and a deformation retraction fixed on the subpresheaf. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
