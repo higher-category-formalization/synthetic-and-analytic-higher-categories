@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1026](https://github.com/higher-category-formalization/lean-formalizations/pull/1026) at 3913df4a. The counit comparison keeps the chosen representatives. Transport over the underobject remains separate ([#4493](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4493)).
+
 - 2026-12-26 - Mounted [Shared #1025](https://github.com/higher-category-formalization/lean-formalizations/pull/1025) at 50afbe71, including #1023. The section-space criterion compares contravariant weak equivalences with actual postcomposition maps (Cisinski 4.1.16). The adjunction lifts retain the specified representatives ([#4478](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4478)).
 
 - 2026-12-26 - Mounted [Higher Algebra at 5df57df9](https://github.com/higher-category-formalization/higher-algebra/commit/5df57df9415602693e2367f6dae29cfbb510c563) for the source catalog and Lean verification tools. [Track 04](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) remains paused.
