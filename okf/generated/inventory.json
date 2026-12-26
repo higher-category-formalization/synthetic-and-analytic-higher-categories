@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1001,
-      "lean_decl_count": 10909,
+      "lean_file_count": 1004,
+      "lean_decl_count": 10941,
       "rzk_files": [],
       "lean_files": [
         {
@@ -153319,6 +153319,13 @@
             "p",
             "last",
             "repeatVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/FilteredColimitSmallObject.lean",
+          "decls": [
+            "preservesColimitsOfShape_iterationStage",
+            "preservesColimitsOfShape_smallObjectIteration"
           ]
         },
         {
@@ -159398,6 +159405,46 @@
             "map_lifted",
             "map_toJoint",
             "map_toPath"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantBoundaryDetection.lean",
+          "decls": [
+            "hornDomain",
+            "hornCodomain",
+            "horn_mem_J",
+            "rightHornFactorization",
+            "preservesColimitsOfShape_rightHornFactorization",
+            "arrowOfNatTrans",
+            "preservesColimitsOfShape_arrowOfNatTrans",
+            "structureMap",
+            "structureArrows",
+            "preservesColimitsOfShape_structureArrows",
+            "replace",
+            "replaceUnit",
+            "preservesColimitsOfShape_replace",
+            "ambientArrows",
+            "sliceMiddle",
+            "sliceLeftFactor",
+            "sliceRightFactor",
+            "preservesColimitsOfShape_ambientArrows",
+            "preservesColimitsOfShape_sliceMiddle",
+            "replaceTarget",
+            "boundaryDetector",
+            "rightFibrations_boundaryDetector",
+            "preservesColimitsOfShape_boundaryDetector",
+            "equivalences_iff_rlp_boundaryDetector",
+            "equivalences_iff_boundary_lifts",
+            "equivalences_stableUnderColimitsOfShape",
+            "weakEquivalences_stableUnderColimitsOfShape"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantBoundaryDetectionTests.lean",
+          "decls": [
+            "terminalEndpoint_lifts",
+            "initialEndpoint_fails",
+            "preservesCocone"
           ]
         },
         {
