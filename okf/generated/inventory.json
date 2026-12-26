@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 916,
-      "lean_decl_count": 9690,
+      "lean_file_count": 917,
+      "lean_decl_count": 9723,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155830,6 +155830,35 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EligibleAdjunctionComparison.lean",
+          "decls": [
+            "fiberMapTo",
+            "fiberMapTo_homEquiv",
+            "fiberMapTo_components",
+            "fiberMapTo_inverse",
+            "imageVertex",
+            "imageTwoCell",
+            "unitMappingFiberMap",
+            "unitMappingFiberMap_homEquiv",
+            "unitMappingFiberMap_components",
+            "counitMappingFiberMap",
+            "counitMappingFiberMap_homEquiv",
+            "counitMappingFiberMap_components",
+            "unitSelection",
+            "eligibleUnitRepresentativesMap",
+            "eligibleUnitRepresentativesMap_ι",
+            "eligibleUnitRepresentativesMap_components",
+            "isPullback_eligibleUnitRepresentativesMap",
+            "hasSimplicialHomotopyInverse_eligibleUnitRepresentativesMap",
+            "counitSelection",
+            "eligibleCounitRepresentativesMap",
+            "eligibleCounitRepresentativesMap_ι",
+            "eligibleCounitRepresentativesMap_components",
+            "isPullback_eligibleCounitRepresentativesMap",
+            "hasSimplicialHomotopyInverse_eligibleCounitRepresentativesMap"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/EligibleAdjunctionRepresentatives.lean",
           "decls": [
             "cylinderMappingFiberTwoCellEquiv",
@@ -155881,7 +155910,16 @@
             "idI",
             "identityVertices",
             "excludedCounits",
-            "noParameterizedCounit"
+            "noParameterizedCounit",
+            "E",
+            "N",
+            "nerveArrow",
+            "loc",
+            "units",
+            "counits",
+            "nerveComparisons",
+            "nerveIdentityVertices",
+            "nerveExcludedCounits"
           ]
         },
         {

@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #905](https://github.com/higher-category-formalization/lean-formalizations/pull/905) at 1dc76dd6. Local equivalence on the four homs preserves the homotopy types of the two individual spaces of eligible adjunction representatives ([#4268](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4268)).
+
 - 2026-12-26 - Mounted [Shared #904](https://github.com/higher-category-formalization/lean-formalizations/pull/904) at f5a2f987. The component projection realizes the ordinary localization of right fibrations at vertexwise equivalences ([#4265](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4265), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Book #2175](https://github.com/higher-category-formalization/higher-topos-theory/pull/2175) at 49aa1561 with [81 reviewed contributions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8082120113). These include HTT 5.5.3.17, 5.5.7.6, 6.1.3.9 and A.3.5.15. The printed forms of 5.4.7.10 and 5.4.7.11 are refuted. The converse of 7.3.6.7 over an arbitrary base remains open.
