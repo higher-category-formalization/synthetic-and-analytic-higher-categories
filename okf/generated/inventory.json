@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 944,
-      "lean_decl_count": 10154,
+      "lean_file_count": 946,
+      "lean_decl_count": 10172,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164135,6 +164135,34 @@
             "zero",
             "one",
             "forward"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationDerivedAdjunction.lean",
+          "decls": [
+            "pushforwardComparison",
+            "postcompositionUnit",
+            "rightAnodyne_postcompositionUnit",
+            "exists_postcompositionExtension",
+            "pushforwardComparison_unit",
+            "pushforwardComparison_counit",
+            "transpose_extension",
+            "pushforwardComparison_app",
+            "isIso_pushforwardComparison",
+            "pushforwardComponents_isLeftDerivedFunctor",
+            "pushforwardComponents_isLeftDerivedFunctor_whisker",
+            "derivedSliceAdjunction",
+            "derivedSliceAdjunction_eq",
+            "derivedSliceAdjunction_rightAnodyne"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationDerivedAdjunctionTests.lean",
+          "decls": [
+            "endpoint_mates",
+            "intervalCollapse",
+            "vertexObject",
+            "vertex_extension"
           ]
         },
         {
