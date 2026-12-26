@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1004,
-      "lean_decl_count": 10941,
+      "lean_file_count": 1006,
+      "lean_decl_count": 10967,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156434,6 +156434,42 @@
             "hasFiberedTerminal_iff",
             "rowZero_hasFiberedTerminal_iff",
             "coherentNerve_hasFiberedTerminal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FirstDeltaCell.lean",
+          "decls": [
+            "corner",
+            "corner_edges",
+            "face",
+            "face_edges",
+            "exists_horn",
+            "hornFamily",
+            "Boundary",
+            "face_natural",
+            "boundary_iff",
+            "space",
+            "projection",
+            "full",
+            "family",
+            "family_natural",
+            "family_boundary",
+            "familyEquiv",
+            "familyEquiv_val",
+            "trivial_projection",
+            "kan_space",
+            "contractible",
+            "center_boundary",
+            "center",
+            "center_spec"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FirstDeltaCellTests.lean",
+          "decls": [
+            "extend",
+            "choices",
+            "normalized"
           ]
         },
         {
