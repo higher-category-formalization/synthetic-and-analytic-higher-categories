@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 999,
-      "lean_decl_count": 10877,
+      "lean_file_count": 1001,
+      "lean_decl_count": 10909,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155222,6 +155222,48 @@
             "rightFactor_whisker",
             "restrictLeft",
             "restrictRight"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionGammaPrism.lean",
+          "decls": [
+            "steps",
+            "exists_fold",
+            "fold",
+            "cell_fold",
+            "chosen",
+            "ends",
+            "side01",
+            "side12",
+            "side02",
+            "frame",
+            "frame_inner",
+            "vertices",
+            "space",
+            "projection",
+            "full",
+            "family",
+            "family_frame",
+            "trivial_projection",
+            "kan_space",
+            "contractible",
+            "familyEquiv",
+            "familyEquiv_val",
+            "center",
+            "center_family",
+            "spine",
+            "whiskered_side",
+            "square"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionGammaPrismTests.lean",
+          "decls": [
+            "a",
+            "free_halves_differ",
+            "minimum_halves_agree",
+            "full_space",
+            "joint"
           ]
         },
         {
