@@ -65,8 +65,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 8319,
-      "lean_decl_count": 117174,
+      "lean_file_count": 8328,
+      "lean_decl_count": 117283,
       "rzk_files": [],
       "lean_files": [
         {
@@ -30487,6 +30487,47 @@
             "shifted21",
             "nonSeparatedPresheaf",
             "nonGluingPresheaf"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/WielandSieveComponents.lean",
+          "decls": [
+            "trivialAction",
+            "site",
+            "coords",
+            "label",
+            "pt",
+            "label_pt",
+            "constTo",
+            "const_apply",
+            "tag",
+            "falseSieve",
+            "member_factors",
+            "false_of_member",
+            "cls",
+            "cls_ne",
+            "collapse",
+            "tagSection",
+            "U₁",
+            "τ",
+            "I",
+            "topAtOne",
+            "sourceSection",
+            "translatedSection",
+            "restriction"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/WielandSieveElements.lean",
+          "decls": [
+            "Q",
+            "P",
+            "flip",
+            "e",
+            "step",
+            "src",
+            "taggedStep",
+            "imageStep"
           ]
         },
         {
@@ -149423,6 +149464,99 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandRestrictedSieveIndices.lean",
+          "decls": [
+            "branchElementsEquiv",
+            "eligible",
+            "restrictedOver",
+            "restrictedOverProj",
+            "elementsToOverOp",
+            "overOpToElements",
+            "elementsOverOpIso",
+            "branchOverOpIso",
+            "branchOverOpIso_comp_proj",
+            "branchOverOp_nerve"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSieveComponents.lean",
+          "decls": [
+            "Branch",
+            "orbitActionObj",
+            "orbitIncl",
+            "branchObj",
+            "branchι",
+            "coord",
+            "branchι_apply",
+            "point_mem",
+            "equivariant",
+            "probeZero",
+            "probe_transitive",
+            "pointBranch",
+            "probeBranch",
+            "probe_mem",
+            "factorIn",
+            "corestrict",
+            "corestrict_comp",
+            "probeFactor",
+            "probeFactor_comp",
+            "branch_of_comp",
+            "branch_postcomp_bijective",
+            "restrictedSieve",
+            "branchPresheaf",
+            "branches",
+            "assemble",
+            "assemble_bijective",
+            "restrictedSieveIso",
+            "restrictedSieveIso_hom_apply",
+            "restrictedInclusion",
+            "branchesInclusion",
+            "restrictedSieveIso_inclusion",
+            "mapBranch",
+            "mapBranch_pointBranch",
+            "branch_image_mem",
+            "branchMap",
+            "branchMap_comp",
+            "restrictedPostcomp",
+            "branchesPostcomp",
+            "restrictedSieveIso_postcomp",
+            "covering_iff_probe_on_each_branch",
+            "chartSieve",
+            "mem_chartSieve",
+            "chartSection",
+            "chartSection_bijective",
+            "chartSieveIso",
+            "chartSieveIso_hom_apply",
+            "chartSieve_cover_iff",
+            "covering_iff_chartSieves"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSieveElements.lean",
+          "decls": [
+            "sigmaPresheaf",
+            "sigmaElementsProj",
+            "tag",
+            "join",
+            "proj_join",
+            "proj_injective",
+            "splitObj",
+            "splitMap",
+            "split",
+            "sumIso",
+            "sigmaElementsIso",
+            "sigmaElementsEquiv",
+            "sigmaElementsEquiv_functor_obj",
+            "sigmaElementsEquiv_functor_map_hom",
+            "sigmaElementsEquiv_functor_comp_π",
+            "sigmaElementsEquiv_inverse_comp_π",
+            "nerveMap_sigmaElementsEquiv_functor_comp_π",
+            "nerveMap_sigmaElementsEquiv_inverse_comp_π",
+            "isIso_nerveMap_sigmaElementsEquiv",
+            "isCategoricalEquivalence_nerveMap_sigmaElementsEquiv"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/WielandSingularCircleCover.lean",
           "decls": [
             "wielandSingularCircleFunctor",
@@ -155839,6 +155973,18 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandRestrictedSieveIndices.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSieveComponents.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSieveElements.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/WielandSpaceStalk.lean",
           "decls": []
         },
@@ -157010,6 +157156,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/WielandFiniteSiteImports.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/WielandRestrictedSieveIndicesImports.lean",
           "decls": []
         },
         {
