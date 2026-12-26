@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1087](https://github.com/higher-category-formalization/lean-formalizations/pull/1087) at 380b6980. Cisinski 1.3.5 now gives the actual functorial skeleton and its comparison with the representable boundary. [Track 02](blueprint/02-fibrations-and-straightening.md) records this input for relative cellular attachments.
+
 - 2026-12-26 - Mounted [Shared #1089](https://github.com/higher-category-formalization/lean-formalizations/pull/1089) at ba63eae2. [Two reviewed results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4578#issuecomment-8099765852) give the category of strictly undulating arrows in each degree and strictly compatible sections of the unit projection along CSS row zero. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1075](https://github.com/higher-category-formalization/lean-formalizations/pull/1075) at b0ebe03c. The actual representable boundary is the greatest proper sieve, and degenerate sections with a fixed-boundary homotopy are equal (Cisinski 1.3.7 and 5.1.6). [Track 02](blueprint/02-fibrations-and-straightening.md) records the two results.
