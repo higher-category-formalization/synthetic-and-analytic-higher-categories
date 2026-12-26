@@ -14,13 +14,22 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 7,
-      "lean_decl_count": 10,
+      "lean_file_count": 8,
+      "lean_decl_count": 11,
       "rzk_files": [],
       "lean_files": [
         {
           "path": "external/higher-algebra/HABook.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HACheck/Imports.lean",
+          "decls": [
+            "roots",
+            "localModule",
+            "interfaceModule",
+            "allowed"
+          ]
         },
         {
           "path": "external/higher-algebra/HACheck/Smoke.lean",
@@ -44,11 +53,7 @@
         },
         {
           "path": "external/higher-algebra/tools/Audit.lean",
-          "decls": [
-            "roots",
-            "localModule",
-            "allowed"
-          ]
+          "decls": []
         },
         {
           "path": "external/higher-algebra/tools/Correspondence.lean",
