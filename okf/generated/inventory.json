@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1008,
-      "lean_decl_count": 11005,
+      "lean_file_count": 1011,
+      "lean_decl_count": 11035,
       "rzk_files": [],
       "lean_files": [
         {
@@ -153513,6 +153513,16 @@
             "glue_fac",
             "from_equal",
             "originalIsColimit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresentableExtensionSolutionSet.lean",
+          "decls": [
+            "Tests",
+            "nat_cardinalLT",
+            "refineStage",
+            "factorTest",
+            "exists_smallFamily_of_extensionTests"
           ]
         },
         {
@@ -159511,7 +159521,7 @@
             "sliceMiddle",
             "sliceLeftFactor",
             "sliceRightFactor",
-            "preservesColimitsOfShape_ambientArrows",
+            "preservesColimitsOfShape_forgetMapArrow",
             "preservesColimitsOfShape_sliceMiddle",
             "replaceTarget",
             "boundaryDetector",
@@ -159557,7 +159567,7 @@
             "model_spec",
             "unique",
             "existsUnique_iff",
-            "accessible",
+            "isAccessible_over",
             "smallArgument",
             "eq_of_detection",
             "factors_of_small_generation",
@@ -159579,6 +159589,41 @@
             "point",
             "kan",
             "recover"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantSliceExistence.lean",
+          "decls": [
+            "finiteOver",
+            "finiteArrow",
+            "boundaryTest",
+            "simplexIdentity",
+            "toIdentity",
+            "hasLift_iff_extension",
+            "detectedUnderlyingArrow",
+            "equivalences_iff_extensionTests",
+            "boundarySolutionSet",
+            "small_generation",
+            "factors",
+            "sliceModel",
+            "sliceModel_spec",
+            "existsUnique_model",
+            "sliceModel_weakEquivalences_stableUnderColimitsOfShape",
+            "sliceModel_eq_kan",
+            "IsFinalInContravariantModels",
+            "isRightCofinal_iff_isFinalInContravariantModels",
+            "rightAnodyne_iff_isFinalInContravariantModels",
+            "isFinalInContravariantModels_iff_exists_factorization",
+            "isLeast_isFinalInContravariantModels",
+            "isFinalInContravariantModels_iff_weakEquivalence_of_rightFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantSliceExistenceTests.lean",
+          "decls": [
+            "factorToNonfibrant",
+            "actualBoundarySquare",
+            "endpoints"
           ]
         },
         {
