@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 964,
-      "lean_decl_count": 10399,
+      "lean_file_count": 966,
+      "lean_decl_count": 10432,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155180,6 +155180,49 @@
           "decls": [
             "E",
             "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTransposePaths.lean",
+          "decls": [
+            "run",
+            "run_naturality",
+            "face",
+            "long",
+            "Composite",
+            "lift_horn",
+            "compose",
+            "stationary_spine",
+            "fixed",
+            "fixed_start",
+            "fixed_end",
+            "vertex",
+            "run_vertex",
+            "fixed_side",
+            "Prism",
+            "compare",
+            "post_vertex",
+            "K",
+            "L",
+            "UnitChoice",
+            "CounitChoice",
+            "choices",
+            "atCounit",
+            "atIdentity",
+            "alpha_prism",
+            "unit_prism",
+            "pair",
+            "composites",
+            "at_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTransposePathsTests.lean",
+          "decls": [
+            "parameters",
             "A",
             "i",
             "walkingArrow"
