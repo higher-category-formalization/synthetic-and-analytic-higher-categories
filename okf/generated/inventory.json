@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 972,
-      "lean_decl_count": 10523,
+      "lean_file_count": 974,
+      "lean_decl_count": 10557,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155194,6 +155194,7 @@
             "transpose_pre",
             "fill",
             "Comparison",
+            "comparePrism",
             "comparison",
             "Pasting",
             "rim_edges",
@@ -155240,6 +155241,7 @@
             "Composite",
             "lift_horn",
             "compose",
+            "spine_eq",
             "relative_spine",
             "stationary_spine",
             "fixed",
@@ -157133,6 +157135,48 @@
             "p_ne_id",
             "t",
             "s"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedTransposeHomotopy.lean",
+          "decls": [
+            "atVertex_eq",
+            "extendAt",
+            "fillAt",
+            "cylinderAt",
+            "restrictSpine",
+            "spine_pre",
+            "spine_of",
+            "compareAt",
+            "composePrisms",
+            "missing",
+            "fixed_id",
+            "evalConst",
+            "evalSide",
+            "evalNat",
+            "evalRun",
+            "postCounit",
+            "preUnit",
+            "unitPart",
+            "unitEdges",
+            "unitId",
+            "prefixFill",
+            "leftFill",
+            "rightFill",
+            "identityTriangle",
+            "unitEnd",
+            "prescribed_homotopy",
+            "transpose_inverse",
+            "transport_with_triangles"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedTransposeHomotopyTests.lean",
+          "decls": [
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
