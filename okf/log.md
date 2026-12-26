@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #938](https://github.com/higher-category-formalization/lean-formalizations/pull/938) at 05fd13a6. Proved Cisinski 4.1.10 and detected finality over a single right fibration in the component localization ([#4364](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4364), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #937](https://github.com/higher-category-formalization/lean-formalizations/pull/937) at 05118155. Compared the spaces of paths between supplied transpose homotopies before and after right-unit transport ([#4359](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4359)).
 
 - 2026-12-26 - Mounted [Shared #935](https://github.com/higher-category-formalization/lean-formalizations/pull/935) at c0654218. On right-fibration components the base-change mate on identities over right-cofinal vertices detects smoothness ([#4358](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4358), [Track 02](blueprint/02-fibrations-and-straightening.md)).
