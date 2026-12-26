@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1284,
-      "lean_decl_count": 14518,
+      "lean_file_count": 1286,
+      "lean_decl_count": 14535,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165296,6 +165296,33 @@
             "constant",
             "coincident",
             "change_parameter"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionTriangles.lean",
+          "decls": [
+            "Triangles",
+            "map_pair",
+            "map",
+            "map_comp",
+            "generatorTriangles",
+            "triangles",
+            "triangles_post",
+            "fixedTriangles",
+            "familyTriangles",
+            "fixed_restrict",
+            "familyTriangles_natural",
+            "triangles_of_mem_range"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionTrianglesTests.lean",
+          "decls": [
+            "words",
+            "right_faces",
+            "left_faces",
+            "selected",
+            "obstruction"
           ]
         },
         {
