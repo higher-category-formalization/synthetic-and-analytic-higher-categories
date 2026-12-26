@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1075](https://github.com/higher-category-formalization/lean-formalizations/pull/1075) at b0ebe03c. The actual representable boundary is the greatest proper sieve, and degenerate sections with a fixed-boundary homotopy are equal (Cisinski 1.3.7 and 5.1.6). [Track 02](blueprint/02-fibrations-and-straightening.md) records the two results.
+
 - 2026-12-26 - Mounted [Shared #1085](https://github.com/higher-category-formalization/lean-formalizations/pull/1085) at d9d1176e. [Four reviewed outcomes](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4572#issuecomment-8099334309) cover simultaneous and transfinite lifting for fixed object labels, the interval representation and matched-pair reduction. Recorded the finite path and single-cell results from [Hub #4575](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4575). No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1079](https://github.com/higher-category-formalization/lean-formalizations/pull/1079) at 365c7f44. This brings in the fixed-boundary endpoint comparison, Eilenberg–Zilber decomposition and finite adjunction path calculations. The moving-boundary question remains separate ([#4278](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4278)).
