@@ -157040,8 +157040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1197,
-      "lean_decl_count": 13767,
+      "lean_file_count": 1199,
+      "lean_decl_count": 13774,
       "rzk_files": [],
       "lean_files": [
         {
@@ -166964,6 +166964,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FinalVerticesCategoricalEquivalence.lean",
+          "decls": [
+            "mem_finalVertices_iff_isFinalInContravariantModels",
+            "kanComplex_botSubcomplex",
+            "finalVertices_kanComplex_and_eq_bot_or_categoricalEquivalence_point"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FiniteSubcomplexColimit.lean",
           "decls": [
             "FiniteSubcomplex",
@@ -175461,6 +175469,15 @@
             "I",
             "initialVertex",
             "finalVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/FinalVerticesCategoricalEquivalence.lean",
+          "decls": [
+            "I",
+            "first",
+            "last",
+            "forward"
           ]
         },
         {
