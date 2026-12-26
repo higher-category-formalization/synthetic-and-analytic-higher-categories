@@ -157195,8 +157195,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1225,
-      "lean_decl_count": 13984,
+      "lean_file_count": 1227,
+      "lean_decl_count": 13993,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163276,6 +163276,25 @@
           "decls": [
             "strictPaths",
             "boundary",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SelectedCounitPaths.lean",
+          "decls": [
+            "selected_fillers",
+            "exact_endpoint",
+            "selected_paths",
+            "exists_path_equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SelectedCounitPathsTests.lean",
+          "decls": [
+            "families",
+            "atSelection",
             "A",
             "i",
             "walkingArrow"

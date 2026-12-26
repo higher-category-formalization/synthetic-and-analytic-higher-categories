@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1068](https://github.com/higher-category-formalization/lean-formalizations/pull/1068) at a81de9b2 for paths from the selected counit to a specified counit. [#4551](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4551#issuecomment-8098038273) adds no numbered coverage.
+
 - 2026-12-26 - Mounted [Shared #1067](https://github.com/higher-category-formalization/lean-formalizations/pull/1067) at f539d0cd. The cylinder collapsed along the boundary identifies fixed-boundary homotopy with left homotopy in the actual undercategory model (Cisinski 5.1.4). [Track 02](blueprint/02-fibrations-and-straightening.md) records the equivalence and independence results.
 
 - 2026-12-26 - Mounted [Shared #1066](https://github.com/higher-category-formalization/lean-formalizations/pull/1066) at 094b1f77 for the explicit graph equivalence on eligible representatives. [#4549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4549#issuecomment-8097822941) adds no numbered coverage.
