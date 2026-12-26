@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1097](https://github.com/higher-category-formalization/lean-formalizations/pull/1097) at eb8cdf8f. The first Zorn argument in Cisinski 5.1.7 gives a maximal thin subpresheaf and representatives for sections whose actual boundary factors through it. [Track 02](blueprint/02-fibrations-and-straightening.md) records this input to the minimal model proof.
+
 - 2026-12-26 - Mounted [Shared #1103](https://github.com/higher-category-formalization/lean-formalizations/pull/1103) at 18c43c57. [Five reviewed results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4604#issuecomment-8101403537) compute cuts, degeneracies, vertices and subinterval restrictions of walking arrows and characterize gluing of normal words. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1094](https://github.com/higher-category-formalization/lean-formalizations/pull/1094) at f26fd1b6. [The walking adjunction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4589#issuecomment-8100473003) is now a small simplicial category with explicit unit and counit face checks. No numbered coverage changed.
