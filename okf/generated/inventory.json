@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1253,
-      "lean_decl_count": 14183,
+      "lean_file_count": 1255,
+      "lean_decl_count": 14197,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157939,7 +157939,10 @@
             "restrict_generator_of_agree",
             "eq_of_degenerate_of_agree_on_boundary",
             "eq_of_degenerate_of_boundary_restriction",
-            "eq_of_degenerate_of_boundaryHomotopic"
+            "eq_of_degenerate_of_boundaryHomotopic",
+            "range_boundary_inclusion_eq_skeletonLT",
+            "boundaryIsoSkeletonLT",
+            "boundaryIsoSkeletonLT_hom_ι"
           ]
         },
         {
@@ -157961,6 +157964,22 @@
             "decomposition_eq_of_section_comparisons",
             "unique_decomposition",
             "existsUnique_decomposition"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberSkeleton.lean",
+          "decls": [
+            "skeletonLT",
+            "skeletonLT_mono",
+            "skeletonLT_zero",
+            "skeletonLT_obj_eq_univ",
+            "restrict_section_decomposition",
+            "mem_skeletonLT_iff_degree_generator",
+            "isGreatest_skeletonLT",
+            "skeletonLTMap",
+            "skeletonLTMap_ι",
+            "existsUnique_skeletonLTMap",
+            "skeletonLTFunctor"
           ]
         },
         {
@@ -176685,6 +176704,10 @@
             "discrete_identity",
             "discreteDegrees"
           ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberSkeleton.lean",
+          "decls": []
         },
         {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EquivalenceCoreIsofibration.lean",
