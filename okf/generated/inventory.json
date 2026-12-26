@@ -157040,8 +157040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1191,
-      "lean_decl_count": 13725,
+      "lean_file_count": 1195,
+      "lean_decl_count": 13760,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162890,6 +162890,28 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightTrianglePathCriterion.lean",
+          "decls": [
+            "kan",
+            "contractible",
+            "exists_start",
+            "trivial_endpoint",
+            "comparison",
+            "higher",
+            "criterion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RightTrianglePathCriterionTests.lean",
+          "decls": [
+            "relative",
+            "obstruction",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RowZeroAdjunctionCells.lean",
           "decls": [
             "localIso",
@@ -163517,6 +163539,39 @@
             "pre_nat",
             "left_natural",
             "right_natural"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/VaryingUnitChoices.lean",
+          "decls": [
+            "restriction",
+            "boundaryMap",
+            "obj",
+            "triangle",
+            "pair",
+            "unit",
+            "counit",
+            "faces",
+            "edge",
+            "eligible_unit",
+            "over",
+            "restricted",
+            "over_square",
+            "fiber",
+            "fibration_unit",
+            "trivial_unit",
+            "eligible_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/VaryingUnitChoicesTests.lean",
+          "decls": [
+            "E",
+            "relative",
+            "marked",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
