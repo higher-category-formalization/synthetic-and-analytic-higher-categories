@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1060](https://github.com/higher-category-formalization/lean-formalizations/pull/1060) at 85573b38. The single-endpoint and joint unions of an exact presheaf cylinder embed by their actual pushout comparisons (Cisinski 2.4.9). [Track 02](blueprint/02-fibrations-and-straightening.md) records the dependency for 5.1.4.
+
 - 2026-12-26 - Mounted [Higher Algebra #1](https://github.com/higher-category-formalization/higher-algebra/pull/1) at a2c4e21e. The new checks track consumers of subject-specific definitions and keep HASpec and HABook in source order. [Track 04](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) remains paused with no new book results.
 
 - 2026-12-26 - Mounted [Shared #1059](https://github.com/higher-category-formalization/lean-formalizations/pull/1059) at 8f072449. Any section over eligible units selects the adjunction bijection on components. At each eligible counit, the space of units with a right triangle is contractible. [#4533](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4533#issuecomment-8096880421) and [#4536](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4536#issuecomment-8097165873) add no numbered coverage.

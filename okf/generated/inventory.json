@@ -157195,8 +157195,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1215,
-      "lean_decl_count": 13918,
+      "lean_file_count": 1217,
+      "lean_decl_count": 13927,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157777,6 +157777,14 @@
             "refineStage",
             "factorTest",
             "exists_smallFamily_of_extensionTests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderUnions.lean",
+          "decls": [
+            "mono_union_of_isPullback",
+            "isPullback_coprod_desc",
+            "mono_cylinderBoundaryUnion"
           ]
         },
         {
@@ -175966,6 +175974,17 @@
             "componentLabel",
             "triangle",
             "componentClass"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafCylinderUnions.lean",
+          "decls": [
+            "j",
+            "cylinderMap",
+            "endpointA",
+            "endpointB",
+            "endpointPullback",
+            "onSum"
           ]
         },
         {
