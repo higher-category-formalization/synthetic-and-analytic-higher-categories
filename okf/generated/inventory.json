@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 980,
-      "lean_decl_count": 10663,
+      "lean_file_count": 987,
+      "lean_decl_count": 10731,
       "rzk_files": [],
       "lean_files": [
         {
@@ -153175,6 +153175,109 @@
             "threshold",
             "thresholds",
             "nonempty_colimit_limit_thresholds"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitch.lean",
+          "decls": [
+            "leg_solution",
+            "singlePushout",
+            "singlePushout_colimMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchAssembly.lean",
+          "decls": [
+            "assemble",
+            "leg_assemble",
+            "column"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchClosure.lean",
+          "decls": [
+            "stableOfShape",
+            "stable",
+            "dropCoproducts"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchCoordinates.lean",
+          "decls": [
+            "edge",
+            "cut",
+            "coordinate",
+            "enter",
+            "exitMap",
+            "enter_map",
+            "map_exit",
+            "enter_exit",
+            "isoBool",
+            "enter_iso",
+            "exit_iso",
+            "stationary",
+            "stabilizes"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchPrior.lean",
+          "decls": [
+            "prior",
+            "prior_of_continuous",
+            "memOfPrior",
+            "stableOfPrior"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchRefinement.lean",
+          "decls": [
+            "family",
+            "entering",
+            "leaving",
+            "sweep",
+            "chain",
+            "sourceLeg",
+            "targetLeg",
+            "successorSquare",
+            "startIso",
+            "endIso",
+            "start_leg",
+            "end_leg",
+            "refinement",
+            "stage_leg",
+            "targetLeg_incl",
+            "sourceLeg_incl",
+            "refinementIn"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchTests.lean",
+          "decls": [
+            "sumCocone",
+            "sumColimit",
+            "A",
+            "B",
+            "τ",
+            "c",
+            "hc",
+            "m",
+            "r",
+            "tgt",
+            "at_target",
+            "F",
+            "τ",
+            "c",
+            "d",
+            "hc",
+            "hd",
+            "changeMap",
+            "sq",
+            "readOld",
+            "readNew",
+            "E",
+            "U",
+            "add",
+            "addBoth"
           ]
         },
         {

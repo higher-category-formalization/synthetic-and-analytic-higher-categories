@@ -18,6 +18,18 @@ rzk_refs:
   - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::is-simplicial
   - external/rzk-shott/src/triangulated/06-simpliciality.rzk.md::simp-monad
 lean_refs:
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitch.lean::singlePushout
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitch.lean::singlePushout_colimMap
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchCoordinates.lean::stabilizes
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchRefinement.lean::successorSquare
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchRefinement.lean::refinement
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchRefinement.lean::refinementIn
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchClosure.lean::stableOfShape
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchClosure.lean::stable
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchClosure.lean::dropCoproducts
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchPrior.lean::prior_of_continuous
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchPrior.lean::memOfPrior
+  - external/lean-formalizations/LeanFormalizations/CategoryTheory/CoproductSwitchPrior.lean::stableOfPrior
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::BisimplicialSet
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsSegalSpaceSpec
   - external/lean-formalizations/LeanFormalizations/CompleteSegalSpaces/Basic.lean::IsRezkComplete
@@ -508,6 +520,7 @@ For covariant Yoneda, the organizational sHoTT pin `76c5b0c` retains the `09-yon
 
 | Concept | Synthetic (Rzk) | Analytic (Lean 4) | Model | Hypotheses / Notes |
 |---|---|---|---|---|
+| Coproduct closure by switching one summand at a time (HTT A.1.2.2, CIS-2) | — | [Shared #874](https://github.com/higher-category-formalization/lean-formalizations/pull/874) `CoproductSwitch.stableOfShape`, `stableOfPrior` | A category with coproducts of the indicated shape | Pushout stability and closure under continuous transfinite composition suffice, even for the empty family. Each successor is a pushout along the original injection. The version using colimits of earlier stages also takes identities. [Review](https://github.com/higher-category-formalization/lean-formalizations/pull/874#pullrequestreview-6513236473). General saturation comparison and Book adoption remain separate. |
 | $(\infty,1)$-category (Segal / Rezk type) | `hom`, `is-iso-arrow` (`05-segal-types`, `10-rezk-types`) | Mathlib `Quasicategory` and `CompleteSegalSpace` in `lean-formalizations` | Quasicategory & CSS | The CSS model uses Reedy fibrancy, horizontal inner horns, and coherent-isomorphism restriction |
 | Boundary factorization of simplicial maps | — | `boundary_rlp_llp_eq_monomorphisms` and `hasFunctorialFactorization_monomorphisms_rlp` | `SSet` | The small-object argument at $\aleph_0$ gives a functorial factorization into a monomorphism and a map with right lifting against all simplicial monomorphisms. This uses finite presentability of the boundaries. |
 | Categorical trivial fibrations (CIS-1) | — | **Proved**: `categoricalFibrations_inf_categoricalEquivalences` | `SSet` | The categorical fibrations passing the categorical-equivalence test are exactly the maps with right lifting against every simplicial mono. The boundary factorization and arrow retract argument give the equality. |
