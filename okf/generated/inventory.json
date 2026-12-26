@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 928,
-      "lean_decl_count": 9912,
+      "lean_file_count": 930,
+      "lean_decl_count": 9945,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163984,6 +163984,49 @@
             "isIso_localizedEdgeVertexInclusion_initial",
             "reverseEdgeTransport_eq_localized_terminal_comp_inv_initial",
             "isIso_localizedEdgeVertexInclusion_terminal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationProperBaseChange.lean",
+          "decls": [
+            "pasted",
+            "pastedLeft",
+            "iteratedRestrictionIso",
+            "iteratedRestriction_fst",
+            "iteratedRestriction_naturality",
+            "restrictionSquareIso",
+            "restrictionSquare_naturality",
+            "restrictionSquareIso_fst",
+            "restrictTwice",
+            "square_naturality",
+            "restrictionComponentsSquare",
+            "restrictionComponentsSquare_app",
+            "pushforwardBaseChange",
+            "strictPostcompositionIso",
+            "strictPostcompositionIso_fst",
+            "transpose_fst",
+            "transpose_strictComparison",
+            "transportedUnit",
+            "exists_pushforwardComparison",
+            "transpose_baseChange",
+            "pushforwardBaseChange_app",
+            "pointwise_pushforwardComparison",
+            "isIso_pushforwardBaseChange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationProperBaseChangeTests.lean",
+          "decls": [
+            "endpointTop",
+            "endpointLeft",
+            "endpointIdentity",
+            "endpointSource",
+            "endpointTarget",
+            "endpointSourceToEmpty",
+            "endpointTargetPoint",
+            "endpoint_not_iso",
+            "endpoint_mate_not_invertible",
+            "square_mate_invertible"
           ]
         },
         {
