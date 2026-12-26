@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #949](https://github.com/higher-category-formalization/lean-formalizations/pull/949) at 7b6b1d3b. Constructed the Kan–Quillen model and compared its slices over Kan bases (Cisinski 3.1.8–9 and part of 4.1.5–6) ([#4382](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4382), [Track 01](blueprint/01-infty-categories-basics.md), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #946](https://github.com/higher-category-formalization/lean-formalizations/pull/946) at 2df8b9c1. Constructed the counit-side homotopy from β and recovered the τ horn at ε ([#4376](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4376)).
 
 - 2026-12-26 - Mounted [Shared #944](https://github.com/higher-category-formalization/lean-formalizations/pull/944) at e19d2a02. Derived all three classes of a supplied slice model from the specifications in Cisinski 4.1.5 ([#4374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4374), [Track 02](blueprint/02-fibrations-and-straightening.md)).
