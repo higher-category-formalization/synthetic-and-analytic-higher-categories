@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 920,
-      "lean_decl_count": 9781,
+      "lean_file_count": 922,
+      "lean_decl_count": 9803,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156599,6 +156599,7 @@
             "nerveRecovery",
             "sameLabel",
             "nerveArrow",
+            "nerveTriangleFillers",
             "jointMap",
             "nerveJointComparison",
             "nerveJointComponents",
@@ -156608,6 +156609,37 @@
             "twisted",
             "separateButIncompatible",
             "mixingFails"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAdjunctionFillers.lean",
+          "decls": [
+            "homMk_ofEq",
+            "compVertex",
+            "horizontal",
+            "horizontal_edge",
+            "post_cell",
+            "pre_cell",
+            "fills_iff",
+            "normalized_iff",
+            "LeftFiller",
+            "RightFiller",
+            "left_iff",
+            "right_iff",
+            "exists_adjunction_iff",
+            "HasAdjunctionTriangles",
+            "jointAdjunctionComponent_mk_iff",
+            "factors_jointAdjunctionRepresentatives_iff_fillers",
+            "hasAdjunctionTriangles_map_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedAdjunctionFillersTests.lean",
+          "decls": [
+            "faces",
+            "A",
+            "i",
+            "identityFillers"
           ]
         },
         {
