@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #906](https://github.com/higher-category-formalization/lean-formalizations/pull/906) at 80d2c24a. Smooth pullback on right-fibration components has dependent product as right adjoint ([#4277](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4277), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #905](https://github.com/higher-category-formalization/lean-formalizations/pull/905) at 1dc76dd6. Local equivalence on the four homs preserves the homotopy types of the two individual spaces of eligible adjunction representatives ([#4268](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4268)).
 
 - 2026-12-26 - Mounted [Shared #904](https://github.com/higher-category-formalization/lean-formalizations/pull/904) at f5a2f987. The component projection realizes the ordinary localization of right fibrations at vertexwise equivalences ([#4265](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4265), [Track 02](blueprint/02-fibrations-and-straightening.md)).
