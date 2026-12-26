@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1111](https://github.com/higher-category-formalization/lean-formalizations/pull/1111) at 051b9be6. Cisinski 5.1.9 proves that endomorphisms of minimal complexes homotopic to the identity are isomorphisms. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
+
 - 2026-12-26 - Mounted [Shared #1110](https://github.com/higher-category-formalization/lean-formalizations/pull/1110) at f0077969. [Both chosen triangles](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4616#issuecomment-8102169287) give a necessary condition on the image of restriction to the unit and counit. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Shared #1108](https://github.com/higher-category-formalization/lean-formalizations/pull/1108) at 482c5337. Cisinski 5.1.8 proves that every retraction of a minimal-model inclusion is a trivial fibration, using the passage from actual boundary lifts to all monomorphisms. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
