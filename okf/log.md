@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1030](https://github.com/higher-category-formalization/lean-formalizations/pull/1030) at d4fde70a. Two relative horn fillings compare transpose pairs to common triangles. The two varying adjunction tetrahedra form a [pullback over that triangle](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction).
+
 - 2026-12-26 - Mounted [Shared #1026](https://github.com/higher-category-formalization/lean-formalizations/pull/1026) at 3913df4a. The counit comparison keeps the chosen representatives. Transport over the underobject remains separate ([#4493](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4493)).
 
 - 2026-12-26 - Mounted [Shared #1025](https://github.com/higher-category-formalization/lean-formalizations/pull/1025) at 50afbe71, including #1023. The section-space criterion compares contravariant weak equivalences with actual postcomposition maps (Cisinski 4.1.16). The adjunction lifts retain the specified representatives ([#4478](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4478)).
