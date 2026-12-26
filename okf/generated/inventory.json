@@ -157195,8 +157195,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1217,
-      "lean_decl_count": 13927,
+      "lean_file_count": 1221,
+      "lean_decl_count": 13950,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163839,6 +163839,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitSectionNaturality.lean",
+          "decls": [
+            "contractible_sections",
+            "image_toCounit",
+            "section_comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitSectionNaturalityTests.lean",
+          "decls": [
+            "E",
+            "loc",
+            "coherentNerve",
+            "lifts",
+            "rowZero"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/VaryingAdjunctionTriangles.lean",
           "decls": [
             "fib_product",
@@ -163880,6 +163898,31 @@
             "comparison",
             "both_triangles",
             "each_point",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/VaryingCounitProjection.lean",
+          "decls": [
+            "counitEdge",
+            "counitEdge_eligible",
+            "atCounit",
+            "rim_atCounit",
+            "atCounit_square",
+            "eligible_square",
+            "counitFiber",
+            "fibration_toCounit",
+            "trivial_toCounit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/VaryingCounitProjectionTests.lean",
+          "decls": [
+            "E",
+            "relative",
+            "marked",
             "A",
             "i",
             "walkingArrow"
