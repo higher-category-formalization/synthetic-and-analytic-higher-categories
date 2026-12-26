@@ -157195,8 +157195,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1223,
-      "lean_decl_count": 13961,
+      "lean_file_count": 1225,
+      "lean_decl_count": 13984,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157785,6 +157785,29 @@
             "mono_union_of_isPullback",
             "isPullback_coprod_desc",
             "mono_cylinderBoundaryUnion"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafRelativeCylinder.lean",
+          "decls": [
+            "RelativeCylinderData",
+            "collapse_pushout",
+            "fold_pushout",
+            "collapse",
+            "boundary",
+            "cylinderInclusion",
+            "collapseProjection",
+            "relativeEndpoint",
+            "collapseProjection_weakEquivalence",
+            "relativeCylinder",
+            "relativeCylinder_isGood",
+            "BoundaryHomotopic",
+            "boundaryHomotopic_iff_nonempty_leftHomotopy",
+            "isCofibrant_under",
+            "isFibrant_under",
+            "boundaryHomotopic_iff_leftHomotopyRel",
+            "boundaryHomotopic_equivalence",
+            "boundaryHomotopic_iff_of_cylinder"
           ]
         },
         {
@@ -176049,6 +176072,16 @@
             "endpointB",
             "endpointPullback",
             "onSum"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/PresheafRelativeCylinder.lean",
+          "decls": [
+            "mono_cof",
+            "I",
+            "reversed",
+            "j",
+            "constant"
           ]
         },
         {
