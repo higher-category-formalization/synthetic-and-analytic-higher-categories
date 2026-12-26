@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 962,
-      "lean_decl_count": 10378,
+      "lean_file_count": 964,
+      "lean_decl_count": 10399,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164450,6 +164450,37 @@
             "rightFibrations_reflect_edgeInvStruct",
             "rightFibrations_lift_invEdge",
             "rightFibrations_hasLift_hornOneZero_of_edgeInvStruct"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationFinality.lean",
+          "decls": [
+            "rightAnodyne_eq_rightHornCells",
+            "rightAnodyne_iff_isRightCofinal",
+            "rightAnodyne_iff_comp_of_rightAnodyne",
+            "isRightCofinal_iff_exists_factorization",
+            "isLeast_isRightCofinal",
+            "isIso_sliceComponents_map_of_isRightCofinal",
+            "isIso_sliceComponents_map_iff_isRightCofinal",
+            "finalityTriangle",
+            "isRightCofinal_iff_forall_sliceComponents",
+            "iff_isIso_sliceComponents_map",
+            "isRightCofinal_iff_forall_mem",
+            "isIso_baseChange_identity_iff_sliceComponents"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationFinalityTests.lean",
+          "decls": [
+            "cancel_cells",
+            "P",
+            "I",
+            "first",
+            "last",
+            "collapse",
+            "endpoints",
+            "cancellation_direction",
+            "rightFibration_required"
           ]
         },
         {
