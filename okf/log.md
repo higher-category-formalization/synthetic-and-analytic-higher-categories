@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #923](https://github.com/higher-category-formalization/lean-formalizations/pull/923) at d0a5162a. The derived slice adjunction agrees with the pushforward and restriction adjunction on right-fibration components ([#4338](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4338), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #921](https://github.com/higher-category-formalization/lean-formalizations/pull/921) at a3de28b6. The two prescribed horns represent ordinary families of joint adjunction tetrahedra over every simplicial parameter ([#4335](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4335)).
 
 - 2026-12-26 - Mounted [Shared #920](https://github.com/higher-category-formalization/lean-formalizations/pull/920) at a1de96f4. Restriction on right-fibration components gives an absolute right derived pullback with invertible comparison at proper objects ([#4332](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4332), [Track 02](blueprint/02-fibrations-and-straightening.md)).
