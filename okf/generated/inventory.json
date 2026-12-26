@@ -157190,8 +157190,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1211,
-      "lean_decl_count": 13860,
+      "lean_file_count": 1215,
+      "lean_decl_count": 13918,
       "rzk_files": [],
       "lean_files": [
         {
@@ -161394,6 +161394,60 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedCounitFiber.lean",
+          "decls": [
+            "whisker",
+            "first_endpoints",
+            "exists_boundary",
+            "rims",
+            "faces",
+            "res",
+            "allTriangles",
+            "data",
+            "cells",
+            "base",
+            "long",
+            "edges",
+            "lift_cells",
+            "ext",
+            "trivial_base",
+            "fibration_long",
+            "trivial_long",
+            "identityPair",
+            "prescribed",
+            "obj",
+            "unit",
+            "triangle",
+            "square",
+            "id_square",
+            "trivial_of_fillers",
+            "prescribed_edges",
+            "faces_of_map",
+            "diagrams",
+            "prescribed_at",
+            "fiber",
+            "fibration_unit",
+            "kan",
+            "witnesses",
+            "contractible",
+            "eligible"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedCounitFiberTests.lean",
+          "decls": [
+            "E",
+            "loc",
+            "fibers",
+            "both_models",
+            "read_back",
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedCounitSection.lean",
           "decls": [
             "M",
@@ -163742,6 +163796,30 @@
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitFamilyRetractionTests.lean",
           "decls": [
             "parameters",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitSectionComponents.lean",
+          "decls": [
+            "toCounit",
+            "toCounit_ι",
+            "witness",
+            "section_components",
+            "section_graph_iff",
+            "section_bijective",
+            "section_independent",
+            "exists_section_graph"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitSectionComponentsTests.lean",
+          "decls": [
+            "E",
+            "graph",
+            "css",
             "A",
             "i",
             "walkingArrow"
