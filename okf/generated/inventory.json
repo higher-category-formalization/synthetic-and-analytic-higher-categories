@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1286,
-      "lean_decl_count": 14535,
+      "lean_file_count": 1287,
+      "lean_decl_count": 14543,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158473,6 +158473,17 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalRigidity.lean",
+          "decls": [
+            "boundary_eq_of_comp_eq",
+            "boundary_range_le",
+            "sectionHomotopy_endpoint",
+            "sectionHomotopy_boundary",
+            "comp_injective_at_representable",
+            "comp_surjective_at_representable"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberSkeleton.lean",
           "decls": [
             "skeletonLT",
@@ -158802,7 +158813,9 @@
         {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderMovingBoundary.lean",
           "decls": [
+            "exists_homotopy_from_endpoint",
             "exists_homotopy_from_initial_endpoint",
+            "exists_homotopy_from_terminal_endpoint",
             "exists_append_homotopy_with_moving_boundary"
           ]
         },
