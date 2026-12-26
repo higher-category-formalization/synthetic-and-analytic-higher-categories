@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1277,
-      "lean_decl_count": 14438,
+      "lean_file_count": 1280,
+      "lean_decl_count": 14481,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158419,6 +158419,41 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalModels.lean",
+          "decls": [
+            "characteristic",
+            "enlarged",
+            "inclusion",
+            "attached",
+            "boundary_val",
+            "mem_iff_boundary",
+            "isPullback",
+            "negative_of_outside",
+            "isPushout",
+            "boundaryFactors_of_minimal_missing_degree",
+            "lt_enlarged",
+            "diagram",
+            "unionInclusion",
+            "unionCocone",
+            "exists_stage",
+            "compatible_at_stages",
+            "desc",
+            "desc_fac",
+            "unionCocone_isColimit",
+            "glueRelativeRetractions",
+            "eq_of_internal_boundaryHomotopy",
+            "inclusion_is_trivialCofibration_of_deformationRetract",
+            "extendRetractionOverCell",
+            "Stage",
+            "homOfLe_id",
+            "homOfLe_comp",
+            "carrier_mono",
+            "seed",
+            "exists_isMaxStage",
+            "maximalCarrier_eq_top"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberSkeleton.lean",
           "decls": [
             "skeletonLT",
@@ -158743,6 +158778,13 @@
             "exists_cylinderHomotopy_of_agree_on_trivialCofibration",
             "compare_endpoint",
             "boundaryHomotopic_of_agree_on_opposite_endpoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderMovingBoundary.lean",
+          "decls": [
+            "exists_homotopy_from_initial_endpoint",
+            "exists_append_homotopy_with_moving_boundary"
           ]
         },
         {
@@ -177467,6 +177509,22 @@
           "decls": [
             "discrete_identity",
             "discreteDegrees"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberMinimalModels.lean",
+          "decls": [
+            "identityOfIso",
+            "sectionThrough",
+            "simplexEZ",
+            "mono_cof",
+            "I",
+            "j",
+            "H",
+            "K",
+            "ell",
+            "finalFace",
+            "K_fixed"
           ]
         },
         {
