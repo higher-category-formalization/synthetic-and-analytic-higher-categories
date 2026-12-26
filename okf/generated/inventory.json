@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 994,
-      "lean_decl_count": 10795,
+      "lean_file_count": 997,
+      "lean_decl_count": 10837,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157054,6 +157054,36 @@
             "projection",
             "projection_not_isIso",
             "whiskerLeft_identityCompetitor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/NormalizedAdjunctionPrism.lean",
+          "decls": [
+            "firstCell",
+            "firstCell_faces",
+            "Boundary",
+            "boundary_iff",
+            "Prisms",
+            "restrict",
+            "restrict_bijective",
+            "prismEquiv",
+            "prismEquiv_diagrams",
+            "assemble",
+            "assemble_boundary",
+            "assemble_cells",
+            "assemble_pre",
+            "assemble_image"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/NormalizedAdjunctionPrismTests.lean",
+          "decls": [
+            "E",
+            "coherentNerve",
+            "noExchange",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
@@ -167985,6 +168015,33 @@
             "surjective_triangle_restrict_of_fill",
             "surjective_vertices_triangle_overcategory_restrict_long",
             "surjective_vertices_triangle_overcategory_restrict_first"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TrianglePrismGluing.lean",
+          "decls": [
+            "prism",
+            "cell",
+            "first_overlap",
+            "second_overlap",
+            "cover",
+            "coord",
+            "atVertex",
+            "same",
+            "across",
+            "compatible",
+            "hom_ext",
+            "glue",
+            "transpose",
+            "transpose_pre",
+            "family_ext",
+            "glue_family",
+            "top",
+            "bottom",
+            "side01",
+            "side12",
+            "side02",
+            "horn_iff"
           ]
         },
         {
