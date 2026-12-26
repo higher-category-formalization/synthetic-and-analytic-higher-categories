@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #935](https://github.com/higher-category-formalization/lean-formalizations/pull/935) at c0654218. On right-fibration components the base-change mate on identities over right-cofinal vertices detects smoothness ([#4358](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4358), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #933](https://github.com/higher-category-formalization/lean-formalizations/pull/933) at f868df34. Exchanging the two joint adjunction tetrahedra reverses the path of common faces ([#4355](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4355)).
 
 - 2026-12-26 - Mounted [Shared #931](https://github.com/higher-category-formalization/lean-formalizations/pull/931) at f54eaad7. Conjugating the descended postcomposition square recovers the actual iterated restriction square on right-fibration components ([#4348](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4348), [Track 02](blueprint/02-fibrations-and-straightening.md)).

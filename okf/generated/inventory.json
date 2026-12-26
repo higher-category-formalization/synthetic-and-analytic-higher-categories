@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 958,
-      "lean_decl_count": 10339,
+      "lean_file_count": 960,
+      "lean_decl_count": 10353,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164639,6 +164639,30 @@
             "terminal_inverted",
             "initial_not_inverted",
             "collapse_inverted"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSmoothBaseChange.lean",
+          "decls": [
+            "identityFibration",
+            "iso_at",
+            "isIso_derivedComponentBaseChange_flip",
+            "toIdentity",
+            "iso_toIdentity_iff",
+            "iso_over_trivial",
+            "trivial_pushforward_iff",
+            "isIso_baseChange_identity_iff",
+            "smoothMaps_iff_isIso_baseChange_identity",
+            "smoothMaps_iff_isIso_derivedComponentBaseChange",
+            "smoothMaps_iff_isIso_baseChange_vertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSmoothBaseChangeTests.lean",
+          "decls": [
+            "endpoint_directions",
+            "endpoint_cofinality",
+            "cofinality_hypothesis_needed"
           ]
         },
         {
