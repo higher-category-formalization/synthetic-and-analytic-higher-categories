@@ -4,7 +4,7 @@ title: Automation task directory
 description: Choose an action and read the relevant procedure.
 status: active
 tags: [automation, routing]
-updated: "2026-12-24"
+updated: "2026-12-26"
 ---
 
 # Automation task directory
@@ -28,6 +28,10 @@ Start with [AGENTS.md](../../AGENTS.md), the current goals and the matching [pol
 The numbers map the earlier catalog to its current owners. The old §5 handoff now has two separate assignments. For specialist planning use [issue planning](workflows/issue-planning.md).
 
 **Stopping rule.** Single assignments stop at the agreed handoff. Only explicit continuous participation returns to [selection](workflows/parallel-workflow.md#choosing-the-next-assignment) after recording evidence and releasing ownership. Refresh remote goals, requests, pauses and leases. Retain the user's fixed scope and parameters. Never inherit review independence or a maintainer reservation from a previous role.
+
+## Under discussion
+
+The [quality audit proposal](workflows/quality-assurance.md) describes how contributors could check a few HTT results after integration. A separate maintainer decision would be needed to start the pilot.
 
 ## Scheduled Dot jobs
 
