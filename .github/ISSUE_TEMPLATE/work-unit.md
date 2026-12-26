@@ -13,12 +13,18 @@ Lane, repository, files, target base and dependency revisions, Blueprint link.
 ## Statement and evidence
 Give the edition and passage or versioned specification. State the model, binder modes, sizes, choices, conclusion and a discriminating example. Identify the precise local goal and any gap to the source theorem.
 
+## Ownership and grouping
+List the stable IDs this outcome provides, including shared prerequisites. Link overlapping declarations, Issues and PRs. Explain the grouping and who owns each shared result. Keep local helpers and their regressions in this unit.
+
 ## Direct prerequisites
 Link the pinned declarations and Issues and the step each supplies. Name the first unresolved mathematical premise and which claim it blocks.
 
 ## Consumers
 Which downstream proof becomes possible?
 
+## HTT build handoff (when applicable)
+Add the Book SHA and a local check summary or link to the [shared build thread #4117](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4117) result when available. For grouped work link the lead Issue. Keep this Issue for the outcome, including retries and corrections.
+
 ## Acceptance
 Require checks and independent judgments on local correctness and source applicability. State integration evidence and remaining scope.
-For Lane C identify trusted contracts and follow [review §4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/adversarial-review.md#4-lane-c-repository-review).
+For Lane C identify trusted contracts and follow [review §4](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/adversarial-review.md#4-lane-c-repository-review).

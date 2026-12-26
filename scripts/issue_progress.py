@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 HUB = "higher-category-formalization/synthetic-and-analytic-higher-categories"
 URL = f"https://github.com/{HUB}/issues"
 LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
-         "blueprint": "D · Blueprint", "integrator": "E · Integration"}
+         "blueprint": "D · Blueprint", "integrator": "Integration (legacy)"}
 STATES = ("ready", "claimed", "in-review", "blocked")
 TRACKERS = {29: "Higher Algebra", 30: "Synthetic HTT", 31: "First transports",
             530: "Source-to-model soundness", 580: "HTT library reuse",
@@ -196,7 +196,7 @@ def render(data):
     lines = [
         "## Work queues", "",
         f"**{stamp:%Y-%m-%d %H:%M JST}** · Issue labels by lane. Done counts use rolling windows. "
-        "Ready can include paused work. Lane E can integrate without a separate Issue.", "",
+        "Ready can include paused work. Staging and Integration use batch records.", "",
         "| Lane | Ready | Claimed | In review | Blocked | Done 24h | Done 7d |",
         "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]

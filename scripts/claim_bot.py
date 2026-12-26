@@ -184,6 +184,9 @@ def decide_action(
 
     label_names = {label["name"] for label in issue.get("labels", [])}
 
+    if cmd == "claim" and label_names & {"lane:integrator", "role:staging", "role:integration"}:
+        return _decline_claim(login, "Release coordination uses the maintainer batch record.")
+
     if cmd == "renew":
         if (not login or active_claimant(comments) != login or
                 label_names & STATUS_LABELS != {"status:claimed"} or "kind:work-unit" not in label_names):
