@@ -10,7 +10,7 @@ tags:
   - infty-operads
   - symmetric-monoidal
   - monadicity
-updated: "2026-12-14"
+updated: "2026-12-26"
 rzk_refs:
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::zero-morphism
   - external/rzk-formalizations/src/categories/99t-zero-morphisms.rzk.md::precompose-zero-morphism
@@ -643,9 +643,11 @@ lean_refs:
 
 # 04. Stable $\infty$-Categories, $\infty$-Operads & Higher Algebra (HA)
 
+**Track 04 remains paused under [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29#issuecomment-7624932011).** The [Higher Algebra package](https://github.com/higher-category-formalization/higher-algebra) separates reusable Lean code, source statements and their proofs. Its [catalog](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog) indexes 2,866 numbered items from the September 2017 edition. The initial mount adds infrastructure only and credits no book results.
+
 ## Mathematical Scope (Lurie HA Ch. 1–7)
 
-Target large-scale formalization track for Analytic Lean (`lean-formalizations` / future `lean-ha`) and Synthetic Rzk (`rzk-formalizations`):
+The roadmap covers analytic Lean (`higher-algebra` and `lean-formalizations`) and synthetic Rzk (`rzk-formalizations`).
 
 1. **Stable $\infty$-Categories (HA Ch. 1)**:
    - Pointed $\infty$-categories, fiber/cofiber sequences, $\Sigma \dashv \Omega$

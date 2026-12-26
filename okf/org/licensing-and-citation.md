@@ -9,7 +9,7 @@ tags:
   - license
   - citation
   - palomar
-updated: "2026-12-11"
+updated: "2026-12-26"
 ---
 
 # Project Founders, Licensing & Citation
@@ -37,7 +37,8 @@ Because this Organization spans OKF documentation, Rzk libraries, and Lean 4 / M
 | `synthetic-and-analytic-higher-categories` *(this OKF hub)* | **MIT** (`LICENSE`) | Permissive license for OKF blueprints, policies, and Python tooling; matches `rzk-formalizations`. |
 | `rzk-formalizations` | **MIT** | Preserves existing MIT license from transferred `Yonoha/rzk-synthetic-category-theory` (Public). |
 | `lean-formalizations` | `MIT OR Apache-2.0` for original contributions | Each recipient chooses either license for the original portions. Check the [scope notice](https://github.com/higher-category-formalization/lean-formalizations/pull/348) at the revision used. Third-party portions retain their upstream terms. |
-| Future `lean-htt` and `lean-ha` repositories | Apache-2.0 recommended | Check the license each repository adopts before reuse. |
+| `higher-topos-theory` | Check the pinned revision | Consult the [upstream notices](https://github.com/higher-category-formalization/higher-topos-theory/tree/main/LICENSES) before reuse. |
+| `higher-algebra` | [MIT](https://github.com/higher-category-formalization/higher-algebra/blob/main/LICENSE) | Covers original work and Lin’s contributed [catalog data](https://github.com/higher-category-formalization/higher-algebra/tree/main/catalog). The cited books and upstream dependencies retain their own terms. |
 | `rzk-lean-core` | **Apache-2.0** *(recommended)* | Matches Lean 4 / Mathlib4 ecosystem and Palomar verification conventions. |
 | `rzk-shott` | **Upstream notice required** | Derived from [`rzk-lang/sHoTT`](https://github.com/rzk-lang/sHoTT) (originating from [`emilyriehl/yoneda`](https://github.com/emilyriehl/yoneda); contributors listed in `src/CONTRIBUTORS.md`). As of 2026-12-10, upstream `rzk-lang/sHoTT` has **no `LICENSE` file** (`license: null`). Do **not** retroactively relicense upstream files; keep upstream contributor attribution intact and clarify licensing with upstream before redistributing publicly under a new license. |
 
