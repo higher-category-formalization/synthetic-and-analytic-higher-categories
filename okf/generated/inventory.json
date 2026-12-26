@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1255,
-      "lean_decl_count": 14197,
+      "lean_file_count": 1259,
+      "lean_decl_count": 14241,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162303,6 +162303,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconRelativeCellComplex.lean",
+          "decls": [
+            "complex_rlp",
+            "complex_categorical",
+            "complex_trivial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconRelativeCellComplexTests.lean",
+          "decls": [
+            "relative",
+            "zero",
+            "single",
+            "oneCell"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconTransfiniteRestriction.lean",
           "decls": [
             "power_iff",
@@ -164745,6 +164762,53 @@
             "interior",
             "collapse",
             "arbitrary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSquiggleAction.lean",
+          "decls": [
+            "twice",
+            "weak",
+            "weak_trans",
+            "extreme",
+            "first",
+            "Walk",
+            "cancel",
+            "step_walk",
+            "reduce_walk",
+            "strict_walk",
+            "walk_word",
+            "map_walk",
+            "normal_word",
+            "normal",
+            "cut_level",
+            "exists_action",
+            "act",
+            "word_act",
+            "act_id",
+            "act_comp",
+            "identity_act",
+            "reduce_left",
+            "reduce_right",
+            "coalesce",
+            "comp_act",
+            "reindex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSquiggleActionTests.lean",
+          "decls": [
+            "wave",
+            "loop",
+            "face",
+            "degeneracy",
+            "collapse",
+            "singleton",
+            "insert",
+            "successive",
+            "glue",
+            "bundled",
+            "functorial"
           ]
         },
         {
