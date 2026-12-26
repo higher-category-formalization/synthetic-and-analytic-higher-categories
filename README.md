@@ -216,5 +216,8 @@ python3 scripts/citation_snapshot.py --ref HEAD > /tmp/hcf-snapshot.json
 Cite the Hub revision and the specific theorem, source edition and Book revision.
 For a Lean dependency, use the revision in the Book’s Lake manifest. The Hub may
 mount a different shared-library revision. The snapshot records both, the
-toolchain and file checksums. Attach build and review evidence separately when
-making a verification claim.
+toolchain and file checksums. It reads repository URLs from the selected
+commit’s `.gitmodules` and dependency sources from the Book’s lockfile.
+Local Git replacement objects are ignored. For a historical snapshot the
+corresponding Book commit must be present locally. Attach build and review
+evidence separately when making a verification claim.

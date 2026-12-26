@@ -6,6 +6,7 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,15 +16,48 @@ ORG = "https://github.com/higher-category-formalization/"
 
 
 def git(root, *args):
-    return subprocess.check_output(["git", *args], cwd=root)
+    return subprocess.check_output(["git", "--no-replace-objects", *args], cwd=root)
 
 
 def dependencies(manifest):
-    rows = json.loads(manifest)["packages"]
-    result = {r["name"].strip("«»"): r["rev"] for r in rows}
-    if len(rows) != len(result) or any(r["type"] != "git" or not r["rev"] for r in rows):
-        raise ValueError("Missing or ambiguous dependency pin")
-    return result
+    """Keep symbolic inputRev separate from the resolved Git object ID."""
+    revisions, sources = {}, {}
+    for row in json.loads(manifest)["packages"]:
+        name = row.get("name", "")
+        if isinstance(name, str) and name.startswith("«") and name.endswith("»"):
+            name = name[1:-1]
+        rev, url, subdir = row.get("rev"), row.get("url"), row.get("subDir")
+        if (not isinstance(name, str) or not name.strip() or name in revisions
+                or row.get("type") != "git" or not isinstance(rev, str)
+                or not re.fullmatch("[0-9a-f]{40}", rev) or rev == "0" * 40
+                or not isinstance(url, str) or not url.strip()
+                or (subdir is not None and not isinstance(subdir, str))):
+            raise ValueError(f"Missing or ambiguous Git dependency: {name!r}")
+        revisions[name] = rev
+        sources[name] = {"url": url, "subDir": subdir}
+    return revisions, sources
+
+
+def mount_urls(root, sha):
+    """Resolve paths from the selected tree, independent of local submodule configuration."""
+    raw = git(root, "config", "--no-includes", "--blob", sha + ":.gitmodules",
+              "--null", "--get-regexp", r"^submodule\..*\.(path|url)$")
+    modules = {}
+    for field in raw.decode().rstrip("\0").split("\0"):
+        key, _, value = field.partition("\n")
+        section, option = key.rsplit(".", 1)
+        settings = modules.setdefault(section, {})
+        if option in settings:
+            raise ValueError(f"Ambiguous .gitmodules entry for {key}")
+        settings[option] = value
+    urls = {}
+    for module in modules.values():
+        path = module.get("path")
+        url = module.get("url", "").removesuffix(".git")
+        if not path or path in urls or not re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+", url):
+            raise ValueError(f"Cannot identify a unique GitHub source for {path!r}")
+        urls[path] = url
+    return urls
 
 
 def coverage(ledger):
@@ -38,6 +72,7 @@ def coverage(ledger):
 
 def snapshot(ref):
     sha = git(ROOT, "rev-parse", "--verify", "--end-of-options", ref + "^{commit}").decode().strip()
+    origins = mount_urls(ROOT, sha)
     pins = {}
     for line in git(ROOT, "ls-tree", sha + ":external").decode().splitlines():
         mode, kind, commit, name = line.split(maxsplit=3)
@@ -45,23 +80,24 @@ def snapshot(ref):
             pins[name] = commit
     base = ORG + HUB + "/blob/" + sha + "/"
     book = ROOT / "external" / BOOK
-    data = {file: git(book, "show", pins[BOOK] + ":" + file)
+    data = {file: git(book, "cat-file", "blob", pins[BOOK] + ":" + file)
             for file in ["docs/ledger.csv", "lake-manifest.json", "lean-toolchain", "lakefile.toml"]}
-    locks = dependencies(data["lake-manifest.json"])
+    locks, sources = dependencies(data["lake-manifest.json"])
     return {
         "schema": 1,
         "scope": "Source snapshot. Build, independent review and release status are not assessed.",
         "hub": sha,
         "citation": base + "CITATION.cff",
         "references": base + "REFERENCES.bib",
-        "mounts": {name: {"sha": rev, "url": ORG + name + "/tree/" + rev}
+        "mounts": {name: {"sha": rev, "url": origins["external/" + name] + "/tree/" + rev}
                    for name, rev in pins.items()},
         "book": {
             "toolchain": data["lean-toolchain"].decode().strip(),
-            "ledger": ORG + BOOK + "/blob/" + pins[BOOK] + "/docs/ledger.csv",
+            "ledger": origins["external/" + BOOK] + "/blob/" + pins[BOOK] + "/docs/ledger.csv",
             "coverage": coverage(data["docs/ledger.csv"]),
             "sha256": {file: hashlib.sha256(buf).hexdigest() for file, buf in data.items()},
             "lake_revisions": locks,
+            "lake_sources": sources,
             "uses_hub_shared_revision": locks["lean-formalizations"] == pins["lean-formalizations"],
         },
     }
