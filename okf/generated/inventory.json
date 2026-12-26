@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 954,
-      "lean_decl_count": 10283,
+      "lean_file_count": 956,
+      "lean_decl_count": 10310,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164341,6 +164341,43 @@
           "decls": [
             "square_derived_invertible",
             "terminal_derived_not_invertible"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationDerivedSquare.lean",
+          "decls": [
+            "paste",
+            "mapped_square",
+            "strictSquareIso",
+            "pairComparison",
+            "pairLifting",
+            "pushforwardComponentsSquare",
+            "derivedComponentBaseChange",
+            "restrict_unit",
+            "counit_projection",
+            "strict_counit",
+            "pairComparison_app",
+            "slide",
+            "pair_counit",
+            "square_fac",
+            "projectedPair",
+            "projectedPair_naturality",
+            "projectedPair_square",
+            "projectedPair_counit",
+            "compare_counits",
+            "counit_square",
+            "conjugate_pushforwardComponentsSquare",
+            "derivedComponentBaseChange_eq",
+            "isIso_derivedComponentBaseChange"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationDerivedSquareTests.lean",
+          "decls": [
+            "strict_fac",
+            "descended_transpose",
+            "descended_endpoint",
+            "descended_projection"
           ]
         },
         {
