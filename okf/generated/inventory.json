@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1275,
-      "lean_decl_count": 14419,
+      "lean_file_count": 1277,
+      "lean_decl_count": 14438,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165224,6 +165224,35 @@
             "both_signs",
             "repeated",
             "stage_composite"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingComputad.lean",
+          "decls": [
+            "Vertex",
+            "eval",
+            "eval_comp",
+            "tail_atom",
+            "first_sign",
+            "eval_tail",
+            "eval_injective",
+            "positive",
+            "factor",
+            "eval_bijective",
+            "Atomic.sigma",
+            "Atomic.act",
+            "adj_computad"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingComputadTests.lean",
+          "decls": [
+            "empty",
+            "f",
+            "u",
+            "repeated",
+            "composite_degeneracy",
+            "enriched"
           ]
         },
         {
