@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1227,
-      "lean_decl_count": 13993,
+      "lean_file_count": 1239,
+      "lean_decl_count": 14058,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157927,6 +157927,26 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberDecomposition.lean",
+          "decls": [
+            "EilenbergZilber",
+            "degree_eq_of_identity",
+            "degree_le_of_positive",
+            "eqToHom_of_identity",
+            "eq_id_of_identity",
+            "restrict",
+            "restrict_id",
+            "restrict_comp",
+            "Nondegenerate",
+            "Decomposition",
+            "exists_decomposition",
+            "positive_of_restrict_nondegenerate",
+            "restrict_section_eq",
+            "unique_decomposition",
+            "existsUnique_decomposition"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EnrichedLowerCharts.lean",
           "decls": [
             "strictCategory",
@@ -158195,6 +158215,24 @@
             "refineStage",
             "factorTest",
             "exists_smallFamily_of_extensionTests"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderAcyclicUnions.lean",
+          "decls": [
+            "endpointUnion_trivialCofibration",
+            "attachSecondEndpoint_isPushout",
+            "boundaryUnion_trivialCofibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/PresheafCylinderEndpointComparison.lean",
+          "decls": [
+            "endpointAt",
+            "endpointUnionInclusion",
+            "exists_cylinderHomotopy_of_agree_on_trivialCofibration",
+            "compare_endpoint",
+            "boundaryHomotopic_of_agree_on_opposite_endpoint"
           ]
         },
         {
@@ -161707,6 +161745,23 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FinitePathDiagonal.lean",
+          "decls": [
+            "trivial_empty",
+            "eligible_projections",
+            "diagonal_with_right",
+            "selected_diagonal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FinitePathDiagonalTests.lean",
+          "decls": [
+            "families",
+            "disconnected",
+            "relative"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiniteTriangleDiagonal.lean",
           "decls": [
             "trivial_rightProjection",
@@ -162168,6 +162223,28 @@
             "inducedBy_uncurriedComposite",
             "transpose_naturality",
             "transposeLeft_naturality"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconCellRestriction.lean",
+          "decls": [
+            "restrictMatching",
+            "restrictMatching_fst",
+            "restrictMatching_snd",
+            "pushout",
+            "cell",
+            "isofibration",
+            "trivial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconCellRestrictionTests.lean",
+          "decls": [
+            "cell",
+            "labels",
+            "tetrahedron",
+            "repeated",
+            "relative"
           ]
         },
         {
@@ -162983,6 +163060,24 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedCounitPaths.lean",
+          "decls": [
+            "section_trace",
+            "prescribed_paths",
+            "selected_prescribed_paths"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedCounitPathsTests.lean",
+          "decls": [
+            "criterion",
+            "obstruction",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedExtensionComparison.lean",
           "decls": [
             "extensionCore",
@@ -163716,6 +163811,28 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SelectedPathTransport.lean",
+          "decls": [
+            "evaluate",
+            "trivial",
+            "comparison",
+            "boundary",
+            "boundary_end",
+            "selected_transport"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/SelectedPathTransportTests.lean",
+          "decls": [
+            "E",
+            "loc",
+            "coherentNerve",
+            "Relative",
+            "relative",
+            "rowZero"
           ]
         },
         {
@@ -176369,6 +176486,13 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/EilenbergZilberDecomposition.lean",
+          "decls": [
+            "discrete_identity",
+            "discreteDegrees"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/EquivalenceCoreIsofibration.lean",
           "decls": [
             "intervalQuasicategory"
@@ -176518,7 +176642,8 @@
             "I",
             "reversed",
             "j",
-            "constant"
+            "constant",
+            "distinctRelativeMaps"
           ]
         },
         {
