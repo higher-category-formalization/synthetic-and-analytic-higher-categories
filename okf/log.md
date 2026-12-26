@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1107](https://github.com/higher-category-formalization/lean-formalizations/pull/1107) at c235404c. [Restriction of coherent adjunctions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4612#issuecomment-8101909601) retains the actual unit and counit edges in arbitrary parameter families. No numbered coverage changed.
+
 - 2026-12-26 - Mounted [Shared #1105](https://github.com/higher-category-formalization/lean-formalizations/pull/1105) at 7cbbb0ce. Cisinski 5.1.7 now gives a fibrant minimal subpresheaf, its actual trivial-cofibration inclusion and a deformation retraction fixed on the subpresheaf. [Track 02](blueprint/02-fibrations-and-straightening.md) records the result.
 
 - 2026-12-26 - Mounted [Shared #1104](https://github.com/higher-category-formalization/lean-formalizations/pull/1104) at d6e12825. [The two computad conditions](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4607#issuecomment-8101676298) now hold for the enriched walking adjunction. No numbered coverage changed.

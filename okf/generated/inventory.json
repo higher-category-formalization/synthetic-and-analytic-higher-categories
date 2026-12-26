@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1280,
-      "lean_decl_count": 14481,
+      "lean_file_count": 1282,
+      "lean_decl_count": 14509,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165239,6 +165239,44 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionRestriction.lean",
+          "decls": [
+            "Boundary",
+            "id_map",
+            "loop_map",
+            "map",
+            "map_comp",
+            "high",
+            "low",
+            "cut_coface",
+            "generators",
+            "boundary",
+            "boundary_post",
+            "fixedBoundary",
+            "fixedBoundary_restrict",
+            "familyBoundary",
+            "familyBoundary_natural",
+            "onLoop",
+            "onLoop_apply",
+            "fixed_unit",
+            "fixed_counit",
+            "familyBoundary_unit",
+            "familyBoundary_counit"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAdjunctionRestrictionTests.lean",
+          "decls": [
+            "identity",
+            "words",
+            "labels",
+            "collapse",
+            "constant",
+            "coincident",
+            "change_parameter"
           ]
         },
         {
