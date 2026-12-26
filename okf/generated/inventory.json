@@ -157040,8 +157040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1187,
-      "lean_decl_count": 13715,
+      "lean_file_count": 1191,
+      "lean_decl_count": 13725,
       "rzk_files": [],
       "lean_files": [
         {
@@ -166816,6 +166816,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjectCriteria.lean",
+          "decls": [
+            "finalObjectCriteria_tfae"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/FinalObjects.lean",
           "decls": [
             "AnalyticMilestone",
@@ -170578,6 +170584,14 @@
             "limitConeApexRestrictionAtVertex",
             "rlp_limitConeApexRestrictionAtVertex",
             "exists_limitConeRepresentableComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RepresentableYonedaFibrantReplacement.lean",
+          "decls": [
+            "fatJoinCylinderComparison_point_eq_suffix",
+            "pointOvercategoryIdentity_isContravariantFibrantReplacement",
+            "hasSimplicialHomotopyInverse_representableRightMapToCylinderFiber"
           ]
         },
         {
@@ -175379,6 +175393,14 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/FinalObjectCriteria.lean",
+          "decls": [
+            "I",
+            "initialVertex",
+            "finalVertex"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Regression/FunctionSpaceEquivalenceCore.lean",
           "decls": [
             "P",
@@ -175488,6 +175510,14 @@
             "fst_liftedEdge",
             "snd_liftedEdge",
             "comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/RepresentableYonedaFibrantReplacement.lean",
+          "decls": [
+            "WalkingArrow",
+            "source",
+            "target"
           ]
         },
         {
