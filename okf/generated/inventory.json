@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 930,
-      "lean_decl_count": 9945,
+      "lean_file_count": 934,
+      "lean_decl_count": 10033,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155138,6 +155138,54 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTetrahedra.lean",
+          "decls": [
+            "side_eq",
+            "edge01",
+            "edge13",
+            "edge03",
+            "prescribedSide",
+            "deg",
+            "prodOne",
+            "assocOne",
+            "compOne",
+            "idOne",
+            "prod_id",
+            "id_prod",
+            "pairTriangle",
+            "doubleWhisker",
+            "counitDiagonal",
+            "omegaMiddle",
+            "tauMiddle",
+            "reindex",
+            "omegaBase",
+            "tauBase",
+            "omegaSquare",
+            "tauSquare",
+            "omega",
+            "tau",
+            "diagonal_edge",
+            "first_edge",
+            "faces",
+            "omega_faces",
+            "tau_faces",
+            "tetrahedra",
+            "kan_tetrahedra",
+            "tetrahedra_criterion",
+            "compare_tetrahedra"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTetrahedraTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTriangleSpaces.lean",
           "decls": [
             "leftSpace",
@@ -156314,6 +156362,21 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IdentityAdjunctionTetrahedra.lean",
+          "decls": [
+            "repeatLast",
+            "unit",
+            "counit",
+            "degenerate",
+            "comp",
+            "square",
+            "rightVertex",
+            "leftVertex",
+            "criterion",
+            "diagonal"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/InternalAdjunctionInitialFinal.lean",
           "decls": [
             "powerAction",
@@ -156435,6 +156498,51 @@
             "isPullback_jointAdjunctionRepresentativesMap",
             "jointAdjunctionRepresentativesMap_components",
             "hasSimplicialHomotopyInverse_jointAdjunctionRepresentativesMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointTetrahedronSpaces.lean",
+          "decls": [
+            "intersection",
+            "overlap",
+            "rimInHorn",
+            "rimInHorn_ι",
+            "cover",
+            "inclusion",
+            "glue",
+            "Side",
+            "middle",
+            "extensions",
+            "full",
+            "triangle",
+            "restrict_comp",
+            "missing",
+            "missing_triangle",
+            "missing_vertex",
+            "fibration_missing",
+            "projection",
+            "trivial_projection",
+            "nonempty_extensions",
+            "component_unique",
+            "joint",
+            "kan_extensions",
+            "kan_middle",
+            "kan_joint",
+            "joint_iff",
+            "Side.post",
+            "postSide",
+            "postMiddle",
+            "postSide_full",
+            "postMiddle_triangle",
+            "postSide_missing",
+            "jointMap",
+            "first",
+            "second",
+            "jointMap_first",
+            "jointMap_second",
+            "hasSimplicialHomotopyInverse_jointMap",
+            "lift_iff",
+            "joint_iff_diagrams"
           ]
         },
         {
