@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #964](https://github.com/higher-category-formalization/lean-formalizations/pull/964) at d4c6b621. Identified the normalized δ prism with joint tetrahedron families ([#4418](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4418)).
+
 - 2026-12-26 - Mounted [Shared #962](https://github.com/higher-category-formalization/lean-formalizations/pull/962) at 280c5641. Compared joint tetrahedra on the actual image triangles for qCat → CSS ([#4414](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4414)).
 
 - 2026-12-26 - Mounted [Shared #959](https://github.com/higher-category-formalization/lean-formalizations/pull/959) at 86b343ae. Proved strict-prefix leastness for both horn classes and the J′ presentation (Cisinski 2.1.2, 3.4.1 and 4.1.6) ([#4412](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4412), [Track 02](blueprint/02-fibrations-and-straightening.md)).
