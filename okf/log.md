@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #946](https://github.com/higher-category-formalization/lean-formalizations/pull/946) at 2df8b9c1. Constructed the counit-side homotopy from β and recovered the τ horn at ε ([#4376](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4376)).
+
 - 2026-12-26 - Mounted [Shared #944](https://github.com/higher-category-formalization/lean-formalizations/pull/944) at e19d2a02. Derived all three classes of a supplied slice model from the specifications in Cisinski 4.1.5 ([#4374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4374), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #940](https://github.com/higher-category-formalization/lean-formalizations/pull/940) at b37ae1de. Constructed both simplicial transpose maps at the counit and the right triangle and right-unit paths ([#4366](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4366)).

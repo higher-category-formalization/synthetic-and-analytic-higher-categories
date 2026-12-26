@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 968,
-      "lean_decl_count": 10459,
+      "lean_file_count": 970,
+      "lean_decl_count": 10495,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155164,7 +155164,9 @@
             "tauSquare",
             "omega",
             "tau",
+            "tau_base_edges",
             "diagonal_edge",
+            "doubleWhisker_edge",
             "first_edge",
             "faces",
             "omega_faces",
@@ -155186,15 +155188,59 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTransposeHomotopy.lean",
+          "decls": [
+            "transpose",
+            "transpose_pre",
+            "fill",
+            "Comparison",
+            "comparison",
+            "Pasting",
+            "rim_edges",
+            "paste",
+            "repeat_src",
+            "repeat_tgt",
+            "repeat₀",
+            "repeat₂",
+            "repeat₁",
+            "post",
+            "precomp",
+            "pre_edge",
+            "post_edge",
+            "squarePart",
+            "CounitPasting",
+            "square_edges",
+            "square_end",
+            "counit_pasting",
+            "counit_homotopy",
+            "atVertex",
+            "atVertex_pre",
+            "evaluate_run",
+            "paired",
+            "evaluate_square",
+            "at_counit_tau"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTransposeHomotopyTests.lean",
+          "decls": [
+            "parameters",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTransposePaths.lean",
           "decls": [
             "run",
             "run_naturality",
             "face",
-            "long",
+            "exists_diagonal",
             "Composite",
             "lift_horn",
             "compose",
+            "relative_spine",
             "stationary_spine",
             "fixed",
             "fixed_start",
