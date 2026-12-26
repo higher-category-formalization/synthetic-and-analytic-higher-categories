@@ -157040,8 +157040,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1181,
-      "lean_decl_count": 13650,
+      "lean_file_count": 1187,
+      "lean_decl_count": 13715,
       "rzk_files": [],
       "lean_files": [
         {
@@ -161191,6 +161191,41 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedBetaPaths.lean",
+          "decls": [
+            "insert",
+            "insert_square",
+            "space",
+            "forget",
+            "right",
+            "over_left",
+            "fibration_right",
+            "pair_eq",
+            "exists_inclusion",
+            "inclusion",
+            "square",
+            "inclusion_forget",
+            "iterated",
+            "iterated_inv_inclusion",
+            "diagrams",
+            "toPair",
+            "rightPath",
+            "endpoint",
+            "values",
+            "trivial_trace"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedBetaPathsTests.lean",
+          "decls": [
+            "relative",
+            "roundTrip",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ForgetFaceTrace.lean",
           "decls": [
             "liftedPair",
@@ -161984,6 +162019,36 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OmegaCommonLifting.lean",
+          "decls": [
+            "restriction",
+            "constant",
+            "q_horn",
+            "q_square",
+            "qLift",
+            "qLift_whole",
+            "qLift_projection",
+            "q_pullback",
+            "qLift_diagram",
+            "qLift_missing",
+            "horn_trivial",
+            "domain_kan",
+            "qLift_equivalence",
+            "trivial_omegaFace",
+            "trivial_leftProjection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OmegaCommonLiftingTests.lean",
+          "decls": [
+            "relative",
+            "globalSection",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OplaxCommaChange.lean",
           "decls": [
             "oplaxCospanPastedCell_change",
@@ -162067,6 +162132,36 @@
             "nerveComparison",
             "triangleFamilies",
             "transposeAtLeft",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OppositeFiniteStage.lean",
+          "decls": [
+            "omegaFamily_opposite",
+            "tauFamily_opposite",
+            "swapFactors",
+            "horns",
+            "exchange_base",
+            "exchange_exists",
+            "oppositeIso",
+            "opposite_projection",
+            "opposite_first",
+            "opposite_second",
+            "inverse_first",
+            "inverse_second",
+            "inverse_projection",
+            "opposite_common"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/OppositeFiniteStageTests.lean",
+          "decls": [
+            "E",
+            "diagrams",
+            "coherentNerve",
             "A",
             "i",
             "walkingArrow"
