@@ -157613,8 +157613,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1239,
-      "lean_decl_count": 14058,
+      "lean_file_count": 1247,
+      "lean_decl_count": 14129,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162226,6 +162226,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconBatchRestriction.lean",
+          "decls": [
+            "local_comparison",
+            "product_rlp",
+            "product_categorical",
+            "product_trivial",
+            "stage_categorical",
+            "stage_trivial"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconBatchRestrictionTests.lean",
+          "decls": [
+            "empty",
+            "iso",
+            "relative"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconCellRestriction.lean",
           "decls": [
             "restrictMatching",
@@ -162245,6 +162264,27 @@
             "tetrahedron",
             "repeated",
             "relative"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconTransfiniteRestriction.lean",
+          "decls": [
+            "power_iff",
+            "incl_eq",
+            "choices",
+            "at_limit",
+            "simultaneous",
+            "transfinite",
+            "transfinite_rlp"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/IconTransfiniteRestrictionTests.lean",
+          "decls": [
+            "joyal",
+            "relative",
+            "identity",
+            "two"
           ]
         },
         {
@@ -164581,6 +164621,77 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingIntervalRepresentation.lean",
+          "decls": [
+            "cut",
+            "toMk₁_cut",
+            "lt_cut",
+            "level_le",
+            "monotone_cut",
+            "action",
+            "action_id",
+            "action_comp",
+            "ir",
+            "line_le",
+            "action_injective",
+            "endpoints",
+            "image_iff",
+            "ir_δ",
+            "ir_σ"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingIntervalRepresentationTests.lean",
+          "decls": [
+            "smallest",
+            "insert",
+            "collapse",
+            "composite",
+            "recover",
+            "excludeTop",
+            "excludeBottom"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingPairReduction.lean",
+          "decls": [
+            "Step",
+            "Normal",
+            "Step.length",
+            "terminating",
+            "Normal.tail",
+            "normal_cons_iff",
+            "Step.map",
+            "map_steps",
+            "push",
+            "reduce",
+            "Normal.push_eq",
+            "Normal.push_normal",
+            "Normal.push_push",
+            "normal_reduce",
+            "Normal.reduce_eq",
+            "Step.reduce_eq",
+            "reduce_eq_of_steps",
+            "cons_steps",
+            "steps_reduce",
+            "complete",
+            "unique_normal",
+            "reduce_map_reduce",
+            "substitution"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingPairReductionTests.lean",
+          "decls": [
+            "overlap",
+            "cascade",
+            "repetitions",
+            "interior",
+            "collapse",
+            "arbitrary"
           ]
         },
         {
