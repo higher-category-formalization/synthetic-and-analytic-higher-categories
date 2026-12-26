@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 956,
-      "lean_decl_count": 10310,
+      "lean_file_count": 958,
+      "lean_decl_count": 10339,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157297,6 +157297,45 @@
             "postcomposition_inverse_classes",
             "isRepresentableEquivalence_of_inverse",
             "isRepresentableEquivalence_iff_exists_inverse"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ReverseAdjunctionTrace.lean",
+          "decls": [
+            "exchange",
+            "exchange_first",
+            "exchange_second",
+            "exchange_common",
+            "stationary",
+            "stationary_run",
+            "stationary_end",
+            "reverseInput",
+            "reverseInput_endpoint",
+            "Reverses",
+            "reverse_family",
+            "Reverses.reindex",
+            "Reverses.homotopy",
+            "homotopy_transfer",
+            "Reverses.inverse",
+            "exchange_span",
+            "section_trace",
+            "exchange_paths",
+            "exchange_post",
+            "Reverses.post",
+            "cancel_endpoint",
+            "Reverses.twice",
+            "reverse_trace"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ReverseAdjunctionTraceTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow",
+            "order"
           ]
         },
         {
