@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 949,
-      "lean_decl_count": 10236,
+      "lean_file_count": 951,
+      "lean_decl_count": 10253,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162935,6 +162935,33 @@
           "decls": [
             "kanComplex_pullback_of_leftFibrations",
             "kanComplex_pullback_of_rightFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OneSidedFibrationSimplexPullbackCriterion.lean",
+          "decls": [
+            "hasLiftingProperty_of_simplexPullbacks",
+            "rightFibrations_iff_forall_simplexPullback",
+            "leftFibrations_iff_forall_simplexPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/OneSidedFibrationSimplexPullbackCriterionTests.lean",
+          "decls": [
+            "K",
+            "D",
+            "J",
+            "T",
+            "p",
+            "b",
+            "P",
+            "probe",
+            "p_oneSided",
+            "all_right_tests",
+            "all_left_tests",
+            "bad",
+            "no_split_inner_horn",
+            "no_lift_in_actual_test"
           ]
         },
         {
