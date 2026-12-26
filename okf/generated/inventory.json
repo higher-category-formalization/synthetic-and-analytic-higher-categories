@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1282,
-      "lean_decl_count": 14509,
+      "lean_file_count": 1284,
+      "lean_decl_count": 14518,
       "rzk_files": [],
       "lean_files": [
         {
@@ -158367,6 +158367,18 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberBoundaryLifting.lean",
+          "decls": [
+            "inclusion_id",
+            "inclusion_comp",
+            "PartialLift",
+            "partialLift_carrier_mono",
+            "exists_maximal_partialLift",
+            "maximal_carrier_eq_top",
+            "hasLiftingProperty_subfunctor"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberCellularAttachments.lean",
           "decls": [
             "relativeSkeletonLT",
@@ -158419,6 +158431,12 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalModelRetractions.lean",
+          "decls": [
+            "boundary_lifts_for_retraction"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/EilenbergZilberMinimalModels.lean",
           "decls": [
             "characteristic",
@@ -158432,6 +158450,7 @@
             "isPushout",
             "boundaryFactors_of_minimal_missing_degree",
             "lt_enlarged",
+            "exists_least_missing_nondegenerate",
             "diagram",
             "unionInclusion",
             "unionCocone",
