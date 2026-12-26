@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1287,
-      "lean_decl_count": 14543,
+      "lean_file_count": 1289,
+      "lean_decl_count": 14559,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165607,6 +165607,32 @@
             "singleton",
             "wave",
             "inner_face"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingTriangleComparison.lean",
+          "decls": [
+            "onLabels",
+            "labels",
+            "reindex",
+            "vertex_id",
+            "vertex_comp",
+            "prescribed",
+            "fillerEquiv",
+            "exists_prescribed",
+            "adjunction_iff",
+            "of_functor"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingTriangleComparisonTests.lean",
+          "decls": [
+            "forward",
+            "backward",
+            "prescribed_classes",
+            "A",
+            "i",
+            "coincident"
           ]
         },
         {
