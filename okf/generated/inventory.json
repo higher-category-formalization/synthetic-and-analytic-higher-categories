@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 915,
-      "lean_decl_count": 9673,
+      "lean_file_count": 916,
+      "lean_decl_count": 9690,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163606,6 +163606,25 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationComponentLocalization.lean",
+          "decls": [
+            "component_eq_of_unitPoints_with_same_image",
+            "precomposition_point",
+            "isIso_projection_map_of_rightAnodyne",
+            "isIso_vertexPullback_map_iff",
+            "pointwiseEquivalences_of_comp_right",
+            "isIso_projection_map_of_mono_of_pointwiseEquivalences",
+            "isIso_projection_map_of_pointwiseEquivalences",
+            "pullbackComponents_map_projection",
+            "pointwiseEquivalences_of_isIso_projection_map",
+            "pointwiseEquivalences_iff_isIso_projection_map",
+            "pointwise_of_rightAnodyne",
+            "map_eq_of_homotopicOver",
+            "quotientUniversalProperty",
+            "projection_isLocalization"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationComponentQuotient.lean",
           "decls": [
             "projection",
@@ -163826,6 +163845,9 @@
             "cofaces_unequal",
             "pointAtInitial",
             "noPointAtTerminal",
+            "sourceRF",
+            "targetRF",
+            "inclusionRF",
             "reverseTransport_not_iso",
             "localizedTerminalInclusion_not_iso"
           ]
