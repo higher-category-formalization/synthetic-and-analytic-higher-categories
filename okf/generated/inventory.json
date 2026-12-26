@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 917,
-      "lean_decl_count": 9723,
+      "lean_file_count": 919,
+      "lean_decl_count": 9754,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165409,6 +165409,47 @@
             "smoothMaps_terminal_from",
             "smoothMaps_prod_snd",
             "smoothMaps_prod_fst"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothRightFibrationAdjunction.lean",
+          "decls": [
+            "depProd_homotopicOver",
+            "depProdOrdinary",
+            "pullbackOrdinaryAdjunction",
+            "map_depProd_congr",
+            "depProdMap",
+            "depProdMap_comp",
+            "depProdComponents",
+            "depProdComponents_map_projection",
+            "depProd_map_pointwise",
+            "pullbackProjectionIso",
+            "depProdProjectionIso",
+            "pullbackComponentsAdjunction",
+            "pullbackComponentsAdjunction_unit",
+            "pullbackComponentsAdjunction_counit",
+            "pullbackComponentsAdjunction_homEquiv",
+            "pullbackComponents_isLeftAdjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/SmoothRightFibrationAdjunctionTests.lean",
+          "decls": [
+            "S",
+            "X",
+            "Z",
+            "p",
+            "q",
+            "hq",
+            "A",
+            "B",
+            "T",
+            "s",
+            "toggle",
+            "toggled",
+            "distinct",
+            "hp",
+            "transpose"
           ]
         },
         {
