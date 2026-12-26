@@ -156771,10 +156771,17 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1161,
-      "lean_decl_count": 13454,
+      "lean_file_count": 1173,
+      "lean_decl_count": 13545,
       "rzk_files": [],
       "lean_files": [
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/AbsoluteSplitPullback.lean",
+          "decls": [
+            "split_square_isPullback",
+            "split_square_absolute"
+          ]
+        },
         {
           "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/BatchInversion.lean",
           "decls": [
@@ -161126,6 +161133,32 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ImageAdjunctionPrisms.lean",
+          "decls": [
+            "matchTau",
+            "transport",
+            "image",
+            "image_middle",
+            "image_gamma",
+            "image_last",
+            "image_diagrams",
+            "inclusion_image",
+            "image_equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ImageAdjunctionPrismsTests.lean",
+          "decls": [
+            "E",
+            "coherentNerve",
+            "naturality",
+            "diagrams",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ImageAdjunctionTetrahedra.lean",
           "decls": [
             "imageRight",
@@ -161515,6 +161548,35 @@
             "adjunction_counit",
             "exists_adjunction_with_unit_iff",
             "nonempty_adjunction_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MovingJointLifts.lean",
+          "decls": [
+            "Lifts",
+            "extend",
+            "boundary_square",
+            "res_horn",
+            "res_face",
+            "last",
+            "over",
+            "lifting",
+            "fibration_compare",
+            "rlp_compare",
+            "fibration_image",
+            "rlp_image"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MovingJointLiftsTests.lean",
+          "decls": [
+            "localIso",
+            "rowZero",
+            "relative",
+            "prescribed",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
@@ -162375,6 +162437,28 @@
           "decls": [
             "exists_inverse_of_isPullback",
             "isRepresentableEquivalence_of_isPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RowZeroAdjunctionCells.lean",
+          "decls": [
+            "localIso",
+            "triangles",
+            "joint",
+            "onto",
+            "lift_triangles",
+            "section_over_triangles"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/RowZeroAdjunctionCellsTests.lean",
+          "decls": [
+            "paired",
+            "relative",
+            "section_right_inverse",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
@@ -164288,6 +164372,17 @@
             "point",
             "kan",
             "recover"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContravariantSectionCriterion.lean",
+          "decls": [
+            "pointSectionSpaceIso_naturality",
+            "vertexFiberHomotopyInverse_of_pointSection",
+            "trivialFibration_section_map_iso",
+            "sectionSpaceHomotopyInverse_of_weakEquivalence",
+            "weakEquivalence_iff_sectionSpaceHomotopyInverse",
+            "weakEquivalence_iff_sectionSpaceWeakHomotopyEquivalences"
           ]
         },
         {
@@ -166669,6 +166764,35 @@
             "skeletonInclusion",
             "comparison_skeleton",
             "categoricalEquivalences_pointFatJoinComparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/GridChainNerveCover.lean",
+          "decls": [
+            "GridMaximalChain",
+            "gridChainInclusion",
+            "gridChainInclusion_injective",
+            "gridChainNerveMap",
+            "mono_gridChainNerveMap",
+            "gridChainNerveMap_objEquiv_apply",
+            "iSup_range_gridChainNerveMap_eq_top"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/GridChainNerveCoverTests.lean",
+          "decls": [
+            "Grid",
+            "lower",
+            "upper",
+            "lowerStrict",
+            "upperStrict",
+            "lowerP",
+            "upperP",
+            "lowerMid",
+            "upperMid",
+            "lowV",
+            "upV",
+            "lowerMid_not_upperChain"
           ]
         },
         {
@@ -174722,6 +174846,33 @@
             "zeroEdgeFactorization",
             "rightMappingSpaceZeroVertex",
             "rightMappingSpaceVertexEquiv_zeroVertex"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/AbsoluteSplitPullback.lean",
+          "decls": [
+            "i",
+            "j",
+            "l",
+            "k",
+            "r",
+            "q",
+            "p",
+            "tagged",
+            "mappedPB",
+            "moved",
+            "probeB",
+            "probeX",
+            "probeComm",
+            "actual_lift_eq"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Regression/ContravariantSectionCriterion.lean",
+          "decls": [
+            "projection",
+            "cylinderRF",
+            "projectionToBase"
           ]
         },
         {
