@@ -16,3 +16,6 @@
 [submodule "external/directed-type-theory"]
 	path = external/directed-type-theory
 	url = https://github.com/higher-category-formalization/directed-type-theory.git
+[submodule "external/higher-algebra"]
+	path = external/higher-algebra
+	url = https://github.com/higher-category-formalization/higher-algebra.git
