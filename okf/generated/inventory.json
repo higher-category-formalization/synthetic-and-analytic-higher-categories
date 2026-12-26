@@ -156771,8 +156771,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1175,
-      "lean_decl_count": 13584,
+      "lean_file_count": 1179,
+      "lean_decl_count": 13641,
       "rzk_files": [],
       "lean_files": [
         {
@@ -160797,6 +160797,43 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiniteCommonPullback.lean",
+          "decls": [
+            "forgetParameter",
+            "forget_square",
+            "commonMap",
+            "commonMap_triangle",
+            "fibration_commonMap",
+            "omegaSide",
+            "omegaSpace",
+            "omegaFace",
+            "fibration_omegaFace",
+            "tauSide",
+            "tauSpace",
+            "tauFace",
+            "fibration_tauFace",
+            "conditions",
+            "toOmega",
+            "toTau",
+            "toOmega_diagram",
+            "toTau_diagram",
+            "toOmega_parameter",
+            "toTau_parameter",
+            "commonPullback"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FiniteCommonPullbackTests.lean",
+          "decls": [
+            "E",
+            "reassemble",
+            "coherentNerve",
+            "A",
+            "i",
+            "walkingArrow"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FirstDeltaCell.lean",
           "decls": [
             "corner",
@@ -162886,6 +162923,46 @@
             "sliceProjection",
             "sliceRight",
             "exists_strictSliceAdjunction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeCommonFace.lean",
+          "decls": [
+            "edges",
+            "square_edges",
+            "lower",
+            "overlap",
+            "exists_horn",
+            "hornFamily",
+            "faces",
+            "fixed_rim",
+            "Boundary",
+            "boundary_iff",
+            "space",
+            "projection",
+            "full",
+            "family",
+            "family_natural",
+            "family_boundary",
+            "familyEquiv",
+            "familyEquiv_val",
+            "trivial_projection",
+            "family_rim",
+            "missing",
+            "missing_family",
+            "fill31",
+            "middle_edges",
+            "trivial_missing"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/TransposeCommonFaceTests.lean",
+          "decls": [
+            "arbitrary",
+            "relative",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
