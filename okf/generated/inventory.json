@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 919,
-      "lean_decl_count": 9754,
+      "lean_file_count": 920,
+      "lean_decl_count": 9781,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156374,6 +156374,32 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/JointAdjunctionRepresentatives.lean",
+          "decls": [
+            "kanPair",
+            "inversePair",
+            "jointAdjunctionComponent",
+            "jointAdjunctionRepresentatives",
+            "factors_jointAdjunctionRepresentatives_iff",
+            "jointAdjunctionRepresentatives_fibration",
+            "eligibleProductKan",
+            "jointAdjunctionRepresentatives_kanComplex",
+            "projections_bijective",
+            "jointWitness",
+            "realizePair",
+            "jointAdjunctionRepresentatives_eq_top_iff",
+            "jointAdjunctionComponentsEquiv",
+            "jointAdjunctionComponentsEquiv_unit",
+            "jointAdjunctionComponentsEquiv_counit",
+            "jointAdjunctionComponent_iff",
+            "jointAdjunctionRepresentativesMap",
+            "jointAdjunctionRepresentativesMap_ι",
+            "isPullback_jointAdjunctionRepresentativesMap",
+            "jointAdjunctionRepresentativesMap_components",
+            "hasSimplicialHomotopyInverse_jointAdjunctionRepresentativesMap"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/LeftLiftingCommaCriterion.lean",
           "decls": [
             "square_of_arrow_mk_eq",
@@ -156572,10 +156598,16 @@
             "nerveEligibility",
             "nerveRecovery",
             "sameLabel",
+            "nerveArrow",
+            "jointMap",
+            "nerveJointComparison",
+            "nerveJointComponents",
+            "nerveJointIdentity",
             "C",
             "xor_swap",
             "twisted",
-            "separateButIncompatible"
+            "separateButIncompatible",
+            "mixingFails"
           ]
         },
         {
