@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 960,
-      "lean_decl_count": 10353,
+      "lean_file_count": 962,
+      "lean_decl_count": 10378,
       "rzk_files": [],
       "lean_files": [
         {
@@ -167340,6 +167340,41 @@
             "v",
             "p",
             "projection_iso"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TransposePathTransport.lean",
+          "decls": [
+            "cancel",
+            "sectionPoint",
+            "sectionPoint_eval",
+            "eval_paths",
+            "family",
+            "family_endpoints",
+            "point",
+            "point_zero",
+            "point_one",
+            "endpoints",
+            "overUnit",
+            "value",
+            "value_eq_iff",
+            "transport"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/TransposePathTransportTests.lean",
+          "decls": [
+            "J",
+            "r",
+            "α",
+            "a",
+            "b",
+            "ℓ",
+            "H",
+            "initial",
+            "order",
+            "distinct",
+            "moving"
           ]
         },
         {
