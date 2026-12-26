@@ -10,7 +10,7 @@ tags:
   - complete-segal-spaces
   - infinity-cosmos
   - shott
-updated: "2026-12-16"
+updated: "2026-12-26"
 rzk_refs:
   - external/rzk-shott/src/simplicial-hott/05-segal-types.rzk.md::hom
   - external/rzk-shott/src/simplicial-hott/07-discrete.rzk.md::is-discrete
@@ -712,6 +712,8 @@ For any ∞-cosmos, [Lean #718](https://github.com/higher-category-formalization
 For a quasicategory the actual simultaneous endpoint evaluation is an isofibration. Under a categorical equivalence the induced map of strict fixed-endpoint cylinder mapping fibers admits a simplicial homotopy inverse over any ordered pair and its image. The projection from the walking isomorphism gives a comparison with coincident image endpoints. This is **Source-faithful** for the ambient fixed-endpoint comparison in DTT IV.8. [Endpoint isofibration](https://github.com/higher-category-formalization/lean-formalizations/blob/7aa8e2784d919947ce9acf3e4c7135e02303dc6b/LeanFormalizations/Quasicategories/CylinderEndpointInnerFibration.lean#L168) · [Lean #720](https://github.com/higher-category-formalization/lean-formalizations/pull/720)
 
 Fixed-endpoint postcomposition restricts to the full subcomplexes determined by parallel morphism-class predicates that it preserves. If it also reflects the predicates, the inclusion square is a pullback and a categorical equivalence induces a simplicial homotopy equivalence on the selected fibers. This is **Source-faithful** for the generic component restriction in DTT IV.8. [Lean #721](https://github.com/higher-category-formalization/lean-formalizations/pull/721) · [Independent review](https://github.com/higher-category-formalization/lean-formalizations/pull/721#issuecomment-7766915768)
+
+For fixed arrows in opposite directions, [Shared #905](https://github.com/higher-category-formalization/lean-formalizations/pull/905) compares the spaces of representatives that can occur as a unit or as a counit of some adjunction. A simplicially enriched functor inducing categorical equivalences on the four hom-quasicategories gives a simplicial homotopy equivalence on each space. This holds even for empty spaces. Under the coherent nerve from quasicategories to complete Segal spaces, the walking-arrow projection and its initial section still have a counit candidate and no eligible counit. Comparing simultaneous coherent choices remains open. [Mounted declarations](https://github.com/higher-category-formalization/lean-formalizations/blob/1dc76dd6c453237f5e974de9aa86f648c1973ada/LeanFormalizations/InfinityCosmos/EligibleAdjunctionComparison.lean#L108-L253) · [Independent review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4268#issuecomment-8082511157)
 
 ### Pullbacks and comma objects (BR-5a)
 
