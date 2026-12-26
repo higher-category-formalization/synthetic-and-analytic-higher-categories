@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 966,
-      "lean_decl_count": 10432,
+      "lean_file_count": 968,
+      "lean_decl_count": 10459,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164713,6 +164713,43 @@
             "terminal_inverted",
             "initial_not_inverted",
             "collapse_inverted"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSliceModel.lean",
+          "decls": [
+            "weakEquivalence_of_lifts_fibrantTargets",
+            "IsContravariantModel",
+            "rightAnodyne_le",
+            "trivialFibration_iff",
+            "weakEquivalence_iff_isRightCofinal",
+            "weakEquivalence_iff_isIso",
+            "isLocalization",
+            "weakEquivalence_iff_pointwise",
+            "classes",
+            "isRightCofinal_iff_forall_weakEquivalence",
+            "forall_weakEquivalence_iff_of_rightFibration"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSliceModelTests.lean",
+          "decls": [
+            "E",
+            "iso_left",
+            "iso",
+            "empty_model",
+            "empty_localization",
+            "P",
+            "I",
+            "first",
+            "last",
+            "collapse",
+            "endpoints",
+            "collapse_test",
+            "mono_test",
+            "factorization_test",
+            "least_test",
+            "mate_test"
           ]
         },
         {

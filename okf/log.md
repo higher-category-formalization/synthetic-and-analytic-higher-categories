@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #944](https://github.com/higher-category-formalization/lean-formalizations/pull/944) at e19d2a02. Derived all three classes of a supplied slice model from the specifications in Cisinski 4.1.5 ([#4374](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4374), [Track 02](blueprint/02-fibrations-and-straightening.md)).
+
 - 2026-12-26 - Mounted [Shared #940](https://github.com/higher-category-formalization/lean-formalizations/pull/940) at b37ae1de. Constructed both simplicial transpose maps at the counit and the right triangle and right-unit paths ([#4366](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4366)).
 
 - 2026-12-26 - Mounted [Shared #938](https://github.com/higher-category-formalization/lean-formalizations/pull/938) at 05fd13a6. Proved Cisinski 4.1.10 and detected finality over a single right fibration in the component localization ([#4364](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4364), [Track 02](blueprint/02-fibrations-and-straightening.md)).
