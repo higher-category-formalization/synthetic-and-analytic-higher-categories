@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 989,
-      "lean_decl_count": 10751,
+      "lean_file_count": 992,
+      "lean_decl_count": 10774,
       "rzk_files": [],
       "lean_files": [
         {
@@ -153604,6 +153604,19 @@
             "changeCells",
             "cardinal_of_le",
             "retract_literal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/CategoryTheory/StrictPrefixSaturation.lean",
+          "decls": [
+            "CoproductSwitch.prior_iff",
+            "StrictPrefixSaturated",
+            "id_mem",
+            "continuous",
+            "coherent",
+            "natural",
+            "llp_of_isColimit",
+            "llp"
           ]
         },
         {
@@ -164527,6 +164540,31 @@
             "horn",
             "directed",
             "sameClosure"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneSaturation.lean",
+          "decls": [
+            "least_of_cells",
+            "leftAnodyne_isLeast",
+            "rightAnodyne_isLeast",
+            "hornFibrations_eq_rlp",
+            "saturated",
+            "least_saturated",
+            "interval_eq_saturated"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneSaturationTests.lean",
+          "decls": [
+            "horns",
+            "left",
+            "excluded",
+            "jump",
+            "zeroPrefix",
+            "zeroColimit",
+            "jump_not_continuous",
+            "jump_lifts"
           ]
         },
         {
