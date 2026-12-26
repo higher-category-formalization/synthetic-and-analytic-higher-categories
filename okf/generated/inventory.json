@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 936,
-      "lean_decl_count": 10056,
+      "lean_file_count": 939,
+      "lean_decl_count": 10102,
       "rzk_files": [],
       "lean_files": [
         {
@@ -155183,6 +155183,40 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTrianglePaths.lean",
+          "decls": [
+            "paths",
+            "connecting",
+            "endpoint",
+            "trace",
+            "contractible",
+            "path_span",
+            "postConnecting",
+            "postConnecting_endpoint",
+            "postConnecting_trace",
+            "postConnecting_inverse",
+            "postPaths_inverse",
+            "tetrahedra_paths",
+            "triangle_paths"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/AdjunctionTrianglePathsTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow",
+            "N",
+            "M",
+            "vertex",
+            "p",
+            "q",
+            "emptySpan"
           ]
         },
         {
@@ -158697,6 +158731,33 @@
             "coneFiberRestrictTo_fst",
             "coneFiberRestrictTo_snd",
             "isPullback_coneFiberRestrictTo_of_isPushout"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/ContractibleLegPaths.lean",
+          "decls": [
+            "pt",
+            "sq",
+            "push",
+            "push_inclusion",
+            "push_target",
+            "rlp_push",
+            "lifts",
+            "lifted",
+            "toJoint",
+            "toJoint_fst",
+            "toJoint_snd",
+            "forgetLift",
+            "toPath",
+            "toPath_val",
+            "rlp_toPath",
+            "inverse_toPath",
+            "kan_lifts",
+            "inverse_toJoint",
+            "map",
+            "map_lifted",
+            "map_toJoint",
+            "map_toPath"
           ]
         },
         {
