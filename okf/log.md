@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1103](https://github.com/higher-category-formalization/lean-formalizations/pull/1103) at 18c43c57. [Five reviewed results](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4604#issuecomment-8101403537) compute cuts, degeneracies, vertices and subinterval restrictions of walking arrows and characterize gluing of normal words. No numbered coverage changed.
+
 - 2026-12-26 - Mounted [Shared #1094](https://github.com/higher-category-formalization/lean-formalizations/pull/1094) at f26fd1b6. [The walking adjunction](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4589#issuecomment-8100473003) is now a small simplicial category with explicit unit and counit face checks. No numbered coverage changed.
 
 - 2026-12-26 - Mounted [Book #2238](https://github.com/higher-category-formalization/higher-topos-theory/pull/2238) at 4d9f02a3. The standard simplicial group cover and Kan weak-equivalence criterion supply inputs to the Wall and hypercover comparisons. The converse and the positive based group identifications remain open ([#4199](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4199), [#4070](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4070)).

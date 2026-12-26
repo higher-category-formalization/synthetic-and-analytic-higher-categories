@@ -158034,8 +158034,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1263,
-      "lean_decl_count": 14292,
+      "lean_file_count": 1273,
+      "lean_decl_count": 14399,
       "rzk_files": [],
       "lean_files": [
         {
@@ -165178,6 +165178,59 @@
           ]
         },
         {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAtomicCuts.lean",
+          "decls": [
+            "split_strict",
+            "IsIdentity",
+            "interior",
+            "Atomic",
+            "isIdentity_iff",
+            "tail_eq",
+            "split_at",
+            "interior_comp",
+            "factors_iff",
+            "atomic_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingAtomicCutsTests.lean",
+          "decls": [
+            "singleton",
+            "wave",
+            "atomic_wave",
+            "zigzag",
+            "both_signs",
+            "repeated",
+            "stage_composite"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingDegeneracyImage.lean",
+          "decls": [
+            "cut_sigma",
+            "cut_delta",
+            "word_sigma",
+            "width_sigma",
+            "sign_sigma",
+            "missing_sigma",
+            "recover_sigma",
+            "existsUnique_sigma_iff",
+            "range_sigma_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingDegeneracyImageTests.lean",
+          "decls": [
+            "peak",
+            "gap",
+            "wave",
+            "extremes",
+            "only_first",
+            "full_support",
+            "stage"
+          ]
+        },
+        {
           "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingIntervalRepresentation.lean",
           "decls": [
             "cut",
@@ -165338,6 +165391,110 @@
             "repeated",
             "nonalternating",
             "backwards"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSubintervalRuns.lean",
+          "decls": [
+            "clip",
+            "cut_subinterval",
+            "plateau",
+            "follows",
+            "start_next",
+            "keep_head",
+            "prepend",
+            "runs",
+            "Arrow.word_subinterval",
+            "Arrow.segal_words"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingSubintervalRunsTests.lean",
+          "decls": [
+            "splice",
+            "both_faces",
+            "common_line",
+            "singleton",
+            "wave",
+            "inner_face"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingVertexCrossings.lean",
+          "decls": [
+            "crossings",
+            "bonus",
+            "score",
+            "opposite",
+            "score_step",
+            "score_reduce",
+            "project",
+            "side",
+            "extreme",
+            "count_step",
+            "projected_score",
+            "forced",
+            "zero_score",
+            "same_tail",
+            "width_injective",
+            "width_vertex",
+            "vertex_eq_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingVertexCrossingsTests.lean",
+          "decls": [
+            "sample",
+            "loop",
+            "atLine",
+            "five_vertices",
+            "widths",
+            "descending",
+            "odd",
+            "bundled"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingWordSplice.lean",
+          "decls": [
+            "put",
+            "put_head",
+            "project",
+            "project_head",
+            "project_cons",
+            "project_project",
+            "left",
+            "right",
+            "trace",
+            "compatible",
+            "normal_cons",
+            "normal_project",
+            "head_left",
+            "head_right",
+            "left_ne",
+            "right_ne",
+            "inl_views",
+            "inr_views",
+            "put_inj",
+            "complementary",
+            "complementary'",
+            "ext",
+            "peel",
+            "glue",
+            "existsUnique_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/WalkingWordSpliceTests.lean",
+          "decls": [
+            "word",
+            "xs",
+            "ys",
+            "views",
+            "unique",
+            "incompatible",
+            "empty_word",
+            "unrestricted_collision"
           ]
         },
         {
