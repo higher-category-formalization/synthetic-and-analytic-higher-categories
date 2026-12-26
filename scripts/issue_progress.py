@@ -5,6 +5,8 @@ import re
 import subprocess
 from datetime import datetime, timedelta, timezone
 
+import claim_bot
+
 HUB = "higher-category-formalization/synthetic-and-analytic-higher-categories"
 URL = f"https://github.com/{HUB}/issues"
 LANES = {"rzk": "A · Rzk", "lean": "B · Lean", "core": "C · Core",
@@ -58,7 +60,8 @@ def member(project, item, children):
     # Phase I handoffs keep their original parentage and claims.
     if project == 1587 and item["number"] in {1560, 1561, 1563}:
         return True
-    if project == 29 and ("track:04-ha" in labels(item) or "HA-W" in title):
+    if project == 29 and ("track:04-ha" in labels(item) or "HA-W" in title
+                          or claim_bot.targets_ha_repo(item)):
         return True
     if project == 30 and "HTT-R" in title:
         return True
@@ -166,7 +169,12 @@ def collect(get=github, now=None):
             milestones.setdefault(tag[1], {}).setdefault(state, []).append(num)
         if not matched:
             unmatched.append(num)
-        if state == "ready" and any(n in PAUSES and (n != 30 or lane == "rzk") for n in matched):
+        # A read-only Lane D audit can be ready under the HA implementation hold.
+        if state == "ready" and any(
+            n in PAUSES and (n != 30 or lane == "rzk")
+            and (n != 29 or lane != "blueprint" or claim_bot.pause_reason(item, tags))
+            for n in matched
+        ):
             paused_ready.append(num)
 
         if lane == "core" and item["comments"]:
@@ -236,9 +244,14 @@ def render(data):
         for state in STATES:
             if group[state]:
                 label = state.replace("-", " ").capitalize()
-                if state == "ready" and n in PAUSES and set(group[state]) <= set(data["paused_ready"]):
-                    label = "Released"
-                details.append(f"- {label} " + ", ".join(map(link, group[state])))
+                numbers = group[state]
+                if state == "ready" and n in PAUSES:
+                    held = [i for i in numbers if i in data["paused_ready"]]
+                    if held:
+                        details.append("- Released " + ", ".join(map(link, held)))
+                        numbers = [i for i in numbers if i not in data["paused_ready"]]
+                if numbers:
+                    details.append(f"- {label} " + ", ".join(map(link, numbers)))
     lines += ["", "<details>", "<summary>Checklists and linked work units by project</summary>",
               *details, "", "[Full snapshot](issue-progress.json)", "", "</details>"]
     lines += ["", "<details>", "<summary>Former Track 05 projects · references only</summary>", "",

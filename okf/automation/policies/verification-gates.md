@@ -8,7 +8,7 @@ tags:
   - verification
   - ci
   - palomar
-updated: "2026-12-14"
+updated: "2026-12-26"
 ---
 
 # Mechanical Verification Gates
@@ -28,9 +28,9 @@ rzk typecheck
 - Formatting matches repository conventions (`.editorconfig` / `.prettierrc.json` if present).
 - Never inject OKF YAML frontmatter into `.rzk.md` files.
 
-## Lane B — Analytic Lean (`lean-formalizations`, `higher-topos-theory`)
+## Lane B — Analytic Lean (`lean-formalizations`, `higher-topos-theory`, `higher-algebra`)
 
-For Book work follow the [Book checks](../../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
+For HTT follow the [Book checks](../../../external/higher-topos-theory/AGENTS.md) on its own lock, including ledger verification and public root import regressions. Verify shared declarations at the Book revision.
 
 For Shared run `lake build` on its own lock.
 
@@ -39,6 +39,31 @@ For Shared run `lake build` on its own lock.
 Follow the selected Book revision. With [generated roots](https://github.com/higher-category-formalization/higher-topos-theory/pull/1894), Workers run `python3 tools/generate_root.py --write` in a clean disposable checkout and leave the generated root out of their commits. Add new root tests under `tests/PublicAPI/<Chapter>/<Module>.lean`, importing only `HigherToposTheory`. Keep the legacy aggregate unchanged. Integration regenerates and commits the combined root before freezing the final verification SHA. Run `python3 tools/generate_root.py --check` on that commit. Older revisions without the generator retain their own root procedure.
 
 For the required Book checks run `lake --wfail build` and `lake env lean tests/AxiomAudit.lean`. Report each result separately. Neither Python CI nor a targeted check replaces these gates. Link the [build result](../workflows/builds.md#from-request-to-result) rather than repeating an equivalent run.
+
+### Higher Algebra
+
+[Track 04 is paused](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). These instructions confer no claims. While paused, keep maintainer checks to infrastructure and disposable synthetic examples. Leave real item records, assignments and the independent Rzk hold untouched.
+
+**Ownership after resumption.** Use the `lane:lean` and `track:04-ha` labels. Put `Part of #29` on its own line and `external/higher-algebra` under Target. Use HA's own [dependency lock](https://github.com/higher-category-formalization/higher-algebra/blob/a2c4e21e629bece6a987652ced3558c172cd9d38/docs/dependencies.md). Check live Issues and open PRs across sessions, including sessions under the same account. Record the session, lease, branch, role, exact writable paths, public names, accepted base, provider revisions and consumers on the Issue. Recheck ownership on handoff. Hold overlapping names even in different files.
+
+| Role | Handoff |
+| --- | --- |
+| `definitions` | Assign a shared subject's `Defs.lean` once. Use [consumer lookup](https://github.com/higher-category-formalization/higher-algebra/blob/a2c4e21e629bece6a987652ced3558c172cd9d38/docs/library.md#trace-consumers) on a verified base. Review its assumptions before dependents use it. |
+| `library` | Own reusable implementation modules by subject. Record their public names and downstream users. |
+| `statement` | Own the numbered HASpec module and item JSON until the independently reviewed statement is in the accepted base. |
+| `proof` | Take over the same JSON's proof fields and the matching HABook module. Coordinate any assigned implementation files with library owners. Reopen changed specifications separately. |
+
+**Worker.** Use separate worktrees and writable build directories. Run `python tools/verify.py --worker --base BASE_SHA` in HA. Keep generated roots out of the patch. For each promised completion append `--require-verified REF`. The integrator handles shared HACheck changes and the four roots. Keep drafts and unproved hypotheses visible.
+
+**Review.** Run the [scope checker](https://github.com/higher-category-formalization/higher-algebra/blob/a2c4e21e629bece6a987652ced3558c172cd9d38/docs/changes.md) from a trusted HA checkout against a clean, isolated checkout of each submitted head before generation. Supply the full accepted parent SHA and role from the Issue. Repeat `--owned` for every assigned path and `--reserved` for each path held by another session. Omit the latter only when none are held.
+
+```sh
+python tools/changes.py --repo CANDIDATE --base BASE_SHA --role ROLE --owned PATH --reserved OTHER_PATH
+```
+
+Check [source and proof evidence](https://github.com/higher-category-formalization/higher-algebra/blob/a2c4e21e629bece6a987652ced3558c172cd9d38/docs/reviews.md) independently. Verify the reviewer and permalink, the version reviewed, changes after evidence was recorded and both judgments on the final head. Compare assumptions, universes and every source clause even for an exact type match. Recheck affected consumers when a provider or lock changes. Never refresh a stale digest without review.
+
+**Integration.** Freeze the ordered inputs and exclusions. On the same-repository `agent/integrator/` branch combine reviewed patches, run `python tools/roots.py --write` once and commit any generated changes. On that final SHA run `python tools/verify.py` with one `--require-verified REF` per completed item. For a statement-only handoff confirm the reviewed state and source evidence separately. Record the tree, lock, required IDs, audits and results. Static CI allows unaggregated worker changes. Only the combined, fully verified candidate goes to main through [serial Integration](../workflows/integration.md).
 
 ### Common Lean checks
 

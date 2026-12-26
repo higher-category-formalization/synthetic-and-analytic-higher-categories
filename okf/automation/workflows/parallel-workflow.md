@@ -26,7 +26,7 @@ At the start of each coordination cycle run `python scripts/contributor_inbox.py
 
 ### Required labels
 
-Use one owning area for a work unit. `lane:rzk` covers Rzk libraries, `lane:lean` covers Shared and HTT, `lane:core` covers core and semantics, and `lane:blueprint` covers scoped drafts and comparisons. Use the [work unit template](../../../.github/ISSUE_TEMPLATE/work-unit.md) and [provider checks](work.md). Mark genuine parent links with `Part of #580` using the actual number. List consumers separately.
+Use one owning area for a work unit. `lane:rzk` covers Rzk libraries, `lane:lean` covers Shared, HTT and [HA after resumption](../policies/verification-gates.md#higher-algebra), `lane:core` covers core and semantics, and `lane:blueprint` covers scoped drafts and comparisons. Use the [work unit template](../../../.github/ISSUE_TEMPLATE/work-unit.md) and [provider checks](work.md). Mark genuine parent links with `Part of #580` using the actual number. List consumers separately.
 - `kind:work-unit` — Independently acceptable outcome (**agent-closable** once gates + adversarial review `PASS` + Hub integration succeed).
 - `kind:debt` — Optional engineering or refactoring work. Track proofs required for a stated result as work units.
 - `kind:policy` — Architecture / repository-boundary / formalization-direction decisions.

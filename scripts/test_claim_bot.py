@@ -73,6 +73,62 @@ class ClaimBotTest(unittest.TestCase):
         ha_audit = make_issue(["kind:work-unit", "lane:blueprint", "track:04-ha", "status:ready"])
         self.assertEqual(bot.decide_action(ha_audit, make_comment("/claim"), [], now=NOW)["action"], "mutate")
 
+    def test_ha_repository_blocks_ready_and_self_filed_claims_without_track_or_parent(self):
+        for title, body in (
+            ("[Lane B / HA] Step", "## Target\nexternal/higher-algebra"),
+            ("[Lane B] Step", "## Target\n./external/higher-algebra/HASpec"),
+            ("[Lane B] Step", "## Target repository\n.\\external\\higher-algebra"),
+            ("[Lane B] Step", "## Target\r\nLane B · `higher-algebra`"),
+            ("[Lane B] Step", "## Target\n[HA](https://github.com/higher-category-formalization/higher-algebra/tree/main)"),
+            ("[Lane B] Step", "- **Repository**: higher-category-formalization/higher-algebra.git"),
+            ("[Lane B] Step", "Target repo: external/Higher-Algebra/HASpec"),
+            ("[Lane B] Step", "## Repository\nhigher-algebra."),
+            ("[Lane B / higher-algebra] Step", ""),
+            ("[Lane B] higher-algebra: Step", ""),
+        ):
+            for labels in ([], ["kind:work-unit", "lane:lean", "status:ready"]):
+                with self.subTest(title=title, body=body, labels=labels):
+                    issue = make_issue(labels, title=title, body=body, author="alice")
+                    result = bot.decide_action(issue, make_comment("/claim", login="alice"), [])
+                    self.assertEqual(result["action"], "reply")
+                    self.assertIn("#29", result["reply"])
+                    self.assertEqual(result["add"], [])
+                    self.assertEqual(result["remove"], [])
+
+    def test_ha_references_do_not_block_other_repos_or_read_only_audits(self):
+        for body in (
+            "## Target\nexternal/higher-topos-theory\n## Consumers\nexternal/higher-algebra",
+            "## Target\nexternal/higher-topos-theory\n### Consumers\nexternal/higher-algebra",
+            "## Target\nexternal/higher-topos-theory\n- Consumers: external/higher-algebra",
+            "## Repository dependencies\nexternal/higher-algebra",
+            "## Target\nexternal/higher-topos-theory\n## Consumers\n- Repo: external/higher-algebra",
+            "## Direct prerequisites\nhttps://github.com/higher-category-formalization/higher-algebra",
+            "## Target\nexternal/higher-algebra-tools",
+            "## Target\nexternal/higher-algebra.tools",
+            "Repo: other-org/higher-algebra",
+        ):
+            with self.subTest(body=body):
+                issue = make_issue([], title="[Lane B / HTT] Support higher-algebra users", body=body, author="alice")
+                self.assertEqual(bot.decide_action(issue, make_comment("/claim", login="alice"), [])["action"], "mutate")
+        audit = make_issue([], title="[Lane D] Audit", body="## Target\nexternal/higher-algebra", author="alice")
+        self.assertEqual(bot.decide_action(audit, make_comment("/claim", login="alice"), [])["action"], "mutate")
+
+    def test_pause_stops_renewal_but_allows_release(self):
+        history = [make_comment("<!-- hcf-claim-bot:claim:alice -->", login="github-actions[bot]", user_type="Bot")]
+        for lane, body, reason in (
+            ("lane:lean", "## Target\nexternal/higher-algebra", "#29"),
+            ("lane:rzk", "", "#30"),
+            ("lane:blueprint", "> **Paused**", "explicitly marked paused"),
+        ):
+            with self.subTest(lane=lane):
+                issue = make_issue(["kind:work-unit", lane, "status:claimed"], body=body)
+                result = bot.decide_action(issue, make_comment("/renew", login="alice"), history, now=NOW)
+                self.assertEqual(result["action"], "reply")
+                self.assertIn(reason, result["reply"])
+                self.assertNotIn("hcf-claim-bot:claim:", result["reply"])
+                release = bot.decide_action(issue, make_comment("/release", login="alice"), history)
+                self.assertEqual(release["action"], "mutate")
+
     def test_release_restricted_to_claimant_or_maintainer(self):
         issue = make_issue(["kind:work-unit", "lane:lean", "status:claimed"])
         history = [make_comment("<!-- hcf-claim-bot:claim:ochachacha -->\nClaimed", login="github-actions[bot]", user_type="Bot")]
