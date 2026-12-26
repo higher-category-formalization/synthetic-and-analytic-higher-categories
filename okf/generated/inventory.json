@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 970,
-      "lean_decl_count": 10495,
+      "lean_file_count": 972,
+      "lean_decl_count": 10523,
       "rzk_files": [],
       "lean_files": [
         {
@@ -162112,6 +162112,44 @@
             "I",
             "walkingArrow_not_kan",
             "projection"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean",
+          "decls": [
+            "extend",
+            "correct",
+            "cof",
+            "we",
+            "compareWE",
+            "modelCategory_eq_of_cofibrations_of_isFibrant",
+            "weakHomotopyEquivalences",
+            "tc",
+            "tf",
+            "model",
+            "model_spec",
+            "unique",
+            "sliceModel",
+            "right_of_kan",
+            "kanBase",
+            "slice_unique",
+            "isIso_sliceComponents_map_iff",
+            "isRightCofinal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModelTests.lean",
+          "decls": [
+            "Pt",
+            "Edge",
+            "first",
+            "last",
+            "collapse",
+            "underlying",
+            "overPoint",
+            "overEdge",
+            "overGroupoid",
+            "candidate"
           ]
         },
         {
