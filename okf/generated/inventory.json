@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 992,
-      "lean_decl_count": 10774,
+      "lean_file_count": 994,
+      "lean_decl_count": 10795,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156698,6 +156698,37 @@
             "leftVertex",
             "criterion",
             "diagonal"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ImageAdjunctionTetrahedra.lean",
+          "decls": [
+            "imageRight",
+            "imageRight_simplex",
+            "imageLeft",
+            "imageLeft_simplex",
+            "mapPair",
+            "omega_image",
+            "tau_image",
+            "alongSides",
+            "image_tetrahedra",
+            "imageTetrahedraMap",
+            "imageTetrahedraMap_diagrams",
+            "hasSimplicialHomotopyInverse_imageTetrahedraMap"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/ImageAdjunctionTetrahedraTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "Endpoints",
+            "endpointsOf",
+            "endpointSpan",
+            "unique",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
