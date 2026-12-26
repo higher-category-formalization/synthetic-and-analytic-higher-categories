@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #971](https://github.com/higher-category-formalization/lean-formalizations/pull/971) at 8392e8ce. Compared the middle δ cell with ω over the space of common faces ([#4433](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4433)).
+
 - 2026-12-26 - Mounted [Shared #968](https://github.com/higher-category-formalization/lean-formalizations/pull/968) at d8a1aaa0. Proved contractibility of the first tetrahedron of δ over the varying γ prism ([#4427](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4427)).
 
 - 2026-12-26 - Mounted [Shared #967](https://github.com/higher-category-formalization/lean-formalizations/pull/967) at 15c4c0a7. Proved the boundary detector and closure under filtered colimits for contravariant equivalences (Cisinski 4.1.5 and 4.1.17 in part) ([#4423](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4423), [Track 02](blueprint/02-fibrations-and-straightening.md)).
