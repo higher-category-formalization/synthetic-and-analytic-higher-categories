@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 946,
-      "lean_decl_count": 10172,
+      "lean_file_count": 949,
+      "lean_decl_count": 10236,
       "rzk_files": [],
       "lean_files": [
         {
@@ -156178,6 +156178,58 @@
             "hasFiberedTerminal_iff",
             "rowZero_hasFiberedTerminal_iff",
             "coherentNerve_hasFiberedTerminal_iff"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedAdjunctionFace.lean",
+          "decls": [
+            "common",
+            "common_first",
+            "fibration_common",
+            "fixed",
+            "forgetFace",
+            "oneSide",
+            "oneIncl",
+            "left",
+            "right",
+            "pair",
+            "join",
+            "fixedIso",
+            "fixedIso_first",
+            "fixedIso_second",
+            "fixed_span",
+            "overCompletion",
+            "forget_span",
+            "endpoint_common",
+            "over_endpoint",
+            "vertex_iff",
+            "oneSide_iff",
+            "fixed_iff",
+            "overCompletion_iff",
+            "common_post",
+            "postFixed",
+            "postOver",
+            "postFixed_incl",
+            "postOver_eval",
+            "postOver_project",
+            "postFixed_diagrams",
+            "post_inverse",
+            "fixed_face",
+            "forget_face"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/FixedAdjunctionFaceTests.lean",
+          "decls": [
+            "E",
+            "nerveComparison",
+            "A",
+            "i",
+            "walkingArrow",
+            "N",
+            "a",
+            "b",
+            "noPath"
           ]
         },
         {
@@ -163153,6 +163205,33 @@
             "partialBase_comp_univIso",
             "partialCell_comp_univIso",
             "partialTransition_isPushout_insert"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/PathsToFiber.lean",
+          "decls": [
+            "fiber",
+            "incl",
+            "obj",
+            "path",
+            "eval",
+            "project",
+            "eval_incl",
+            "square",
+            "project_val",
+            "trivial_project",
+            "inverse_project",
+            "kan",
+            "kan_fiber",
+            "inverse_eval",
+            "change",
+            "change_incl",
+            "transport",
+            "transport_path",
+            "transport_eval",
+            "transport_project",
+            "inverse_change",
+            "inverse_transport"
           ]
         },
         {
