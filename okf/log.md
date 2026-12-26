@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #910](https://github.com/higher-category-formalization/lean-formalizations/pull/910) at cb938d4e. Local equivalences on the two cross homs preserve the spaces of choices of the two adjunction triangles ([#4301](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4301)).
+
 - 2026-12-26 - Mounted [Shared #909](https://github.com/higher-category-formalization/lean-formalizations/pull/909) at c01ecf0c. Right-fibrant replacements of a proper object agree on components after arbitrary restriction ([#4293](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4293), [Track 02](blueprint/02-fibrations-and-straightening.md)).
 
 - 2026-12-26 - Mounted [Shared #908](https://github.com/higher-category-formalization/lean-formalizations/pull/908) at 7b0e8deb. The two triangle equations detect simultaneous fillers on the prescribed unit and counit edges ([#4292](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4292)).
