@@ -15,7 +15,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 | Priority | Evidence | Next steps |
 | --- | --- | --- |
 | **[Synthetic mathematics](../blueprint/synthetic-proof-transfer.md)** | State the construction, hypotheses and scope of each result | Select work by its independent mathematical purpose |
-| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,485 proved · 60 reused / 1,730 · 58 refuted at [`49bf5a7`](https://github.com/higher-category-formalization/higher-topos-theory/blob/49bf5a72cf9a861e911ebcf3d3f349e4d5647875/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
+| **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580)) | Book ledger, 1,485 proved · 60 reused / 1,730 · 58 refuted at [`39b24c7`](https://github.com/higher-category-formalization/higher-topos-theory/blob/39b24c7011d8caf6e3d62f138a174ee68c0b53cc/docs/ledger.csv) | Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](../../external/lean-formalizations) |
 
 ## Paused tracks
 
@@ -45,7 +45,7 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ![HTT ledger coverage over time, with and without reuse](htt.svg)
 
-1,485 proved · 60 reused · 58 refuted · [HTT ledger at `49bf5a7`](https://github.com/higher-category-formalization/higher-topos-theory/blob/49bf5a72cf9a861e911ebcf3d3f349e4d5647875/docs/ledger.csv)
+1,485 proved · 60 reused · 58 refuted · [HTT ledger at `39b24c7`](https://github.com/higher-category-formalization/higher-topos-theory/blob/39b24c7011d8caf6e3d62f138a174ee68c0b53cc/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
@@ -71,11 +71,11 @@ Each numbered item counts once per book. Partial results are excluded. The initi
 
 ![Riehl–Verity source coverage in Lean](rv.svg)
 
-[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/d4fde70a2f05e80be04eddcb905d4fb3a6495766/docs/ledgers/rv.csv) — 72 proved · 54 reused / 1,097 (11.49%)
+[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/7ccf44b8c3a429acb7c7305c4f1db7239ead33a4/docs/ledgers/rv.csv) — 72 proved · 54 reused / 1,097 (11.49%)
 
 ![Cisinski source coverage in Lean](cisinski.svg)
 
-[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/d4fde70a2f05e80be04eddcb905d4fb3a6495766/docs/ledgers/cisinski.csv) — 33 proved · 47 reused / 848 (9.43%)
+[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/7ccf44b8c3a429acb7c7305c4f1db7239ead33a4/docs/ledgers/cisinski.csv) — 34 proved · 47 reused / 848 (9.55%)
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 
