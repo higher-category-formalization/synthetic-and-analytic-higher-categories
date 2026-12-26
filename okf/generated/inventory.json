@@ -156771,8 +156771,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1173,
-      "lean_decl_count": 13545,
+      "lean_file_count": 1175,
+      "lean_decl_count": 13584,
       "rzk_files": [],
       "lean_files": [
         {
@@ -160322,6 +160322,55 @@
             "weightAction_map₂",
             "weightAction_map₂_edge",
             "weightAction_map_diagramRestriction"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CounitPairEquivalence.lean",
+          "decls": [
+            "post",
+            "endpoints",
+            "exists_boundary",
+            "rims",
+            "faces",
+            "res",
+            "allTriangles",
+            "data",
+            "cells",
+            "base",
+            "long",
+            "edges",
+            "lift_cells",
+            "ext",
+            "trivial_base",
+            "fibration_long",
+            "trivial_long",
+            "fixedPair",
+            "prescribed",
+            "seconds",
+            "firstEdge",
+            "diagram",
+            "square",
+            "id_square",
+            "contractible",
+            "prescribed_edges",
+            "pair_square",
+            "endpoint",
+            "toPairs",
+            "first",
+            "next",
+            "diagrams",
+            "fiber_square",
+            "equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/CounitPairEquivalenceTests.lean",
+          "decls": [
+            "arbitrary",
+            "higher",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
