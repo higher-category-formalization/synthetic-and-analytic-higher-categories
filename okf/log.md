@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #1066](https://github.com/higher-category-formalization/lean-formalizations/pull/1066) at 094b1f77 for the explicit graph equivalence on eligible representatives. [#4549](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4549#issuecomment-8097822941) adds no numbered coverage.
+
 - 2026-12-26 - Mounted [Shared #1064](https://github.com/higher-category-formalization/lean-formalizations/pull/1064) at 268ea91e. The two eligible representative spaces receive trivial fibrations from one space of right triangles. Compared independent choices across models. [#4541](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4541#issuecomment-8097429808) and [#4543](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4543#issuecomment-8097556083) add no numbered coverage.
 
 - 2026-12-26 - Mounted [Shared #1060](https://github.com/higher-category-formalization/lean-formalizations/pull/1060) at 85573b38. The single-endpoint and joint unions of an exact presheaf cylinder embed by their actual pushout comparisons (Cisinski 2.4.9). [Track 02](blueprint/02-fibrations-and-straightening.md) records the dependency for 5.1.4.
