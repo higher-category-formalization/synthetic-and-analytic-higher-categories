@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1006,
-      "lean_decl_count": 10967,
+      "lean_file_count": 1008,
+      "lean_decl_count": 11005,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157103,6 +157103,54 @@
             "terminalTwoCell_isIso",
             "mappingSpace_functorSpace_kanComplex",
             "mappingSpace_isDiscrete"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MiddleDeltaCell.lean",
+          "decls": [
+            "corner",
+            "corner_edges",
+            "lower",
+            "overlap",
+            "lower_edges",
+            "overlap_edges",
+            "diagonal",
+            "exists_horn",
+            "hornFamily",
+            "faces",
+            "fixed_rim",
+            "Boundary",
+            "boundary_iff",
+            "space",
+            "projection",
+            "full",
+            "family",
+            "family_natural",
+            "family_boundary",
+            "familyEquiv",
+            "familyEquiv_val",
+            "trivial_projection",
+            "kan_space",
+            "contractible",
+            "family_rim",
+            "vertices",
+            "missing",
+            "missing_family",
+            "same_face",
+            "center_iff",
+            "includeOmega",
+            "include_spec",
+            "include_family",
+            "include_missing",
+            "include_equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/MiddleDeltaCellTests.lean",
+          "decls": [
+            "comparison",
+            "varying",
+            "normalized"
           ]
         },
         {
