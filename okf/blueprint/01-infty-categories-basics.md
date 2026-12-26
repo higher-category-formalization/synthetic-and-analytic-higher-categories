@@ -396,12 +396,7 @@ lean_refs:
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::kanHomotopyEnrichmentMap
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::isIso_toKanHomotopyCategory_map_of_anodyneExtensions
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::map_eq_of_homotopy_of_inverts_anodyneExtensions
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_isLocalization
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::modelCategory_eq_of_cofibrations_of_isFibrant
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::weakHomotopyEquivalences
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::model
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::model_spec
-  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::unique_of_le
+  - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_isLocalization_of_le
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanReplacement.lean::toKanHomotopyCategory_isLocalization
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::modelCategory_eq_of_cofibrations_of_isFibrant
   - external/lean-formalizations/LeanFormalizations/Quasicategories/KanQuillenSliceModel.lean::weakHomotopyEquivalences
