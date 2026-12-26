@@ -11,6 +11,57 @@
       "lean_files": []
     },
     {
+      "name": "higher-algebra",
+      "rzk_file_count": 0,
+      "rzk_decl_count": 0,
+      "lean_file_count": 7,
+      "lean_decl_count": 10,
+      "rzk_files": [],
+      "lean_files": [
+        {
+          "path": "external/higher-algebra/HABook.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HACheck/Smoke.lean",
+          "decls": [
+            "statement",
+            "implementation",
+            "correspondence"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HACheck.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HASpec.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/tools/Audit.lean",
+          "decls": [
+            "roots",
+            "localModule",
+            "allowed"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/tools/Correspondence.lean",
+          "decls": [
+            "Row",
+            "lookup",
+            "checkTarget",
+            "check"
+          ]
+        }
+      ]
+    },
+    {
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,

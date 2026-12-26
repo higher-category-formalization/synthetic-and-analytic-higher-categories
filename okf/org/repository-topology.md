@@ -9,14 +9,14 @@ tags:
   - palomar
   - lake
   - rzk
-updated: "2026-12-17"
+updated: "2026-12-26"
 ---
 
 # Multi-Repository Organization Topology (Option A)
 
 To scale toward **Higher Topos Theory (HTT)** and **Higher Algebra (HA)** with multiple human contributors and autonomous LLM agents, each major layer lives in its own fresh repository under the shared GitHub Organization, and `synthetic-and-analytic-higher-categories` mounts them under `external/`.
 
-## Planned Organization Repositories (`higher-category-formalization`)
+## Organization Repositories (`higher-category-formalization`)
 
 GitHub Organization: `https://github.com/higher-category-formalization`
 
@@ -29,23 +29,21 @@ GitHub Organization: `https://github.com/higher-category-formalization`
 | `lean-formalizations` | `external/lean-formalizations` *(live, Public)* | Analytic $(\infty,1)$-categories in Lean 4 / Mathlib: quasicategories, Complete Segal Spaces, model comparisons | Lean 4 (`v4.35.0`) + Mathlib | **Primary Analytic Palomar repo** (per-milestone `Challenge`/`Solution`) |
 | `rzk-lean-core` | `external/rzk-lean-core` *(live, Public)* | [Synthetic proof compilation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/1090) + universe-stratified `RzkCore` verifier (strictly Mathlib-free) + Path 2 `CCTTWithShapes` direct semantics & bisimplicial soundness bridge | Lean 4 (`v4.35.0`; `RzkCore` Mathlib-free) | **Independent Metatheory Palomar repo** |
 | `higher-topos-theory` *(book repo)* | `external/higher-topos-theory` *(live, Public)* | Full-book formalization of Lurie's *Higher Topos Theory* (IAS April 9, 2017 edition, Ch. 1–7 & App. A, 1,730-item ledger) | Lean 4 (`v4.36.0`) + Mathlib | Book-level formalization repo |
+| [higher-algebra](https://github.com/higher-category-formalization/higher-algebra) | `external/higher-algebra` *(Public)* | Source catalog and Lean verification tools for *Higher Algebra*. [Track 04 remains paused](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29). | Lean 4 (`v4.36.0`) + [pinned HTT](https://github.com/higher-category-formalization/higher-algebra/blob/main/lakefile.toml) | Infrastructure only |
 
 ### Dependency Direction (`Foundational Formalizations → Book Repos`)
 
-Core formalization libraries (`rzk-shott`, `rzk-formalizations`, `lean-formalizations`, `rzk-lean-core`) sit at the bottom; book-scale formalization repositories (`higher-topos-theory`, and future `higher-algebra`, `condensed-math`, etc.) reference and depend on them—never the reverse. Once a new book repo has an initial commit on `main`, mount it under `external/<repo>` and add a hub link in its `README.md`.
+Book repositories can depend on the core formalization libraries. Keep the core libraries independent of the books. Once a new book repo has an initial commit on `main`, mount it under `external/<repo>` and add a Hub link in its `README.md`.
+
+`higher-algebra` pins its own HTT revision in Lake. Updating the Hub’s `external/higher-topos-theory` checkout leaves that dependency unchanged.
 
 ## Why Fresh Independent Org Repositories Beat a Monorepo at HTT/HA Scale
 
 1. **Build & CI isolation**: `rzk-lean-core`'s `RzkCore` compiles in seconds with zero Mathlib; `lean-formalizations` uses Mathlib caches independently; Rzk repos run `rzk typecheck` without touching Lean.
-2. **Clean Palomar submissions**: Palomar snapshots a single public GitHub repo + commit SHA with `Challenge`/`Solution`, `comparator.json`, `formalization.yaml`, and zero custom axioms. Keeping Analytic theorems (`lean-formalizations` / future `lean-htt`, `lean-ha`) separate from Metatheory (`rzk-lean-core`) allows each proved milestone to be registered independently.
-3. **Scalable chapter-level splitting**: When Analytic HTT or HA grows large, splitting out `lean-htt` or `lean-ha` as new Org repos only adds a Lake dependency and one submodule entry in `external/`—the OKF Blueprint structure in `okf/blueprint/` never changes.
+2. **Clean Palomar submissions**. Palomar snapshots a single public GitHub repo + commit SHA with `Challenge`/`Solution`, `comparator.json`, `formalization.yaml`, and zero custom axioms. Keeping the analytic libraries and books separate from metatheory (`rzk-lean-core`) allows each proved milestone to be registered independently.
+3. **Independent book builds**. Each book maintains its own Lake package and CI. The Hub indexes the mounted revisions together.
 4. **Contributor permissions**: Collaborators receive `Write` access to the exact repositories they work on (e.g., Rzk only, Analytic Lean only, Metatheory only, or all) with PR-gated `main` branches.
 
 ## Mounted Submodules Status
 
-All Organization repositories are **Public**. Currently mounted under `external/`:
-- `external/rzk-shott` (`https://github.com/higher-category-formalization/rzk-shott`)
-- `external/rzk-formalizations` (`https://github.com/higher-category-formalization/rzk-formalizations`)
-- `external/lean-formalizations` (`https://github.com/higher-category-formalization/lean-formalizations`)
-- `external/rzk-lean-core` (`https://github.com/higher-category-formalization/rzk-lean-core`)
-- `external/higher-topos-theory` (`https://github.com/higher-category-formalization/higher-topos-theory`)
+See [`.gitmodules`](../../.gitmodules) for the mount paths and public URLs. Run `git submodule status --cached` in the Hub to see the pinned revisions.
