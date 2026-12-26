@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Shared #957](https://github.com/higher-category-formalization/lean-formalizations/pull/957) at 97cde64c. Compared the joint space of tetrahedra to higher paths at both transpose values ([#4409](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4409)).
+
 - 2026-12-26 - Mounted [Shared #874](https://github.com/higher-category-formalization/lean-formalizations/pull/874) at 2de7453f. Derived coproduct closure from pushouts and continuous transfinite composition for the specified shape ([#3259](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/3259), [Track 00](blueprint/00-foundations-and-models.md)).
 
 - 2026-12-26 - Mounted [Shared #955](https://github.com/higher-category-formalization/lean-formalizations/pull/955) at 293c2855. Compared prescribed triangles with paths from a chosen composite and proved the induced higher path comparisons ([#4402](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4402)).
