@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 934,
-      "lean_decl_count": 10033,
+      "lean_file_count": 936,
+      "lean_decl_count": 10056,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164213,6 +164213,39 @@
             "i",
             "a",
             "wrongBoundary"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSliceLocalization.lean",
+          "decls": [
+            "sliceInclusion",
+            "sliceRightAnodyne",
+            "arrows",
+            "fact",
+            "rightReplacement",
+            "rightReplacementUnit",
+            "rightAnodyne_rightReplacementUnit",
+            "sliceComponents",
+            "retract_component",
+            "isIso_projection_comparison",
+            "isIso_sliceComponents_map_of_rightAnodyne",
+            "projectionIsoSliceComponents",
+            "projectionIsoSliceComponents_hom_app",
+            "map_eq_over",
+            "inverts_restriction",
+            "unitIso",
+            "sliceComponents_isLocalization_of_le",
+            "sliceComponents_isLocalization",
+            "iff_pointwise_rightReplacement_map",
+            "sliceComponents_isLocalization_of_pointwise"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationSliceLocalizationTests.lean",
+          "decls": [
+            "terminal_inverted",
+            "initial_not_inverted",
+            "collapse_inverted"
           ]
         },
         {

@@ -71,11 +71,11 @@ Each numbered item counts once per book. Partial results are excluded. The initi
 
 ![Riehl–Verity source coverage in Lean](rv.svg)
 
-[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/ae18239f489fd184d10520bd67fd8d5b6fd11f3e/docs/ledgers/rv.csv) — 72 proved · 53 reused / 1,097 (11.39%)
+[Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/2a63419ee4b8e1950c1134d8e291b033de2aa05d/docs/ledgers/rv.csv) — 72 proved · 53 reused / 1,097 (11.39%)
 
 ![Cisinski source coverage in Lean](cisinski.svg)
 
-[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/ae18239f489fd184d10520bd67fd8d5b6fd11f3e/docs/ledgers/cisinski.csv) — 6 proved · 45 reused / 848 (6.01%)
+[Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/2a63419ee4b8e1950c1134d8e291b033de2aa05d/docs/ledgers/cisinski.csv) — 6 proved · 45 reused / 848 (6.01%)
 
 [Baseline at `05b4a78`](https://github.com/higher-category-formalization/lean-formalizations/tree/05b4a782f43c75a47ae8a27453577f41edb3960a) · [Ledger methodology and initial review](https://github.com/higher-category-formalization/lean-formalizations/pull/807)
 
