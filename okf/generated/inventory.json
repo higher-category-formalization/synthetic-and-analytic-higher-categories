@@ -70,8 +70,8 @@
       "name": "higher-topos-theory",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 8350,
-      "lean_decl_count": 117599,
+      "lean_file_count": 8368,
+      "lean_decl_count": 117936,
       "rzk_files": [],
       "lean_files": [
         {
@@ -192,6 +192,20 @@
             "integers",
             "integerCharacters",
             "pairedIntegerCharacters"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/AbelianSheafCohomology.lean",
+          "decls": [
+            "Disc",
+            "spacesAmbient",
+            "ptObj",
+            "isFinal_ptObj",
+            "components",
+            "discOfType",
+            "discGrp",
+            "discCommGrp",
+            "groupOfDiscrete"
           ]
         },
         {
@@ -3244,6 +3258,45 @@
             "boolToPoint",
             "not_isFullyFaithful_boolDiagonal",
             "emptyToPoint"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/CellLikeShapeGeneral.lean",
+          "decls": [
+            "squareProj",
+            "squareProjectionMorphism",
+            "isToposCellLike_squareProjectionMorphism",
+            "remark_7_3_6_3_squareProjectionMorphism",
+            "isIso_shapeFunctorRTop_squareProjectionMorphism",
+            "hasTrivialShape_unitSquare",
+            "ArrowIndex",
+            "ArrowSpaces",
+            "arrowSourceIso",
+            "arrowPresheavesIso",
+            "isInfinityTopos_arrowSpaces",
+            "arrowTopVertex",
+            "arrowBotVertex",
+            "arrowConst",
+            "arrowEvalTop",
+            "arrowEvalTopMorphism",
+            "hasFullyFaithfulInverseImage_arrowEvalTopMorphism",
+            "isIso_shapeFunctorRTop_arrowEvalTopMorphism",
+            "isIntrinsicShapeEquivalence_arrowEvalTopMorphism",
+            "Two",
+            "not_isRTopShapeEquivalence_powerMorphism_two",
+            "not_hasFullyFaithfulInverseImage_powerMorphism_two",
+            "not_isToposCellLike_powerMorphism_two",
+            "not_isIso_unitClass_powerMorphism_two",
+            "arrowEvalTop_preservesSmallColimits",
+            "arrowEvalTop_isLeftExact",
+            "arrowTopStalkMorphism",
+            "isRTopShapeEquivalence_arrowTopStalkMorphism",
+            "arrowIndexToStdOne",
+            "arrowIndexToStdOne_top",
+            "arrowIndexToStdOne_bot",
+            "not_hasFullyFaithfulInverseImage_arrowTopStalkMorphism",
+            "not_isToposCellLike_arrowTopStalkMorphism",
+            "exists_shapeEquivalence_not_cellLike"
           ]
         },
         {
@@ -21232,6 +21285,35 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/Examples/ProperBaseChangeGeneral.lean",
+          "decls": [
+            "pFin",
+            "qFin",
+            "X'Fin",
+            "q'Fin",
+            "p'Fin",
+            "pFin_proper",
+            "pFin_not_injective",
+            "qFin_not_embedding",
+            "fin_isPullback",
+            "pI",
+            "qI",
+            "q'I",
+            "p'I",
+            "pI_proper",
+            "qI_not_injective",
+            "interval_isPullback",
+            "negP",
+            "negQ",
+            "negQ'",
+            "negP'",
+            "neg_comm",
+            "neg_isPullback",
+            "negP_not_proper",
+            "exists_mem_negP_preimage"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/ProperDiagramModelCategories.lean",
           "decls": [
             "J",
@@ -21677,6 +21759,37 @@
             "not_areHomotopic_swapGeometricMorphism_id",
             "exists_nontrivial_presheafFactorization",
             "exists_pullbackSquare_swap_rTop"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/RTopSubcategory.lean",
+          "decls": [
+            "pairIdx",
+            "pairSpaces",
+            "pairTopos",
+            "emptyObj",
+            "pointObj",
+            "isInfinityTopos_pairTopos",
+            "prodGMFalse",
+            "prodGMTrue",
+            "spacesSQ",
+            "pairToposSQ",
+            "pointToposSQ",
+            "isInfinityTopos_stdSimplex_zero",
+            "emptySSet",
+            "quasicategory_emptySSet",
+            "emptySQ",
+            "not_isFinal_emptyObj",
+            "not_nonempty_edge_from_final_to_empty",
+            "not_geometricMorphism_spaces_to_point",
+            "const_app_zero'",
+            "isLTopMorphism_of_geometricMorphism",
+            "witness_subcategory_pullback_and_vertices",
+            "witness_moving_morphisms_and_presentable_inclusions",
+            "witness_repleteness_and_antiequivalence",
+            "negative_empty_not_in_RTop_or_LTop",
+            "negative_separation_LTop_and_RTop",
+            "negative_const_empty_not_in_RTop_or_LTop"
           ]
         },
         {
@@ -25170,6 +25283,15 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/Examples/SimplicialHomotopyGroupRecognition.lean",
+          "decls": [
+            "E",
+            "f",
+            "v",
+            "surjective_components"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/Examples/SimplicialHomotopyGroups.lean",
           "decls": [
             "BG",
@@ -26647,6 +26769,18 @@
         {
           "path": "external/higher-topos-theory/Examples/StandardSimplexRealization.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/Examples/StandardSimplicialCover.lean",
+          "decls": [
+            "P",
+            "a",
+            "b",
+            "edge",
+            "farFace",
+            "farLabel",
+            "farLabel_eq"
+          ]
         },
         {
           "path": "external/higher-topos-theory/Examples/StraighteningJoinedSimplices.lean",
@@ -104904,6 +105038,22 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/StandardSimplicialCover.lean",
+          "decls": [
+            "liftAt_zero_apply",
+            "standardIsoNerveCodiscrete",
+            "standardIsoNerveCodiscrete_obj",
+            "standardCoverFunctor",
+            "standardCoverFunctor_map",
+            "standardNerveProjection",
+            "standardProjection",
+            "standardIsoNerveCodiscrete_comp_standardNerveProjection",
+            "mulLeft_comp_standardIsoNerveCodiscrete",
+            "standardTerminal_rlp",
+            "standardContractible"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter5/StrictArrowDiagrams.lean",
           "decls": [
             "intervalLift",
@@ -123664,6 +123814,52 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/RTopSubcategory.lean",
+          "decls": [
+            "RTop",
+            "IsRTopMorphism",
+            "isRTopMorphism_id",
+            "IsRTopMorphism.comp",
+            "isRTopMorphism_iff_of_areHomotopic",
+            "isRTopMorphism_of_categoricalEquivalence",
+            "isRTopMorphism_iff_exists_geometricMorphism",
+            "RTopHObj",
+            "IsRTopHomotopyHom",
+            "isRTopHomotopyHom_iff_exists",
+            "isRTopHomotopyHom_id",
+            "IsRTopHomotopyHom.comp",
+            "RTopHInclusion",
+            "RTopHInclusion_obj_injective",
+            "homProp_of_mk₁_eq_rtop",
+            "nerve_unit_obj_vertex_rtop",
+            "nerve_unit_arrow_mk₁_rtop",
+            "RTop_eq_homotopySubcategory",
+            "RTopPullbackIso",
+            "RTopPullbackIso_hom_fst",
+            "LTopPullbackIso",
+            "LTopPullbackIso_hom_fst",
+            "innerFibration_RTop_ι",
+            "quasicategory_RTop",
+            "isVertexEdgeDetermined_RTop",
+            "mem_RTop_vertex_iff",
+            "mem_RTop_edge_iff",
+            "mem_RTop_edgeEquiv_symm_iff",
+            "mem_LTop_edgeEquiv_symm_iff",
+            "categoricalEquivalences_catInfinityOneSimplexFunctor_of_isIso",
+            "mem_RTop_of_isIso_source",
+            "mem_RTop_of_isIso_target",
+            "mem_LTop_of_isIso_source",
+            "mem_LTop_of_isIso_target",
+            "yonedaEquiv_edgeEquiv_symm_catInfinityOneSimplexFunctor",
+            "LTop_le_prL",
+            "RTop_le_prR",
+            "isRTopMorphism_of_eqToHom_right",
+            "isRTopMorphism_of_eqToHom_both",
+            "isLimitDiagram_RTop_of_detection",
+            "canonicalAntiequivalence_LTop_RTop"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter6/RankZeroLocalizationAccessibility.lean",
           "decls": [
             "hasKappaFilteredColimits_of_smallPoset",
@@ -132108,6 +132304,103 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/AbelianSheafCohomology.lean",
+          "decls": [
+            "isHomotopyInverse_of_areHomotopic",
+            "areHomotopic_of_isHomotopyInverse",
+            "nonempty_homotopyCategoryFunctor_iso",
+            "nerveHomEdge",
+            "preservesFiniteProducts_of_iso",
+            "homMk_eq_of_edge_eq",
+            "homotopyCategoryFunctorNerveMapIso",
+            "nerveMap_app_nerveVertex",
+            "counit_obj_nerveVertex",
+            "nerveAdjunction_unit_obj'",
+            "subsingleton_hom_stdSimplex_one",
+            "nerveAdjunction_unit_edge'",
+            "composableArrows_hom_eq_of_eq",
+            "toNerveCompCounitIso",
+            "nonempty_cohomologySetFunctor_iso_of_areHomotopic",
+            "exists_eilenbergMacLaneZeroInverse",
+            "eilenbergMacLaneZeroInverse",
+            "areHomotopic_comp_eilenbergMacLaneZeroInverse",
+            "areHomotopic_eilenbergMacLaneZeroInverse_comp",
+            "isCategoricalEquivalence_eilenbergMacLaneZeroInverse",
+            "areHomotopic_homotopyGroupZero_comp_inverse",
+            "isProductDiagram_eilenbergMacLaneZeroInverse",
+            "preservesFiniteProducts_eilenbergMacLaneZeroTargetFunctor",
+            "nonempty_eilenbergMacLaneZeroTargetFunctor_iso",
+            "exists_eilenbergMacLaneOneInverse",
+            "eilenbergMacLaneOneInverse",
+            "areHomotopic_comp_eilenbergMacLaneOneInverse",
+            "areHomotopic_eilenbergMacLaneOneInverse_comp",
+            "isCategoricalEquivalence_eilenbergMacLaneOneInverse",
+            "areHomotopic_homotopyGroupOne_comp_inverse",
+            "isProductDiagram_eilenbergMacLaneOneInverse",
+            "preservesFiniteProducts_eilenbergMacLaneOneTargetFunctor",
+            "exists_eilenbergMacLaneCommGrpInverse",
+            "eilenbergMacLaneCommGrpInverse",
+            "areHomotopic_comp_eilenbergMacLaneCommGrpInverse",
+            "areHomotopic_eilenbergMacLaneCommGrpInverse_comp",
+            "isCategoricalEquivalence_eilenbergMacLaneCommGrpInverse",
+            "areHomotopic_homotopyGroupCommGrp_comp_inverse",
+            "isProductDiagram_eilenbergMacLaneCommGrpInverse",
+            "preservesFiniteProducts_eilenbergMacLaneCommGrpTargetFunctor",
+            "commGrpToPointed",
+            "commGrpToPointed_comp_forget",
+            "abelianClassifyingMap",
+            "abelianEMObject",
+            "abelianEMTarget",
+            "isEilenbergMacLaneObject_abelianEMObject",
+            "abelianEMTarget_eq_emTarget",
+            "abelianEMTargetFunctor",
+            "nonempty_abelianEMTargetFunctor_zero_iso",
+            "preservesFiniteProducts_abelianEMTargetFunctor",
+            "areHomotopic_abelianClassifyingMap_loop_succ",
+            "abelianCohomologySet",
+            "abelianCohomologySetFunctor",
+            "abelianCohomologySetFunctor_obj",
+            "preservesFiniteProducts_abelianCohomologySetFunctor",
+            "abelianCohomologyCommGroup",
+            "abelianCohomologyAddCommGroup",
+            "abelianCohomologyCommGroup_mul",
+            "abelianCohomologyCommGrpFunctor",
+            "abelianCohomologyCommGrpFunctor_obj_carrier",
+            "abelianCohomologySetEquivHom",
+            "abelianCohomologySetFunctorChangeFinalIso",
+            "abelianCohomologyCommGrpFunctorChangeFinalIso",
+            "nonempty_abelianCohomologySetFunctor_zero_iso",
+            "nonempty_abelianCohomologySetFunctor_iso_of_homotopyInverse_commGrp",
+            "nonempty_abelianCohomologySetFunctor_iso_of_homotopyInverse_one",
+            "pointedSetCohomologyZeroFunctor",
+            "pointedSetCohomologyZeroFunctor_point_eq_basepoint",
+            "nonabelianCohomologyOneFunctor",
+            "nonabelianCohomologyOneFunctor_point_eq_basepoint",
+            "HasAbelianCohomologicalDimensionLE",
+            "hasAbelianCohomologicalDimensionLE_iff",
+            "hasAbelianCohomologicalDimensionLE_iff_eq_one",
+            "hasAbelianCohomologicalDimensionLE_iff_unique",
+            "HasAbelianCohomologicalDimensionLE.mono",
+            "hasAbelianCohomologicalDimensionLE_iff_of_isFinal",
+            "isLoopObject_eilenbergMacLaneLoop",
+            "nonempty_iso_of_isLoopObject",
+            "exists_iso_intertwining_of_grpObj",
+            "exists_abelianEMObject_iso_of_two_le",
+            "nonempty_loop_two_iso_abelianEMObject_one",
+            "nonempty_double_loop_target_iso_zero",
+            "exists_isAbelianEilenbergMacLaneObject_iso",
+            "nonempty_grpObj_target_abelianEMObject_one",
+            "exists_abelianEMTarget_iso_of_isAbelianEilenbergMacLaneObject",
+            "hasAbelianCohomologicalDimensionLE_iff_hasCohomologicalDimensionLE",
+            "preservesFiniteProducts_abelianClassifyingFunctor",
+            "hasAbelianCohomologicalDimensionLE_iff_hasCohomologicalDimLE",
+            "hasAbelianCohomologicalDimensionLE_of_hasHomotopyDimensionLE",
+            "hasAbelianCohomologicalDimensionLE_zero_spaces",
+            "not_hasAbelianCohomologicalDimensionLE_bot_spaces",
+            "hasAbelianCohomologicalDimensionLE_sheavesOfSpace_of_noetherianSpace"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/AdjunctionFullSubcategories.lean",
           "decls": [
             "exists_fullSubcategoryHomotopy",
@@ -133577,6 +133870,42 @@
             "isShapeEquivalence_sheafGeometricMorphism_of_isFullyFaithful",
             "areHomotopic_shape_sheafGlobalSections_of_isFullyFaithful",
             "hasTrivialShape_sheafGlobalSections_iff_of_isFullyFaithful"
+          ]
+        },
+        {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/CellLikeShapeGeneral.lean",
+          "decls": [
+            "isIso_unitClass_iff_hasFullyFaithfulInverseImage",
+            "unitEquivalence_tfae",
+            "isIso_unitClass_of_hasFullyFaithfulInverseImage",
+            "isIso_unitClass_of_isToposCellLike",
+            "isEquivalenceCylinder_unit_of_isToposCellLike",
+            "isIso_unit_component_of_isToposCellLike",
+            "areHomotopic_unit_id_of_isToposCellLike",
+            "isIso_shapeFunctorRTop_map_of_hasFullyFaithfulInverseImage",
+            "isRTopShapeEquivalence_of_isToposCellLike",
+            "isIso_shapeFunctorRTop_map_of_isToposCellLike",
+            "shapeFunctorRTopIsoOfHasFullyFaithfulInverseImage",
+            "shapeFunctorRTopIsoOfHasFullyFaithfulInverseImage_hom",
+            "shapeFunctorRTopIsoOfIsToposCellLike",
+            "shapeFunctorRTopIsoOfIsToposCellLike_hom",
+            "isIntrinsicShapeEquivalence_of_hasFullyFaithfulInverseImage",
+            "isIntrinsicShapeEquivalence_of_isToposCellLike",
+            "intrinsicShapeIsoOfHasFullyFaithfulInverseImage",
+            "intrinsicShapeIsoOfHasFullyFaithfulInverseImage_hom",
+            "intrinsicShapeIsoOfIsToposCellLike",
+            "intrinsicShapeIsoOfIsToposCellLike_hom",
+            "hasTrivialShape_iff_of_hasFullyFaithfulInverseImage",
+            "hasTrivialShape_iff_of_isToposCellLike",
+            "isIso_shapeFunctorRTop_map_edge_of_hasFullyFaithfulInverseImage",
+            "isIso_shapeFunctorRTop_map_edge_of_isToposCellLike",
+            "cellLike_shapeFunctorRTop_map_eq_unit",
+            "hasFullyFaithfulInverseImage_unit_and_shapeEquivalence",
+            "cellLike_unit_and_shapeEquivalence",
+            "cellLikeShapeEquivalence_iff_toposShape",
+            "cellLikeShapeEquivalence_iff_isRTopShapeEquivalence",
+            "cellLikeShapeEquivalence_iff_isIntrinsicShapeEquivalence",
+            "cellLikeHasTrivialShape_iff_toposHasTrivialShape"
           ]
         },
         {
@@ -144238,6 +144567,62 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/ProperBaseChangeGeneral.lean",
+          "decls": [
+            "HorizRectPoset",
+            "horizPt",
+            "horizHom",
+            "horizRectShapeMap",
+            "horizFaceFunctor",
+            "horizFace_shapeMap",
+            "squarePosetSwap",
+            "braiding_squareIsoNerve",
+            "nerveMap_comp_eq",
+            "sqPt",
+            "sqHom",
+            "commSquareDiagram_ext",
+            "rTopSquare_swap",
+            "horizRectObj",
+            "horizEdge",
+            "vertEdge",
+            "horizEdge_comp",
+            "vertEdge_comp",
+            "horiz_vert_comm",
+            "horizRectMap",
+            "horizRectMap_comp",
+            "horizRectFunctor",
+            "rTopHorizRect",
+            "rTopHorizRect_face",
+            "rTopHorizRect_left",
+            "rTopHorizRect_right",
+            "rTopHorizRect_outer",
+            "isPullbackSquare_rTopSquare_of_horiz_cancel",
+            "isPullbackSquare_rTopSquare_of_vert_paste",
+            "rTopSquare_congr",
+            "categoricalEquivalences_of_edge_eq",
+            "isPullbackSquare_rTopSquare_of_isEquivalence_vertical",
+            "isLeftAdjointableToposSquare_rTopSquare_of_isProper",
+            "isLeftAdjointableSquare_of_isLeftAdjointableToposSquare_rTopSquare",
+            "squareCorner11_eq_toposVertex",
+            "t35Space_of_locallyCompact_t2",
+            "isPullback_topCat_data",
+            "subcomplex_eqToIso_hom_ι",
+            "exists_closedSubtopos_equiv_of_isInducing",
+            "exists_closedSubtopos_equiv_of_eq",
+            "isPullbackSquare_sheafDirectImage_rTopSquare_of_t35Space_small",
+            "exists_isPullbackSquare_sheafDirectImage_of_t35Space_small",
+            "exists_isPullbackSquare_sheafDirectImage_small",
+            "isLeftAdjointableSquare_sheafDirectImage_of_t35Space_small",
+            "isLeftAdjointableSquare_sheafDirectImage_of_isPullback_t35Space_small",
+            "isLeftAdjointableSquare_sheafDirectImage_properBaseChange_small",
+            "isLeftAdjointableSquare_sheafDirectImage_of_isPullback_small",
+            "isLeftAdjointableSquare_sheafDirectImage_properBaseChange",
+            "isLeftAdjointableSquare_sheafDirectImage_of_isPullback",
+            "isLeftAdjointableSquare_sheafDirectImage_of_isUniversallyClosed",
+            "isLeftAdjointableSquare_sheafDirectImage_pullbackSubtype"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Chapter7/ProperDirectImage.lean",
           "decls": [
             "preimageCompacts",
@@ -150272,6 +150657,18 @@
           ]
         },
         {
+          "path": "external/higher-topos-theory/HigherToposTheory/Foundations/SimplicialHomotopyGroupRecognition.lean",
+          "decls": [
+            "boundaryZero_target_of_surjective_mapπ₀",
+            "componentClass",
+            "map_fiber_zero_eq_one",
+            "subsingleton_fiber_group",
+            "rlp_terminal_of_subsingleton_groups",
+            "rlp_monomorphisms_of_bijective_homotopyGroups",
+            "simplicialGeometricWeakEquivalences_of_bijective_homotopyGroups"
+          ]
+        },
+        {
           "path": "external/higher-topos-theory/HigherToposTheory/Foundations/SimplicialHomotopyGroups.lean",
           "decls": [
             "SimplicialHomotopyGroup",
@@ -154708,6 +155105,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/StandardSimplicialCover.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter5/StronglyReflectiveInverseImage.lean",
           "decls": []
         },
@@ -155336,6 +155737,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/RTopSubcategory.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter6/RankZeroLocalizationAccessibility.lean",
           "decls": []
         },
@@ -155648,6 +156053,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/AbelianSheafCohomology.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/BandedGerbeCompatibility.lean",
           "decls": []
         },
@@ -155717,6 +156126,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/CellLikePullbackStability.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/CellLikeShapeGeneral.lean",
           "decls": []
         },
         {
@@ -156180,6 +156593,10 @@
           "decls": []
         },
         {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/ProperBaseChangeGeneral.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-topos-theory/tests/PublicAPI/Chapter7/ProperGeometricMorphismComposition.lean",
           "decls": []
         },
@@ -156413,6 +156830,10 @@
         },
         {
           "path": "external/higher-topos-theory/tests/PublicAPI/Foundations/SimplicialEilenbergMacLane.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-topos-theory/tests/PublicAPI/Foundations/SimplicialHomotopyGroupRecognition.lean",
           "decls": []
         },
         {
