@@ -9,6 +9,8 @@ updated: "2026-12-26"
 
 # Change Log
 
+- 2026-12-26 - Mounted [Book #2223](https://github.com/higher-category-formalization/higher-topos-theory/pull/2223) at 39b24c70 and [Shared #1032](https://github.com/higher-category-formalization/lean-formalizations/pull/1032) at 7ccf44b8. The fixed-universe result preserves the counterexample at 5.3.6.10. Orbit evaluation detects invertibility on the finite-action site while 7.2.2.31 stays planned. Shared identifies the relative internal hom in Cisinski 3.5.12 ([#4497](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4497)).
+
 - 2026-12-26 - Mounted [Shared #1030](https://github.com/higher-category-formalization/lean-formalizations/pull/1030) at d4fde70a. Two relative horn fillings compare transpose pairs to common triangles. The two varying adjunction tetrahedra form a [pullback over that triangle](blueprint/00-foundations-and-models.md#common-triangles-and-the-finite-restriction).
 
 - 2026-12-26 - Mounted [Shared #1026](https://github.com/higher-category-formalization/lean-formalizations/pull/1026) at 3913df4a. The counit comparison keeps the chosen representatives. Transport over the underobject remains separate ([#4493](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4493)).
