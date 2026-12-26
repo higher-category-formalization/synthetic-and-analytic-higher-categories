@@ -178,11 +178,14 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 <summary>Recent project activity</summary>
 
 <!-- member-activity:start -->
-*Updated Dec 26, 2026, 10:31 JST*
+*Updated Dec 26, 2026, 11:35 JST*
 
 | Project | Recent work | Contributors |
 | --- | --- | --- |
-| HTT Book / integration | The three Book contributions below are integrated; the subsequent [Hub #4237](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4237) mount added 62 reviewed contributions overall, reaching 1,470/1,730 (85.0%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
+| Hub / documentation and reproducibility | [Blueprint navigation](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4092) and [reproducible citation snapshot](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4106) proposals updated; both remain open. | [Keima](https://github.com/Yonoha) |
+| Shared Lean / right fibrations | [Ordinary localization at strict vertex-fiber equivalences](https://github.com/higher-category-formalization/lean-formalizations/pull/904), with actual projection and pullback comparison, merged and mounted by [Hub #4275](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4275); the two Cisinski ledger rows remain partial. | [Keima](https://github.com/Yonoha) |
+| Directed type theory / enriched adjunction witnesses | [Eligible unit and counit representative spaces under local equivalence](https://github.com/higher-category-formalization/lean-formalizations/pull/905) merged in Shared; the Hub pin at the collection cutoff does not yet include it. Matched pairs and coherent lift spaces remain separate. | [Keima](https://github.com/Yonoha) |
+| HTT Book / integration | The three Book contributions below are integrated in [Hub #4237](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4237); the subsequent [Hub #4274](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/4274) mount adds 81 reviewed contributions overall, reaching 1,521/1,730 (87.9%) strict ledger coverage. | [Keima](https://github.com/Yonoha) |
 | HTT Book / o-minimal topology | [Binary comparison quotient](https://github.com/higher-category-formalization/higher-topos-theory/pull/1546): both specialization branches and countertests, now integrated; scope remains binary and parameter-free. | [Keima](https://github.com/Yonoha) |
 | HTT Book / diagram overcategories | [Fixed-shape target-limit comparison](https://github.com/higher-category-formalization/higher-topos-theory/pull/1521): explicit Under-category limit-creation import, now integrated; strict pullbacks in the stated scope. | [Keima](https://github.com/Yonoha) |
 | HTT Book / projectivity | [Abelian-group simplicial realizations](https://github.com/higher-category-formalization/higher-topos-theory/pull/1482): bundled positive and negative projectivity regression tests, now integrated. | [Keima](https://github.com/Yonoha) |
