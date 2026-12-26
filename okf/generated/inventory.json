@@ -157195,8 +157195,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1221,
-      "lean_decl_count": 13950,
+      "lean_file_count": 1223,
+      "lean_decl_count": 13961,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163790,6 +163790,27 @@
             "i",
             "walkingArrow",
             "relative"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitCounitGraph.lean",
+          "decls": [
+            "round_trip",
+            "section_round_trips",
+            "graph_section",
+            "section_equivalence",
+            "exists_graph_equivalence"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/UnitCounitGraphTests.lean",
+          "decls": [
+            "E",
+            "inverse",
+            "css",
+            "A",
+            "i",
+            "walkingArrow"
           ]
         },
         {
