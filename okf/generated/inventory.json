@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 926,
-      "lean_decl_count": 9890,
+      "lean_file_count": 928,
+      "lean_decl_count": 9912,
       "rzk_files": [],
       "lean_files": [
         {
@@ -163831,6 +163831,38 @@
             "map_eq_of_homotopicOver",
             "quotientUniversalProperty",
             "projection_isLocalization"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationComponentPushforward.lean",
+          "decls": [
+            "restrict_injective",
+            "untranspose_homotopy",
+            "pushforwardTranspose",
+            "transpose_projection",
+            "bijective_pushforwardTranspose",
+            "pushforwardObject",
+            "pushforwardUnit",
+            "rightAnodyne_pushforwardUnit",
+            "pushforwardEquiv",
+            "pushforwardEquiv_naturality",
+            "pushforwardComponents",
+            "pushforwardComponentsAdjunction",
+            "pushforwardComponentsAdjunction_unit",
+            "pushforwardComponentsAdjunction_homEquiv",
+            "pushforwardComponentsAdjunction_homEquiv_symm",
+            "pullbackComponents_isRightAdjoint"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightFibrationComponentPushforwardTests.lean",
+          "decls": [
+            "pointRF",
+            "postcomposition_not_right",
+            "face",
+            "intoIdentity",
+            "overPoint",
+            "endpoint_roundtrip"
           ]
         },
         {
