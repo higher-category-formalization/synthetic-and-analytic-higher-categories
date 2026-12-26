@@ -71,8 +71,8 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 | Book | Proved in Lean | Reused | Covered | Coverage |
 | --- | ---: | ---: | ---: | ---: |
 | [Higher Topos Theory](https://github.com/higher-category-formalization/higher-topos-theory/blob/49bf5a72cf9a861e911ebcf3d3f349e4d5647875/docs/ledger.csv) | 1,485 | 60 | 1,545 / 1,730 | 89.3% |
-| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/50afbe71abeab52b3f98f7c4c1504b3e742be1e8/docs/ledgers/rv.csv) | 72 | 54 | 126 / 1,097 | 11.5% |
-| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/50afbe71abeab52b3f98f7c4c1504b3e742be1e8/docs/ledgers/cisinski.csv) | 33 | 47 | 80 / 848 | 9.4% |
+| [Riehl–Verity](https://github.com/higher-category-formalization/lean-formalizations/blob/3913df4a05266d4898a06168ec5e30f6ea8144f4/docs/ledgers/rv.csv) | 72 | 54 | 126 / 1,097 | 11.5% |
+| [Cisinski](https://github.com/higher-category-formalization/lean-formalizations/blob/3913df4a05266d4898a06168ec5e30f6ea8144f4/docs/ledgers/cisinski.csv) | 33 | 47 | 80 / 848 | 9.4% |
 
 [HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
