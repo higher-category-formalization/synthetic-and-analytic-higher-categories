@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 976,
-      "lean_decl_count": 10580,
+      "lean_file_count": 978,
+      "lean_decl_count": 10620,
       "rzk_files": [],
       "lean_files": [
         {
@@ -164291,6 +164291,56 @@
             "rightAnodyneExtensions_terminalCylinderEndpoint",
             "exists_cylinderLift_of_rightFibrations",
             "exists_boundaryCylinderLift_of_rightFibrations"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneInterval.lean",
+          "decls": [
+            "collapse",
+            "vertex",
+            "ends",
+            "cylinder",
+            "endpoint",
+            "projection",
+            "boundaryMap",
+            "boundary_projection",
+            "mono_ends",
+            "preserves",
+            "cartesian",
+            "pointIso",
+            "endpoint_eq",
+            "collapse_rlp",
+            "contractible",
+            "projection_trivial",
+            "vertex_right",
+            "endpoint_product",
+            "boundary_product",
+            "IsIntervalAnodyne",
+            "positive_horns_le",
+            "small_horns",
+            "intervalAnodyne",
+            "isLeast",
+            "intervalAnodyne_sInf_eq",
+            "box",
+            "generators",
+            "generators_rlp",
+            "presentation",
+            "cells",
+            "CellClosed",
+            "least_cells"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/Quasicategories/RightAnodyneIntervalTests.lean",
+          "decls": [
+            "distinct",
+            "point",
+            "zero",
+            "lifts",
+            "twice",
+            "horn",
+            "directed",
+            "sameClosure"
           ]
         },
         {
