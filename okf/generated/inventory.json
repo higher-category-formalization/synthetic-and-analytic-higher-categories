@@ -153137,8 +153137,8 @@
       "name": "lean-formalizations",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 978,
-      "lean_decl_count": 10620,
+      "lean_file_count": 980,
+      "lean_decl_count": 10663,
       "rzk_files": [],
       "lean_files": [
         {
@@ -157177,6 +157177,59 @@
             "A",
             "i",
             "walkingArrow"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedTrianglePaths.lean",
+          "decls": [
+            "constantVertex",
+            "familyEdge",
+            "transpose_injective",
+            "transpose_surjective",
+            "completeBoundary",
+            "variableRim",
+            "variableRim_faces",
+            "boundary_ext",
+            "variableRim_vertex",
+            "restrict",
+            "total",
+            "diagonal",
+            "triangles",
+            "boundary_square",
+            "fibration_diagonal",
+            "triangle_edges",
+            "triangles_injective",
+            "lift_triangle",
+            "trivial_total",
+            "kan_total",
+            "edgePoint",
+            "edgePoint_eq",
+            "diagonal_square",
+            "fiberIso",
+            "fiberIso_triangle",
+            "fiberIso_inv_triangle",
+            "center",
+            "center_triangle",
+            "center_diagonal",
+            "toDiagonal",
+            "endpointTriangle",
+            "pathOfDiagonals",
+            "liftedPath",
+            "comparison_values",
+            "kan_toDiagonal",
+            "path_comparison",
+            "higher_comparison"
+          ]
+        },
+        {
+          "path": "external/lean-formalizations/LeanFormalizations/InfinityCosmos/PrescribedTrianglePathsTests.lean",
+          "decls": [
+            "specified",
+            "l",
+            "r",
+            "i",
+            "leftTriangle",
+            "parallel"
           ]
         },
         {
