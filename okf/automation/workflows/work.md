@@ -11,9 +11,17 @@ updated: "2026-12-24"
 
 [Launch prompt](../prompts/worker.txt)
 
-A tracker describes a goal. One work Issue owns an independently acceptable outcome, its public declarations, source IDs, consumers and acceptance tests. Keep private helpers, import fixes and regressions together. Give a reusable prerequisite its own Issue when two consumers need it or it needs separate review. Do not create one Issue per file, lemma or CI attempt.
+A tracker describes a goal. One work Issue owns an independently acceptable outcome, its public declarations, source IDs, consumers and acceptance tests. Keep private helpers, import fixes and regressions together. Group reusable prerequisites by independently acceptable outcome. A second consumer or separate review can justify a separate unit. Do not create one Issue per file, lemma or CI attempt.
 
-Keep one Issue open from the statement through verification and mounting. Record each attempt and correction on it. Split a PR only when separate review, repository ownership or rollback requires it. In that case list every head and remaining condition on the same Issue. Closing one PR never completes a larger Issue automatically.
+For separate review, repository ownership or rollback boundaries, list the reason for each split. Keep one Issue open through verification and mounting. Record corrections, all PR heads and remaining conditions there. Closing one PR never completes a larger Issue automatically.
+
+## HTT partial results
+
+Keep helpers, tests and the application for one outcome in one editable draft, including across sessions and retries. Split only for another concrete consumer, a separately acceptable result with its own review or rollback needs, a distinct repository or owner, or to preserve an already reviewed revision. Record the reason, parent heads and acceptance boundary. A file, session or context limit alone never justifies a split. Keep frozen inputs unchanged.
+
+For each partial result, link the original conclusion, first unmet premise, provider PR or declaration, consuming declaration and the contributor who will test it when the provider reaches the consumer's target base. The active consumer claimant follows through within their lease or records an agreed handoff. If nobody has accepted, mark the check unassigned and route it through the existing claim process. Never assign someone by inference. Once available, test under the original hypotheses at the mounted revision and record the SHA and discharged premise or first mismatch. Keep the original claim open until its acceptance conditions hold.
+
+## Selecting and verifying work
 
 1. Check the [eligibility rules](issue-planning.md#htt-book-eligibility) for Book work. Search the ledger, mounted inventory, active Issues, branches, open PRs and current batch by source ID, aliases and statement. Compare hypotheses and conclusion, even across different names.
 2. Record stable provider IDs and required IDs. If two owners offer the same result, pause the overlap, link both and ask the maintainer to select a provider. Preserve existing claims. If X and Y both need P, choose one owner for P and record two edges. Do not implement P twice.

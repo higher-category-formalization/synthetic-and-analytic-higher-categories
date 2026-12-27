@@ -7,4 +7,6 @@
 
 **Search before proving.** Before each nontrivial Lean proof and again before building any new prerequisite, follow the [worker preflight](okf/automation/workflows/work.md#worker-preflight). Record the exact goal and upstream main SHA. Search main, pinned dependencies and open PRs by type and alternate names. Test the closest available declaration on the actual goal in a small Lean file at the target lock. Link the evidence and report reuse, a possible PR overlap or the first concrete gap.
 
+**HTT partial results.** Keep one editable draft per outcome. [Split only](okf/automation/workflows/work.md#htt-partial-results) for a separate consumer, independent review or rollback need, distinct ownership or repository, or to protect a reviewed revision. On the existing Issue name who will apply the prerequisite to which declaration when it lands and record the result.
+
 Never treat a historical snapshot, draft, cached build or open PR as proof of current acceptance.
