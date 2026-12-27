@@ -19,9 +19,9 @@ END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
 class BookCoverageTest(unittest.TestCase):
     def test_refuted_is_separate_from_coverage(self):
         counts = Counter(["proved", "reused", "planned", "refuted"])
-        self.assertEqual(report.chapter_row("A", counts), "| Appendix A | 2/4 (50.0%) | 1 | 1 | 1 |")
+        self.assertEqual(report.chapter_row("A", counts), "| Appendix A | 2/4 (50.0%) | 1 | 1 | 1 | 3 / 4 (75.0%) | 1 |")
         del counts["refuted"]
-        self.assertEqual(report.chapter_row("1", counts), "| Chapter 1 | 2/3 (66.7%) | 1 | 1 | 0 |")
+        self.assertEqual(report.chapter_row("1", counts), "| Chapter 1 | 2/3 (66.7%) | 1 | 1 | 0 | 2 / 3 (66.7%) | 1 |")
 
 
 def unit(n, lane="rzk", name="HTT-R3", tags=(), hours=None):

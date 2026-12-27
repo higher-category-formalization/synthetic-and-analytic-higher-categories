@@ -6,7 +6,7 @@
 - **Target** — <edition, exact locator or versioned rule and pinned counterpart `path::decl`>
 
 - **One outcome and rollback boundary** —
-<!-- For partial HTT work link the Issue with the consumer, follow-up owner and trigger. For a split explain the independent boundary and link its parents. -->
+<!-- For partial work link the Issue with the consumer, follow-up owner and trigger. For a split explain the independent boundary and link its parents. -->
 - **Provides** — stable source IDs and public declarations
 - **Requires** — provider Issues, exact PR heads or mounted revisions
 - **Replaces / overlaps** — previous heads, competing work and resolution

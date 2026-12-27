@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 JST = timezone(timedelta(hours=9))
 
 
-def revision_counts(git, revision, ledger):
+def revision_counts(git, revision, ledger, *, with_refutations=False):
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         raise SystemExit(f"Fetch full submodule history for {ledger} with git fetch --unshallow")
     log = git("log", "--first-parent", "--format=%ct %H", revision, "--", ledger)
@@ -20,7 +20,8 @@ def revision_counts(git, revision, ledger):
         total = sum(counts.values())
         if not total:
             raise SystemExit(f"Empty {ledger} at {sha}")
-        rows.append((instant, counts["proved"], counts["proved"] + counts["reused"], total))
+        point = (instant, counts["proved"], counts["proved"] + counts["reused"], total)
+        rows.append((*point, counts["refuted"]) if with_refutations else point)
     if not rows:
         raise SystemExit(f"No history found for {ledger}")
     return rows
@@ -39,7 +40,10 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
     # Sort for plotting only. The last ledger revision determines the totals.
     latest = rows[-1]
     rows = sorted(rows, key=lambda row: row[0])
-    shares = [(day, proved / total, covered / total) for day, proved, covered, total in rows]
+    show_refuted = len(latest) == 5
+    if show_refuted and ceiling != 1:
+        raise ValueError("Refutations require the full ledger scale")
+    shares = [(r[0], r[1] / r[3], r[2] / r[3]) for r in rows]
     blue, green = "#155bc4", "#08796f"
 
     def x(day):
@@ -74,6 +78,20 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
     svg.append('<path d="M810 116 V336" stroke="#e6ebf1"/>')
     upper = [f"{x(d):.1f},{y(t):.1f}" for d, _, t in shares]
     lower = [f"{x(d):.1f},{y(p):.1f}" for d, p, _ in shares]
+    if show_refuted:
+        # Refutations occupy the top of the same denominator. The gap is unresolved.
+        edge = [f"{x(d):.1f},{y(1 - refuted / total):.1f}"
+                for d, _, _, total, refuted in rows]
+        orange = "#a34410"
+        area = " ".join([f"{x(rows[0][0]):.1f},116", *edge, f"{x(rows[-1][0]):.1f},116"])
+        svg += [
+            '<desc>Coverage rises from zero. Refutations extend down from 100%. '
+            'The gap represents unresolved entries.</desc>',
+            f'<polygon points="{area}" fill="#ffdab7"/>',
+            f'<polyline points="{" ".join(edge)}" stroke="{orange}" stroke-width="2" fill="none"/>',
+            f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
+            f'<text x="205" y="99">Unresolved gap {(latest[3]-latest[2]-latest[4])/latest[3]:.1%}</text>',
+        ]
     band = " ".join(upper + lower[::-1])
     svg.append(f'<polygon points="{band}" fill="#e8f1fd"/>')
     for index, points, label, color, left, dash in [

@@ -161,13 +161,20 @@ def hub_pins():
     return pins
 
 
+def disposition(counts):
+    total = sum(counts.values())
+    assessed = counts["proved"] + counts["reused"] + counts["refuted"]
+    return f"{assessed:,} / {total:,} ({assessed / total:.1%})", total - assessed
+
+
 def chapter_row(key, counts):
     label = f"Chapter {key}" if key.isdigit() else f"Appendix {key}"
+    assessed, remaining = disposition(counts)
     done = counts["proved"] + counts["reused"]
     total = sum(counts.values())
     return (
         f"| {label} | {done}/{total} ({done / total:.1%}) | {counts['proved']} "
-        f"| {counts['reused']} | {counts['refuted']} |"
+        f"| {counts['reused']} | {counts['refuted']} | {assessed} | {remaining} |"
     )
 
 
@@ -209,8 +216,8 @@ def main():
         f"blob/{revision}/{LEDGER}"
     )
     covered = book_total["proved"] + book_total["reused"]
-    history = htt_chart.revision_counts(git_book, revision, LEDGER)
-    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values())):
+    history = htt_chart.revision_counts(git_book, revision, LEDGER, with_refutations=True)
+    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values()), book_total["refuted"]):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
         pins["lean-formalizations"], history)
@@ -219,12 +226,18 @@ def main():
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,} · {book_total['refuted']:,} refuted"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
     page = "okf/generated/progress.md"
+    assessed, remaining = disposition(book_total)
+    assessment = (f"**HTT source statements assessed** — {assessed} · "
+                  f"{book_total['refuted']:,} refuted · {remaining:,} unresolved. "
+                  "Refutations count toward assessment only, never proof coverage.")
     summary = [
         "",
         "| Book | Proved in Lean | Reused | Covered | Coverage |",
         "| --- | ---: | ---: | ---: | ---: |",
-        shared_books.coverage_row("Higher Topos Theory", ledger_url, history[-1]),
+        shared_books.coverage_row("Higher Topos Theory", ledger_url, history[-1][:4]),
         *shared_rows,
+        "",
+        assessment,
         "",
         f"[HTT by chapter]({page}#higher-topos-theory-in-lean) · "
         f"[Riehl–Verity and Cisinski]({page}#riehlverity-and-cisinski-in-lean)",
@@ -264,9 +277,11 @@ def main():
         "",
         "## Higher Topos Theory in Lean",
         "",
-        progress(covered, total),
+        "**Proof coverage** " + progress(covered, total),
         "",
-        "![HTT ledger coverage over time, with and without reuse](htt.svg)",
+        assessment,
+        "",
+        "![HTT proof coverage rises from below and refutations extend down from above](htt.svg)",
         "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · {book_total['refuted']:,} refuted · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",
@@ -274,10 +289,10 @@ def main():
         "<summary>Coverage by chapter and appendix</summary>",
         "",
         "Refuted items have a counterexample to at least one printed claim. "
-        "They remain in the total and contribute zero to coverage.",
+        "A corrected statement or a remaining clause may still need work. Assessment does not close Issues.",
         "",
-        "| Scope | Covered | Proved | Reused | Refuted |",
-        "| --- | ---: | ---: | ---: | ---: |",
+        "| Scope | Covered | Proved | Reused | Refuted | Assessed | Unresolved |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
         *(chapter_row(key, counts) for key, counts in chapters.items()),
     ]
     lines += ["", "</details>", ""]

@@ -42,7 +42,7 @@ Check each Book reference before filing or marking work ready, including every r
 | An existing unit covers the same obligation | Use that unit. For blocked work, verify the named prerequisites before proposing release. Preserve active claims and coordinate any handoff with the owner. |
 | A distinct printed obligation remains with prerequisites met | Apply the usual readiness, ownership and review rules. |
 
-For automated candidate lists, select only `planned` rows for further review. A `refuted` row stays in the coverage denominator. Keep its counterexample, any corrected theorem and unaffected clauses distinct. Identify which evidence is formalized. A typo or a gap in the printed proof alone cannot justify `refuted`.
+For automated candidate lists, select only `planned` rows for further review. A `refuted` row counts once toward assessment of the printed statements, alongside `proved` and `reused`. It stays in the proof coverage denominator and adds nothing to its numerator. Never close an Issue based on this count. Check its acceptance criteria, including any requested corrections or unaffected clauses. Keep its counterexample, any corrected theorem and unaffected clauses distinct. Identify which evidence is formalized. A typo or a gap in the printed proof alone cannot justify `refuted`.
 
 For example, HTT 4.1.2.3 already has a fold-map counterexample and a correction requiring a monomorphism (Hub #2567). HTT 2.4.7.6 has partial evidence (Hub #2193). Check its remaining prerequisites separately.
 

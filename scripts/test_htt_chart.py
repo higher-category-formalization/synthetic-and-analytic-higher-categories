@@ -36,6 +36,23 @@ class ChartTests(unittest.TestCase):
         for a, b in zip(ticks, ticks[1:]):
             self.assertAlmostEqual(b - a, 740 * 3 / 31, delta=0.11)
 
+    def test_refutations_grow_downward_without_proof_credit(self):
+        def git(command, *args):
+            if command == "rev-parse":
+                return "false"
+            if command == "log":
+                return "54000 new\n32400 old"
+            return "status\nproved\n" + ("refuted" if args[0] == "new:ledger" else "planned") + "\n"
+
+        rows = htt_chart.revision_counts(git, "new", "ledger", with_refutations=True)
+        self.assertEqual([row[1:] for row in rows], [(1, 1, 2, 0), (1, 1, 2, 1)])
+        svg = htt_chart.render(rows)
+        edge = ElementTree.fromstring(svg).find(".//{*}polyline")
+        self.assertEqual([p.split(",")[1] for p in edge.get("points").split()], ["116.0", "226.0"])
+        self.assertIn("Refuted 50.0%", svg)
+        self.assertIn("Unresolved gap 0.0%", svg)
+        self.assertNotIn("Refuted", htt_chart.render([r[:4] for r in rows]))
+
     def test_incomplete_history(self):
         for result in ("true", ""):
             with self.assertRaises(SystemExit):

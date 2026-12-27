@@ -41,27 +41,29 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 ## Higher Topos Theory in Lean
 
-`██████████████████▎░` **91.6%** (1,584 / 1,730)
+**Proof coverage** `██████████████████▎░` **91.6%** (1,584 / 1,730)
 
-![HTT ledger coverage over time, with and without reuse](htt.svg)
+**HTT source statements assessed** — 1,647 / 1,730 (95.2%) · 63 refuted · 83 unresolved. Refutations count toward assessment only, never proof coverage.
+
+![HTT proof coverage rises from below and refutations extend down from above](htt.svg)
 
 1,524 proved · 60 reused · 63 refuted · [HTT ledger at `8e34bba`](https://github.com/higher-category-formalization/higher-topos-theory/blob/8e34bba90997acf82bc18dd50e42fedbad927d4d/docs/ledger.csv)
 
 <details>
 <summary>Coverage by chapter and appendix</summary>
 
-Refuted items have a counterexample to at least one printed claim. They remain in the total and contribute zero to coverage.
+Refuted items have a counterexample to at least one printed claim. A corrected statement or a remaining clause may still need work. Assessment does not close Issues.
 
-| Scope | Covered | Proved | Reused | Refuted |
-| --- | ---: | ---: | ---: | ---: |
-| Chapter 1 | 98/110 (89.1%) | 85 | 13 | 2 |
-| Chapter 2 | 171/177 (96.6%) | 151 | 20 | 2 |
-| Chapter 3 | 125/128 (97.7%) | 125 | 0 | 3 |
-| Chapter 4 | 153/162 (94.4%) | 143 | 10 | 4 |
-| Chapter 5 | 406/427 (95.1%) | 396 | 10 | 16 |
-| Chapter 6 | 264/297 (88.9%) | 264 | 0 | 5 |
-| Chapter 7 | 164/203 (80.8%) | 164 | 0 | 10 |
-| Appendix A | 203/226 (89.8%) | 196 | 7 | 21 |
+| Scope | Covered | Proved | Reused | Refuted | Assessed | Unresolved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Chapter 1 | 98/110 (89.1%) | 85 | 13 | 2 | 100 / 110 (90.9%) | 10 |
+| Chapter 2 | 171/177 (96.6%) | 151 | 20 | 2 | 173 / 177 (97.7%) | 4 |
+| Chapter 3 | 125/128 (97.7%) | 125 | 0 | 3 | 128 / 128 (100.0%) | 0 |
+| Chapter 4 | 153/162 (94.4%) | 143 | 10 | 4 | 157 / 162 (96.9%) | 5 |
+| Chapter 5 | 406/427 (95.1%) | 396 | 10 | 16 | 422 / 427 (98.8%) | 5 |
+| Chapter 6 | 264/297 (88.9%) | 264 | 0 | 5 | 269 / 297 (90.6%) | 28 |
+| Chapter 7 | 164/203 (80.8%) | 164 | 0 | 10 | 174 / 203 (85.7%) | 29 |
+| Appendix A | 203/226 (89.8%) | 196 | 7 | 21 | 224 / 226 (99.1%) | 2 |
 
 </details>
 

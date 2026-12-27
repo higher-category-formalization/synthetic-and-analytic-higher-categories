@@ -25,7 +25,7 @@ List the stable IDs this outcome provides, including shared prerequisites. Link 
 Link the pinned declarations and Issues and the step each supplies. Name the first unresolved mathematical premise and which claim it blocks.
 
 ## Consumers
-Name the downstream proof. For partial HTT work link the prerequisite and consuming declaration, agreed follow-up owner (or unassigned) and target revision or trigger. Record the tested SHA and premise removed or first mismatch here. Explain any [PR split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/work.md#htt-partial-results) and link parent heads.
+Name the downstream proof. For partial work link the prerequisite and consuming declaration or application, agreed follow-up owner (or unassigned) and target revision or trigger. Record the tested SHA and premise removed or first mismatch here. Explain any [PR split](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/blob/main/okf/automation/workflows/work.md#partial-results) and link parent heads.
 
 ## HTT build handoff (when applicable)
 Add the Book SHA and a local check summary or link to the [shared build thread #4117](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4117) result when available. For grouped work link the lead Issue. Keep this Issue for the outcome, including retries and corrections.
