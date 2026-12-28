@@ -60,6 +60,8 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
    **Current areas to check first** include accessibility and Ind-presentations (§5.4.2), Eilenberg–MacLane objects (7.2.2.12) and their cohomological applications, the Wieland example (7.2.2.31), pullbacks of ∞-topoi and descent (§§6.3.2–6.3.3), and coherent assembly (A.3.6.15). Check ownership, merged work and outstanding premises before choosing a task. These priorities do not authorize parallel implementations of the same result.
 
+8. **Classify source corrections across active projects.** Follow the [classification procedure](okf/automation/workflows/issue-planning.md#source-corrections-across-projects) and [#4978](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4978). Start with HTT. Within your assigned scope, reuse existing reports and proofs, check affected consumers and prioritize repairs whose premises are available. Preserve the original verdict and all pauses, leases and review gates. Continue until every entry in the agreed inventory has an independently reviewed disposition or a documented unresolved question with a follow-up. Then ask maintainers to retire this directive.
+
 [How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
