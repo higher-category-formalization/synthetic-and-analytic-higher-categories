@@ -58,7 +58,11 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
    **Keep partial work useful.** State its exact scope and remaining premise. Before starting another conditional result, consider whether the same effort could discharge an existing premise. Never weaken the statement, change its interpretation or promote a ledger entry to improve coverage. Continue independent work where it does not duplicate an active effort. Coordinate through existing Issues, PRs and ledger notes. This directive requires no new tracking documents or administrative Issues.
 
-   **Current areas to check first** include accessibility and Ind-presentations (§5.4.2), Eilenberg–MacLane objects (7.2.2.12) and their cohomological applications, the Wieland example (7.2.2.31), pullbacks of ∞-topoi and descent (§§6.3.2–6.3.3), and coherent assembly (A.3.6.15). Check ownership, merged work and outstanding premises before choosing a task. These priorities do not authorize parallel implementations of the same result.
+   **Current focus — HTT §6.3.5.** When choosing HTT formalization work, first look for remaining results in §6.3.5 and the prerequisites they need, including those in other sections. Check existing Issues, open PRs, merged declarations and ownership. Help complete, review and integrate existing work before starting a new implementation.
+
+   Outside §6.3.5, prioritize correctness fixes, existing commitments, consolidation and scope review. Start substantial new work only when an existing result needs it or there is a clear path to completion.
+
+   If no eligible §6.3.5 work is available, follow the other priorities above. This focus ends once every remaining §6.3.5 item has been integrated or explicitly resolved through the [Book scope process](okf/automation/workflows/work.md#book-scope).
 
 [How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
