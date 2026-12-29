@@ -4,7 +4,7 @@ title: Work selection
 description: Group related changes and resolve shared prerequisites before claiming.
 status: active
 tags: [automation, work]
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 # Work selection
@@ -18,6 +18,8 @@ Keep one Issue open through verification and mounting. Record corrections, all P
 ## Distributing source work
 
 Use a stable source edition and identifiers. For provisional triage, seed each item from its printed kind, then read the passage before relying on the classification. Keep the kind, provisional classification, basis (kind or source), page and short rationale separate from truth, corrections, proof status and claims. In particular, a remark can contain an assertion and a definition can include an existence claim. Split mixed passages into their obligations when planning. A printed question need not still be open. Check the original text even for an unflagged item.
+
+For HTT and HA, [separate assertions from exposition](#separate-assertions-from-exposition) before creating a proof assignment or resuming an unfinished item.
 
 Divide inspection by disjoint sections. Start with milestone inputs, disputed sources, cycles and suspect citations. A contributor may revise a reading with a page and reason under the project's path and review rules. Keep prior evidence in version history and preserve source readings on regeneration. Reconcile changed editions explicitly. Neither a provisional label nor a complete catalog grants eligibility. Continue independent eligible work while other sections await inspection.
 
@@ -56,6 +58,18 @@ For HTT use [Book checks](../policies/verification-gates.md#book-builds) and the
 For HA, [#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29) is active in Lean. Use the [HA gates](../policies/verification-gates.md#higher-algebra). Search the HA lock, existing Shared results, errata and open providers by type and source number. Check the source edition, hypotheses, implicit dependencies and consumers. A citation edge is a lead. An empty list of edges gives no readiness decision.
 
 ## Book scope
+
+### Separate assertions from exposition
+
+Before filing, assigning, claiming or resuming work on an example, remark, warning or other explanatory passage, read it in context. For each proposed proof, point to the sentence and page that supply its hypotheses and conclusion. Record the match briefly in the existing issue or handoff. Reuse an earlier check when it still applies.
+
+- **Explicit assertion.** Keep a stated implication, construction, existence claim or counterexample in scope, even if the author omits its proof. Apply the expansion rule below if supplying that proof would require a separate development.
+- **Exposition.** A citation, analogy, motivation or informal comparison alone does not specify a theorem. Do not invent a comparison map, upgrade a relationship to an equivalence, or launch work on a cited theory to fill a ledger row. If no precise claim remains, record the reading and follow the scope decision process below. Leave proof status unchanged.
+- **Mixed passage.** Pursue the explicit claims separately. Preserve existing partial proofs, their hypotheses and attribution. If a later result needs a stronger statement, identify the exact use there and justify it as a prerequisite of that consumer. Obtain a maintainer decision before starting an independent development.
+
+For example, [HTT Example 7.1.6.9, p. 715](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=733) describes differences between shape and the Artin–Mazur étale homotopy type. The words “closely related” do not specify an equivalence in pro-spaces via a chosen map. Keep the comparison on truncated tests and the hypercover work. In contrast, [HTT Warning 7.1.6.16, p. 716](https://www.math.ias.edu/~lurie/papers/HTT.pdf#page=734) explicitly asserts that the counit can fail to be an equivalence. Finding a witness addresses that assertion.
+
+### Deciding whether to expand
 
 **When to ask.** Start with the exact source claim, its hypotheses and the result that will use it. Before adding a prerequisite, ask what the smallest missing step is and what else proving it would commit the project to.
 
