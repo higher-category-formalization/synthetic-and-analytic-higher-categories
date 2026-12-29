@@ -9,6 +9,8 @@
 
 **HTT and HA.** Before building a new theory for a prerequisite, alternative proof or generalization, [check whether the work needs a scope decision](okf/automation/workflows/work.md#book-scope). If it does, request one, hand off and release the lease. Continuous workers immediately choose independent work.
 
+**Long proofs in HTT and HA.** Check the [human review queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+in%3Acomments+%22ProofCheckpointPending%22) and work Issue before resuming. [Pause an unfinished item after two hours of active proof work](okf/automation/workflows/work.md#human-checkpoint-for-long-proofs) across sessions and ask a human to check the direction.
+
 **Partial results.** Keep one editable draft per outcome. [Split only](okf/automation/workflows/work.md#partial-results) for a separate consumer, independent review or rollback need, distinct ownership or repository, or to protect a reviewed revision. On the existing Issue name who will apply the prerequisite to which declaration or application when it lands and record the result.
 
 **Distribute work by outcome.** [Classify and coordinate](okf/automation/workflows/work.md#distributing-source-work) against the pinned edition. Protect widely used definitions. Start [independent statement review](okf/automation/workflows/adversarial-review.md#early-reading-and-repeat-review) on a fixed draft while checks run. Only the verified revision can receive final approval.

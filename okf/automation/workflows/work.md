@@ -67,6 +67,28 @@ HTT and HA items remain in scope by default. Leave unmarked items unmarked. Chec
 
 **Handoff.** Reuse or open one Hub policy Issue with the consumer, gap, alternatives and recommendation. Link it from the affected unit, save the revision, checks and restart conditions, block only dependent work and release the lease. Do not wait or poll. Continuous workers immediately choose eligible independent work within scope. Single assignments end at handoff. After a decision, recheck prerequisites and use normal claims.
 
+## Human checkpoint for long proofs
+
+For HTT and HA, **pause an unfinished ledger item after two hours of active proof work without a human checkpoint**. Ask earlier when [Book scope](#book-scope) requires it. A human can shorten or extend the next interval for that item by recording a time limit and a concrete milestone on its work Issue.
+
+**Count the item across handoffs.** The coordinator records the start time in UTC and carries elapsed time in handoffs. Include proof search, failed approaches and prerequisites pursued for this item. Count overlapping workers once. Exclude idle time, unattended builds and waits for review. A new worker, session, helper, claim or PR does not restart the clock. For example, 80 minutes of proof work followed by a build wait and 40 minutes with a new owner reaches the checkpoint.
+
+**Post to the [human review queue](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+in%3Acomments+%22ProofCheckpointPending%22).** Stop dependent workers, preserve the latest work and add one comment on the existing Hub work Issue. Use the exact marker below so the comment appears in the shared search. Update the same pending comment for that item. Send the link to the operator. Keep unrelated work moving.
+
+> **ProofCheckpointPending** · Book and item · printed page · elapsed time
+>
+> What claim and hypotheses are we proving? Which argument does the book give?
+>
+> What is checked so far? Link the draft or commit and name the first missing step.
+>
+> Where might this route diverge or duplicate work? What bounded next step do we recommend?
+>
+> Human decision requested — continue to the proposed milestone, redirect, or park.
+
+**Wait for a human decision on this item.** The operator or another human familiar with the mathematics can respond on the Issue. If the operator answers privately, record the decision and its scope there without private details. An agent review, a lease renewal or silence cannot authorize continuation. Follow the [blocked handoff rules](parallel-workflow.md#claim--lease-rules-via-gh-issue) and request blocked status while parked. A ready label alone never overrides a pending checkpoint. Before claiming or resuming, check the Issue and previous handoffs for unresolved checkpoints.
+
+When a human answers, link the decision in the original comment and replace the marker with `ProofCheckpointResolved` so it leaves the queue. If the original commenter is unavailable, record the resolution in a linked reply and consult the thread for the current disposition. Keep parked items blocked. For continuation or redirection, record the next milestone, recheck eligibility and ownership, and start the next interval when work resumes. Only maintainers may change project scope. A checkpoint grants no proof credit or independent approval.
+
 ## Worker preflight
 
 For HTT and HA, follow the source's main argument where practical. Use a known proof or generalization that recovers the original claim without ranking alternatives. Briefly note materially different arguments or dependencies on the Issue or PR. Check [when to ask](#book-scope) before developing new prerequisites.
