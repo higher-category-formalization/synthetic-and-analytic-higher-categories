@@ -16,3 +16,5 @@
 **Distribute work by outcome.** [Classify and coordinate](okf/automation/workflows/work.md#distributing-source-work) against the pinned edition. Protect widely used definitions. Start [independent statement review](okf/automation/workflows/adversarial-review.md#early-reading-and-repeat-review) on a fixed draft while checks run. Only the verified revision can receive final approval.
 
 Never treat a historical snapshot, draft, cached build or open PR as proof of current acceptance.
+
+The [quality audit proposal](okf/automation/workflows/quality-assurance.md) is for discussion only. It assigns no work and adds no merge requirements.
