@@ -6,7 +6,7 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-24"
+updated: "2026-12-27"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
@@ -24,6 +24,26 @@ Start each planning run at [Tracks 00–05](../../blueprint/index.md). Identify 
 | A child PR has merged | Its handoff identifies the existing milestone and the declaration that now satisfies a prerequisite. | Hub integrations the pin and inventory, updates the relevant Blueprint and log, and runs the Hub checks. Dot then re-evaluates the dependent Issues. |
 
 For example, transporting covariant Yoneda into complete Segal spaces spans Tracks 00, 02 and 05. D compares the source and target evaluation maps and their hypotheses. The existing synthetic proof in A supplies the source. B supplies the CSS definitions (see #3) and the analytic evaluation map. C supplies verification and a sound interpretation of the fragment used by that proof (see #5 for part of the core rules). The transport theorem needs these results **and** an identification of the interpreted map with the analytic one. Check the actual declarations before issuing any of these tasks. A lane whose contribution is already available can be cited directly.
+
+## Source corrections across projects
+
+Use [#4978](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4978) for the initial audit. Use each project's source edition, statement identifiers, proof system and verification gates. Record the project, source revision, item and affected clauses, pinned implementation, original verdict, evidence for the error, proposed wording, declarations, affected consumers and review links. Distinguish informal evidence from checked proofs. Keep proof-only errors separate when the statement holds. Reuse existing errata and work units.
+
+Compare hypotheses, conclusion and intended applications. Record the impact of the repair independently of its verification stage.
+
+| Code | Decision rule |
+|---|---|
+| C0 | A transcription, notation or index fix preserves the intended mathematical content. |
+| C1 | A local clarification preserves the intended cases and uses. |
+| C2 | An extra hypothesis, narrower domain or weaker conclusion excludes meaningful cases. Identify them. |
+| C3 | A replacement changes the construction or central claim substantially. Explain what survives for consumers. |
+| C4 | Investigation found no established repair. Record the obstacle and revisit when a candidate appears. |
+
+Leave impact unclassified until assessed. A one-line hypothesis can be C2 or C3. For example, requiring a map to be invertible excludes applications to general maps. Check whether the new hypothesis assumes the very conclusion a consumer needs.
+
+Track resolution as `unassessed`, `identified`, `proposed`, `formalized`, `verified` or `disputed`. A candidate inferred from notes needs inspection. For `verified`, require the native checks and an independent review of correctness and source applicability at the recorded revisions. Reopen review when a relevant statement, proof or dependency changes. Link disagreements and missing premises to existing owners or a bounded follow-up. Never assign a refuted claim as ordinary proof work.
+
+For the coverage preview, keep the same source inventory and denominator. Count each item once. Printed coverage includes results established as printed, including verified reuse. Mathematical coverage adds only verified repairs that preserve the intended purpose and cover every affected clause, with the remaining clauses established. Require explicit reviewer justification for C2 and C3. Exclude C4, unresolved and disputed repairs. Show assessed items separately, and show eligible repaired items over refuted items for correction progress. Report an empty denominator as unavailable. Preserve the original verdict even after a successful repair. Keep published counts unchanged until the reviewed preview is approved.
 
 ## HTT Book eligibility
 

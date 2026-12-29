@@ -64,6 +64,8 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
    If no eligible §6.3.5 work is available, follow the other priorities above. This focus ends once every remaining §6.3.5 item has been integrated or explicitly resolved through the [Book scope process](okf/automation/workflows/work.md#book-scope).
 
+8. **Classify source corrections across active projects.** Follow the [classification procedure](okf/automation/workflows/issue-planning.md#source-corrections-across-projects) and [#4978](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4978). Start with HTT. Within your assigned scope, reuse existing reports and proofs, check affected consumers and prioritize repairs whose premises are available. Preserve the original verdict and all pauses, leases and review gates. Continue until every entry in the agreed inventory has an independently reviewed disposition or a documented unresolved question with a follow-up. Then ask maintainers to retire this directive.
+
 [How to update these priorities](okf/automation/workflows/parallel-workflow.md#choosing-the-next-assignment)
 
 </details>
