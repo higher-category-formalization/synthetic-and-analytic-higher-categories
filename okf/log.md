@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #477](https://github.com/higher-category-formalization/higher-algebra/pull/477) at 83074ece with spectral sequence and Dold–Kan proofs for 1.2.2.6–8 and 1.2.4.1. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/477#issuecomment-8226103664) passed.
+
 - 2026-12-30 - Mounted [HA #474](https://github.com/higher-category-formalization/higher-algebra/pull/474) at f80dbf98 with derived infinity-category proofs of 1.3.2.7, 1.3.2.8, 1.3.2.9, and 1.3.2.18. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/474#issuecomment-8225844210) passed.
 
 - 2026-12-30 - Mounted [HA #470](https://github.com/higher-category-formalization/higher-algebra/pull/470) at de9e07d4 with proofs of 2.2.1.7, corrected 2.2.1.9, and 2.2.5.2. The [frozen tree passed combined verification](https://github.com/higher-category-formalization/higher-algebra/pull/470#issuecomment-8225550022).
