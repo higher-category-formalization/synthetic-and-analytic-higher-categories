@@ -50,7 +50,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** (#29)
 
-- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean)
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean) · [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/{ha}/catalog)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming."""
 
 DTT = "https://github.com/higher-category-formalization/directed-type-theory/tree"
@@ -285,7 +285,7 @@ def main():
         "[Rzk evidence](#rzk-verification-evidence) · [Book roadmaps](#book-and-source-roadmaps)",
         "",
         issue_progress.linked(ACTIVE_PRIORITIES.format(
-            ledger=f"{counts} {pin}", lean=pins["lean-formalizations"])),
+            ledger=f"{counts} {pin}", ha=pins["higher-algebra"], lean=pins["lean-formalizations"])),
         "",
         issue_progress.linked(PAUSED_TRACKS.format(issues=issue_progress.URL, dtt=DTT)),
         "",
