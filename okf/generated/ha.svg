@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+<title>Higher Algebra in Lean — share of catalog items</title>
+<rect width="900" height="410" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#52657a">
+<text x="32" y="40" font-size="24" font-weight="bold" fill="#172943">Higher Algebra in Lean</text>
+<text x="32" y="72">2026-12-26 – 2026-12-30 · JST</text>
+<text x="32" y="397">Catalog and item metadata revisions by commit time</text>
+<path d="M70 336.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="341.0" text-anchor="end">0%</text>
+<path d="M70 292.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="297.0" text-anchor="end">3%</text>
+<path d="M70 248.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="253.0" text-anchor="end">6%</text>
+<path d="M70 204.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="209.0" text-anchor="end">9%</text>
+<path d="M70 160.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="165.0" text-anchor="end">12%</text>
+<path d="M70 116.0 H810" stroke="#dfe6ef"/>
+<text x="60" y="121.0" text-anchor="end">15%</text>
+<path d="M70.0 116 V336" stroke="#e6ebf1"/>
+<path d="M218.0 116 V336" stroke="#e6ebf1"/>
+<path d="M366.0 116 V336" stroke="#e6ebf1"/>
+<path d="M514.0 116 V336" stroke="#e6ebf1"/>
+<path d="M662.0 116 V336" stroke="#e6ebf1"/>
+<text x="144.0" y="363" text-anchor="middle">12-26</text>
+<text x="292.0" y="363" text-anchor="middle">12-27</text>
+<text x="440.0" y="363" text-anchor="middle">12-28</text>
+<text x="588.0" y="363" text-anchor="middle">12-29</text>
+<text x="736.0" y="363" text-anchor="middle">12-30</text>
+<path d="M810 116 V336" stroke="#e6ebf1"/>
+<polygon points="201.4,336 201.4,336.0 257.1,336.0 466.4,336.0 467.8,336.0 476.7,336.0 540.4,332.4 579.9,305.3 581.8,299.7 583.5,283.8 585.2,275.6 586.6,273.1 609.4,256.2 615.1,256.2 621.1,255.7 630.6,255.7 638.0,254.6 653.5,254.6 664.4,252.6 667.1,244.4 682.1,243.9 685.8,243.4 698.8,243.4 712.9,242.9 718.0,242.4 719.9,242.4 721.2,240.8 722.5,239.8 724.4,238.3 731.8,237.7 731.8,336" fill="#cce2ff"/>
+<g stroke="#737373" stroke-width="2" stroke-dasharray="2 5" fill="none">
+<path d="M490 66 h36"/>
+<polyline points="201.4,336.0 257.1,336.0 466.4,333.4 467.8,332.9 476.7,332.4 540.4,217.3 579.9,211.1 581.8,211.1 583.5,211.1 585.2,211.1 586.6,211.1 609.4,208.6 615.1,208.1 621.1,208.1 630.6,207.0 638.0,207.0 653.5,205.5 664.4,205.5 667.1,205.5 682.1,205.5 685.8,205.5 698.8,205.0 712.9,204.5 718.0,202.9 719.9,201.9 721.2,200.9 722.5,200.4 724.4,200.4 731.8,200.4"/></g>
+<text x="534" y="72" fill="#737373">Reviewed</text>
+<circle cx="201.4" cy="336.0" r="1.9" fill="#737373"/>
+<circle cx="257.1" cy="336.0" r="1.9" fill="#737373"/>
+<circle cx="466.4" cy="333.4" r="1.9" fill="#737373"/>
+<circle cx="467.8" cy="332.9" r="1.9" fill="#737373"/>
+<circle cx="476.7" cy="332.4" r="1.9" fill="#737373"/>
+<circle cx="540.4" cy="217.3" r="1.9" fill="#737373"/>
+<circle cx="579.9" cy="211.1" r="1.9" fill="#737373"/>
+<circle cx="581.8" cy="211.1" r="1.9" fill="#737373"/>
+<circle cx="583.5" cy="211.1" r="1.9" fill="#737373"/>
+<circle cx="585.2" cy="211.1" r="1.9" fill="#737373"/>
+<circle cx="586.6" cy="211.1" r="1.9" fill="#737373"/>
+<circle cx="609.4" cy="208.6" r="1.9" fill="#737373"/>
+<circle cx="615.1" cy="208.1" r="1.9" fill="#737373"/>
+<circle cx="621.1" cy="208.1" r="1.9" fill="#737373"/>
+<circle cx="630.6" cy="207.0" r="1.9" fill="#737373"/>
+<circle cx="638.0" cy="207.0" r="1.9" fill="#737373"/>
+<circle cx="653.5" cy="205.5" r="1.9" fill="#737373"/>
+<circle cx="664.4" cy="205.5" r="1.9" fill="#737373"/>
+<circle cx="667.1" cy="205.5" r="1.9" fill="#737373"/>
+<circle cx="682.1" cy="205.5" r="1.9" fill="#737373"/>
+<circle cx="685.8" cy="205.5" r="1.9" fill="#737373"/>
+<circle cx="698.8" cy="205.0" r="1.9" fill="#737373"/>
+<circle cx="712.9" cy="204.5" r="1.9" fill="#737373"/>
+<circle cx="718.0" cy="202.9" r="1.9" fill="#737373"/>
+<circle cx="719.9" cy="201.9" r="1.9" fill="#737373"/>
+<circle cx="721.2" cy="200.9" r="1.9" fill="#737373"/>
+<circle cx="722.5" cy="200.4" r="1.9" fill="#737373"/>
+<circle cx="724.4" cy="200.4" r="1.9" fill="#737373"/>
+<circle cx="731.8" cy="200.4" r="1.9" fill="#737373"/>
+<text x="822" y="205.4" fill="#737373" font-weight="bold">9.2%</text>
+<g stroke="#155bc4" stroke-width="2" stroke-dasharray="none" fill="none">
+<path d="M716 66 h36"/>
+<polyline points="201.4,336.0 257.1,336.0 466.4,336.0 467.8,336.0 476.7,336.0 540.4,332.4 579.9,305.3 581.8,299.7 583.5,283.8 585.2,275.6 586.6,273.1 609.4,256.2 615.1,256.2 621.1,255.7 630.6,255.7 638.0,254.6 653.5,254.6 664.4,252.6 667.1,244.4 682.1,243.9 685.8,243.4 698.8,243.4 712.9,242.9 718.0,242.4 719.9,242.4 721.2,240.8 722.5,239.8 724.4,238.3 731.8,237.7"/></g>
+<text x="760" y="72" fill="#155bc4">Verified</text>
+<circle cx="201.4" cy="336.0" r="1.9" fill="#155bc4"/>
+<circle cx="257.1" cy="336.0" r="1.9" fill="#155bc4"/>
+<circle cx="466.4" cy="336.0" r="1.9" fill="#155bc4"/>
+<circle cx="467.8" cy="336.0" r="1.9" fill="#155bc4"/>
+<circle cx="476.7" cy="336.0" r="1.9" fill="#155bc4"/>
+<circle cx="540.4" cy="332.4" r="1.9" fill="#155bc4"/>
+<circle cx="579.9" cy="305.3" r="1.9" fill="#155bc4"/>
+<circle cx="581.8" cy="299.7" r="1.9" fill="#155bc4"/>
+<circle cx="583.5" cy="283.8" r="1.9" fill="#155bc4"/>
+<circle cx="585.2" cy="275.6" r="1.9" fill="#155bc4"/>
+<circle cx="586.6" cy="273.1" r="1.9" fill="#155bc4"/>
+<circle cx="609.4" cy="256.2" r="1.9" fill="#155bc4"/>
+<circle cx="615.1" cy="256.2" r="1.9" fill="#155bc4"/>
+<circle cx="621.1" cy="255.7" r="1.9" fill="#155bc4"/>
+<circle cx="630.6" cy="255.7" r="1.9" fill="#155bc4"/>
+<circle cx="638.0" cy="254.6" r="1.9" fill="#155bc4"/>
+<circle cx="653.5" cy="254.6" r="1.9" fill="#155bc4"/>
+<circle cx="664.4" cy="252.6" r="1.9" fill="#155bc4"/>
+<circle cx="667.1" cy="244.4" r="1.9" fill="#155bc4"/>
+<circle cx="682.1" cy="243.9" r="1.9" fill="#155bc4"/>
+<circle cx="685.8" cy="243.4" r="1.9" fill="#155bc4"/>
+<circle cx="698.8" cy="243.4" r="1.9" fill="#155bc4"/>
+<circle cx="712.9" cy="242.9" r="1.9" fill="#155bc4"/>
+<circle cx="718.0" cy="242.4" r="1.9" fill="#155bc4"/>
+<circle cx="719.9" cy="242.4" r="1.9" fill="#155bc4"/>
+<circle cx="721.2" cy="240.8" r="1.9" fill="#155bc4"/>
+<circle cx="722.5" cy="239.8" r="1.9" fill="#155bc4"/>
+<circle cx="724.4" cy="238.3" r="1.9" fill="#155bc4"/>
+<circle cx="731.8" cy="237.7" r="1.9" fill="#155bc4"/>
+<text x="822" y="242.7" fill="#155bc4" font-weight="bold">6.7%</text>
+</g></svg>

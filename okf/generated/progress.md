@@ -24,7 +24,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Algebra in Lean](../blueprint/04-higher-algebra.md)** ([#29](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/29))
 
-- **Evidence** — [Pinned HA catalog](https://github.com/higher-category-formalization/higher-algebra/tree/ef7dfbd9c3d6060ff43ed3983c46b2433e794c6f/catalog) records source items only
+- **Evidence** — [Statement reviews and verified proofs](#higher-algebra-in-lean)
 - **Next steps** — Check [live ready units](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3A04-ha+label%3Alane%3Alean+label%3Akind%3Awork-unit+label%3Astatus%3Aready), prerequisites and ownership before claiming.
 
 ## Paused tracks
@@ -86,6 +86,14 @@ Refuted items have a counterexample to at least one printed claim. A corrected s
 | Appendix A | **205/226 (90.7%) covered** · 198 proved · 7 reused<br>226 / 226 (100.0%) assessed · 21 refuted · 0 unresolved |
 
 </details>
+
+## Higher Algebra in Lean
+
+![Higher Algebra statement reviews and verified proofs over time](ha.svg)
+
+Of [2,866 catalog items](https://github.com/higher-category-formalization/higher-algebra/tree/ef7dfbd9c3d6060ff43ed3983c46b2433e794c6f/catalog/items.csv), **265** (9.25%) have reviewed statements, including **192** (6.70%) with verified proofs.
+
+[Item metadata at `ef7dfbd`](https://github.com/higher-category-formalization/higher-algebra/tree/ef7dfbd9c3d6060ff43ed3983c46b2433e794c6f/metadata) · Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts toward proof coverage.
 
 ## Riehl–Verity and Cisinski in Lean
 

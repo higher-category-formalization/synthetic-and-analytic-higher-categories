@@ -34,6 +34,7 @@ def time_window(*histories):
 
 
 def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
+           labels=("Proved", "Proved + reused"), denominator="ledger entries", highlight_lower=False,
            caption="Each point marks a ledger revision at its commit time."):
     first, span = window or time_window(rows)
     last = first + timedelta(days=span - 1)
@@ -54,7 +55,7 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
 
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">',
-        f'<title>{title} — share of ledger entries</title>',
+        f'<title>{title} — share of {denominator}</title>',
         '<rect width="900" height="410" fill="white"/>',
         '<g font-family="sans-serif" font-size="15" fill="#52657a">',
         f'<text x="32" y="40" font-size="24" font-weight="bold" fill="#172943">{title}</text>',
@@ -92,11 +93,18 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
             f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
             f'<text x="205" y="99">Unresolved gap {(latest[3]-latest[2]-latest[4])/latest[3]:.1%}</text>',
         ]
-    band = " ".join(upper + lower[::-1])
-    svg.append(f'<polygon points="{band}" fill="#e8f1fd"/>')
-    for index, points, label, color, left, dash in [
-        (2, upper, "Proved + reused", blue, 490, "none"),
-        (1, lower, "Proved", green, 716, "8 5"),
+    if highlight_lower:
+        area = [f"{x(rows[0][0]):.1f},336", *lower, f"{x(rows[-1][0]):.1f},336"]
+        fill = "#cce2ff"
+        upper_style, lower_style = ("#737373", "2 5"), (blue, "none")
+    else:
+        area = upper + lower[::-1]
+        fill = "#e8f1fd"
+        upper_style, lower_style = (blue, "none"), (green, "8 5")
+    svg.append(f'<polygon points="{" ".join(area)}" fill="{fill}"/>')
+    for index, points, label, left, (color, dash) in [
+        (2, upper, labels[1], 490, upper_style),
+        (1, lower, labels[0], 716, lower_style),
     ]:
         svg.append(f'<g stroke="{color}" stroke-width="2" stroke-dasharray="{dash}" fill="none">')
         svg.append(f'<path d="M{left} 66 h36"/>')
