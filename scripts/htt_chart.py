@@ -6,22 +6,41 @@ from datetime import datetime, timedelta, timezone
 JST = timezone(timedelta(hours=9))
 
 
-def revision_counts(git, revision, ledger, *, with_refutations=False):
+def revision_counts(git, revision, ledger, *, with_refutations=False, scope_decisions=None):
+    if scope_decisions and not with_refutations:
+        raise ValueError("Scope decisions require refutations")
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         raise SystemExit(f"Fetch full submodule history for {ledger} with git fetch --unshallow")
-    log = git("log", "--first-parent", "--format=%ct %H", revision, "--", ledger)
+    paths = (ledger, scope_decisions) if scope_decisions else (ledger,)
+    log = git("log", "--first-parent", "--format=%ct %H", revision, "--", *paths)
+    scope_commits = (set(git("log", "--first-parent", "--format=%H", revision, "--", scope_decisions).splitlines())
+                     if scope_decisions else set())
+    current_scoped = set()
     rows = []
     # Keep first-parent order for commits sharing a timestamp.
     for line in reversed(log.splitlines()):
         stamp, sha = line.split()
         instant = datetime.fromtimestamp(int(stamp), JST)
         data = git("show", f"{sha}:{ledger}")
-        counts = Counter(row["status"] for row in csv.DictReader(data.splitlines(True)))
+        ledger_rows = list(csv.DictReader(data.splitlines(True)))
+        counts = Counter(row["status"] for row in ledger_rows)
         total = sum(counts.values())
         if not total:
             raise SystemExit(f"Empty {ledger} at {sha}")
         point = (instant, counts["proved"], counts["proved"] + counts["reused"], total)
-        rows.append((*point, counts["refuted"]) if with_refutations else point)
+        if with_refutations:
+            point = (*point, counts["refuted"])
+        if scope_decisions:
+            if sha in scope_commits:
+                scope_data = git("show", f"{sha}:{scope_decisions}")
+                current_scoped = {
+                    row["ref"] for row in csv.DictReader(scope_data.splitlines(True))
+                    if row["edition"] == "April 2017"
+                }
+            unresolved = {row["ref"] for row in ledger_rows
+                          if row["status"] not in {"proved", "reused", "refuted"}}
+            point = (*point, len(current_scoped & unresolved))
+        rows.append(point)
     if not rows:
         raise SystemExit(f"No history found for {ledger}")
     return rows
@@ -41,7 +60,8 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
     # Sort for plotting only. The last ledger revision determines the totals.
     latest = rows[-1]
     rows = sorted(rows, key=lambda row: row[0])
-    show_refuted = len(latest) == 5
+    show_refuted = len(latest) >= 5
+    show_scoped = len(latest) == 6
     if show_refuted and ceiling != 1:
         raise ValueError("Refutations require the full ledger scale")
     shares = [(r[0], r[1] / r[3], r[2] / r[3]) for r in rows]
@@ -80,19 +100,47 @@ def render(rows, *, window=None, title="Higher Topos Theory in Lean", ceiling=1,
     upper = [f"{x(d):.1f},{y(t):.1f}" for d, _, t in shares]
     lower = [f"{x(d):.1f},{y(p):.1f}" for d, p, _ in shares]
     if show_refuted:
-        # Refutations occupy the top of the same denominator. The gap is unresolved.
-        edge = [f"{x(d):.1f},{y(1 - refuted / total):.1f}"
-                for d, _, _, total, refuted in rows]
+        # Refutations occupy the top of the same denominator.
+        edge = [f"{x(r[0]):.1f},{y(1 - r[4] / r[3]):.1f}" for r in rows]
         orange = "#a34410"
         area = " ".join([f"{x(rows[0][0]):.1f},116", *edge, f"{x(rows[-1][0]):.1f},116"])
-        svg += [
-            '<desc>Coverage rises from zero. Refutations extend down from 100%. '
-            'The gap represents unresolved entries.</desc>',
-            f'<polygon points="{area}" fill="#ffdab7"/>',
-            f'<polyline points="{" ".join(edge)}" stroke="{orange}" stroke-width="2" fill="none"/>',
-            f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
-            f'<text x="205" y="99">Unresolved gap {(latest[3]-latest[2]-latest[4])/latest[3]:.1%}</text>',
-        ]
+        if show_scoped:
+            # Clause-level scope decisions sit directly below refutations and grant no proof credit.
+            neutral, neutral_fill = "#52525b", "#e4e4e7"
+            segments = []
+            for idx, r in enumerate(rows):
+                if r[5] > 0 and (idx == 0 or rows[idx - 1][5] == 0):
+                    segments.append([idx])
+                elif r[5] > 0:
+                    segments[-1].append(idx)
+            scoped_svg = []
+            for seg in segments:
+                top = [f"{x(rows[i][0]):.1f},{y(1 - rows[i][4] / rows[i][3]):.1f}" for i in seg]
+                bot = [f"{x(rows[i][0]):.1f},{y(1 - (rows[i][4] + rows[i][5]) / rows[i][3]):.1f}"
+                       for i in seg]
+                scoped_svg.append(f'<polygon points="{" ".join(top + bot[::-1])}" fill="{neutral_fill}"/>')
+                scoped_svg.append(f'<polyline points="{" ".join(bot)}" stroke="{neutral}" '
+                                  'stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>')
+            svg += [
+                '<desc>Coverage rises from zero. Refutations and clause-level scope decisions extend '
+                'down from 100% without granting proof credit. The remaining gap has no scope decision yet.</desc>',
+                f'<polygon points="{area}" fill="#ffdab7"/>',
+                f'<polyline points="{" ".join(edge)}" stroke="{orange}" stroke-width="2" fill="none"/>',
+                *scoped_svg,
+                f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
+                f'<path d="M168 94 h22" stroke="{neutral}" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>',
+                f'<text x="196" y="99" fill="{neutral}">Scope decision (clause-level) {latest[5]/latest[3]:.1%}</text>',
+                f'<text x="500" y="99">No decision {(latest[3]-latest[2]-latest[4]-latest[5])/latest[3]:.1%}</text>',
+            ]
+        else:
+            svg += [
+                '<desc>Coverage rises from zero. Refutations extend down from 100%. '
+                'The gap represents unresolved entries.</desc>',
+                f'<polygon points="{area}" fill="#ffdab7"/>',
+                f'<polyline points="{" ".join(edge)}" stroke="{orange}" stroke-width="2" fill="none"/>',
+                f'<text x="32" y="99" fill="{orange}" font-weight="bold">↓ Refuted {latest[4]/latest[3]:.1%}</text>',
+                f'<text x="205" y="99">Unresolved gap {(latest[3]-latest[2]-latest[4])/latest[3]:.1%}</text>',
+            ]
     if highlight_lower:
         area = [f"{x(rows[0][0]):.1f},336", *lower, f"{x(rows[-1][0]):.1f},336"]
         fill = "#cce2ff"

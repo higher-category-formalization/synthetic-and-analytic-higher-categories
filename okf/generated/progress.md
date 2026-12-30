@@ -67,7 +67,7 @@ These drafts are paper-only. Lean verification of their full claims remains open
 
 **HTT ledger** — 1,713 / 1,730 (99.0%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/scope-decisions.csv). The 61 unresolved entries include 17 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
 
-![HTT proof coverage rises from below and refutations extend down from above](htt.svg)
+![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)
 
 1,545 proved · 60 reused · 64 refuted · [HTT ledger at `7a115eb`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/ledger.csv)
 

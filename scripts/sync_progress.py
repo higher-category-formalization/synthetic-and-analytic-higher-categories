@@ -258,13 +258,17 @@ def main():
         f"blob/{revision}/{LEDGER}"
     )
     covered = book_total["proved"] + book_total["reused"]
-    history = htt_chart.revision_counts(git_book, revision, LEDGER, with_refutations=True)
-    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values()), book_total["refuted"]):
+    history = htt_chart.revision_counts(
+        git_book, revision, LEDGER, with_refutations=True, scope_decisions=SCOPE)
+    if history[-1][1:] != (book_total["proved"], covered, sum(book_total.values()),
+                           book_total["refuted"], sum(scoped.values())):
         raise SystemExit("Latest HTT history point differs from pinned ledger.")
     shared_lines, shared_charts, shared_rows, window = shared_books.dashboard(
         pins["lean-formalizations"], history)
     ha_lines, shared_charts["ha.svg"] = ha_chart.dashboard(pins["higher-algebra"])
-    chart = htt_chart.render(history, window=window)
+    chart = htt_chart.render(
+        history, window=window,
+        caption="Each point marks a ledger or scope-decision revision at its commit time.")
     total = sum(book_total.values())
     counts = f"{book_total['proved']:,} proved · {book_total['reused']:,} reused / {total:,} · {book_total['refuted']:,} refuted"
     pin = f"at [`{revision[:7]}`]({ledger_url})"
@@ -331,7 +335,7 @@ def main():
         "",
         scope,
         "",
-        "![HTT proof coverage rises from below and refutations extend down from above](htt.svg)",
+        "![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](htt.svg)",
         "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · {book_total['refuted']:,} refuted · [HTT ledger at `{revision[:7]}`]({ledger_url})",
         "",

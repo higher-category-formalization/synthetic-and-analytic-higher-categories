@@ -70,7 +70,7 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 ## Formalization Progress
 
-[![HTT proof coverage rises from below and refutations extend down from above](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
+[![HTT proof coverage rises from below; refutations and clause-level scope decisions extend down from above](okf/generated/htt.svg)](okf/generated/progress.md#higher-topos-theory-in-lean)
 
 <!-- formalization-progress:start -->
 | Book | Proved in Lean | Reused | Covered | Coverage |

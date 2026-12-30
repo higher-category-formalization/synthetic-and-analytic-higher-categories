@@ -53,6 +53,52 @@ class ChartTests(unittest.TestCase):
         self.assertIn("Unresolved gap 0.0%", svg)
         self.assertNotIn("Refuted", htt_chart.render([r[:4] for r in rows]))
 
+    def test_scope_decisions_grow_downward_below_refutations_without_proof_credit(self):
+        def git(command, *args):
+            if command == "rev-parse":
+                return "false"
+            if command == "log":
+                if args[-2:] == ("--", "scope"):
+                    return "mid\nnew"
+                return "90000 new\n60000 mid\n32400 old"
+            target = args[0]
+            if target == "old:ledger":
+                return "ref,status\n1,proved\n2,planned\n3,planned\n4,planned\n"
+            if target == "mid:ledger":
+                return "ref,status\n1,proved\n2,refuted\n3,planned\n4,planned\n"
+            if target == "new:ledger":
+                return "ref,status\n1,proved\n2,refuted\n3,proved\n4,planned\n"
+            if target == "mid:scope":
+                return ("edition,ref\n"
+                        "April 2017,1\n"
+                        "April 2017,2\n"
+                        "April 2017,3\n"
+                        "April 2017,3\n"
+                        "April 2017,4\n"
+                        "Other,4\n")
+            if target == "new:scope":
+                return "edition,ref\nApril 2017,3\nApril 2017,4\n"
+            raise AssertionError(target)
+
+        rows = htt_chart.revision_counts(
+            git, "new", "ledger", with_refutations=True, scope_decisions="scope")
+        self.assertEqual([r[1:] for r in rows], [
+            (1, 1, 4, 0, 0),
+            (1, 1, 4, 1, 2),
+            (2, 2, 4, 1, 1),
+        ])
+        svg = htt_chart.render(rows)
+        self.assertIn("↓ Refuted 25.0%", svg)
+        self.assertIn("Scope decision (clause-level) 25.0%", svg)
+        self.assertIn("No decision 0.0%", svg)
+        self.assertNotIn("Unresolved gap", svg)
+        self.assertIn("without granting proof credit", svg)
+        root = ElementTree.fromstring(svg)
+        fills = [p.get("fill") for p in root.findall(".//{*}polygon")]
+        self.assertEqual(fills, ["#ffdab7", "#e4e4e7", "#e8f1fd"])
+        with self.assertRaises(ValueError):
+            htt_chart.revision_counts(git, "new", "ledger", scope_decisions="scope")
+
     def test_incomplete_history(self):
         for result in ("true", ""):
             with self.assertRaises(SystemExit):
