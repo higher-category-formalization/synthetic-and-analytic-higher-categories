@@ -81,6 +81,8 @@ Before each assignment, check [these goals on main](https://github.com/higher-ca
 
 **HTT source statements assessed** — 1,669 / 1,730 (96.5%) · 64 refuted · 61 unresolved. Refutations count toward assessment only, never proof coverage.
 
+**HTT ledger** — 1,713 / 1,730 (99.0%) entries have a proof, reuse, refutation or [scope decision](https://github.com/higher-category-formalization/higher-topos-theory/blob/7a115eb7da16207f5dc200fd82b68d777101bebf/docs/scope-decisions.csv). The 61 unresolved entries include 17 without a scope decision and 44 with decisions on specific clauses (29 excluded · 11 deferred · 4 external). Decisions can overlap and leave other clauses open. They grant no proof credit.
+
 [HTT by chapter](okf/generated/progress.md#higher-topos-theory-in-lean) · [Riehl–Verity and Cisinski](okf/generated/progress.md#riehlverity-and-cisinski-in-lean)
 
 <details>

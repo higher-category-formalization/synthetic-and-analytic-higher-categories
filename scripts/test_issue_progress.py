@@ -17,6 +17,26 @@ END = datetime(2026, 12, 11, 18, tzinfo=timezone.utc)
 
 
 class BookCoverageTest(unittest.TestCase):
+    def test_scope_decisions_count_distinct_unresolved_references(self):
+        rows = [{"ref": ref, "status": status} for ref, status in
+                [("1.1", "planned"), ("1.2", "blocked"), ("1.3", "proved"),
+                 ("A.1", "planned"), ("A.2", "refuted"), ("A.3", "reused")]]
+        decisions = [{"ref": ref, "edition": "April 2017", "decision": kind}
+                     for ref, kind in [("1.1", "excluded"), ("1.1", "excluded"),
+                                       ("1.1", "external"), ("A.1", "deferred"),
+                                       ("1.3", "excluded"), ("A.2", "excluded"),
+                                       ("A.3", "excluded"), ("9.9", "excluded")]]
+        decisions.append({"ref": "1.2", "edition": "Other", "decision": "excluded"})
+        scoped, kinds = report.scope_breakdown(rows, decisions)
+        self.assertEqual(scoped, {"1": 1, "A": 1})
+        self.assertEqual(kinds, {"excluded": 1, "external": 1, "deferred": 1})
+        summary = report.scope_summary(6, 3, sum(scoped.values()), kinds, "scope.csv")
+        self.assertIn("5 / 6 (83.3%)", summary)
+        self.assertIn("1 without a scope decision", summary)
+        chapter = report.chapter_row("1", Counter(["planned", "blocked", "proved"]), scoped["1"])
+        self.assertIn("1/3 (33.3%) covered", chapter)
+        self.assertIn("2 unresolved (1 with scope decisions, 1 without)", chapter)
+
     def test_refuted_is_separate_from_coverage(self):
         counts = Counter(["proved", "reused", "planned", "refuted"])
         self.assertEqual(report.chapter_row("A", counts),
@@ -265,14 +285,19 @@ class QueueTest(unittest.TestCase):
 
                 self.assertEqual(check_okf.check_dashboard_pins(), [])
                 for path, original in ((out, page), (readme, summary)):
-                    with self.subTest(path=path):
-                        before, _, after = original.rpartition(pin)
-                        path.write_text(before + "0" * 40 + after, encoding="utf-8")
-                        errors = check_okf.check_dashboard_pins()
-                        self.assertEqual(len(errors), 1)
-                        self.assertIn(path.name, errors[0])
-                        self.assertIn("python scripts/sync_progress.py", errors[0])
-                        path.write_text(original, encoding="utf-8")
+                    for ledger in (report.LEDGER, report.SCOPE):
+                        with self.subTest(path=path, ledger=ledger):
+                            link = f"{pin}/{ledger}"
+                            before, found, after = original.rpartition(link)
+                            self.assertEqual(found, link)
+                            stale = before + "0" * 40 + "/" + ledger + after
+                            path.write_text(stale, encoding="utf-8")
+                            errors = check_okf.check_dashboard_pins()
+                            self.assertEqual(len(errors), 1)
+                            self.assertIn(path.name, errors[0])
+                            self.assertIn(ledger, errors[0])
+                            self.assertIn("python scripts/sync_progress.py", errors[0])
+                            path.write_text(original, encoding="utf-8")
 
     def test_book_must_match_pin(self):
         with self.assertRaisesRegex(SystemExit, "differs"):

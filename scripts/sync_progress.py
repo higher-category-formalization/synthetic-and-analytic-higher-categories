@@ -18,6 +18,7 @@ from rzk_progress import rzk_evidence
 ROOT = Path(__file__).resolve().parent.parent
 BOOK = ROOT / "external" / "higher-topos-theory"
 LEDGER = "docs/ledger.csv"
+SCOPE = "docs/scope-decisions.csv"
 OUT = ROOT / "okf" / "generated" / "progress.md"
 SNAPSHOT = OUT.with_name("issue-progress.json")
 README = ROOT / "README.md"
@@ -180,15 +181,41 @@ def disposition(counts):
     return f"{assessed:,} / {total:,} ({assessed / total:.1%})", total - assessed
 
 
-def chapter_row(key, counts):
+def scope_breakdown(rows, decisions):
+    """Count unresolved references once even if several clauses have decisions."""
+    unresolved = {row["ref"] for row in rows
+                  if row["status"] not in {"proved", "reused", "refuted"}}
+    scoped = defaultdict(set)
+    for row in decisions:
+        if row["edition"] == "April 2017" and row["ref"] in unresolved:
+            scoped[row["ref"]].add(row["decision"])
+    chapters = Counter(ref.split(".", 1)[0] for ref in scoped)
+    kinds = Counter(kind for kinds_at_ref in scoped.values() for kind in kinds_at_ref)
+    return chapters, kinds
+
+
+def scope_summary(total, remaining, scoped, kinds, url):
+    recorded = total - remaining + scoped
+    return (
+        f"**HTT ledger** — {recorded:,} / {total:,} ({recorded / total:.1%}) entries have "
+        f"a proof, reuse, refutation or [scope decision]({url}). "
+        f"The {remaining:,} unresolved entries include {remaining - scoped:,} without a scope decision "
+        f"and {scoped:,} with decisions on specific clauses "
+        f"({kinds['excluded']} excluded · {kinds['deferred']} deferred · {kinds['external']} external). "
+        "Decisions can overlap and leave other clauses open. They grant no proof credit."
+    )
+
+
+def chapter_row(key, counts, scoped=0):
     label = f"Chapter {key}" if key.isdigit() else f"Appendix {key}"
     assessed, remaining = disposition(counts)
+    detail = f" ({scoped} with scope decisions, {remaining - scoped} without)" if scoped else ""
     done = counts["proved"] + counts["reused"]
     total = sum(counts.values())
     return (
         f"| {label} | **{done}/{total} ({done / total:.1%}) covered** · {counts['proved']} proved"
         f" · {counts['reused']} reused<br>{assessed} assessed · {counts['refuted']} refuted"
-        f" · {remaining} unresolved |"
+        f" · {remaining} unresolved{detail} |"
     )
 
 
@@ -198,13 +225,14 @@ def book_coverage(pin):
     revision = git_book("rev-parse", "HEAD").strip()
     if revision != pin:
         raise SystemExit("HTT checkout differs from Hub HEAD. Update the submodule before generating progress.")
-    rows = csv.DictReader(git_book("show", f"{revision}:{LEDGER}").splitlines(keepends=True))
+    rows = list(csv.DictReader(git_book("show", f"{revision}:{LEDGER}").splitlines(keepends=True)))
+    decisions = csv.DictReader(git_book("show", f"{revision}:{SCOPE}").splitlines(keepends=True))
     chapters = defaultdict(Counter)
     for row in rows:
         chapters[row["ref"].split(".", 1)[0]][row["status"]] += 1
     if not chapters:
         raise SystemExit("The HTT source ledger has no entries.")
-    return revision, chapters
+    return revision, chapters, *scope_breakdown(rows, decisions)
 
 
 def main():
@@ -213,7 +241,7 @@ def main():
                         help="Refresh Hub work queues via gh api before rendering")
     args = parser.parse_args()
     pins = hub_pins()
-    revision, chapters = book_coverage(pins.get("higher-topos-theory"))
+    revision, chapters, scoped, kinds = book_coverage(pins.get("higher-topos-theory"))
     # Finish collecting and validating before touching the last verified output.
     snapshot = (issue_progress.collect() if args.refresh_issues else
                 json.loads(SNAPSHOT.read_text(encoding="utf-8")))
@@ -245,6 +273,8 @@ def main():
     assessment = (f"**HTT source statements assessed** — {assessed} · "
                   f"{book_total['refuted']:,} refuted · {remaining:,} unresolved. "
                   "Refutations count toward assessment only, never proof coverage.")
+    scope = scope_summary(total, remaining, sum(scoped.values()), kinds,
+                          ledger_url.removesuffix(LEDGER) + SCOPE)
     summary = [
         "",
         "| Book | Proved in Lean | Reused | Covered | Coverage |",
@@ -253,6 +283,8 @@ def main():
         *shared_rows,
         "",
         assessment,
+        "",
+        scope,
         "",
         f"[HTT by chapter]({page}#higher-topos-theory-in-lean) · "
         f"[Riehl–Verity and Cisinski]({page}#riehlverity-and-cisinski-in-lean)",
@@ -297,6 +329,8 @@ def main():
         "",
         assessment,
         "",
+        scope,
+        "",
         "![HTT proof coverage rises from below and refutations extend down from above](htt.svg)",
         "",
         f"{book_total['proved']:,} proved · {book_total['reused']:,} reused · {book_total['refuted']:,} refuted · [HTT ledger at `{revision[:7]}`]({ledger_url})",
@@ -309,7 +343,7 @@ def main():
         "",
         "| Scope | Coverage and assessment |",
         "| --- | --- |",
-        *(chapter_row(key, counts) for key, counts in chapters.items()),
+        *(chapter_row(key, counts, scoped[key]) for key, counts in chapters.items()),
     ]
     lines += ["", "</details>", ""]
     lines += ha_lines

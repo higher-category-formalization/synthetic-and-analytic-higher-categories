@@ -137,10 +137,11 @@ def check_dashboard_pins() -> List[str]:
                 text = text.partition(start)[2].partition(end)[0]
             else:
                 text = ""
-        revisions = set(re.findall(r"higher-topos-theory/blob/([^/\s]+)/docs/ledger\.csv\)", text))
-        if not pin or revisions != {pin}:
-            errors.append(f"{path.name}: missing or stale HTT ledger link for Hub HEAD ({pin}). "
-                          "Run python scripts/sync_progress.py")
+        for ledger in (sync_progress.LEDGER, sync_progress.SCOPE):
+            pattern = rf"higher-topos-theory/blob/([^/\s]+)/{re.escape(ledger)}\)"
+            if not pin or set(re.findall(pattern, text)) != {pin}:
+                errors.append(f"{path.name}: missing or stale HTT {ledger} link for Hub HEAD ({pin}). "
+                              "Run python scripts/sync_progress.py")
     return errors
 
 
