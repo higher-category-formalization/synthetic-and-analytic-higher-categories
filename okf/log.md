@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #474](https://github.com/higher-category-formalization/higher-algebra/pull/474) at f80dbf98 with derived infinity-category proofs of 1.3.2.7, 1.3.2.8, 1.3.2.9, and 1.3.2.18. [Exact integration verification](https://github.com/higher-category-formalization/higher-algebra/pull/474#issuecomment-8225844210) passed.
+
 - 2026-12-30 - Mounted [HA #470](https://github.com/higher-category-formalization/higher-algebra/pull/470) at de9e07d4 with proofs of 2.2.1.7, corrected 2.2.1.9, and 2.2.5.2. The [frozen tree passed combined verification](https://github.com/higher-category-formalization/higher-algebra/pull/470#issuecomment-8225550022).
 
 - 2026-12-30 - Mounted [HA #468](https://github.com/higher-category-formalization/higher-algebra/pull/468) at a3a01b27. The verified proofs cover accessible localization and presentability of reduced and excisive functors (1.4.2.4), and the pullback comparison and suspension specialization (1.4.2.12). [Independent review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5756#issuecomment-8225123853).
