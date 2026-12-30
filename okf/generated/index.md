@@ -23,10 +23,10 @@ Each submodule under `external/` lists file and declaration counts for Rzk (`.rz
 | Submodule | Files / declarations |
 | --- | --- |
 | directed-type-theory | Rzk · 0 / 0<br>Lean · 0 / 0 |
-| higher-algebra | Rzk · 0 / 0<br>Lean · 1116 / 6701 |
+| higher-algebra | Rzk · 0 / 0<br>Lean · 1132 / 6863 |
 | higher-topos-theory | Rzk · 0 / 0<br>Lean · 10227 / 145412 |
 | lean-formalizations | Rzk · 0 / 0<br>Lean · 1628 / 17601 |
 | rzk-formalizations | Rzk · 250 / 2162<br>Lean · 0 / 0 |
 | rzk-lean-core | Rzk · 6 / 0<br>Lean · 556 / 14155 |
 | rzk-shott | Rzk · 33 / 1784<br>Lean · 0 / 0 |
-| **Total** | **Rzk · 289 / 3946**<br>**Lean · 13527 / 183869** |
+| **Total** | **Rzk · 289 / 3946**<br>**Lean · 13543 / 184031** |

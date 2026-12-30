@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1116,
-      "lean_decl_count": 6701,
+      "lean_file_count": 1132,
+      "lean_decl_count": 6863,
       "rzk_files": [],
       "lean_files": [
         {
@@ -347,6 +347,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S02/I003.lean",
+          "decls": [
+            "gapChainComplex"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S02/S02/I004.lean",
           "decls": [
             "gapRestriction"
@@ -547,6 +553,18 @@
           "path": "external/higher-algebra/HABook/Ch01/S02/S04/I017.lean",
           "decls": [
             "injectiveSimplicesCofinal"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I018.lean",
+          "decls": [
+            "truncatedColimitShift"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S02/S04/I019.lean",
+          "decls": [
+            "truncatedKanExtension"
           ]
         },
         {
@@ -5660,6 +5678,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/GappedObjects/BoundaryMaps.lean",
+          "decls": [
+            "valueHom",
+            "valueHom_refl",
+            "hasSquareMap_cornerSquare",
+            "IsBoundary",
+            "existsUnique_isBoundary",
+            "valueHom_comp_eq",
+            "comp_map_eq_zero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/GappedObjects/ChainComplex.lean",
+          "decls": [
+            "intValue",
+            "IsGapped.exists_chainComplex"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/GappedObjects/Restriction.lean",
           "decls": [
             "prism",
@@ -6275,6 +6312,18 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/ShiftedDifferentials.lean",
+          "decls": [
+            "exists_chainComplex",
+            "endofunctorPow",
+            "endofunctorZPow",
+            "endofunctorZPowSucc",
+            "full_endofunctorPow",
+            "full_endofunctorZPow",
+            "map_comp_endofunctorZPowSucc_comp_map"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Homology/SplitReplacement.lean",
           "decls": [
             "IsDegreewiseSplit",
@@ -6406,6 +6455,31 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/ConeTransformations.lean",
+          "decls": [
+            "bijective_comp",
+            "bijective_of_isIso",
+            "isIso_of_bijective",
+            "isIso_evalAtVertex",
+            "ι_eq_const",
+            "bijective_mapHomotopyCategory_evalAtVertex_of_isFinal",
+            "pre_comp_app",
+            "pre_id_app",
+            "bijective_mapHomotopyCategory_pre_simplicialJoinInl",
+            "bijective_mapHomotopyCategory_evalAtVertex_of_isColimitDiagram",
+            "component",
+            "component_eq",
+            "exists_edge",
+            "exists_homotopy",
+            "value",
+            "homMk_ofEq_iff",
+            "isIso_homMk_ofEq_iff",
+            "exists_edge_value_eq",
+            "exists_homotopy_component_eq",
+            "exists_forall_component_eq"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Limits/ConstantTransformations.lean",
           "decls": [
             "_root_.HigherAlgebra.SimplicialSet.IsRightConePoint.isCofinal",
@@ -6463,6 +6537,20 @@
             "isColimitDiagram_map_comp_iff",
             "isColimitConeAt_comp_iff_of_isInitial",
             "isColimitConeAt_of_forall_isInitial"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Limits/KanExtensionAtObject.lean",
+          "decls": [
+            "isPointwiseLeftKan_iso_comp_iff",
+            "isPointwiseLeftKan_iff_isColimitConeAt",
+            "objects",
+            "exists_iso_fullSubcategory",
+            "toComma",
+            "chain_eq",
+            "homEquiv_toComma",
+            "isCofinal_op_toComma",
+            "isLimitDiagram_inducedRightCommaCone_iff"
           ]
         },
         {
@@ -7543,6 +7631,21 @@
             "isZero_of_isProjectiveObject",
             "hasColimitsOfShape_simplexCategoryOp",
             "isProjectiveObject_nerve_iff_isZero"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Nerve/Cones.lean",
+          "decls": [
+            "isIso_nerveMap",
+            "exists_nerveJoinIso",
+            "Point",
+            "point_hom_ext",
+            "pointIso",
+            "pointIso_hom_comp",
+            "full_const",
+            "faithful_const",
+            "exists_rightConeIso_nerve",
+            "exists_leftConeIso_nerve"
           ]
         },
         {
@@ -8856,6 +8959,75 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/SuspensionGrid.lean",
+          "decls": [
+            "gridVertex",
+            "gridSquare",
+            "IsSuspensionGrid",
+            "isLast",
+            "collapse",
+            "initial",
+            "isLast_castSucc",
+            "isLast_last",
+            "collapse_castSucc",
+            "collapse_last",
+            "initial_isLast",
+            "mkOfSucc_isLast",
+            "mkOfSucc_collapse",
+            "mkOfSucc_initial",
+            "double",
+            "double_const",
+            "double_id",
+            "double_comp",
+            "extend",
+            "double_extend",
+            "double_initial_extend",
+            "gridSquare_last_extend",
+            "extend_app",
+            "extend_app_castSucc",
+            "const_app",
+            "IsSuspensionSection.exists_isSuspensionGrid"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/SuspensionGridColimit.lean",
+          "decls": [
+            "Vertex",
+            "mk",
+            "fst",
+            "snd",
+            "le_iff",
+            "unreverse",
+            "gridIso",
+            "gridIso_inv_app",
+            "gridIso_hom_app",
+            "hom_ext_vertices",
+            "gridSquare_app",
+            "IsInitialVertex",
+            "isColimitDiagram_diagonal",
+            "least",
+            "gap",
+            "vertexOf",
+            "vertexOf_le_iff",
+            "least_ne_gap",
+            "least_ne_of_ne_whole",
+            "isInitialVertex_vertexOf",
+            "vertexOf_mono",
+            "corner",
+            "toVertices",
+            "isWeaklyContractible_nerve_comma",
+            "nonempty_hom_iff",
+            "exists_vertices_eq",
+            "isCofinal_toVertices",
+            "IsFaceMap",
+            "faceMap",
+            "isFaceMap_faceMap",
+            "IsFaceMap.eq",
+            "existsUnique_isFaceMap",
+            "IsFaceMap.isColimitDiagram_comp"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Pointed/SuspensionGroup.lean",
           "decls": [
             "IsSuspensionSquare",
@@ -8905,6 +9077,15 @@
             "of_isIso",
             "rotate",
             "exists_representsCofiberSequence_id"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Pointed/TruncatedColimit.lean",
+          "decls": [
+            "finite_nerve_faces",
+            "exists_isColimitDiagram_truncated",
+            "eq_whole_of_hom",
+            "exists_homotopy_truncatedColimit"
           ]
         },
         {
@@ -10441,6 +10622,30 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/Faces.lean",
+          "decls": [
+            "Face",
+            "empty",
+            "whole",
+            "vertices",
+            "mem_vertices_of",
+            "hom_apply",
+            "nonempty_hom_iff",
+            "vertices_injective",
+            "vertices_surjective",
+            "coordinates",
+            "coordinates_eq_zero_iff",
+            "bijective_coordinates",
+            "const_nerveCubeIso",
+            "exists_iso_cube",
+            "nonempty_hom_whole",
+            "eq_whole_of_hom",
+            "source",
+            "eq_whole_of_le_degree",
+            "exists_image"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/InjectiveSimplices.lean",
           "decls": [
             "Grid",
@@ -10472,6 +10677,27 @@
             "isWeaklyContractible_nerve_comma",
             "isCofinal_nerveMap_op_injectiveSource",
             "isCofinal_opFunctor_map_nerveMap_injectiveSource"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/SimplexCategory/KanExtensionOnFaces.lean",
+          "decls": [
+            "augmentedTruncated",
+            "AugmentedTruncatedOp",
+            "truncatedDegree",
+            "degree_source_le",
+            "faceSource",
+            "nerveVertex_eq_iff",
+            "op_eq_iff",
+            "exists_coneIso",
+            "inclusion",
+            "star",
+            "exists_iso_objects",
+            "exists_iso_faces",
+            "isPointwiseLeftKan_iff_isColimitConeAt_faces",
+            "isProper",
+            "isLimitDiagram_cone_of_degree_le",
+            "isPointwiseRightKan_iff_isLimitDiagram_faces"
           ]
         },
         {
@@ -11862,6 +12088,16 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/SuspensionUnit.lean",
+          "decls": [
+            "IsLoopSection.hasSquareMap",
+            "hasSquareMap_id_iff_exists_homotopy",
+            "IsSuspensionSection.existsUnique_hasSquareMap",
+            "isEquivalence_mapHomotopyCategory_suspension",
+            "exists_suspensionUnit"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Stable/TExactFunctor.lean",
           "decls": [
             "restrictsTo_iff_map_objects",
@@ -11973,6 +12209,12 @@
             "exists_isPushoutSquare",
             "IsStable.triangulationAxioms",
             "exists_triangulationAxioms"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/TruncatedKanExtension.lean",
+          "decls": [
+            "isPointwiseLeftKan_iff_isPointwiseRightKan_truncated"
           ]
         },
         {

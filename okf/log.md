@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #467](https://github.com/higher-category-formalization/higher-algebra/pull/467) at 0fe7da83. The verified batch replaces the proof of 1.2.2.2 and proves 1.2.2.3, 1.2.4.18 and 1.2.4.19. [Independent review and verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5705#issuecomment-8224904736).
+
 - 2026-12-30 - Mounted [HTT #2745](https://github.com/higher-category-formalization/higher-topos-theory/pull/2745) at 915c8eff. The ledger credits Remark 7.2.2.28 for the specified-gerbe section criterion under the mounted fixed-band classification. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5018#issuecomment-8224609747).
 
 - 2026-12-30 - Mounted [HA #457](https://github.com/higher-category-formalization/higher-algebra/pull/457) at c1156886. The reviewed right-exactness and excision library identifies the initial-object and pushout tests and their evaluation restrictions. [Independent verification and library scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5536#issuecomment-8224520884).
