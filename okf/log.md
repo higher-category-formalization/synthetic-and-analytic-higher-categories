@@ -9,6 +9,8 @@ updated: "2026-12-30"
 
 # Change Log
 
+- 2026-12-30 - Mounted [HA #457](https://github.com/higher-category-formalization/higher-algebra/pull/457) at c1156886. The reviewed right-exactness and excision library identifies the initial-object and pushout tests and their evaluation restrictions. [Independent verification and library scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5536#issuecomment-8224520884).
+
 - 2026-12-30 - Mounted [HTT #2743](https://github.com/higher-category-formalization/higher-topos-theory/pull/2743) at 32cffa9c. The batch integrates the étale chain, reviewed Chapter 5–7 constructions and comparisons, and fixed-band classification for the separate 7.2.2.28 follow-up. The small-diagram qualification and the deferred analytic comparison remain in force. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5470#issuecomment-8224312971).
 
 - 2026-12-30 - Mounted [HA #454](https://github.com/higher-category-formalization/higher-algebra/pull/454) at dfe3ece1. The revised HASpec root includes the reviewed statement of HA 1.4.2.16 on stability of reduced excisive functors. The proof remains open. [Independent verification and scope](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5493#issuecomment-8221096049).

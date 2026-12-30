@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1115,
-      "lean_decl_count": 6698,
+      "lean_file_count": 1116,
+      "lean_decl_count": 6701,
       "rzk_files": [],
       "lean_files": [
         {
@@ -5222,6 +5222,14 @@
             "small_squares",
             "isStronglyReflective_excisive",
             "isStronglyReflective_reducedExcisive"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Excision/RightExact.lean",
+          "decls": [
+            "isExcisive_iff_preservesPushouts",
+            "isRightExact_iff_isExcisive_and_initial_to_final",
+            "excisiveFunctors_inf_initialToFinal_eq_rightExact"
           ]
         },
         {
