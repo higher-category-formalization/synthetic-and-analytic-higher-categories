@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 1145,
-      "lean_decl_count": 6992,
+      "lean_file_count": 1161,
+      "lean_decl_count": 7089,
       "rzk_files": [],
       "lean_files": [
         {
@@ -718,6 +718,25 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I007.lean",
+          "decls": [
+            "isZero_iff_isZero_obj",
+            "HABook.derivedInfinityCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I008.lean",
+          "decls": [
+            "HABook.derivedInfinityCategoryInjective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I009.lean",
+          "decls": [
+            "HABook.derivedHomotopyCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch01/S03/S02/I010.lean",
           "decls": [
             "HABook.complexesStable"
@@ -758,6 +777,12 @@
           "path": "external/higher-algebra/HABook/Ch01/S03/S02/I017.lean",
           "decls": [
             "HABook.mappingConeCofiber"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch01/S03/S02/I018.lean",
+          "decls": [
+            "HABook.derivedStable"
           ]
         },
         {
@@ -3950,6 +3975,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/AdditiveFunctor.lean",
+          "decls": [
+            "mapComplexFamily",
+            "map_XIsoOfEq",
+            "map_differential",
+            "map_compose",
+            "isCoherent_mapComplexFamily_iff",
+            "pullback_mapComplexFamily",
+            "mapHomologicalComplex_ι_obj_injective",
+            "exists_mono_nerve_of_fullSubcategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Adjunction.lean",
           "decls": [
             "FamilyGen",
@@ -3995,6 +4033,16 @@
             "boundary_one",
             "boundary_image",
             "diff_boundary"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/BoundedComplexes.lean",
+          "decls": [
+            "exists_isMappingCone_of_isZero",
+            "IsMappingCone.exists_retraction_right",
+            "exists_isCofiberSequence",
+            "quasicategory_and_isStable_of_isMappingCone",
+            "quasicategory_and_isStable_of_boundedBelow"
           ]
         },
         {
@@ -4063,6 +4111,43 @@
             "categoricalEquivalences_comparison",
             "comparison_surjective",
             "comparison_bijective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ComplexDuality.lean",
+          "decls": [
+            "dualComplex",
+            "dualFamily",
+            "XIsoOfEq_dualComplex",
+            "entry_dualFamily",
+            "sub_zsmul_eq",
+            "dualFamily_zero",
+            "dualFamily_add",
+            "dualFamily_differential",
+            "dualFamily_compose",
+            "dualFamily_identity",
+            "dualFamily_bijective",
+            "dualComplex_bijective",
+            "boundedBelow_dualComplex_iff",
+            "dualComplexFunctor",
+            "existsUnique_iso_op_nerve_dualComplex",
+            "injectiveOpFunctor",
+            "injectiveOpFunctor_obj_bijective"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ComplexHomotopyCategory.lean",
+          "decls": [
+            "exists_fullyFaithful_functor",
+            "homotopyClass_chainMapEquivZeroCycles_eq_iff",
+            "exists_homotopyHomEquiv",
+            "fullChainMapEquivZeroCycles",
+            "fullChainComplexUnderlyingCategory",
+            "ofComposableArrows_fullChainMapEquivZeroCycles",
+            "edgeEquivFullChainMap",
+            "fullChainMapEquivZeroCycles_edgeEquivFullChainMap",
+            "equiv_edge_eq_ofComposableArrows_fullChainMap",
+            "exists_functor_homotopyCategory_of_chainComplexes"
           ]
         },
         {
@@ -4189,6 +4274,12 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/DerivedCategory.lean",
+          "decls": [
+            "exists_fullyFaithful_functor_derivedCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Edges.lean",
           "decls": [
             "cycle_bijective",
@@ -4275,6 +4366,15 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/FullChainComplexes.lean",
+          "decls": [
+            "fullChainComplexDGCategory",
+            "fullSubcategory_obj_injective",
+            "isCoherent_fullChainComplexDGCategory_iff",
+            "pullback_fullChainComplexDGCategory"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Functor.lean",
           "decls": [
             "mapFamily",
@@ -4319,6 +4419,21 @@
             "toHomotopyCategory_comp_fromHomotopyCategory",
             "fromHomotopyCategory_comp_toHomotopyCategory",
             "existsUnique_functor_homotopyCategory"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Induced.lean",
+          "decls": [
+            "induced",
+            "ofInduced",
+            "isCoherent_ofInduced_iff",
+            "ofInduced_pullback",
+            "ofInduced_injective",
+            "exists_ofInduced_eq_iff",
+            "vertex_map_const",
+            "inRange",
+            "exists_mono_of_injective",
+            "nonempty_iso_fullSubcategory"
           ]
         },
         {
@@ -4392,6 +4507,40 @@
             "gammaEquiv_mappingSpaceIso",
             "gammaEquiv_eq_iff",
             "existsUnique_mappingSpaceIso"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/ModelMaps.lean",
+          "decls": [
+            "hom_ext",
+            "existsUnique_hom",
+            "existsUnique_iso",
+            "existsUnique_iso_nerveModel"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/DGCategory/Nerve/Opposite.lean",
+          "decls": [
+            "ContravariantDGFunctor",
+            "HasEnds.image_rev",
+            "image_rev_image_rev",
+            "hasEnds_image_rev_iff",
+            "above_image_rev",
+            "below_image_rev",
+            "signAt_image_rev",
+            "reverseFamily",
+            "coeff_reverseFamily",
+            "map_compose",
+            "boundary_reverseFamily",
+            "isCoherent_reverseFamily",
+            "isCoherent_of_reverseFamily",
+            "map_castOne",
+            "heq_castOne",
+            "heq_zero",
+            "heq_map",
+            "pullback_reverseFamily",
+            "reverseFamily_bijective",
+            "existsUnique_iso_op"
           ]
         },
         {
@@ -5945,6 +6094,19 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/BoundedDerivedCategory.lean",
+          "decls": [
+            "chainComplexToDerived",
+            "chainComplexToDerived_map_eq_of_homotopy",
+            "projectiveComplexesToDerived",
+            "Q_map_of_isKProjective",
+            "isZero_obj_iff",
+            "projectiveComplexesToDerived_map_bijective",
+            "exists_projective_iso_derived",
+            "exists_boundedBelow_iso_iff"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Homology/ChainComplexTensor.lean",
           "decls": [
             "curriedTensorIso",
@@ -6348,6 +6510,12 @@
             "injective",
             "exists_d_eq_iff",
             "exactAt"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Homology/ProjectiveReplacement.lean",
+          "decls": [
+            "exists_quasiIso_projective"
           ]
         },
         {
@@ -11980,6 +12148,15 @@
             "oppositeSquare_app_zero_zero",
             "oppositeEdge_injective",
             "IsStable.fullSubcategory_of_localizedCofibers"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Stable/LoopObjects.lean",
+          "decls": [
+            "IsFiberSequence.nonempty_loops_iso",
+            "rightEdge",
+            "IsFiberSequence.exists_replace_fiber",
+            "IsStable.fullSubcategory_of_loops"
           ]
         },
         {
