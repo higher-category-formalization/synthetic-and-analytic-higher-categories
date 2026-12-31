@@ -6,7 +6,7 @@ tags:
   - automation
   - blueprint
   - book-proposals
-updated: "2026-12-30"
+updated: "2026-12-31"
 ---
 
 # Planning the Main Blueprint and Cross-Lane Issues
@@ -47,6 +47,7 @@ Check each Book reference before filing or marking work ready, including every r
 3. Record the Book revision, reference, prior Issues or search result, and precise remaining claim in the Issue body or handoff. Reuse current evidence on recheck. If evidence is unavailable or conflicting, defer that row for investigation and continue with independent candidates.
 
 - **Status is `refuted` or a counterexample refutes a printed clause** — Exclude it from ordinary proof work. Link the counterexample and correction. Never credit a corrected theorem as proof of the printed statement.
+- **The item cites a refuted statement** — [Check whether the item itself survives](work.md#results-that-rest-on-a-refuted-statement), report on the Hub and ask for a human decision before proof work.
 - **A correction or partial proof exists** — Reuse it. Scope any distinct missing result explicitly, including changed hypotheses and the intended consumer. Skip completed work.
 - **An existing unit covers the same obligation** — Use that unit. For blocked work, verify the named prerequisites before proposing release. Preserve active claims and coordinate any handoff with the owner.
 - **A distinct printed obligation remains with prerequisites met** — Apply the usual readiness, ownership and review rules.

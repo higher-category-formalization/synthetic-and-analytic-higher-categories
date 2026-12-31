@@ -4,7 +4,7 @@ title: Work selection
 description: Group related changes and resolve shared prerequisites before claiming.
 status: active
 tags: [automation, work]
-updated: "2026-12-29"
+updated: "2026-12-31"
 ---
 
 # Work selection
@@ -62,6 +62,20 @@ Before assigning, claiming or resuming an HTT or HA example or remark, read the 
 If a result serves only as an illustration, pause before undertaking its formalization. This matters especially when the author cites outside work. Check existing scope decisions and available formalizations. If the scope is unsettled, use the [Book scope handoff](#book-scope) to explain the passage’s purpose, the work a full proof would entail and which part, if any, the project needs. Ask for a human scope decision before starting that development. Preserve any partial results and leave the ledger unchanged pending a decision.
 
 For example, a remark might illustrate a new definition by citing a deep classification theorem. If a later proof uses only one example, look for a direct construction of that example or an existing result that supplies it. Proving the entire classification requires separate justification. If the later proof really uses the classification, identify the application and follow the [prerequisite rules](#book-scope).
+
+## Results that rest on a refuted statement
+
+A refuted citation does not show that the citing result is false. It may use only a case that still holds. Before proof work on an item that depends on a `refuted` row or a known counterexample, directly or through another item, check whether the item itself survives. Do not claim its proof or set it aside as false until then.
+
+1. **Find the use.** Read the source argument. State which case of the refuted statement it needs, with models, sizes and hypotheses. Compare that case with the counterexample and with any corrected theorem.
+2. **Test the result.** Spend a bounded effort, about one session, without starting a new development. Look for a repair or another argument, and for a counterexample to the result. Check any strengthening in the accepted formal statement separately.
+3. **Get a second reading.** Give an independent reviewer the statement and sources without the verdict. Ask for an attempt to refute it.
+4. **Report on the Hub.** Post on the item's Issue and link it from the original erratum. Give one verdict: survives with the corrected input, survives by another argument, needs a changed statement, or undecided. Add the revisions, the argument, what is checked in Lean and what only on paper, the affected consumers, the options and a recommendation. File a new `source:erratum` if the item itself fails.
+5. **Ask for a human decision.** A maintainer chooses whether to prove the item with the corrected input, change the statement, defer it or investigate further. Use the [handoff](#book-scope) and continue with independent work.
+
+The report supports the decision. It gives no proof credit and changes no ledger status. A checked proof that never uses the refuted statement needs no further decision.
+
+For example, HA 4.7.4.18 depends on HTT 4.2.4.4, which fails for some proper chunks of a model category. HA uses only the whole model category, where the corrected theorem applies. The [report](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5696#issuecomment-8247298321) records the comparison, the remaining gaps and the choices for maintainers.
 
 ## Book scope
 
