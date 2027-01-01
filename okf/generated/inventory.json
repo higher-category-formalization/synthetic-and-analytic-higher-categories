@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2833,
-      "lean_decl_count": 23846,
+      "lean_file_count": 2837,
+      "lean_decl_count": 23943,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2873,6 +2873,26 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S02/I006.lean",
+          "decls": [
+            "Preoperads",
+            "InertSquare",
+            "inertSquareCone",
+            "inertSquarePattern",
+            "inertSquareModel",
+            "coneClassifier",
+            "generalizedOfFibered",
+            "cocartesianOverInert",
+            "fiberedOfGeneralized",
+            "passesOperadTests",
+            "passesOrdinaryTests_of_passesGeneralizedTests",
+            "generalizedWeakEquivalence_iff",
+            "HasGeneralizedOperadModel",
+            "generalizedModel",
+            "operadicModelStructureLocalization"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S02/I010.lean",
           "decls": [
             "familyOfInfinityOperads"
@@ -4417,6 +4437,12 @@
         {
           "path": "external/higher-algebra/HABook/Ch03/S04/S01/I003.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S04/S01/I005.lean",
+          "decls": [
+            "isClosedUnderIsomorphisms_moduleSections"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch03/S04/S01/I011.lean",
@@ -6507,6 +6533,60 @@
             "algebraEdge_comp",
             "algebraEdge_isCocartesianLift",
             "tensor_map_isIso_iff"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S08/S02/I009.lean",
+          "decls": [
+            "initialAlgebraProjection",
+            "initialAlgebraUnit",
+            "factorSectionEdge",
+            "unitTensorCriterion",
+            "underUnitEdge",
+            "sectionEdgeEvaluation",
+            "unitTriangleFromCylinder",
+            "sharedUnderTriangle",
+            "underUnitFactor",
+            "binaryTensorOfTransports",
+            "regularLocalizationUnit",
+            "unitEdgeLocalization",
+            "localTargetOfUnitFactor",
+            "localAlgebraInclusion",
+            "mapsOverEvaluation_eq_section",
+            "commutativeAlgebraLocalValues",
+            "regularLocalFamily",
+            "regularLocalFamily_one",
+            "regularLocalFamily_compatible",
+            "initialAlgebraPostcompose",
+            "reflectedFiberUnit",
+            "algebraEdgeOfCylinder",
+            "fullFaithfulOfMappingContractible",
+            "algebraPostcompose_section",
+            "algebraVertexEvaluation",
+            "reflectedAlgebraUnit",
+            "localizationOfInitialAlgebraEvaluation",
+            "weaklyContractibleMappingOfFullyFaithful",
+            "initialLocalSliceLift",
+            "localSliceMapping",
+            "isoLocalSlice",
+            "algebraSectionTarget",
+            "algebraSectionTarget_projection",
+            "sectionArrow",
+            "localizedAlgebraModel",
+            "transportsOfBinaryTensor",
+            "tensorUnitSwap",
+            "rightWhiskeringOfUnitIso",
+            "evaluationAtOne",
+            "algebraEvaluationAtOne",
+            "algebraEvaluationAtOne_eq_mapsOverEvaluation",
+            "algebraEvaluationAtOne_comp",
+            "edgeFromInitialWithCriterion",
+            "comparisonOfLocalAlgebraUnits",
+            "initialOfLocalizedAlgebraUnit",
+            "algebraSection",
+            "idempotentAlgebraSubcomplex",
+            "hasTensorTransports",
+            "embeddingFromAlgebraSection"
           ]
         },
         {
@@ -24520,6 +24600,43 @@
             "exists_targetMap",
             "sectionOfVertex_eq_left",
             "FixedAlgebra.exists_categoricalEquivalence_edgeCocartesianSections"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Module/NullArrowEvaluation.lean",
+          "decls": [
+            "isWeaklyContractible_nullMappingSpace",
+            "nullMorphism",
+            "nullMorphism_toFun",
+            "isNullEdge_iff_edgeOver",
+            "nullCylinder",
+            "isWeaklyContractible_nullCylinder",
+            "operadBase",
+            "operadBase_map_homMk",
+            "evaluatedEdge_yoneda",
+            "nullVertex_iff",
+            "nullVertex_of_isIso_source",
+            "nullVertices_closedUnderIsomorphisms",
+            "categoricalFibrations_nullArrowEndpoints",
+            "targetSource",
+            "sourceFiberInclusion",
+            "sourceFiberInclusion_source",
+            "nullSourceFiber",
+            "isCosieve_nullSourceFiber",
+            "isLeftFibration_nullSourceFiberProjection",
+            "isPullback_cylinderMappingFiber_targetSource",
+            "nullCylinder_eq_preimage",
+            "trivialKanFibrations_nullSourceFiberProjection",
+            "categoricalEquivalences_nullSourceFiberMap",
+            "trivialKanFibrations_targetSource_null",
+            "trivialKanFibrations_nullArrowEvaluation",
+            "changeParameter_comp",
+            "changeParameter_id",
+            "exists_categoricalEquivalences_nullArrowPushforward",
+            "trivialKanFibrations_pullbackEndpoints",
+            "trivialKanFibrations_fiberTarget",
+            "preservesInert_iff_of_fiberEvaluation",
+            "categoricalEquivalences_nullArrowAlgebraComparison"
           ]
         },
         {
