@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 18:28 JST*
+*Updated Jan 1, 2027, 19:27 JST*
 
 **Higher Algebra / stable foundations and gapped objects**
 
@@ -246,7 +246,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / contributor verification and integration**
 
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6670) brings the total to 534 verified proofs and 680 reviewed items. The latest seven-input integration upgrades seven already-reviewed numbered items to verified proofs.
+[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6697) brings the total to 555 verified proofs and 680 reviewed items. The nine-input integration adds seven verified proofs and three corrected statements, retaining the unresolved arbitrary-base scope of HA 3.4.2.2.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
