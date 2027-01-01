@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1058](https://github.com/higher-category-formalization/higher-algebra/pull/1058) at `7cd2954d` with verified proofs of 4.2.2.16 and 4.5.1.4 and a library criterion for inert edges of operadic modules. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1058#issuecomment-8280851670) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6689#issuecomment-8280897812)
+
 - 2027-01-01 - Mounted [HA #1054](https://github.com/higher-category-formalization/higher-algebra/pull/1054) at `9ed8245e` with verified proofs of 2.3.2.6, 3.4.1.5 and 4.8.2.9. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1054#issuecomment-8280322099) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6192#issuecomment-8280372048)
 
 - 2027-01-01 - Mounted [HA #1041](https://github.com/higher-category-formalization/higher-algebra/pull/1041) at `67195fa5` with seven verified proofs and three statement corrections. The arbitrary-Z scope of 3.4.2.2 remains open. [Exact gate and ten ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1041#issuecomment-8278774284) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6644#issuecomment-8278744267)
