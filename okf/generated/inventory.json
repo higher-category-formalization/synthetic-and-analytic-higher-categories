@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2780,
-      "lean_decl_count": 21605,
+      "lean_file_count": 2786,
+      "lean_decl_count": 21742,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2550,6 +2550,13 @@
           "decls": []
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I009.lean",
+          "decls": [
+            "hasProjectionLifts_of_approximationPullback",
+            "hasActiveCartesianLifts_of_approximationPullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S03/I010.lean",
           "decls": []
         },
@@ -2658,6 +2665,10 @@
         },
         {
           "path": "external/higher-algebra/HABook/Ch02/S03/S04/I006.lean",
+          "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S04/I007.lean",
           "decls": []
         },
         {
@@ -3193,6 +3204,96 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S01/I008.lean",
+          "decls": [
+            "mergeConePoints",
+            "diagram_mergeConePoints",
+            "coneDiagram_mergeConePoints",
+            "conePoint_mergeConePoints",
+            "binaryConeExtension",
+            "binaryConeBaseInclusion",
+            "binaryConeApexSlice",
+            "mono_binaryConeApexSlice",
+            "mono_binaryConeBaseInclusion",
+            "binaryConeExtension_restrict",
+            "binaryConeExtension_restrict_apex",
+            "isCofinal_binaryConeApexSlice",
+            "binaryConcatenation_restrict",
+            "terminal_comp_point",
+            "binaryConcatenation_restrict_apex",
+            "binaryConcatenation_restrict_vertex",
+            "trivialKanFibrations_pasteComparisons",
+            "underWithTarget",
+            "underWithTargetMap",
+            "underWithTargetMap_comp",
+            "underWithTargetRestrict",
+            "underWithTargetPostcompose",
+            "underWithTargetRestrict_postcompose",
+            "underWithTargetRestrict_comp",
+            "underWithTargetComparison",
+            "trivialKanFibrations_underWithTargetComparison_comp",
+            "regroupProduct",
+            "regroupProduct_proj",
+            "regroupCone",
+            "transposeSlice",
+            "combine",
+            "combine_pre",
+            "combine_const",
+            "combine_swap",
+            "combine_absorb",
+            "combine_constant_pair",
+            "combine_join",
+            "singleBlockIso",
+            "singleComparison",
+            "binaryMapCongr",
+            "splitIndex",
+            "splitLaws",
+            "cofinalConeRestrict",
+            "binaryApexReflection",
+            "cofinalConeRestrictSameBase",
+            "precompData",
+            "concatData",
+            "liftCoherentEndpoint",
+            "coherentAreHomotopic",
+            "B",
+            "pack",
+            "pack_concat",
+            "pack_pi",
+            "coordinate",
+            "projNat",
+            "evalFamily",
+            "evalFamily_app",
+            "evalFamily_face",
+            "evalFamily_nerve",
+            "intervalDown",
+            "projectionEvaluation",
+            "pack_proj",
+            "evalFamily_endpoint",
+            "coherentOfIso",
+            "Inputs",
+            "entry",
+            "projection_entry",
+            "concat_map_entry",
+            "innerObjects",
+            "outerObjects",
+            "flattenEntries",
+            "flattenEntries_apply",
+            "flattenPoint",
+            "inputFunctor",
+            "nestedFunctor",
+            "flattenPoint_apply",
+            "flattenNatIso",
+            "flattenPoint_projections",
+            "pack_coordinate",
+            "packedProjection",
+            "reindexData",
+            "nerveMap_comp_local",
+            "nestedComparison",
+            "emptyTerminal",
+            "throughEmpty"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S01/S01/I009.lean",
           "decls": [
             "piFinTwoIso",
@@ -3266,6 +3367,29 @@
             "activeWeakComparison",
             "cocartesian_of_projected_composites",
             "projected_composite"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S01/S01/I016.lean",
+          "decls": [
+            "exists_transport_of_isEdgeTransport",
+            "targetSliceRestriction_iff_isColimitDiagram_pushforward",
+            "targetSliceRestriction_iff_normalizedFibers",
+            "normalizedBaseVertex_projection",
+            "contractibleFibers_iff_targetSliceRestrictions",
+            "trivialKanFibrations_iff_selectedTargetSliceRestrictions",
+            "trivialKanFibrations_iff_selectedPushforwards",
+            "originalFiberSquare",
+            "originalFiberTransport",
+            "activeTest_iff_originalPushforwards",
+            "unaryVertexCoverage",
+            "unaryComparison_iff_originalPushforwards",
+            "activeEdge_mem_iff",
+            "concatenatedCone_iff_induced",
+            "precompProjectionData",
+            "concatProjectionData",
+            "liftCoherentEndpoint",
+            "exists_compatibleConcat"
           ]
         },
         {
@@ -12107,6 +12231,37 @@
             "map_colimitConeLeg_edge",
             "isKappaFiltered_nerve_nat",
             "hasCompactTelescopes"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/CategoricalPattern/InitialEdgeMarking.lean",
+          "decls": [
+            "joinRight",
+            "joinRight_comp",
+            "inl_joinRight",
+            "inr_joinRight",
+            "extendAlongCocartesianEdge",
+            "apexEdgeOfRelativeLimits",
+            "splitJoin",
+            "splitJoin_face",
+            "inl_splitJoin_inv",
+            "inl_splitJoin_one",
+            "inl_splitJoin_zero",
+            "splitFinalVertex",
+            "joinLeg",
+            "joinLeg_joinRight",
+            "joinColor",
+            "joinLeg_color",
+            "joinLeg_ne_initial",
+            "inr_ne_initial",
+            "cocartesianEdgesOfCone",
+            "legTriangle",
+            "legTriangle_first",
+            "legTriangle_leg",
+            "collapse_first_face",
+            "collapse_long_face",
+            "collapse_last_face",
+            "vertex_face"
           ]
         },
         {
@@ -23449,6 +23604,17 @@
             "isCofinal_op_of_hasTerminalFactorizations",
             "exists_map_rightCommaLink",
             "exists_isLimitDiagram_rightCommaLink"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Operad/ActiveFiberComparison.lean",
+          "decls": [
+            "activeArity",
+            "activeNerve",
+            "activeNerveIncl",
+            "activeNerveRange",
+            "mem_activeNerveRange_iff",
+            "actSub_eq_preimage"
           ]
         },
         {
