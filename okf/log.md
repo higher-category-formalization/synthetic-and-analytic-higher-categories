@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1066](https://github.com/higher-category-formalization/higher-algebra/pull/1066) at `4b3f9c58` with verified proofs of 3.4.1.7, 4.5.1.5 and 4.5.1.6 and the library result that modules over algebras form a family of ∞-operads. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1066#issuecomment-8282598525) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6743#issuecomment-8282616254)
+
 - 2027-01-01 - Mounted [HA #1062](https://github.com/higher-category-formalization/higher-algebra/pull/1062) at `cc5679e4` with the verified B.2.5 proof that the marked Cartesian product is a left Quillen bifunctor. [Exact gate and ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1062#issuecomment-8281907406) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6740#issuecomment-8281948131)
 
 - 2027-01-01 - Mounted [HA #1060](https://github.com/higher-category-formalization/higher-algebra/pull/1060) at `7a09f731` with a verified proof of 3.1.1.21 on compatibility with κ-small colimits. [Exact gate and ordinary client](https://github.com/higher-category-formalization/higher-algebra/pull/1060#issuecomment-8281370932) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6655#issuecomment-8281394694)
