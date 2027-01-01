@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2842,
-      "lean_decl_count": 24626,
+      "lean_file_count": 2847,
+      "lean_decl_count": 24722,
       "rzk_files": [],
       "lean_files": [
         {
@@ -4554,6 +4554,20 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S04/S01/I007.lean",
+          "decls": [
+            "moduleArrow",
+            "moduleArrow_restrict",
+            "moduleArrow_evalAtVertex",
+            "moduleArrow_evalAtNull",
+            "productSectionsIso",
+            "constantAlgebraSections",
+            "moduleSection_projects_inert",
+            "algebraFamilyEndpoint",
+            "fixedSections_isPullback"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S04/S01/I011.lean",
           "decls": [
             "comma",
@@ -6157,6 +6171,29 @@
             "nullRetraction_toAInf",
             "cylinderGap_equivalence",
             "cylinderComparison_fits"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S05/S01/I005.lean",
+          "decls": [
+            "point_ext",
+            "commModulesOver_isPullback"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S05/S01/I006.lean",
+          "decls": [
+            "transport",
+            "precomp_fst",
+            "isInertEdge_assoc_iff",
+            "isInertEdge_lm_iff",
+            "cut_isAInfAlgebra",
+            "gamma_isAInfModule",
+            "algToAlgAInf_equivalence",
+            "ModuleCondition",
+            "lmodToLModAInf_equivalence",
+            "leftModules_inclusion_fibration",
+            "lmodToAlg_fibration"
           ]
         },
         {
@@ -25199,6 +25236,82 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Module/ModuleGeneralizedOperad.lean",
+          "decls": [
+            "inert_surjective",
+            "existsUnique_inert_factor",
+            "HasInertPushoutKernel",
+            "HasInertPushoutKernel.isPushout",
+            "exists_inert_pushout",
+            "nerveSquare_hasSides",
+            "isCocartesianEdge_source_of_isPushout",
+            "isInertEdge_of_lift",
+            "isCocartesianEdge_source_of_inert",
+            "exists_cocartesianSourceSquare",
+            "semiInertEdgeMap_of_inertSourceSquare",
+            "innerFibration_arrowSource",
+            "curry_source_eq",
+            "inertSource_square_of_isCocartesianEdge",
+            "isCocartesianEdge_source_iff",
+            "isInertPushoutSquare_of_transport",
+            "exists_cocartesianEdge_e₀",
+            "isCocartesianFibration_source_of_inert",
+            "isCocartesianEdge_arrowSource_of_KO",
+            "nerveArrowSquare_hasSides",
+            "e₀_cocartesian_transport",
+            "FinSquare",
+            "square00",
+            "square10",
+            "square01",
+            "square11",
+            "squareTop",
+            "squareLeft",
+            "squareRight",
+            "squareBottom",
+            "squareNerveEdge",
+            "squareNerveEdge_image",
+            "isSquareOf_nerveMap",
+            "inertPushoutSquare_of_common_image",
+            "exists_arrowDiagram",
+            "isInertPushoutSquare_target_of_section",
+            "isCocartesianEdge_source_of_pullback",
+            "isInertEdge_e₁_of_sourceCocartesian",
+            "source_cocartesianSection_edges",
+            "targetSquare_of_cocartesianSection",
+            "isInertEdge_last_iff_long_of_first",
+            "isInertEdgeKO_last_iff_long",
+            "lift_coherentCylinder_fixed",
+            "ModuleCorner",
+            "moduleSquareIso",
+            "moduleCorner_in_square",
+            "IsModuleLimitCone",
+            "isRelativeLimitDiagram_of_moduleCone",
+            "isModuleLimitCone_lift",
+            "isRelativeLimitDiagram_of_lift_moduleCone",
+            "extends_moduleCorner",
+            "moduleInput_over_targetCone",
+            "target_moduleCone",
+            "moduleMarkedPushforward_cones",
+            "modTilde_cones",
+            "isGeneralizedOperad_modTilde",
+            "lift_cocartesianDiagram_of_equivalence",
+            "isRelativeLimitDiagram_iff_of_moduleEquivalence",
+            "isGeneralizedOperad_of_moduleEquivalence",
+            "moduleAlgebraPullback",
+            "overZero",
+            "range_le_nullArrows_of_overZero",
+            "nullPullbackMap",
+            "nullPullbackMap_isIso",
+            "nullPullbackMap_naturality",
+            "nullPullbackMap_snd_comp",
+            "fiberPreservesInert_iff_transpose",
+            "existsUnique_nullArrowRestriction_of_overZero",
+            "moduleZeroFiber_product",
+            "moduleOperadFamily_of_pairedComparison",
+            "moduleOperadFamily"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Module/ModuleInertEdges.lean",
           "decls": [
             "sourceEval",
@@ -32805,6 +32918,14 @@
         {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/HomotopyPullbackFibers.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Quasicategory/HomotopyPullbackLifts.lean",
+          "decls": [
+            "areHomotopic_of_isPullback",
+            "exists_strictLift_of_categoricalEquivalences",
+            "exists_isJoyalHomotopyPullback_strictLift"
+          ]
         },
         {
           "path": "external/higher-algebra/HigherAlgebra/Quasicategory/InitialCommaTarget.lean",
