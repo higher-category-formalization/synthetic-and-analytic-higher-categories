@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1072](https://github.com/higher-category-formalization/higher-algebra/pull/1072) at `ee4b1374` with a verified proof of 4.2.4.9 on modules over a trivial algebra. [Exact gate and ordinary client](https://github.com/higher-category-formalization/higher-algebra/pull/1072#issuecomment-8284377275) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6744#issuecomment-8284514244)
+
 - 2027-01-01 - Mounted [HA #1070](https://github.com/higher-category-formalization/higher-algebra/pull/1070) at `43c69eda` with verified proofs of 4.5.1.1 on commutative-algebra modules and 5.1.1.4 on connectivity of the little cubes comparison. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1070#issuecomment-8283247039) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6229#issuecomment-8284037165)
 
 - 2027-01-01 - Mounted [HA #1066](https://github.com/higher-category-formalization/higher-algebra/pull/1066) at `4b3f9c58` with verified proofs of 3.4.1.7, 4.5.1.5 and 4.5.1.6 and the library result that modules over algebras form a family of ∞-operads. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1066#issuecomment-8282598525) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6743#issuecomment-8282616254)
