@@ -206,55 +206,9 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 20:31 JST*
+*Updated Jan 1, 2027, 23:26 JST*
 
-**Higher Algebra / stable foundations and gapped objects**
-
-[The duplicate gapped-complex API was retired](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6230), preserving the canonical gapped-object definitions and verified proof of 1.2.2.2. Exact native and ordinary-client checks confirmed the cleanup.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / ∞-operads and monoidal envelopes**
-
-[The relative monoidal envelope proof (2.2.4.9)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) was mounted; [the marked-fibration and operadic batch](https://github.com/higher-category-formalization/higher-algebra/pull/786) includes reviewed approximation statements, including the original full scope of 2.3.3.23. Statement reviews remain distinct from proofs.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / operadic modules and tensor products**
-
-[The combined proof mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) verifies the accepted replete formulation of 4.2.3.4 and left-module colimits (4.2.3.5).
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / presentability and marked fibrations**
-
-[The marked-fibration library and operadic batch](https://github.com/higher-category-formalization/higher-algebra/pull/786) adds the scoped marked-fibration presentability, restriction and Cartesian-cylinder infrastructure for 4.7.4.18. The full numbered classification remains open.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / relative adjunctions and tangent categories**
-
-[The stable envelope theorem (7.3.1.7)](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) has a verified proof of existence and uniqueness, with the strict factorization and ordinary Ω∞ clients.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / categorical patterns**
-
-[The combined proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) verify B.1.1 (pattern-anodyne maps). [The next batch](https://github.com/higher-category-formalization/higher-algebra/pull/786) verifies B.1.8 (product of categorical patterns).
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Algebra / contributor verification and integration**
-
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6713) brings the total to 562 verified proofs and 680 reviewed items. The latest two-input integration proves the A∞-algebra comparison and the corrected relative left Kan pushforward criterion for quasicategorical base Z; arbitrary Z remains open.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**Higher Topos Theory / refactoring and downstream compatibility**
-
-[The orthogonality-coordinate cleanup](https://github.com/higher-category-formalization/higher-topos-theory/pull/2697) was revised to remove the transitive private-import name collision identified in [the cleanup work unit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5520). Source-only review is complete; exact native verification remains pending and the revised PR is outside the fixed six-input staging batch.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
+No recent project activity to display.
 
 <!-- member-activity:end -->
 
