@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1083](https://github.com/higher-category-formalization/higher-algebra/pull/1083) at `ce8b33bb` with verified proofs of 3.4.2.1, 3.4.3.1, 3.4.3.2, 3.4.3.3, 3.4.3.5 and 3.4.3.6 on operadic modules, of 4.7.3.3, 4.7.3.4 and the Barr–Beck theorem 4.7.3.5, and of 5.1.1.7, and the corrected statement of 4.3.2.8. [Exact gate and ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1083#issuecomment-8287551912) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6706#issuecomment-8287552401)
+
 - 2027-01-01 - Mounted [HA #1072](https://github.com/higher-category-formalization/higher-algebra/pull/1072) at `ee4b1374` with a verified proof of 4.2.4.9 on modules over a trivial algebra. [Exact gate and ordinary client](https://github.com/higher-category-formalization/higher-algebra/pull/1072#issuecomment-8284377275) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6744#issuecomment-8284514244)
 
 - 2027-01-01 - Mounted [HA #1070](https://github.com/higher-category-formalization/higher-algebra/pull/1070) at `43c69eda` with verified proofs of 4.5.1.1 on commutative-algebra modules and 5.1.1.4 on connectivity of the little cubes comparison. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1070#issuecomment-8283247039) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6229#issuecomment-8284037165)
