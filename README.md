@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 16:28 JST*
+*Updated Jan 1, 2027, 18:28 JST*
 
 **Higher Algebra / stable foundations and gapped objects**
 
@@ -246,19 +246,13 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / contributor verification and integration**
 
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6610) brings the total to 522 verified proofs and 669 reviewed items. Its latest seventeen-input integration adds seven verified proofs while preserving the distinction between statement review and proof coverage.
+[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6670) brings the total to 534 verified proofs and 680 reviewed items. The latest seven-input integration upgrades seven already-reviewed numbered items to verified proofs.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
 **Higher Topos Theory / refactoring and downstream compatibility**
 
 [The orthogonality-coordinate cleanup](https://github.com/higher-category-formalization/higher-topos-theory/pull/2697) was revised to remove the transitive private-import name collision identified in [the cleanup work unit](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/5520). Source-only review is complete; exact native verification remains pending and the revised PR is outside the fixed six-input staging batch.
-
-**Contributors** — [Keima](https://github.com/Yonoha)
-
-**OKF / documentation and navigation**
-
-[HA progress and chapter totals](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6150) distinguish reviewed statements and verified proofs, alongside HTT ledger resolution and coverage. [HA README source-check guidance](https://github.com/higher-category-formalization/higher-algebra/pull/728) links the chart, review guide and worked example.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
