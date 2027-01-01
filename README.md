@@ -206,7 +206,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 1, 2027, 19:27 JST*
+*Updated Jan 1, 2027, 20:31 JST*
 
 **Higher Algebra / stable foundations and gapped objects**
 
@@ -222,7 +222,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / operadic modules and tensor products**
 
-[Six pointed-module statements](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6195) (HA 4.8.5) were reviewed. [The combined proof mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) verifies the accepted replete formulation of 4.2.3.4 and left-module colimits (4.2.3.5).
+[The combined proof mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) verifies the accepted replete formulation of 4.2.3.4 and left-module colimits (4.2.3.5).
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
@@ -246,7 +246,7 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 **Higher Algebra / contributor verification and integration**
 
-[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6697) brings the total to 555 verified proofs and 680 reviewed items. The nine-input integration adds seven verified proofs and three corrected statements, retaining the unresolved arbitrary-base scope of HA 3.4.2.2.
+[Five verified proofs](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6247) were mounted after exact combined review and build. The project's subsequent [latest mount](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/pull/6713) brings the total to 562 verified proofs and 680 reviewed items. The latest two-input integration proves the A∞-algebra comparison and the corrected relative left Kan pushforward criterion for quasicategorical base Z; arbitrary Z remains open.
 
 **Contributors** — [Keima](https://github.com/Yonoha)
 
