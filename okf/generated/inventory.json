@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2841,
-      "lean_decl_count": 24617,
+      "lean_file_count": 2842,
+      "lean_decl_count": 24626,
       "rzk_files": [],
       "lean_files": [
         {
@@ -485,6 +485,20 @@
             "good_flat_of_allStdSimplex",
             "good_of_edgeTest",
             "markedInverse_of_good"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/AppB/S02/I005.lean",
+          "decls": [
+            "isLeftAdjoint_externalProduct_flip_obj",
+            "isLeftAdjoint_externalProduct_obj",
+            "productAnodyne_corner",
+            "cofibrations_corner",
+            "map_trivialCofibrations",
+            "rlp_of_isPullback",
+            "isPullback_fst_tensorHom",
+            "isPullback_snd_tensorHom",
+            "isLeftQuillenBifunctor_externalProduct"
           ]
         },
         {

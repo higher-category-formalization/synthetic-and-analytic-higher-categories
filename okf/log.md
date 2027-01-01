@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1062](https://github.com/higher-category-formalization/higher-algebra/pull/1062) at `cc5679e4` with the verified B.2.5 proof that the marked Cartesian product is a left Quillen bifunctor. [Exact gate and ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1062#issuecomment-8281907406) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6740#issuecomment-8281948131)
+
 - 2027-01-01 - Mounted [HA #1060](https://github.com/higher-category-formalization/higher-algebra/pull/1060) at `7a09f731` with a verified proof of 3.1.1.21 on compatibility with κ-small colimits. [Exact gate and ordinary client](https://github.com/higher-category-formalization/higher-algebra/pull/1060#issuecomment-8281370932) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6655#issuecomment-8281394694)
 
 - 2027-01-01 - Mounted [HA #1058](https://github.com/higher-category-formalization/higher-algebra/pull/1058) at `7cd2954d` with verified proofs of 4.2.2.16 and 4.5.1.4 and a library criterion for inert edges of operadic modules. [Exact gate and three ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1058#issuecomment-8280851670) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6689#issuecomment-8280897812)
