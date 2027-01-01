@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1022](https://github.com/higher-category-formalization/higher-algebra/pull/1022) at `0fec9ea9` with seven verified proofs. The results cover relative colimits, the Cut approximation, enriched and cotensored structures, and four marked simplicial-set results. [Exact gate and ten ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1022#issuecomment-8277563108) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6612#issuecomment-8277496614)
+
 - 2027-01-01 - Mounted [HA #1012](https://github.com/higher-category-formalization/higher-algebra/pull/1012) at `89fccfc` with four verified proofs and the initial-edge marking library for B.1.12. [Exact gate and five client replays](https://github.com/higher-category-formalization/higher-algebra/pull/1012#issuecomment-8276894678) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6109#issuecomment-8276862578)
 
 - 2027-01-01 - Mounted [HA #1004](https://github.com/higher-category-formalization/higher-algebra/pull/1004) at `a6c6817`, verifying 4.1.2.10, adding eleven reviewed statements, and mounting the active-slice final-object library for 4.2.4.2. [Exact gate and fifteen client replays](https://github.com/higher-category-formalization/higher-algebra/pull/1004#issuecomment-8276246976) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6416#issuecomment-8276286605)
