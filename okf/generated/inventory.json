@@ -14,8 +14,8 @@
       "name": "higher-algebra",
       "rzk_file_count": 0,
       "rzk_decl_count": 0,
-      "lean_file_count": 2810,
-      "lean_decl_count": 22692,
+      "lean_file_count": 2820,
+      "lean_decl_count": 22906,
       "rzk_files": [],
       "lean_files": [
         {
@@ -2901,6 +2901,124 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch02/S03/S03/I023.lean",
+          "decls": [
+            "baseVertex",
+            "commaComparison",
+            "inertCylinderComma",
+            "isLeftCofinal_inertCylinderComma",
+            "HasProjectionLifts",
+            "IsAlgebra",
+            "isRelativeLimitDiagram_projectionCone",
+            "inertIndex",
+            "innerUnary",
+            "innerRightKan",
+            "exists_projectionProduct",
+            "existsUnique_joinCofan",
+            "joinCofan_hom_ext",
+            "trivialKanFibrations_relativeComparison_coproduct",
+            "exists_coneExtension",
+            "overComparison_iff_op",
+            "isRelativeLimitDiagram_iff_of_overComparison",
+            "overComparison_of_leftCofinal",
+            "overComparison_of_rightKan",
+            "leftAnodyneExtensions_coproduct",
+            "outerPoint",
+            "outerIndex",
+            "outerArity",
+            "projectionEdge",
+            "constant_projection_cone",
+            "existsUnique_outerProjection",
+            "componentUnder",
+            "componentUnder_projection",
+            "componentHom_ext",
+            "exists_componentInclusion",
+            "componentInclusion",
+            "componentInclusion_source",
+            "componentInclusion_under",
+            "componentInclusion_arity",
+            "isPullback_componentInclusion",
+            "component_baseCone",
+            "outerIndex_isCoproduct",
+            "exists_initial_component",
+            "exists_relativeLimit_component_of_initial",
+            "exists_relativeLimit_component_of_locallyConstant",
+            "outerBaseCone",
+            "conePoint_map",
+            "coneDiagram_map",
+            "coneLeg",
+            "coneLeg_restrict",
+            "cocartesian_coneLeg_iff",
+            "coneLeg_source",
+            "coneLeg_target",
+            "coneLeg_postcomp",
+            "isRelativeLimitDiagram_iff_projectionLegs",
+            "outerRelativeLimit",
+            "component_edges_equivalence",
+            "exists_relativeLimit_component_of_unaryEquivalence",
+            "underInertIndex",
+            "inertBaseCone",
+            "inertBaseCone_diagram",
+            "inertBaseCone_restrict",
+            "quasicategory_inertIndex",
+            "exists_inertModelLimit",
+            "cylinderInertIso",
+            "cylinderInertIso_source",
+            "cylinderInertIso_base",
+            "exists_cylinderCommaLimit",
+            "cylinderUnaryInclusion",
+            "cylinderLimit_iff_unary",
+            "exists_cylinder_rightKan",
+            "cylinder_rightKan_iff_inert",
+            "cylinderUnaryInclusion_target",
+            "cylinderUnaryInclusion_under",
+            "exists_component_for_crossing",
+            "crossBase",
+            "sourceColor",
+            "crossSource",
+            "outsideSource",
+            "isEquivalenceEdge_of_cocartesian_const",
+            "cocartesian_iff_of_triangle_left_equiv",
+            "cocartesian_iff_of_triangle_right_equiv",
+            "invertsCartesian_of_crossings",
+            "algebra_of_operadMap",
+            "locallyConstant_of_unaryKan",
+            "algebra_transport",
+            "lastDegenerate",
+            "firstDegenerate",
+            "factor_crossing",
+            "crossing_contains_source_projection",
+            "UnaryCase",
+            "component_nonempty",
+            "inert_of_rightKan_crossing",
+            "cylinderUnaryInclusion_base",
+            "crossing_data",
+            "InvertsCartesian",
+            "PreservesSourceInert",
+            "leftToRight",
+            "cross",
+            "crossEdge",
+            "edgeMap_toSimplex",
+            "invert_crossing_of_rightKan",
+            "source_preserves_inert_of_rightKan",
+            "trivialKanFibrations_rightKanRestriction",
+            "trivialKanFibrations_rightKanRestriction_filtered",
+            "CartesianInverters",
+            "categoricalFibrations_cartesianInverters_ι",
+            "exists_trivialKanFibrations_cartesianFiberComparison",
+            "trivialKanFibrations_mapsOverCartesianFiber",
+            "precomp_app",
+            "categoricalEquivalence_of_trivKan",
+            "source_over_base",
+            "target_over_base",
+            "GoodCylinder",
+            "exists_algebra_restriction_equiv",
+            "firstClause",
+            "Direct",
+            "direct"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch02/S03/S04/I001.lean",
           "decls": []
         },
@@ -3935,6 +4053,50 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S02/S01/I008.lean",
+          "decls": [
+            "arityZeroProperty",
+            "arityZero",
+            "arityZero_terminal",
+            "arityZero_restriction",
+            "arityZero_sectionSpace_terminal",
+            "initialAlgebra_tfae",
+            "indexedConcat_exact",
+            "unitWeakComparison",
+            "binProj_value_left",
+            "binProj_value_right",
+            "binaryProjection_slice",
+            "binaryUnitProjection",
+            "isCocartesianEdge_pointConcatenation_iff",
+            "cocartesian_of_arrowEquivalence",
+            "cocartesian_of_sameProjectionData",
+            "triangle_projection_square",
+            "nullaryNerveEdge_eq",
+            "squareSlice",
+            "nullarySquare_eq",
+            "exists_nullaryProjection",
+            "activeEdge_lifts",
+            "unitEdge_of_projectedUnitFamily",
+            "arityZero_isZero",
+            "arityZero_comma_terminal",
+            "arityZero_comma_point_rightAnodyne",
+            "commaPoint_of_edge",
+            "arityZero_kan_iff_cocartesian",
+            "arityZero_edge_isIso",
+            "replace_nullary_source",
+            "nullary_cocartesian_arrowEquivalence",
+            "P₀",
+            "commaColimits_of_compatibleCocartesianEdges",
+            "catFibration",
+            "arityZero_hasCommaColimits",
+            "pointwise_extension_cocartesian",
+            "exists_arityZero_operadExtension",
+            "image_of_nullary_leftAdjoint_initial",
+            "initial_in_fullSubcategory",
+            "pointwise_extension_initial"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S02/S01/I009.lean",
           "decls": [
             "commutativeAlgebraInitial"
@@ -4117,8 +4279,40 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch03/S03/S03/I014.lean",
+          "decls": []
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch03/S04/S01/I003.lean",
           "decls": []
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch03/S04/S01/I011.lean",
+          "decls": [
+            "comma",
+            "commaProjection",
+            "commaProjection_projection",
+            "emptyFace",
+            "cosliceComparison",
+            "targetProjection",
+            "cosliceComparison_projection",
+            "cosliceComparison_base",
+            "liftComma",
+            "liftCosliceLastHorn",
+            "commaProjection_cartesianEdge",
+            "lastHornOne_inclusion",
+            "commaProjection_isCartesianFibration",
+            "cosliceIdentity",
+            "cosliceIdentity_probe",
+            "fiberCommaIn",
+            "fiberCommaIn_fst",
+            "fiberCommaIn_snd",
+            "fiberCommaIn_base",
+            "fiberComma_isPullback",
+            "identityFiberIso",
+            "identityFiber_isWeaklyContractible",
+            "cosliceIdentity_isLeftCofinal"
+          ]
         },
         {
           "path": "external/higher-algebra/HABook/Ch03/S04/S04/I001.lean",
@@ -4400,6 +4594,21 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S01/S02/I015.lean",
+          "decls": [
+            "nuObj",
+            "semi",
+            "semiBase",
+            "nuProjections",
+            "semiProjections",
+            "nuLabeled",
+            "nuLabeled_one",
+            "localSemi",
+            "unarySemi",
+            "inertNu"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S02/S01/I001.lean",
           "decls": [
             "IsOrder",
@@ -4602,6 +4811,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S01/I033.lean",
+          "decls": [
+            "representedTensorMappingPresheaf",
+            "tensorEvaluationFinal",
+            "tensorSliceRightAdjoints"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HABook/Ch04/S02/S02/I006.lean",
           "decls": [
             "lowerSet_eq_Iic",
@@ -4658,6 +4875,13 @@
             "inertLift",
             "compareSource",
             "inertRho"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HABook/Ch04/S02/S02/I010.lean",
+          "decls": [
+            "restriction_eq",
+            "fiber_square"
           ]
         },
         {
@@ -10981,9 +11205,6 @@
             "funColimSubcomplex",
             "funSepColimSubcomplex",
             "funBarTargetSubcomplex",
-            "homotopyVertexEdge",
-            "rightConeLegEdge",
-            "uliftDeltaOpVertex",
             "BarComparisonDatum",
             "BarComparisonDatum.tensorObj",
             "IsBarComparisonDatum",
@@ -23084,6 +23305,14 @@
           ]
         },
         {
+          "path": "external/higher-algebra/HigherAlgebra/Module/InertFiberObjects.lean",
+          "decls": [
+            "isInertEdge_bottom",
+            "isInertEdge_transport",
+            "isClosedUnderIsomorphisms_fiberPreservesInert"
+          ]
+        },
+        {
           "path": "external/higher-algebra/HigherAlgebra/Module/LeftCoherent.lean",
           "decls": []
         },
@@ -23286,6 +23515,24 @@
             "exists_targetMap",
             "sectionOfVertex_eq_left",
             "FixedAlgebra.exists_categoricalEquivalence_edgeCocartesianSections"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Module/NullArrowRestriction.lean",
+          "decls": [
+            "IsNullEdge",
+            "nullArrows",
+            "arrow_eq_of_nerveEdge_eq",
+            "null_of_nerveEdge_eq",
+            "exists_nerveEdge_triangle",
+            "exists_isIso_of_isEquivalenceEdge",
+            "isInertEdge_of_target_over_zero",
+            "semiInertEdgeMap_of_isNullEdge",
+            "allNullArrows",
+            "evalAtVertex_eq",
+            "isClosedUnderCartesianSources_null",
+            "isCartesianFibration_nullArrows_source",
+            "categoricalFibrations_nullArrowRestriction"
           ]
         },
         {
@@ -23549,6 +23796,22 @@
           "decls": [
             "last_input_iff",
             "isOperation_iff_orderedFiberList"
+          ]
+        },
+        {
+          "path": "external/higher-algebra/HigherAlgebra/Module/PushforwardRestriction.lean",
+          "decls": [
+            "isFlat_of_isCartesianFibration",
+            "transpose",
+            "exists_transpose_eq",
+            "eq_of_transpose_eq",
+            "transpose_congr",
+            "transpose_comp_q",
+            "map_transpose",
+            "mono_map",
+            "categoricalFibrations_of_isPushforward",
+            "isPullback_map",
+            "categoricalFibrations_restriction"
           ]
         },
         {
