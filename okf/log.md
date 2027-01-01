@@ -9,6 +9,8 @@ updated: "2027-01-01"
 
 # Change Log
 
+- 2027-01-01 - Mounted [HA #1012](https://github.com/higher-category-formalization/higher-algebra/pull/1012) at `89fccfc` with four verified proofs and the initial-edge marking library for B.1.12. [Exact gate and five client replays](https://github.com/higher-category-formalization/higher-algebra/pull/1012#issuecomment-8276894678) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6109#issuecomment-8276862578)
+
 - 2027-01-01 - Mounted [HA #1004](https://github.com/higher-category-formalization/higher-algebra/pull/1004) at `a6c6817`, verifying 4.1.2.10, adding eleven reviewed statements, and mounting the active-slice final-object library for 4.2.4.2. [Exact gate and fifteen client replays](https://github.com/higher-category-formalization/higher-algebra/pull/1004#issuecomment-8276246976) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6416#issuecomment-8276286605)
 
 - 2027-01-01 - Mounted [HA #919](https://github.com/higher-category-formalization/higher-algebra/pull/919) at `549d9ed7` with 20 reviewed inputs, seven newly reviewed statements and 14 verified proofs. [Exact gate and 23 client replays](https://github.com/higher-category-formalization/higher-algebra/pull/919#issuecomment-8270821997) · [Final independent review](https://github.com/higher-category-formalization/higher-algebra/pull/919#pullrequestreview-6580548041)
