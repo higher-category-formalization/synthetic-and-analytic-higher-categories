@@ -4,10 +4,12 @@ title: Knowledge Hub Change Log
 description: Chronological log of Organization architecture decisions, submodule pins, HTT/HA blueprint milestones, and open-problem updates.
 tags:
   - log
-updated: "2027-01-01"
+updated: "2027-01-02"
 ---
 
 # Change Log
+
+- 2027-01-02 - Mounted [HA #1090](https://github.com/higher-category-formalization/higher-algebra/pull/1090) at `33b5000c` with verified proofs of 1.3.3.14, 3.2.4.8, 3.4.3.4, 4.3.2.5–6 and 4.3.2.8. The strict fibers in 4.3.2.8(2) require agreement at ⟨0⟩. [Verification and five ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1090#issuecomment-8298749269) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6747#issuecomment-8298234316)
 
 - 2027-01-01 - Mounted [HA #1083](https://github.com/higher-category-formalization/higher-algebra/pull/1083) at `ce8b33bb` with verified proofs of 3.4.2.1, 3.4.3.1, 3.4.3.2, 3.4.3.3, 3.4.3.5 and 3.4.3.6 on operadic modules, of 4.7.3.3, 4.7.3.4 and the Barr–Beck theorem 4.7.3.5, and of 5.1.1.7, and the corrected statement of 4.3.2.8. [Exact gate and ordinary clients](https://github.com/higher-category-formalization/higher-algebra/pull/1083#issuecomment-8287551912) · [Independent combined review](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/6706#issuecomment-8287552401)
 
