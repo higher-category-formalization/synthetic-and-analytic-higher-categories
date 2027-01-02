@@ -24,7 +24,7 @@ See the [current project goals](../../README.md#current-project-goals). Machine-
 
 **[Higher Topos Theory in Lean](#higher-topos-theory-in-lean)** ([#580](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/580))
 
-- **Evidence** — Book ledger, 1,713 / 1,730 resolved · 1,620 covered in Lean at [`172a554`](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv)
+- **Evidence** — Book ledger, 1,713 / 1,730 resolved · 1,620 covered in Lean at [`7222e32`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7222e322f354e28b795da315fdf5639222c0336a/docs/ledger.csv)
 - **Next steps** — Reuse the foundational quasicategory and CSS library in [`lean-formalizations`](https://github.com/higher-category-formalization/lean-formalizations/tree/781354f0849cb8260f88e362ec6ca51b3defd7f0)
 
 ## Paused tracks
@@ -103,7 +103,7 @@ Reviewed includes `reviewed`, `linked` and `verified`. Only `verified` counts to
 
 **HTT items still open** — 17 · 9 deferred · 3 external · 5 blocked
 
-1,560 proved · 60 reused · 66 refuted · [HTT ledger at `172a554`](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/ledger.csv)
+1,560 proved · 60 reused · 66 refuted · [HTT ledger at `7222e32`](https://github.com/higher-category-formalization/higher-topos-theory/blob/7222e322f354e28b795da315fdf5639222c0336a/docs/ledger.csv)
 
 <details>
 <summary>How ledger resolution is counted</summary>
@@ -112,7 +112,7 @@ Ledger resolution counts proved, reused, refuted and excluded items. An item is 
 
 Out of scope — 27 items.
 
-The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/172a554246dd070391bc174e362a0cbb718f63b1/docs/scope-decisions.csv) lists 17 clause decisions for all 17 open items (2 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
+The [scope register](https://github.com/higher-category-formalization/higher-topos-theory/blob/7222e322f354e28b795da315fdf5639222c0336a/docs/scope-decisions.csv) lists 17 clause decisions for all 17 open items (2 clause exclusions · 11 deferrals · 4 external inputs). Each decision applies to its specified clause.
 
 </details>
 
