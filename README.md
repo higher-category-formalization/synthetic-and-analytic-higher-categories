@@ -206,9 +206,13 @@ Contributors with read access can [claim a ready unit](okf/automation/workflows/
 
 <!-- member-activity:start -->
 
-*Updated Jan 2, 2027, 16:25 JST*
+*Updated Jan 2, 2027, 17:28 JST*
 
-No recent project activity to display.
+**Higher Topos Theory in Lean**
+
+[Combined verification draft](https://github.com/higher-category-formalization/higher-topos-theory/pull/3100) for 393 original cleanup inputs: initial full build failed, targeted compatibility repairs were made, and [isolated verification](https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/2737#issuecomment-8301454840) is in progress. No integration or new coverage claimed.
+
+**Contributors** — [Ryoji](https://github.com/kotonagusi)
 
 <!-- member-activity:end -->
 
